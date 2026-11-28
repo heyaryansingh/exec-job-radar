@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,302 open roles** at **1,955 companies** · **15 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 01:45 PM ET
+**5,302 open roles** at **1,955 companies** · **12 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 02:45 PM ET
 
 By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188 · EVP/SVP 151 · ED 119 · MD 57
 
@@ -36,7 +36,7 @@ By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188
 
 ## Contents
 
-- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (12)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (372)](#security-risk-technology)
@@ -66,9 +66,6 @@ By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188
 | Citi ⭐ | 🆕 Program Management Lead, Vice President (req 261012009) | VP | 2 Locations |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Program-Management-Lead--Vice-President_261012009) |
 | Citi ⭐ | 🆕 Program Management Lead, Vice President (req 261012016) | VP | 2 Locations |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Program-Management-Lead--Vice-President_261012016) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Risk Data Management and Reporting - Vice President | VP | Gurgaon, HR, IN |  | 1d | [Apply](https://jobs.citi.com/job/gurgaon/risk-data-management-and-reporting-vice-president/287/103869656640) |
-| JPMorgan Chase ⭐ | 🆕 Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810684) |
-| Experian | 🆕 Financial Services & Data, Operational Risk Director | Director | United States, UNITED STATES, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) ⚡ |
-| Global Payments | 🆕 Director, Software Engineering | Director | ALPHARETTA, GEORGIA |  | 1d | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/ALPHARETTA-GEORGIA/Development-Manager-Senior_R0076075-1) |
 | Bracco Medical Technologies | 🆕 Enterprise Transformation & Integration Director | Director | USA, Eden Prairie, Minnesota, 55344 |  | 3d | [Apply](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Enterprise-Transformation---Integration-Director_JR100503) |
 | Valmont Industries | 🆕 Director, Enterprise Cybersecurity | Director | Omaha NE +1 |  | 3d | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Director--Enterprise-Cybersecurity_R28923) |
 
@@ -736,8 +733,8 @@ _122 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | 🆕 Data Scientist Lead - Vice President | VP | Jersey City, NJ, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812720) |
 | Citi ⭐ | 🆕 Senior Architect - Java and Generative AI - Vice President | VP | 1/124, SHIVAJI GARDENS, MOONLI |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/1124-SHIVAJI-GARDENS-MOONLI/Senior-Architect---Java-and-Generative-AI---Vice-President_261005422) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Risk Data Management and Reporting - Vice President | VP | Gurgaon, HR, IN |  | 1d | [Apply](https://jobs.citi.com/job/gurgaon/risk-data-management-and-reporting-vice-president/287/103869656640) |
-| JPMorgan Chase ⭐ | 🆕 Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810684) |
-| Experian | 🆕 Financial Services & Data, Operational Risk Director | Director | United States, UNITED STATES, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) ⚡ |
+| JPMorgan Chase ⭐ | Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810684) |
+| Experian | Financial Services & Data, Operational Risk Director | Director | United States, UNITED STATES, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) ⚡ |
 | Cardinal Health ⭐ | Director, AI & Emerging Technology Risk | Director | 2 Locations |  | 1d | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134) |
 | Amperos | Head of AI Deployment | Head | NYC or Remote +2 |  | 1d | [Apply](https://jobs.ashbyhq.com/amperos/fc5be92b-cbd8-4aa6-a2aa-c52586128d06) ⚡ |
 | JPMorgan Chase ⭐ | AWS Data Analytics Services Product Manager Vice President | VP | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811512) |
@@ -1931,7 +1928,7 @@ _407 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Global Payments | 🆕 Director, Software Engineering | Director | ALPHARETTA, GEORGIA |  | 1d | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/ALPHARETTA-GEORGIA/Development-Manager-Senior_R0076075-1) |
+| Global Payments | Director, Software Engineering | Director | ALPHARETTA, GEORGIA |  | 1d | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/ALPHARETTA-GEORGIA/Development-Manager-Senior_R0076075-1) |
 | Ezee Fiber | Director, IT Systems | Director | Houston, TX, USA |  | 1d | [Apply](https://careers-ezeefiber.icims.com/jobs/1662/job) |
 | LSEG ⭐ | Director - Software Engineering | Director | IND-BLR-Divyasree Technopolis |  | 1d | [Apply](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Director---Software-Engineering_R0123739) |
 | RED Gate | Director of Engineering | Director | Cambridge · Remote |  | 1d | [Apply](https://jobs.ashbyhq.com/red-gate/8753f030-44ed-4874-9036-e60076602ee8) ⚡ |

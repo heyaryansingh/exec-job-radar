@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,301 open roles** at **1,954 companies** · **20 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 08:56 AM ET
+**5,302 open roles** at **1,955 companies** · **20 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 09:57 AM ET
 
-By level: Director 2843 · VP 903 · Sr. Director 692 · Head 347 · C-level 188 · EVP/SVP 151 · ED 119 · MD 57
+By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188 · EVP/SVP 151 · ED 119 · MD 57
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,7 +40,7 @@ By level: Director 2843 · VP 903 · Sr. Director 692 · Head 347 · C-level 188
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (372)](#security-risk-technology)
-- [🧠 Data & AI (1303)](#data-ai)
+- [🧠 Data & AI (1304)](#data-ai)
 - [🚦 Reliability & Operations (372)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (466)](#cloud-infrastructure)
 - [🏛️ Architecture (158)](#architecture)
@@ -936,6 +936,7 @@ _122 older roles in this section are in data/roles.json on the `data` branch._
 | Consumer Technology Association | Senior Director of Data and Analytics | Sr. Director | Arlington, VA, USA | $175K–$200K | 8d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f6281961-94a1-468a-8b53-78b84cc3a14c&ccId=19000101_000001&jobId=599556&source=IN&lang=en_US) |
 | EisnerAmper | Senior Director, AI Solution Delivery | Sr. Director | 3 Locations |  | 8d | [Apply](https://eisneramper.wd1.myworkdayjobs.com/en-US/EisnerAmper_External/job/Iselin/Senior-Director--AI-Solution-Delivery_Req-9693-1) |
 | State Street ⭐ | Product Management, AI & Advice (Wealth Custody & Clearing), Managing Director | MD | 3 Locations |  | 8d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Product-Management--AI---Advice--Wealth-Custody---Clearing---Managing-Director_R-799288-2) |
+| Biogen | Head of AI Cybersecurity Engineering | Head | Remote, USA |  | 9d | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Head-of-AI-Cybersecurity-Engineering_REQ24577) |
 | FTI Consulting, Inc. | Senior Director / Data & Analytics – Applied AI | Sr. Director | 4 Locations |  | 9d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/New-York-NY/Senior-Director---Data---Analytics---Applied-AI_JR261890) |
 | Kimberlyclark | Senior Director, Master Data Management & Operations | Sr. Director | 7 Locations |  | 9d | [Apply](https://kimberlyclark.wd1.myworkdayjobs.com/en-US/GLOBAL/job/USA-GA-Atlanta/Senior-Director--Master-Data-Management---Operations_888314-1) |
 | CCC Intelligent Solutions | Director, Data Platform, Integrations, and Extensibility | Director | New York, NY |  | 9d | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/New-York-NY/Director--Data-Platform--Integrations--and-Extensibility_0015043) |
@@ -984,9 +985,8 @@ _122 older roles in this section are in data/roles.json on the `data` branch._
 | Insmed Incorporated | Director, Commercial Data Innovation & AI Strategy | Director | NJ Corporate Headquarters · Remote |  | 10d | [Apply](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Director--Data-Innovation---Strategy_R3610) |
 | Maxar | Director of AI Engineering & Enablement | Director | 2 Locations |  | 10d | [Apply](https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Westminster-CO/Director-of-AI-Engineering---Enablement_R24915) |
 | Pfizer ⭐ | Director, AI Product Lead | Director | 2 Locations |  | 10d | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Director--AI-Product-Lead_4966817-2) |
-| And Digital | Solution Director: CX & AI | Director | Jersey City, NJ, USA |  | 10d | [Apply](https://apply.workable.com/j/5CA357FF1F) |
 
-_1053 older roles in this section are in data/roles.json on the `data` branch._
+_1054 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

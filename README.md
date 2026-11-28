@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,302 open roles** at **1,955 companies** · **16 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 12:56 PM ET
+**5,302 open roles** at **1,955 companies** · **15 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 01:45 PM ET
 
 By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188 · EVP/SVP 151 · ED 119 · MD 57
 
@@ -36,7 +36,7 @@ By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188
 
 ## Contents
 
-- [🆕 New in the last 24 hours (16)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (372)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188
 - [🔄 Transformation & Delivery (657)](#transformation-delivery)
 - [🛠️ Engineering & Software (1405)](#engineering-software)
 - [📌 Other Senior Roles (372)](#other-senior-roles)
-- [🔒 Recently closed (1149)](#recently-closed)
+- [🔒 Recently closed (1148)](#recently-closed)
 - Daily digests: [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md) · [11-22](data/daily/2026-11-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -69,7 +69,6 @@ By level: Director 2843 · VP 903 · Sr. Director 692 · Head 348 · C-level 188
 | JPMorgan Chase ⭐ | 🆕 Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810684) |
 | Experian | 🆕 Financial Services & Data, Operational Risk Director | Director | United States, UNITED STATES, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) ⚡ |
 | Global Payments | 🆕 Director, Software Engineering | Director | ALPHARETTA, GEORGIA |  | 1d | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/ALPHARETTA-GEORGIA/Development-Manager-Senior_R0076075-1) |
-| Cardinal Health ⭐ | 🆕 Director, AI & Emerging Technology Risk | Director | 2 Locations |  | 1d | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134) |
 | Bracco Medical Technologies | 🆕 Enterprise Transformation & Integration Director | Director | USA, Eden Prairie, Minnesota, 55344 |  | 3d | [Apply](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Enterprise-Transformation---Integration-Director_JR100503) |
 | Valmont Industries | 🆕 Director, Enterprise Cybersecurity | Director | Omaha NE +1 |  | 3d | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Director--Enterprise-Cybersecurity_R28923) |
 
@@ -739,7 +738,7 @@ _122 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | 🆕 Risk Data Management and Reporting - Vice President | VP | Gurgaon, HR, IN |  | 1d | [Apply](https://jobs.citi.com/job/gurgaon/risk-data-management-and-reporting-vice-president/287/103869656640) |
 | JPMorgan Chase ⭐ | 🆕 Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810684) |
 | Experian | 🆕 Financial Services & Data, Operational Risk Director | Director | United States, UNITED STATES, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) ⚡ |
-| Cardinal Health ⭐ | 🆕 Director, AI & Emerging Technology Risk | Director | 2 Locations |  | 1d | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134) |
+| Cardinal Health ⭐ | Director, AI & Emerging Technology Risk | Director | 2 Locations |  | 1d | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134) |
 | Amperos | Head of AI Deployment | Head | NYC or Remote +2 |  | 1d | [Apply](https://jobs.ashbyhq.com/amperos/fc5be92b-cbd8-4aa6-a2aa-c52586128d06) ⚡ |
 | JPMorgan Chase ⭐ | AWS Data Analytics Services Product Manager Vice President | VP | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811512) |
 | State Street ⭐ | Head of Data Products Investor Services - Managing Director | MD | 3 Locations |  | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/London-England/Head-of-Data-Products-Investor-Services---Managing-Director_R-801614-1) |

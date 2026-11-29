@@ -28,16 +28,16 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,239 open roles** at **1,929 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 09:21 PM ET
+**5,240 open roles** at **1,930 companies** · **8 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 09:38 PM ET
 
-By level: Director 2807 · VP 894 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
+By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (7)](#new-in-the-last-24-hours)
-- [🤠 Houston area (178)](#houston-area)
+- [🆕 New in the last 24 hours (8)](#new-in-the-last-24-hours)
+- [🤠 Houston area (179)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (370)](#security-risk-technology)
 - [🧠 Data & AI (1284)](#data-ai)
@@ -45,7 +45,7 @@ By level: Director 2807 · VP 894 · Sr. Director 683 · Head 345 · C-level 187
 - [☁️ Cloud & Infrastructure (462)](#cloud-infrastructure)
 - [🏛️ Architecture (154)](#architecture)
 - [🔄 Transformation & Delivery (647)](#transformation-delivery)
-- [🛠️ Engineering & Software (1386)](#engineering-software)
+- [🛠️ Engineering & Software (1387)](#engineering-software)
 - [📌 Other Senior Roles (371)](#other-senior-roles)
 - [🔒 Recently closed (1215)](#recently-closed)
 - Daily digests: [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md) · [11-22](data/daily/2026-11-22.md)
@@ -56,6 +56,7 @@ By level: Director 2807 · VP 894 · Sr. Director 683 · Head 345 · C-level 187
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Acuren | 🆕 Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 0d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Playlab | 🆕 Head of Machine Learning | Head | Remote | $220K–$260K | 1d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
 | General Dynamics Information Technology | 🆕 Senior Director, Cyber Defense & Network Operations | Sr. Director | Remote, USA | $212K–$288K | 1d | [Apply](https://www.gdit.com/careers/job/437532b86/senior-director-cyber-defense-network-operations/) |
 | AMD | 🆕 Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 1d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
@@ -72,6 +73,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Acuren | 🆕 Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 0d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Ezee Fiber | Director, IT Systems | Director | Houston, TX, USA |  | 2d | [Apply](https://careers-ezeefiber.icims.com/jobs/1662/job) |
 | FTI Consulting, Inc. | Director, eDiscovery - Technology Consulting | Director | Washington, DC +7 |  | 5d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Director--eDiscovery---Technology-Consulting_JR261711) |
 | Crane Worldwide Logistics | Director of Engineering, Applications | Director | Houston, TX, USA |  | 5d | [Apply](https://recruiting2.ultipro.com/CRA1009CRWL/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=388a65be-d967-4100-b9a0-aec8acad279b&postingId=a77bfde2-89d7-44e7-946c-f1ef3dbde861) |
@@ -1915,6 +1917,7 @@ _397 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Acuren | 🆕 Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 0d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Global Payments | Director, Software Engineering | Director | ALPHARETTA, GEORGIA |  | 2d | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/ALPHARETTA-GEORGIA/Development-Manager-Senior_R0076075-1) |
 | Ezee Fiber | Director, IT Systems | Director | Houston, TX, USA |  | 2d | [Apply](https://careers-ezeefiber.icims.com/jobs/1662/job) |
 | LSEG ⭐ | Director - Software Engineering | Director | IND-BLR-Divyasree Technopolis |  | 2d | [Apply](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Director---Software-Engineering_R0123739) |
@@ -2164,9 +2167,8 @@ _397 older roles in this section are in data/roles.json on the `data` branch._
 | Independence Blue Cross | Executive Director Government Markets Technology - Hybrid (PA/NJ/DE) | ED | Philadelphia, PA, USA |  | 10d | [Apply](https://ibxhome.referrals.selectminds.com/jobs/executive-director-government-markets-technology-hybrid-pa-nj-de-7404) |
 | ON Semiconductor | Senior Director, IGBT Technology Development | Sr. Director | Scottsdale, AZ, United States |  | 10d | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506920) |
 | Anduril Industries | Director of Repair Engineering | Director | Costa Mesa, California, United States | $220K–$292K | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296819007?gh_jid=5296819007) ⚡ |
-| Anduril Industries | Director of Repair Engineering | Director | Ashville, Ohio, United States | $190K–$252K | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5301006007?gh_jid=5301006007) ⚡ |
 
-_1136 older roles in this section are in data/roles.json on the `data` branch._
+_1137 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

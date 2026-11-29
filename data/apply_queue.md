@@ -70,22 +70,24 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 64 | 48 | OpenText | [Head of Information Security - UK Public Sector](https://careers.opentext.com/us/en/job/OPJOPEUS54429EXTERNALENUS) | Reading, GBR |  | account |  |
 | 65 | 48 | Wolters Kluwer | [Director, Enterprise Software Engineering](https://wk.wd3.myworkdayjobs.com/External/job/USA---New-York-City-NY/Director--Enterprise-Software-Engineering_R0061335) | USA - New York City, NY; USA - Waltham,  |  | account |  |
 | 66 | 48 | Karman Space & Defense | [Director of Production Planning](https://grnh.se/hy9xtb8m9us) | Salt Lake City, UT, USA | $237,000 | via job board |  |
-| 67 | 45 | FTI Consulting, Inc. | [Director, eDiscovery - Technology Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Director--eDiscovery---Technology-Consulting_JR261711) | Washington, DC; Atlanta, GA; Los Angeles |  | account |  |
-| 68 | 45 | MUFG | [Vice President – Analytics and AI Enablement](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Walnut-Creek-CA/Vice-President---Analytics-and-AI-Enablement_10081036-WD) | 2 Locations |  | account |  |
-| 69 | 42 | OpenText | [Security Director - UK Public Sector](https://careers.opentext.com/us/en/job/OPJOPEUS54428EXTERNALENUS) | Reading, GBR |  | account |  |
-| 70 | 42 | Ankura | [Senior Director, Workday & Process Transformation](https://ankura.wd5.myworkdayjobs.com/en-US/Ankura/job/New-York-NY/Senior-Director--Workday---Process-Transformation_R105180) | 2 Locations |  | account |  |
-| 71 | 40 | Experian | [Financial Services & Data, Operational Risk Director](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) | United States, UNITED STATES, us |  | ⚡ quick form |  |
-| 72 | 40 | insightsoftware | [Director - Engineering](https://magnitudesoftware.wd1.myworkdayjobs.com/en-US/External/job/Director---Engineering_REQ001405) |  |  | account |  |
-| 73 | 40 | Levi Strauss | [Director, Security Operations](https://levistraussandco.wd5.myworkdayjobs.com/en-US/External/job/Remote---USA/Director--Security-Operations_R-0160043) |  |  | account |  |
-| 74 | 40 | FTI Consulting, Inc. | [Director (m/w/d) / Data & Analytics / Forensic & Litigation Consulting](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Frankfurt-Germany/Director--m-w-d----Data---Analytics---Forensic---Litigation-Consulting_JR260MC-TEE) | 2 Locations |  | account |  |
-| 75 | 40 | Genentech | [Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics)](https://careers.gene.com/us/en/job/GENEUS202611129939EXTERNALENUS) | South San Francisco, California, United  |  | account |  |
-| 76 | 39 | Valmont Industries | [Director, Enterprise Cybersecurity](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Director--Enterprise-Cybersecurity_R28923) | Omaha NE; Carrollton TX |  | account |  |
-| 77 | 37 | CNA Insurance | [Actuarial Director, Affinity & Cyber Pricing (P&C)](https://cna.wd1.myworkdayjobs.com/en-US/CNA_Careers/job/New-York-NY-USA/Actuarial-Director--Affinity---Cyber-Pricing--P-C-_R-8455) | 5 Locations |  | account |  |
-| 78 | 37 | AEP | [Director Demand Planning - Enterprise IT](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Director-Demand-Planning---Enterprise-IT_R21151) | Columbus, OH |  | account |  |
+| 67 | 48 | Acuren | [Director Technical Excellence – Remote and Robotics Inspection](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) | Houston, TX, USA |  | via job board |  |
+| 68 | 45 | FTI Consulting, Inc. | [Director, eDiscovery - Technology Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Director--eDiscovery---Technology-Consulting_JR261711) | Washington, DC; Atlanta, GA; Los Angeles |  | account |  |
+| 69 | 45 | MUFG | [Vice President – Analytics and AI Enablement](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Walnut-Creek-CA/Vice-President---Analytics-and-AI-Enablement_10081036-WD) | 2 Locations |  | account |  |
+| 70 | 42 | OpenText | [Security Director - UK Public Sector](https://careers.opentext.com/us/en/job/OPJOPEUS54428EXTERNALENUS) | Reading, GBR |  | account |  |
+| 71 | 42 | Ankura | [Senior Director, Workday & Process Transformation](https://ankura.wd5.myworkdayjobs.com/en-US/Ankura/job/New-York-NY/Senior-Director--Workday---Process-Transformation_R105180) | 2 Locations |  | account |  |
+| 72 | 40 | Experian | [Financial Services & Data, Operational Risk Director](https://jobs.smartrecruiters.com/Experian/744000164086849-financial-services-data-operational-risk-director) | United States, UNITED STATES, us |  | ⚡ quick form |  |
+| 73 | 40 | insightsoftware | [Director - Engineering](https://magnitudesoftware.wd1.myworkdayjobs.com/en-US/External/job/Director---Engineering_REQ001405) |  |  | account |  |
+| 74 | 40 | Levi Strauss | [Director, Security Operations](https://levistraussandco.wd5.myworkdayjobs.com/en-US/External/job/Remote---USA/Director--Security-Operations_R-0160043) |  |  | account |  |
+| 75 | 40 | FTI Consulting, Inc. | [Director (m/w/d) / Data & Analytics / Forensic & Litigation Consulting](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Frankfurt-Germany/Director--m-w-d----Data---Analytics---Forensic---Litigation-Consulting_JR260MC-TEE) | 2 Locations |  | account |  |
+| 76 | 40 | Genentech | [Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics)](https://careers.gene.com/us/en/job/GENEUS202611129939EXTERNALENUS) | South San Francisco, California, United  |  | account |  |
+| 77 | 39 | Valmont Industries | [Director, Enterprise Cybersecurity](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Director--Enterprise-Cybersecurity_R28923) | Omaha NE; Carrollton TX |  | account |  |
+| 78 | 37 | CNA Insurance | [Actuarial Director, Affinity & Cyber Pricing (P&C)](https://cna.wd1.myworkdayjobs.com/en-US/CNA_Careers/job/New-York-NY-USA/Actuarial-Director--Affinity---Cyber-Pricing--P-C-_R-8455) | 5 Locations |  | account |  |
+| 79 | 37 | AEP | [Director Demand Planning - Enterprise IT](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Director-Demand-Planning---Enterprise-IT_R21151) | Columbus, OH |  | account |  |
 
-## Houston area (2)
+## Houston area (3)
 
 | Score | Company | Role | Pay | How |
 |---:|---|---|---|---|
 | 60 | Ezee Fiber | [Director, IT Systems](https://careers-ezeefiber.icims.com/jobs/1662/job) |  | via job board |
+| 48 | Acuren | [Director Technical Excellence – Remote and Robotics Inspection](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |  | via job board |
 | 45 | FTI Consulting, Inc. | [Director, eDiscovery - Technology Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Director--eDiscovery---Technology-Consulting_JR261711) |  | account |

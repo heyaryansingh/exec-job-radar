@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,239 open roles** at **1,930 companies** · **6 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 04:17 AM ET
+**5,239 open roles** at **1,930 companies** · **4 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 05:16 AM ET
 
 By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 
@@ -36,7 +36,7 @@ By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187
 
 ## Contents
 
-- [🆕 New in the last 24 hours (6)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (4)](#new-in-the-last-24-hours)
 - [🤠 Houston area (179)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (369)](#security-risk-technology)
@@ -59,8 +59,6 @@ By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187
 | Acuren | 🆕 Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 0d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Playlab | 🆕 Head of Machine Learning | Head | Remote | $220K–$260K | 1d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
 | General Dynamics Information Technology | 🆕 Senior Director, Cyber Defense & Network Operations | Sr. Director | Remote, USA | $212K–$288K | 1d | [Apply](https://www.gdit.com/careers/job/437532b86/senior-director-cyber-defense-network-operations/) |
-| AMD | 🆕 Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 1d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| SLR Consulting | 🆕 Chief Technology Leader – Americas | C-level | Remote, USA |  | 2d | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) [alt](https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
 | MUFG | 🆕 Vice President – Analytics and AI Enablement | VP | 2 Locations |  | 3d | [Apply](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Walnut-Creek-CA/Vice-President---Analytics-and-AI-Enablement_10081036-WD) |
 
 <a name="houston-area"></a>
@@ -257,7 +255,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| SLR Consulting | 🆕 Chief Technology Leader – Americas | C-level | Remote, USA |  | 2d | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) [alt](https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
+| SLR Consulting | Chief Technology Leader – Americas | C-level | Remote, USA |  | 2d | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) [alt](https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
 | TECHNOLOGY & INNOVATION | Deputy Chief Information Security Officer (DCISO) | C-level | Brooklyn, NY, USA | $84K–$215K | 3d | [Apply](https://cityjobs.nyc.gov/job/deputy-chief-information-security-officer-dciso-in-brooklyn-jid-49615) |
 | onsemi | Group Chief Technology Officer | C-level | Allen, TX, USA |  | 4d | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/2507305) |
 | Xnurta | Chief Technology Officer — AI Systems & Agentic Intelligence | C-level | Campbell, CA, USA | $200K–$500K | 4d | [Apply](https://ht-jobs.net/8g7dn9a?s=in) |
@@ -719,7 +717,7 @@ _119 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Playlab | 🆕 Head of Machine Learning | Head | Remote | $220K–$260K | 1d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
-| AMD | 🆕 Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 1d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| AMD | Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 1d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | ADP | Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/xpiciYT5piIerHjrPhmDi-twDRNdcPHs3h8YvTHOBYE=) |
 | Genentech | Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco, California, United St |  | 2d | [Apply](https://careers.gene.com/us/en/job/GENEUS202611129939EXTERNALENUS) |
 | JPMorgan Chase ⭐ | Data Scientist Lead - Vice President | VP | Jersey City, NJ, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812720) |

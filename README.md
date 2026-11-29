@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,240 open roles** at **1,930 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 11:28 PM ET
+**5,239 open roles** at **1,930 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 12:27 AM ET
 
-By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
+By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -39,7 +39,7 @@ By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187
 - [🆕 New in the last 24 hours (7)](#new-in-the-last-24-hours)
 - [🤠 Houston area (179)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (370)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (369)](#security-risk-technology)
 - [🧠 Data & AI (1284)](#data-ai)
 - [🚦 Reliability & Operations (370)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (462)](#cloud-infrastructure)
@@ -47,8 +47,8 @@ By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187
 - [🔄 Transformation & Delivery (647)](#transformation-delivery)
 - [🛠️ Engineering & Software (1387)](#engineering-software)
 - [📌 Other Senior Roles (371)](#other-senior-roles)
-- [🔒 Recently closed (1215)](#recently-closed)
-- Daily digests: [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md) · [11-22](data/daily/2026-11-22.md)
+- [🔒 Recently closed (1216)](#recently-closed)
+- Daily digests: [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -711,7 +711,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Sandia National Laboratories | Director, Global Security & Nonproliferation (Center 6800) | Director | Albuquerque, NM, USA | $236K–$401K | 31d | [Apply](https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=699535&PostingSeq=1) |
 | Sierra Nevada Corporation | Director Security Operations | Director | Sparks, NV |  | 31d | [Apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Director-Security-Operations_R0031302) [alt](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Sparks-NV/Director-Security-Operations_R0031302) |
 
-_120 older roles in this section are in data/roles.json on the `data` branch._
+_119 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -2436,6 +2436,7 @@ _121 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Embedding VC | 🔒 Head of Security | Head | San Francisco Bay Area |  | 47d | Closed |
 | Alvarez & Marsal | 🔒 Director, PEPI — Data, Cloud & AI Architecture | Director | Houston, TX, USA | $150K–$225K | 32d | Closed [alt](https://careers.alvarezandmarsal.com/en/jobs/18417375-director-pepi-data-cloud-and-ai-architecture?tm_job=202604639-OTHLOC-Cu2bYfwp&tm_event=view&tm_company=47710) |
 | Alvarez & Marsal | 🔒 Director, PEPI — Data, Cloud & AI Architecture | Director | Charlotte, NC, USA | $150K–$225K | 31d | Closed |
 | Alvarez & Marsal | 🔒 Director, PEPI — Data, Cloud & AI Architecture | Director | Troy, MI, USA | $150K–$225K | 32d | Closed [alt](https://careers.alvarezandmarsal.com/en/jobs/18417376-director-pepi-data-cloud-and-ai-architecture?tm_job=202604639-OTHLOC-Cs2bYfwn&tm_event=view&tm_company=47710) |
@@ -2735,7 +2736,6 @@ _121 older roles in this section are in data/roles.json on the `data` branch._
 | Ensono | 🔒 Chief Technology Advisor | C-level | Remote - United States | $151K–$205K | 55d | Closed |
 | SK hynix America | 🔒 AI Solution Architecture Director | Director | San Jose, CA | $250K–$320K | 20d | Closed |
 | Tallgrass Energy | 🔒 Senior Director-Systems Integration Power Generation | Sr. Director | Lakewood, CO, United States | $190K–$250K | 48d | Closed |
-| BNY ⭐ | 🔒 Senior Vice President, Full-Stack Engineer (opening #2) | EVP/SVP | Jersey City, NJ, United States |  | 39d | Closed |
 
 </details>
 

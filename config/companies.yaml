@@ -673,3 +673,49 @@
 - {name: "ON Semiconductor", ats: "oracle", host: "hctz.fa.us2.oraclecloud.com", site: "CX_1001", tier: 2, sector: "semiconductors"}
 - {name: "Hippocratic AI", ats: "ashby", slug: "Hippocratic%20AI", tier: 3, sector: "AI"}
 - {name: "Credo", ats: "ashby", slug: "credo", tier: 3, sector: "semiconductors"}
+- {name: "Synchrony", ats: "workday", host: "synchronyfinancial.wd5.myworkdayjobs.com", site: "university", tier: 2, sector: "bank"}
+- {name: "Fifth Third Bank", ats: "workday", host: "fifththird.wd5.myworkdayjobs.com", site: "53careers", tier: 2, sector: "bank"}
+- {name: "Carlyle", ats: "workday", host: "carlyle.wd1.myworkdayjobs.com", site: "Carlyle", tier: 1, sector: "private equity"}
+- {name: "iCapital", ats: "greenhouse", slug: "icapitalnetwork", tier: 2, sector: "fintech"}
+- {name: "Globe Life", ats: "workday", host: "globelife.wd5.myworkdayjobs.com", site: "Globe-Life-Careers", tier: 3, sector: "insurance"}
+- {name: "Auto-Owners Insurance", ats: "workday", host: "aoins.wd5.myworkdayjobs.com", site: "autoowners", tier: 3, sector: "insurance"}
+- {name: "Gallagher", ats: "greenhouse", slug: "gallaghereveliusjonesllp", tier: 2, sector: "insurance"}
+- {name: "Fiserv", ats: "workday", host: "fiserv.wd5.myworkdayjobs.com", site: "EXT", tier: 1, sector: "payments"}
+- {name: "Guidewire", ats: "workday", host: "wd5.myworkdaysite.com", public_base: "https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external", site: "external", tenant: "guidewire", tier: 2, sector: "insurance"}
+- {name: "Worldpay", ats: "workday", host: "worldpay.wd5.myworkdayjobs.com", site: "worldpay_external_careers_site", tier: 2, sector: "payments"}
+- {name: "nCino", ats: "greenhouse", slug: "ncinoinc", tier: 2, sector: "fintech"}
+- {name: "Revolut", ats: "greenhouse", slug: "revolutionmedicines", tier: 2, sector: "fintech"}
+- {name: "Google", ats: "workday", host: "google.wd501.myworkdayjobs.com", site: "GOCJobs", tier: 1, sector: "tech"}
+- {name: "Apple", ats: "greenhouse", slug: "applecart", tier: 1, sector: "tech"}
+- {name: "Veeam", ats: "greenhouse", slug: "veeamsoftware", tier: 2, sector: "tech"}
+- {name: "OutSystems", ats: "workday", host: "outsystems.wd503.myworkdayjobs.com", site: "OutSystems", tier: 3, sector: "tech"}
+- {name: "Sinch", ats: "oracle", host: "iaings.fa.ocs.oraclecloud.com", site: "SinchCareer", tier: 3, sector: "tech"}
+- {name: "Trellix", ats: "workday", host: "trellix.wd1.myworkdayjobs.com", site: "EnterpriseCareers", tier: 3, sector: "security"}
+- {name: "Mistral AI", ats: "ashby", slug: "mistral.ai", tier: 2, sector: "AI"}
+- {name: "Jasper", ats: "workday", host: "jasperholdings.wd504.myworkdayjobs.com", site: "DieselUSA_Careers", tier: 3, sector: "AI"}
+- {name: "DoorDash", ats: "greenhouse", slug: "doordashusa", tier: 1, sector: "internet"}
+- {name: "Zillow", ats: "workday", host: "zillow.wd5.myworkdayjobs.com", site: "Zillow_Group_External", tier: 2, sector: "internet"}
+- {name: "Indeed", ats: "greenhouse", slug: "indeedbtrbt", tier: 1, sector: "internet"}
+- {name: "Walmart Global Tech", ats: "workday", host: "walmart.wd504.myworkdayjobs.com", site: "WalmartExternal", tier: 1, sector: "retail tech"}
+- {name: "Hims & Hers", ats: "ashby", slug: "hims-and-hers", tier: 3, sector: "healthcare"}
+- {name: "GSK", ats: "workday", host: "gsk.wd5.myworkdayjobs.com", site: "GSKCareers", tier: 1, sector: "pharma"}
+- {name: "Novartis", ats: "workday", host: "novartis.wd3.myworkdayjobs.com", site: "Novartis_Careers", tier: 1, sector: "pharma"}
+- {name: "Sanofi", ats: "workday", host: "sanofi.wd3.myworkdayjobs.com", site: "SanofiCareers", tier: 1, sector: "pharma"}
+- {name: "Takeda", ats: "workday", host: "takeda.wd502.myworkdayjobs.com", site: "external", tier: 2, sector: "pharma"}
+- {name: "Southern Company", ats: "greenhouse", slug: "southernpovertylawcenter", tier: 1, sector: "utilities"}
+- {name: "FirstEnergy", ats: "oracle", host: "fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com", site: "FirstEnergyCareers", tier: 2, sector: "utilities"}
+- {name: "Carrier", ats: "workday", host: "wd103.myworkdaysite.com", public_base: "https://wd103.myworkdaysite.com/en-US/recruiting/snam/Carriere", site: "Carriere", tenant: "snam", tier: 2, sector: "industrial"}
+- {name: "Penske", ats: "oracle", host: "fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com", site: "PenskeCareers", tier: 3, sector: "logistics"}
+- {name: "Stanley Black & Decker", ats: "workday", host: "sbdinc.wd1.myworkdayjobs.com", site: "Stanley_Black_Decker_Career_Site", tier: 2, sector: "industrial"}
+- {name: "Oshkosh", ats: "workday", host: "oshkoshcorporation.wd5.myworkdayjobs.com", site: "Oshkosh", tier: 3, sector: "industrial"}
+- {name: "Leidos Holdings", ats: "workday", host: "leidos.wd5.myworkdayjobs.com", site: "External", tier: 2, sector: "defense"}
+- {name: "Aptiv", ats: "workday", host: "aptiv.wd5.myworkdayjobs.com", site: "APTIV_CAREERS", tier: 2, sector: "automotive"}
+- {name: "Omnicom", ats: "greenhouse", slug: "omnicomhealth", tier: 2, sector: "media"}
+- {name: "Lumen", ats: "greenhouse", slug: "lumenbioscience", tier: 3, sector: "telecom"}
+- {name: "Robert Half", ats: "workday", host: "roberthalf.wd1.myworkdayjobs.com", site: "RobertHalfStaffingCareers", tier: 3, sector: "services"}
+- {name: "First American Financial", ats: "workday", host: "firstam.wd1.myworkdayjobs.com", site: "firstamericancareers", tier: 3, sector: "insurance"}
+- {name: "Ambarella", ats: "workday", host: "ambarella.wd108.myworkdayjobs.com", site: "Ambarella", tier: 3, sector: "semiconductors"}
+- {name: "Silicon Labs", ats: "workday", host: "silabs.wd1.myworkdayjobs.com", site: "SiliconLabsCareers", tier: 3, sector: "semiconductors"}
+- {name: "ASAPP", ats: "lever", slug: "asapp-2", tier: 3, sector: "AI"}
+- {name: "Nuro Inc", ats: "greenhouse", slug: "nuro", tier: 2, sector: "AI"}
+- {name: "Marqeta", ats: "ashby", slug: "marqeta-inc", tier: 3, sector: "fintech"}

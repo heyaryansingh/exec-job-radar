@@ -105,3 +105,56 @@ These responded with jobs but the address didn't clearly match the company name.
 - Charles Schwab: - {name: "Charles Schwab", ats: "greenhouse", slug: "charlesriverassociates", tier: 1, sector: "asset management"}
 - Campbell's: - {name: "Campbell's", ats: "greenhouse", slug: "campbellcovington", tier: 3, sector: "consumer goods"}
 - VF Corporation: - {name: "VF Corporation", ats: "workday", host: "vfc.wd5.myworkdayjobs.com", site: "vfc_careers", tier: 3, sector: "retail"}
+- First Citizens Bank: - {name: "First Citizens Bank", ats: "oracle", host: "eeab.fa.us2.oraclecloud.com", site: "CItizensCareers", tier: 2, sector: "bank"}
+- M&T Bank: - {name: "M&T Bank", ats: "workday", host: "mtb.wd5.myworkdayjobs.com", site: "Campus", tier: 2, sector: "bank"}
+- Regions Financial: - {name: "Regions Financial", ats: "oracle", host: "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com", site: "regions-hospital", tier: 2, sector: "bank"}
+- Piper Sandler: - {name: "Piper Sandler", ats: "greenhouse", slug: "sandler", tier: 3, sector: "bank"}
+- Federal Reserve Bank of Dallas: - {name: "Federal Reserve Bank of Dallas", ats: "workday", host: "dallascollege.wd1.myworkdayjobs.com", site: "Dual_Credit", tier: 2, sector: "finance"}
+- Putnam Investments: - {name: "Putnam Investments", ats: "greenhouse", slug: "putnamassociatesllc", tier: 3, sector: "asset management"}
+- Lincoln Financial: - {name: "Lincoln Financial", ats: "greenhouse", slug: "lincoln", tier: 2, sector: "insurance"}
+- Thoma Bravo: - {name: "Thoma Bravo", ats: "greenhouse", slug: "bravo", tier: 2, sector: "private equity"}
+- Farmers Insurance: - {name: "Farmers Insurance", ats: "greenhouse", slug: "farmersmutualhailinsurancecompany", tier: 2, sector: "insurance"}
+- Ramp Business: - {name: "Ramp Business", ats: "greenhouse", slug: "businessolverinvitationonly", tier: 2, sector: "fintech"}
+- Lam Research: - {name: "Lam Research", ats: "greenhouse", slug: "researchpartnership", tier: 1, sector: "tech"}
+- Temporal Technologies: - {name: "Temporal Technologies", ats: "greenhouse", slug: "tempo", tier: 3, sector: "tech"}
+- Veeva Systems: - {name: "Veeva Systems", ats: "lever", slug: "veeva", tier: 1, sector: "tech"}
+- Fireworks AI: - {name: "Fireworks AI", ats: "ashby", slug: "fireworks", tier: 3, sector: "AI"}
+- Frontier Communications: - {name: "Frontier Communications", ats: "ashby", slug: "Frontier-Radiology", tier: 3, sector: "telecom"}
+- Charter Communications: - {name: "Charter Communications", ats: "greenhouse", slug: "charterup", tier: 1, sector: "telecom"}
+- Amazon Retail: - {name: "Amazon Retail", ats: "greenhouse", slug: "retailnext", tier: 3, sector: "retail"}
+- Darden Restaurants: - {name: "Darden Restaurants", ats: "greenhouse", slug: "restaurantsupply", tier: 3, sector: "retail"}
+- Tractor Supply: - {name: "Tractor Supply", ats: "greenhouse", slug: "supplyhouse", tier: 3, sector: "retail"}
+- Blue Cross Blue Shield of Texas: - {name: "Blue Cross Blue Shield of Texas", ats: "greenhouse", slug: "shieldshealthsolutions", tier: 2, sector: "healthcare"}
+- Independence Blue Cross: - {name: "Independence Blue Cross", ats: "workday", host: "independencepetgroup.wd12.myworkdayjobs.com", site: "careers", tier: 3, sector: "healthcare"}
+- CommonSpirit Health: - {name: "CommonSpirit Health", ats: "ashby", slug: "Commons", tier: 2, sector: "healthcare"}
+- Trinity Health: - {name: "Trinity Health", ats: "workday", host: "trinitylifesciences.wd108.myworkdayjobs.com", site: "trinity", tier: 3, sector: "healthcare"}
+- Texas Children's Hospital: - {name: "Texas Children's Hospital", ats: "greenhouse", slug: "childrenscorner", tier: 2, sector: "healthcare"}
+- Baylor Scott & White: - {name: "Baylor Scott & White", ats: "oracle", host: "ejof.fa.us2.oraclecloud.com", site: "BaylorCareers", tier: 2, sector: "healthcare"}
+- Eli Lilly: - {name: "Eli Lilly", ats: "workday", host: "lilly.wd115.myworkdayjobs.com", site: "LLY", tier: 1, sector: "pharma"}
+- Vertex Pharmaceuticals: - {name: "Vertex Pharmaceuticals", ats: "workday", host: "vrtx.wd501.myworkdayjobs.com", site: "Vertex_Careers", tier: 1, sector: "pharma"}
+- Boston Scientific: - {name: "Boston Scientific", ats: "oracle", host: "hcrb.fa.us2.oraclecloud.com", site: "BostonBeerCareers", tier: 1, sector: "medtech"}
+- Marathon Petroleum: - {name: "Marathon Petroleum", ats: "workday", host: "marathonhealth.wd501.myworkdayjobs.com", site: "Marathon-Health-Careers", tier: 1, sector: "energy"}
+- Dominion Energy: - {name: "Dominion Energy", ats: "ashby", slug: "Dominion%20Dynamics", tier: 1, sector: "utilities"}
+- Reliant Energy: - {name: "Reliant Energy", ats: "greenhouse", slug: "reliant", tier: 3, sector: "utilities"}
+- Direct Energy: - {name: "Direct Energy", ats: "ashby", slug: "Directive", tier: 3, sector: "utilities"}
+- Chevron Phillips Chemical: - {name: "Chevron Phillips Chemical", ats: "workday", host: "portcolborne.wd10.myworkdayjobs.com", site: "CPC", tier: 2, sector: "chemicals"}
+- Schneider Electric: - {name: "Schneider Electric", ats: "greenhouse", slug: "schneiderdowns", tier: 1, sector: "industrial"}
+- GE Aerospace: - {name: "GE Aerospace", ats: "oracle", host: "icfcjb.fa.ocs.oraclecloud.com", site: "Aerospace", tier: 1, sector: "aerospace"}
+- Alaska Airlines: - {name: "Alaska Airlines", ats: "workday", host: "alaskacommunications.wd5.myworkdayjobs.com", site: "Alaska_Communications", tier: 2, sector: "transportation"}
+- Blue Origin: - {name: "Blue Origin", ats: "greenhouse", slug: "originaltriad", tier: 1, sector: "aerospace"}
+- Boston Consulting Group: - {name: "Boston Consulting Group", ats: "workday", host: "bostondynamics.wd1.myworkdayjobs.com", site: "Boston_Dynamics", tier: 1, sector: "consulting"}
+- West Monroe: - {name: "West Monroe", ats: "greenhouse", slug: "monroetractor", tier: 3, sector: "consulting"}
+- MGM Resorts: - {name: "MGM Resorts", ats: "workday", host: "rwlasvegas.wd501.myworkdayjobs.com", site: "Resorts_World_External_Careers", tier: 2, sector: "hospitality"}
+- U.S. Digital Service: - {name: "U.S. Digital Service", ats: "workday", host: "servicetitan.wd1.myworkdayjobs.com", site: "ServiceTitan", tier: 3, sector: "government"}
+- Insight Enterprises: - {name: "Insight Enterprises", ats: "greenhouse", slug: "insightrx", tier: 3, sector: "tech"}
+- Lithia Motors: - {name: "Lithia Motors", ats: "workday", host: "lithia.wd504.myworkdayjobs.com", site: "PfaffCareers", tier: 3, sector: "automotive"}
+- Performance Food Group: - {name: "Performance Food Group", ats: "workday", host: "revantage.wd1.myworkdayjobs.com", site: "Perform", tier: 3, sector: "consumer goods"}
+- Philip Morris International: - {name: "Philip Morris International", ats: "oracle", host: "eicg.fa.em2.oraclecloud.com", site: "MorrisonsJobs", tier: 2, sector: "consumer goods"}
+- Qurate Retail: - {name: "Qurate Retail", ats: "greenhouse", slug: "retailnext", tier: 3, sector: "retail"}
+- Charter Spectrum: - {name: "Charter Spectrum", ats: "greenhouse", slug: "charterup", tier: 3, sector: "telecom"}
+- Avantor: - {name: "Avantor", ats: "workday", host: "avant.wd503.myworkdayjobs.com", site: "External_Careers", tier: 3, sector: "life sciences"}
+- Knight-Swift: - {name: "Knight-Swift", ats: "greenhouse", slug: "knightscompaniesinc", tier: 3, sector: "logistics"}
+- Lattice Semiconductor: - {name: "Lattice Semiconductor", ats: "greenhouse", slug: "lattice", tier: 3, sector: "semiconductors"}
+- Lightspeed Venture Partners: - {name: "Lightspeed Venture Partners", ats: "greenhouse", slug: "lightspeedsystems", tier: 2, sector: "venture capital"}
+- Kleiner Perkins: - {name: "Kleiner Perkins", ats: "workday", host: "perkinscoie.wd115.myworkdayjobs.com", site: "perkinscoieexternal", tier: 2, sector: "venture capital"}
+- Platinum Equity: - {name: "Platinum Equity", ats: "greenhouse", slug: "platinumdermpapp", tier: 3, sector: "private equity"}

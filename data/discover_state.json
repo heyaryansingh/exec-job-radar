@@ -1,6 +1,10 @@
 {
  "tried": {
-  "Synchrony": null,
+  "Synchrony": {
+   "ats": "workday",
+   "host": "synchronyfinancial.wd5.myworkdayjobs.com",
+   "site": "university"
+  },
   "Huntington Bancshares": {
    "review": {
     "ats": "workday",
@@ -15,7 +19,11 @@
     "slug": "disco"
    }
   },
-  "Fifth Third Bank": null,
+  "Fifth Third Bank": {
+   "ats": "workday",
+   "host": "fifththird.wd5.myworkdayjobs.com",
+   "site": "53careers"
+  },
   "American Express": {
    "review": {
     "ats": "workday",
@@ -25,7 +33,13 @@
   },
   "Comerica": null,
   "Zions Bancorporation": null,
-  "M&T Bank": null,
+  "M&T Bank": {
+   "review": {
+    "ats": "workday",
+    "host": "mtb.wd5.myworkdayjobs.com",
+    "site": "Campus"
+   }
+  },
   "Texas Capital Bank": {
    "ats": "workday",
    "host": "texascapitalbank.wd12.myworkdayjobs.com",
@@ -36,7 +50,13 @@
    "host": "frostbank.wd5.myworkdayjobs.com",
    "site": "external"
   },
-  "First Citizens Bank": null,
+  "First Citizens Bank": {
+   "review": {
+    "ats": "oracle",
+    "host": "eeab.fa.us2.oraclecloud.com",
+    "site": "CItizensCareers"
+   }
+  },
   "First Horizon": {
    "review": {
     "ats": "workday",
@@ -45,7 +65,13 @@
    }
   },
   "BOK Financial": null,
-  "Regions Financial": null,
+  "Regions Financial": {
+   "review": {
+    "ats": "oracle",
+    "host": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "regions-hospital"
+   }
+  },
   "Western Alliance Bank": {
    "ats": "workday",
    "host": "westernalliancebank.wd5.myworkdayjobs.com",
@@ -113,7 +139,12 @@
    "host": "raymondjames.wd1.myworkdayjobs.com",
    "site": "RaymondJamesCareers"
   },
-  "Piper Sandler": null,
+  "Piper Sandler": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "sandler"
+   }
+  },
   "LPL Financial": {
    "ats": "workday",
    "host": "lplfinancial.wd1.myworkdayjobs.com",
@@ -287,7 +318,9 @@
    "host": "invesco.wd1.myworkdayjobs.com",
    "site": "IVZ"
   },
-  "State Street Global Advisors": null,
+  "State Street Global Advisors": {
+   "duplicate_of": "workday||statestreet.wd1.myworkdayjobs.com|global"
+  },
   "Citizens Financial Group": {
    "review": {
     "ats": "ashby",
@@ -342,14 +375,24 @@
    "site": "voya_jobs"
   },
   "Federal Reserve Bank of New York": null,
-  "Federal Reserve Bank of Dallas": null,
+  "Federal Reserve Bank of Dallas": {
+   "review": {
+    "ats": "workday",
+    "host": "dallascollege.wd1.myworkdayjobs.com",
+    "site": "Dual_Credit"
+   }
+  },
   "Blackstone": {
    "ats": "workday",
    "host": "blackstone.wd1.myworkdayjobs.com",
    "site": "Blackstone_Careers"
   },
   "KKR": null,
-  "Carlyle": null,
+  "Carlyle": {
+   "ats": "workday",
+   "host": "carlyle.wd1.myworkdayjobs.com",
+   "site": "Carlyle"
+  },
   "TPG": {
    "ats": "greenhouse",
    "slug": "tpgcareers"
@@ -388,12 +431,22 @@
     "site": "Edwards"
    }
   },
-  "Thoma Bravo": null,
+  "Thoma Bravo": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "bravo"
+   }
+  },
   "StepStone Group": {
    "ats": "greenhouse",
    "slug": "stepstone"
   },
-  "Putnam Investments": null,
+  "Putnam Investments": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "putnamassociatesllc"
+   }
+  },
   "Hamilton Lane": {
    "ats": "workday",
    "host": "wd3.myworkdaysite.com",
@@ -430,7 +483,10 @@
     "slug": "bridgewater89"
    }
   },
-  "iCapital": null,
+  "iCapital": {
+   "ats": "greenhouse",
+   "slug": "icapitalnetwork"
+  },
   "SEI Investments": null,
   "Vista Equity Partners": null,
   "Orion Advisor Solutions": {
@@ -484,7 +540,12 @@
   },
   "Progressive": null,
   "Victory Capital": null,
-  "Lincoln Financial": null,
+  "Lincoln Financial": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "lincoln"
+   }
+  },
   "Unum": {
    "ats": "workday",
    "host": "unum.wd1.myworkdayjobs.com",
@@ -505,7 +566,11 @@
   },
   "Swiss Re": null,
   "Brighthouse Financial": null,
-  "Globe Life": null,
+  "Globe Life": {
+   "ats": "workday",
+   "host": "globelife.wd5.myworkdayjobs.com",
+   "site": "Globe-Life-Careers"
+  },
   "Munich Re": null,
   "Allianz": null,
   "Eaton Vance": null,
@@ -548,13 +613,22 @@
    "ats": "smartrecruiters",
    "slug": "BrownBrown"
   },
-  "Gallagher": null,
+  "Gallagher": {
+   "ats": "greenhouse",
+   "slug": "gallaghereveliusjonesllp"
+  },
   "Hippo": {
    "ats": "greenhouse",
    "slug": "hippo70"
   },
   "Marsh McLennan": null,
-  "Guidewire": null,
+  "Guidewire": {
+   "ats": "workday",
+   "host": "wd5.myworkdaysite.com",
+   "public_base": "https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external",
+   "site": "external",
+   "tenant": "guidewire"
+  },
   "Verisk": {
    "ats": "oracle",
    "host": "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -566,7 +640,11 @@
    "site": "duckcreekcareers"
   },
   "FIS": null,
-  "Fiserv": null,
+  "Fiserv": {
+   "ats": "workday",
+   "host": "fiserv.wd5.myworkdayjobs.com",
+   "site": "EXT"
+  },
   "Block": {
    "ats": "greenhouse",
    "slug": "block"
@@ -728,8 +806,15 @@
    "slug": "blend"
   },
   "Navan": null,
-  "Worldpay": null,
-  "nCino": null,
+  "Worldpay": {
+   "ats": "workday",
+   "host": "worldpay.wd5.myworkdayjobs.com",
+   "site": "worldpay_external_careers_site"
+  },
+  "nCino": {
+   "ats": "greenhouse",
+   "slug": "ncinoinc"
+  },
   "Sezzle": {
    "ats": "greenhouse",
    "slug": "sezzle"
@@ -785,7 +870,12 @@
     "site": "AU"
    }
   },
-  "Ramp Business": null,
+  "Ramp Business": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "businessolverinvitationonly"
+   }
+  },
   "Chime Financial": {
    "duplicate_of": "greenhouse|chime||"
   },
@@ -828,12 +918,19 @@
   },
   "SoFi Technologies": null,
   "Amazon": null,
-  "Revolut": null,
+  "Revolut": {
+   "ats": "greenhouse",
+   "slug": "revolutionmedicines"
+  },
   "Coupa": {
    "ats": "lever",
    "slug": "coupa"
   },
-  "Google": null,
+  "Google": {
+   "ats": "workday",
+   "host": "google.wd501.myworkdayjobs.com",
+   "site": "GOCJobs"
+  },
   "Amazon Web Services": null,
   "Stripe Inc": {
    "duplicate_of": "greenhouse|stripe||"
@@ -856,7 +953,10 @@
    "ats": "smartrecruiters",
    "slug": "Uber"
   },
-  "Apple": null,
+  "Apple": {
+   "ats": "greenhouse",
+   "slug": "applecart"
+  },
   "LinkedIn": {
    "ats": "lever",
    "slug": "linkedin"
@@ -898,7 +998,12 @@
    "host": "equinix.wd1.myworkdayjobs.com",
    "site": "external"
   },
-  "Farmers Insurance": null,
+  "Farmers Insurance": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "farmersmutualhailinsurancecompany"
+   }
+  },
   "Kyndryl": {
    "ats": "workday",
    "host": "kyndryl.wd5.myworkdayjobs.com",
@@ -922,7 +1027,10 @@
    "ats": "smartrecruiters",
    "slug": "WesternDigital"
   },
-  "Veeam": null,
+  "Veeam": {
+   "ats": "greenhouse",
+   "slug": "veeamsoftware"
+  },
   "Microsoft": null,
   "Micron": {
    "ats": "workday",
@@ -943,7 +1051,12 @@
     "slug": "applied"
    }
   },
-  "Lam Research": null,
+  "Lam Research": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "researchpartnership"
+   }
+  },
   "Marvell": {
    "ats": "workday",
    "host": "marvell.wd1.myworkdayjobs.com",
@@ -975,7 +1088,11 @@
   },
   "Corning": null,
   "Teradyne": null,
-  "Auto-Owners Insurance": null,
+  "Auto-Owners Insurance": {
+   "ats": "workday",
+   "host": "aoins.wd5.myworkdayjobs.com",
+   "site": "autoowners"
+  },
   "Zebra Technologies": {
    "ats": "workday",
    "host": "zebra.wd501.myworkdayjobs.com",
@@ -1165,7 +1282,11 @@
    "ats": "greenhouse",
    "slug": "launchdarkly"
   },
-  "OutSystems": null,
+  "OutSystems": {
+   "ats": "workday",
+   "host": "outsystems.wd503.myworkdayjobs.com",
+   "site": "OutSystems"
+  },
   "Kong": {
    "ats": "ashby",
    "slug": "kong"
@@ -1245,9 +1366,16 @@
    "site": "careers"
   },
   "Tyler Technologies": null,
-  "Veeva Systems": null,
+  "Veeva Systems": {
+   "review": {
+    "ats": "lever",
+    "slug": "veeva"
+   }
+  },
   "Paylocity": null,
-  "Okta Inc": null,
+  "Okta Inc": {
+   "duplicate_of": "greenhouse|okta||"
+  },
   "Ceridian": null,
   "Dayforce": null,
   "UKG": null,
@@ -1349,7 +1477,9 @@
   "Workday Inc": {
    "duplicate_of": "workday||workday.wd5.myworkdayjobs.com|workday"
   },
-  "SambaNova": null,
+  "SambaNova": {
+   "duplicate_of": "greenhouse|sambanovasystems||"
+  },
   "Five9": {
    "ats": "greenhouse",
    "slug": "five9"
@@ -1377,7 +1507,9 @@
    "ats": "greenhouse",
    "slug": "vonage"
   },
-  "Salesforce Inc": null,
+  "Salesforce Inc": {
+   "duplicate_of": "workday||salesforce.wd12.myworkdayjobs.com|external_career_site"
+  },
   "8x8": null,
   "Genesys": {
    "ats": "workday",
@@ -1486,7 +1618,11 @@
    "ats": "greenhouse",
    "slug": "cribl"
   },
-  "Sinch": null,
+  "Sinch": {
+   "ats": "oracle",
+   "host": "iaings.fa.ocs.oraclecloud.com",
+   "site": "SinchCareer"
+  },
   "OneTrust": {
    "ats": "greenhouse",
    "slug": "onetrust"
@@ -1589,7 +1725,10 @@
    "ats": "ashby",
    "slug": "cognition"
   },
-  "Mistral AI": null,
+  "Mistral AI": {
+   "ats": "ashby",
+   "slug": "mistral.ai"
+  },
   "Sierra": {
    "ats": "ashby",
    "slug": "sierra"
@@ -1633,7 +1772,12 @@
    "slug": "dataiku"
   },
   "Adept": null,
-  "Fireworks AI": null,
+  "Fireworks AI": {
+   "review": {
+    "ats": "ashby",
+    "slug": "fireworks"
+   }
+  },
   "Domino Data Lab": {
    "ats": "greenhouse",
    "slug": "dominodatalab"
@@ -1698,7 +1842,12 @@
   "Palantir Defense": {
    "duplicate_of": "lever|palantir||"
   },
-  "Temporal Technologies": null,
+  "Temporal Technologies": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "tempo"
+   }
+  },
   "Tripadvisor": {
    "ats": "greenhouse",
    "slug": "tripadvisor"
@@ -1708,7 +1857,10 @@
    "host": "iaziqy.fa.ocs.oraclecloud.com",
    "site": "UberCareers"
   },
-  "DoorDash": null,
+  "DoorDash": {
+   "ats": "greenhouse",
+   "slug": "doordashusa"
+  },
   "Lyft Inc": {
    "duplicate_of": "greenhouse|lyft||"
   },
@@ -1721,7 +1873,11 @@
    "slug": "Wayfair"
   },
   "Etsy": null,
-  "Zillow": null,
+  "Zillow": {
+   "ats": "workday",
+   "host": "zillow.wd5.myworkdayjobs.com",
+   "site": "Zillow_Group_External"
+  },
   "eBay": null,
   "Redfin": null,
   "Nextdoor": {
@@ -1787,7 +1943,9 @@
   },
   "Paramount": null,
   "Electronic Arts": null,
-  "Chewy": null,
+  "Chewy": {
+   "duplicate_of": "workday||wd5.myworkdaysite.com|external"
+  },
   "The New York Times": {
    "ats": "greenhouse",
    "slug": "thenewyorktimes"
@@ -1866,7 +2024,10 @@
    "host": "carmax.wd1.myworkdayjobs.com",
    "site": "External"
   },
-  "Indeed": null,
+  "Indeed": {
+   "ats": "greenhouse",
+   "slug": "indeedbtrbt"
+  },
   "Grammarly": null,
   "Cars.com": null,
   "ZipRecruiter": {
@@ -1887,14 +2048,24 @@
    "slug": "canvas-medical"
   },
   "AT&T": null,
-  "Charter Communications": null,
+  "Charter Communications": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "charterup"
+   }
+  },
   "T-Mobile": {
    "ats": "workday",
    "host": "tmobile.wd1.myworkdayjobs.com",
    "site": "External"
   },
   "Lumen Technologies": null,
-  "Frontier Communications": null,
+  "Frontier Communications": {
+   "review": {
+    "ats": "ashby",
+    "slug": "Frontier-Radiology"
+   }
+  },
   "DISH Network": null,
   "Altice USA": null,
   "ServiceNow Inc": null,
@@ -1928,7 +2099,12 @@
   "Iridium": null,
   "Sony": null,
   "Viasat": null,
-  "Amazon Retail": null,
+  "Amazon Retail": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "retailnext"
+   }
+  },
   "Home Depot": null,
   "Analog Devices": {
    "ats": "workday",
@@ -1947,7 +2123,11 @@
    "ats": "smartrecruiters",
    "slug": "GapInc"
   },
-  "Trellix": null,
+  "Trellix": {
+   "ats": "workday",
+   "host": "trellix.wd1.myworkdayjobs.com",
+   "site": "EnterpriseCareers"
+  },
   "Kohl's": {
    "ats": "workday",
    "host": "kohls.wd504.myworkdayjobs.com",
@@ -1967,9 +2147,15 @@
    "site": "CX_1001"
   },
   "H-E-B": null,
-  "Walmart Global Tech": null,
+  "Walmart Global Tech": {
+   "ats": "workday",
+   "host": "walmart.wd504.myworkdayjobs.com",
+   "site": "WalmartExternal"
+  },
   "Ahold Delhaize USA": null,
-  "7-Eleven": null,
+  "7-Eleven": {
+   "duplicate_of": "ashby|elevenlabs||"
+  },
   "Dollar Tree": {
    "review": {
     "ats": "workday",
@@ -1994,7 +2180,9 @@
   "Lululemon": null,
   "Under Armour": null,
   "Sephora": null,
-  "Spotify Technology": null,
+  "Spotify Technology": {
+   "duplicate_of": "lever|spotify||"
+  },
   "Publix": null,
   "Bath & Body Works": null,
   "Williams-Sonoma": {
@@ -2007,7 +2195,12 @@
    "host": "oreillyauto.wd1.myworkdayjobs.com",
    "site": "oreilly"
   },
-  "Darden Restaurants": null,
+  "Darden Restaurants": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "restaurantsupply"
+   }
+  },
   "Cox Communications": null,
   "SBA Communications": null,
   "PetSmart": null,
@@ -2069,7 +2262,11 @@
    "site": "TSN"
   },
   "Cargill": null,
-  "Jasper": null,
+  "Jasper": {
+   "ats": "workday",
+   "host": "jasperholdings.wd504.myworkdayjobs.com",
+   "site": "DieselUSA_Careers"
+  },
   "Constellation Brands": {
    "ats": "workday",
    "host": "cbrands.wd5.myworkdayjobs.com",
@@ -2172,8 +2369,18 @@
    }
   },
   "Ascension": null,
-  "Tractor Supply": null,
-  "CommonSpirit Health": null,
+  "Tractor Supply": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "supplyhouse"
+   }
+  },
+  "CommonSpirit Health": {
+   "review": {
+    "ats": "ashby",
+    "slug": "Commons"
+   }
+  },
   "Advocate Health": {
    "review": {
     "ats": "greenhouse",
@@ -2187,7 +2394,13 @@
     "site": "Careers"
    }
   },
-  "Trinity Health": null,
+  "Trinity Health": {
+   "review": {
+    "ats": "workday",
+    "host": "trinitylifesciences.wd108.myworkdayjobs.com",
+    "site": "trinity"
+   }
+  },
   "Mayo Clinic": {
    "review": {
     "ats": "ashby",
@@ -2279,9 +2492,17 @@
    "slug": "TeladocHealth"
   },
   "Cotiviti": null,
-  "Blue Cross Blue Shield of Texas": null,
+  "Blue Cross Blue Shield of Texas": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "shieldshealthsolutions"
+   }
+  },
   "Waystar": null,
-  "Hims & Hers": null,
+  "Hims & Hers": {
+   "ats": "ashby",
+   "slug": "hims-and-hers"
+  },
   "Lyra Health": {
    "ats": "lever",
    "slug": "lyrahealth"
@@ -2334,9 +2555,20 @@
    "host": "amgen.wd1.myworkdayjobs.com",
    "site": "Careers"
   },
-  "Texas Children's Hospital": null,
+  "Texas Children's Hospital": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "childrenscorner"
+   }
+  },
   "Regeneron": null,
-  "Independence Blue Cross": null,
+  "Independence Blue Cross": {
+   "review": {
+    "ats": "workday",
+    "host": "independencepetgroup.wd12.myworkdayjobs.com",
+    "site": "careers"
+   }
+  },
   "Mass General Brigham": {
    "ats": "workday",
    "host": "massgeneralbrigham.wd1.myworkdayjobs.com",
@@ -2359,9 +2591,17 @@
     "site": "external"
    }
   },
-  "Novartis": null,
+  "Novartis": {
+   "ats": "workday",
+   "host": "novartis.wd3.myworkdayjobs.com",
+   "site": "Novartis_Careers"
+  },
   "Genentech": null,
-  "GSK": null,
+  "GSK": {
+   "ats": "workday",
+   "host": "gsk.wd5.myworkdayjobs.com",
+   "site": "GSKCareers"
+  },
   "Roche": null,
   "AstraZeneca": {
    "review": {
@@ -2370,8 +2610,16 @@
    }
   },
   "Yum! Brands": null,
-  "Sanofi": null,
-  "Takeda": null,
+  "Sanofi": {
+   "ats": "workday",
+   "host": "sanofi.wd3.myworkdayjobs.com",
+   "site": "SanofiCareers"
+  },
+  "Takeda": {
+   "ats": "workday",
+   "host": "takeda.wd502.myworkdayjobs.com",
+   "site": "external"
+  },
   "Thermo Fisher Scientific": null,
   "Novo Nordisk": null,
   "Danaher": {
@@ -2398,7 +2646,13 @@
   "Intuitive Surgical": {
    "duplicate_of": "workday||intuitive.wd1.myworkdayjobs.com|irtc_careers"
   },
-  "Boston Scientific": null,
+  "Boston Scientific": {
+   "review": {
+    "ats": "oracle",
+    "host": "hcrb.fa.us2.oraclecloud.com",
+    "site": "BostonBeerCareers"
+   }
+  },
   "Edwards Lifesciences": {
    "ats": "workday",
    "host": "edwards.wd5.myworkdayjobs.com",
@@ -2410,7 +2664,13 @@
     "slug": "californiapsychics"
    }
   },
-  "Baylor Scott & White": null,
+  "Baylor Scott & White": {
+   "review": {
+    "ats": "oracle",
+    "host": "ejof.fa.us2.oraclecloud.com",
+    "site": "BaylorCareers"
+   }
+  },
   "Baxter": {
    "ats": "workday",
    "host": "baxter.wd1.myworkdayjobs.com",
@@ -2450,7 +2710,13 @@
   "Medpace": null,
   "Siemens Healthineers": null,
   "ExxonMobil": null,
-  "Eli Lilly": null,
+  "Eli Lilly": {
+   "review": {
+    "ats": "workday",
+    "host": "lilly.wd115.myworkdayjobs.com",
+    "site": "LLY"
+   }
+  },
   "ConocoPhillips": {
    "ats": "workday",
    "host": "conocophillips.wd1.myworkdayjobs.com",
@@ -2467,7 +2733,13 @@
   },
   "Occidental Petroleum": null,
   "EOG Resources": null,
-  "Marathon Petroleum": null,
+  "Marathon Petroleum": {
+   "review": {
+    "ats": "workday",
+    "host": "marathonhealth.wd501.myworkdayjobs.com",
+    "site": "Marathon-Health-Careers"
+   }
+  },
   "Diamondback Energy": null,
   "Gilead Sciences": {
    "ats": "workday",
@@ -2547,8 +2819,16 @@
   "Vistra": null,
   "NRG Energy": null,
   "McDermott": null,
-  "Southern Company": null,
-  "Dominion Energy": null,
+  "Southern Company": {
+   "ats": "greenhouse",
+   "slug": "southernpovertylawcenter"
+  },
+  "Dominion Energy": {
+   "review": {
+    "ats": "ashby",
+    "slug": "Dominion%20Dynamics"
+   }
+  },
   "Duke Energy": {
    "ats": "workday",
    "host": "dukeenergy.wd1.myworkdayjobs.com",
@@ -2584,8 +2864,18 @@
    }
   },
   "PPL": null,
-  "FirstEnergy": null,
-  "Vertex Pharmaceuticals": null,
+  "FirstEnergy": {
+   "ats": "oracle",
+   "host": "fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "FirstEnergyCareers"
+  },
+  "Vertex Pharmaceuticals": {
+   "review": {
+    "ats": "workday",
+    "host": "vrtx.wd501.myworkdayjobs.com",
+    "site": "Vertex_Careers"
+   }
+  },
   "Ameren": {
    "ats": "workday",
    "host": "ameren.wd1.myworkdayjobs.com",
@@ -2603,7 +2893,12 @@
   },
   "Calpine": null,
   "WEC Energy Group": null,
-  "Reliant Energy": null,
+  "Reliant Energy": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "reliant"
+   }
+  },
   "DTE Energy": null,
   "ERCOT": {
    "ats": "workday",
@@ -2628,7 +2923,12 @@
    "ats": "smartrecruiters",
    "slug": "Celanese"
   },
-  "Direct Energy": null,
+  "Direct Energy": {
+   "review": {
+    "ats": "ashby",
+    "slug": "Directive"
+   }
+  },
   "Westlake": null,
   "Huntsman": {
    "ats": "workday",
@@ -2668,7 +2968,12 @@
    "host": "hcgi.fa.us2.oraclecloud.com",
    "site": "CX_2"
   },
-  "Schneider Electric": null,
+  "Schneider Electric": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "schneiderdowns"
+   }
+  },
   "Sunrun": {
    "ats": "workday",
    "host": "sunrun.wd5.myworkdayjobs.com",
@@ -2695,7 +3000,13 @@
    "host": "ibqbjb.fa.ocs.oraclecloud.com",
    "site": "Honeywell"
   },
-  "GE Aerospace": null,
+  "GE Aerospace": {
+   "review": {
+    "ats": "oracle",
+    "host": "icfcjb.fa.ocs.oraclecloud.com",
+    "site": "Aerospace"
+   }
+  },
   "Rockwell Automation": {
    "ats": "workday",
    "host": "rockwellautomation.wd1.myworkdayjobs.com",
@@ -2708,7 +3019,13 @@
   },
   "Deere & Company": null,
   "Otis": null,
-  "Carrier": null,
+  "Carrier": {
+   "ats": "workday",
+   "host": "wd103.myworkdaysite.com",
+   "public_base": "https://wd103.myworkdaysite.com/en-US/recruiting/snam/Carriere",
+   "site": "Carriere",
+   "tenant": "snam"
+  },
   "Trane Technologies": null,
   "Cummins": {
    "ats": "oracle",
@@ -2718,7 +3035,9 @@
   "PACCAR": null,
   "Textron": null,
   "Stellantis": null,
-  "Ford Motor Company": null,
+  "Ford Motor Company": {
+   "duplicate_of": "workday||fmc.wd12.myworkdayjobs.com|fmc"
+  },
   "Edison International": null,
   "Coterra Energy": null,
   "Lucid Motors": {
@@ -2751,7 +3070,12 @@
    "ats": "greenhouse",
    "slug": "relativity"
   },
-  "Blue Origin": null,
+  "Blue Origin": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "originaltriad"
+   }
+  },
   "Axiom Space": {
    "ats": "workday",
    "host": "axiomspace.wd5.myworkdayjobs.com",
@@ -2779,7 +3103,13 @@
     "site": "Careers"
    }
   },
-  "Chevron Phillips Chemical": null,
+  "Chevron Phillips Chemical": {
+   "review": {
+    "ats": "workday",
+    "host": "portcolborne.wd10.myworkdayjobs.com",
+    "site": "CPC"
+   }
+  },
   "FedEx": {
    "ats": "workday",
    "host": "fedex.wd1.myworkdayjobs.com",
@@ -2790,7 +3120,13 @@
    "host": "chrobinson.wd5.myworkdayjobs.com",
    "site": "CHRobinson"
   },
-  "Alaska Airlines": null,
+  "Alaska Airlines": {
+   "review": {
+    "ats": "workday",
+    "host": "alaskacommunications.wd5.myworkdayjobs.com",
+    "site": "Alaska_Communications"
+   }
+  },
   "J.B. Hunt": {
    "ats": "workday",
    "host": "jbhunt.wd501.myworkdayjobs.com",
@@ -2823,13 +3159,19 @@
    "ats": "greenhouse",
    "slug": "flexport"
   },
-  "Penske": null,
+  "Penske": {
+   "ats": "oracle",
+   "host": "fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "PenskeCareers"
+  },
   "BAE Systems": null,
   "XPO": null,
   "Deloitte": null,
   "Parker Hannifin": null,
   "PwC": null,
-  "Norfolk Southern": null,
+  "Norfolk Southern": {
+   "duplicate_of": "greenhouse|southernpovertylawcenter||"
+  },
   "Accenture": {
    "ats": "workday",
    "host": "accenture.wd103.myworkdayjobs.com",
@@ -2857,7 +3199,12 @@
   },
   "Globant": null,
   "HCLTech": null,
-  "West Monroe": null,
+  "West Monroe": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "monroetractor"
+   }
+  },
   "Tech Mahindra": null,
   "Protiviti": {
    "ats": "workday",
@@ -2931,7 +3278,13 @@
   "Walt Disney Company": null,
   "Royal Caribbean": null,
   "MITRE": null,
-  "U.S. Digital Service": null,
+  "U.S. Digital Service": {
+   "review": {
+    "ats": "workday",
+    "host": "servicetitan.wd1.myworkdayjobs.com",
+    "site": "ServiceTitan"
+   }
+  },
   "Berkshire Hathaway": {
    "review": {
     "ats": "greenhouse",
@@ -2982,7 +3335,13 @@
    "host": "edmn.fa.us2.oraclecloud.com",
    "site": "CX_1&"
   },
-  "MGM Resorts": null,
+  "MGM Resorts": {
+   "review": {
+    "ats": "workday",
+    "host": "rwlasvegas.wd501.myworkdayjobs.com",
+    "site": "Resorts_World_External_Careers"
+   }
+  },
   "U.S. Steel": null,
   "EPAM Systems": null,
   "Alcoa": {
@@ -3064,7 +3423,12 @@
   },
   "Mohawk Industries": null,
   "TD SYNNEX": null,
-  "Insight Enterprises": null,
+  "Insight Enterprises": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "insightrx"
+   }
+  },
   "Archer-Daniels-Midland": {
    "review": {
     "ats": "greenhouse",
@@ -3098,7 +3462,11 @@
     "site": "HuntingtonCareers"
    }
   },
-  "Oshkosh": null,
+  "Oshkosh": {
+   "ats": "workday",
+   "host": "oshkoshcorporation.wd5.myworkdayjobs.com",
+   "site": "Oshkosh"
+  },
   "Simon Property Group": {
    "ats": "workday",
    "host": "simon.wd1.myworkdayjobs.com",
@@ -3106,7 +3474,11 @@
   },
   "BorgWarner": null,
   "Lear": null,
-  "Leidos Holdings": null,
+  "Leidos Holdings": {
+   "ats": "workday",
+   "host": "leidos.wd5.myworkdayjobs.com",
+   "site": "External"
+  },
   "Goodyear": {
    "ats": "workday",
    "host": "goodyear.wd1.myworkdayjobs.com",
@@ -3119,10 +3491,22 @@
     "site": "msi"
    }
   },
-  "Aptiv": null,
-  "Penske Automotive Group": null,
+  "Aptiv": {
+   "ats": "workday",
+   "host": "aptiv.wd5.myworkdayjobs.com",
+   "site": "APTIV_CAREERS"
+  },
+  "Penske Automotive Group": {
+   "duplicate_of": "oracle||fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com|penskecareers"
+  },
   "Group 1 Automotive": null,
-  "Lithia Motors": null,
+  "Lithia Motors": {
+   "review": {
+    "ats": "workday",
+    "host": "lithia.wd504.myworkdayjobs.com",
+    "site": "PfaffCareers"
+   }
+  },
   "AutoNation": null,
   "Hertz": null,
   "WESCO International": null,
@@ -3132,7 +3516,13 @@
    "host": "ekkh.fa.us2.oraclecloud.com",
    "site": "CX_2002"
   },
-  "Performance Food Group": null,
+  "Performance Food Group": {
+   "review": {
+    "ats": "workday",
+    "host": "revantage.wd1.myworkdayjobs.com",
+    "site": "Perform"
+   }
+  },
   "J.M. Smucker": {
    "ats": "workday",
    "host": "smucker.wd5.myworkdayjobs.com",
@@ -3150,7 +3540,11 @@
    "host": "conagrabrands.wd1.myworkdayjobs.com",
    "site": "Careers_US"
   },
-  "Stanley Black & Decker": null,
+  "Stanley Black & Decker": {
+   "ats": "workday",
+   "host": "sbdinc.wd1.myworkdayjobs.com",
+   "site": "Stanley_Black_Decker_Career_Site"
+  },
   "Clorox": {
    "ats": "workday",
    "host": "wd1.myworkdaysite.com",
@@ -3198,9 +3592,17 @@
    "slug": "dillards"
   },
   "Altria": null,
-  "Omnicom": null,
+  "Omnicom": {
+   "ats": "greenhouse",
+   "slug": "omnicomhealth"
+  },
   "Casey's": null,
-  "Qurate Retail": null,
+  "Qurate Retail": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "retailnext"
+   }
+  },
   "BJ's Wholesale": {
    "ats": "workday",
    "host": "bjswholesaleclub.wd1.myworkdayjobs.com",
@@ -3223,13 +3625,27 @@
    "ats": "smartrecruiters",
    "slug": "Aramark"
   },
-  "Charter Spectrum": null,
+  "Charter Spectrum": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "charterup"
+   }
+  },
   "Murphy USA": null,
   "ABM Industries": null,
-  "Lumen": null,
+  "Lumen": {
+   "ats": "greenhouse",
+   "slug": "lumenbioscience"
+  },
   "Cintas": null,
   "ManpowerGroup": null,
-  "Boston Consulting Group": null,
+  "Boston Consulting Group": {
+   "review": {
+    "ats": "workday",
+    "host": "bostondynamics.wd1.myworkdayjobs.com",
+    "site": "Boston_Dynamics"
+   }
+  },
   "Automatic Data Processing": null,
   "NCR Voyix": {
    "ats": "workday",
@@ -3268,7 +3684,11 @@
    "ats": "smartrecruiters",
    "slug": "HenrySchein"
   },
-  "Robert Half": null,
+  "Robert Half": {
+   "ats": "workday",
+   "host": "roberthalf.wd1.myworkdayjobs.com",
+   "site": "RobertHalfStaffingCareers"
+  },
   "NVR": null,
   "Encompass Health": null,
   "Zoetis": {
@@ -3318,7 +3738,13 @@
   "Teleflex": null,
   "West Pharmaceutical Services": null,
   "Hologic": null,
-  "Avantor": null,
+  "Avantor": {
+   "review": {
+    "ats": "workday",
+    "host": "avant.wd503.myworkdayjobs.com",
+    "site": "External_Careers"
+   }
+  },
   "Loews": {
    "ats": "workday",
    "host": "loewscorp.wd1.myworkdayjobs.com",
@@ -3358,7 +3784,11 @@
   "T. Rowe Price Group": {
    "duplicate_of": "workday||troweprice.wd5.myworkdayjobs.com|troweprice"
   },
-  "First American Financial": null,
+  "First American Financial": {
+   "ats": "workday",
+   "host": "firstam.wd1.myworkdayjobs.com",
+   "site": "firstamericancareers"
+  },
   "Northern Trust Corporation": {
    "ats": "workday",
    "host": "ntrs.wd1.myworkdayjobs.com",
@@ -3369,7 +3799,9 @@
    "host": "ensign.wd1.myworkdayjobs.com",
    "site": "DiscoveryCareerSite"
   },
-  "Capital One Financial": null,
+  "Capital One Financial": {
+   "duplicate_of": "workday||capitalone.wd12.myworkdayjobs.com|capital_one"
+  },
   "Citigroup": {
    "duplicate_of": "workday||citi.wd5.myworkdayjobs.com|2"
   },
@@ -3416,7 +3848,12 @@
     "site": "AU"
    }
   },
-  "Knight-Swift": null,
+  "Knight-Swift": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "knightscompaniesinc"
+   }
+  },
   "Matson": null,
   "GXO Logistics": null,
   "JetBlue": null,
@@ -3520,7 +3957,12 @@
     "site": "MKSCareersEMEA"
    }
   },
-  "Lattice Semiconductor": null,
+  "Lattice Semiconductor": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "lattice"
+   }
+  },
   "Onto Innovation": {
    "ats": "workday",
    "host": "wd1.myworkdaysite.com",
@@ -3536,8 +3978,18 @@
    "ats": "greenhouse",
    "slug": "asteralabs"
   },
-  "Ambarella": null,
-  "Philip Morris International": null,
+  "Ambarella": {
+   "ats": "workday",
+   "host": "ambarella.wd108.myworkdayjobs.com",
+   "site": "Ambarella"
+  },
+  "Philip Morris International": {
+   "review": {
+    "ats": "oracle",
+    "host": "eicg.fa.em2.oraclecloud.com",
+    "site": "MorrisonsJobs"
+   }
+  },
   "Tenstorrent": {
    "ats": "greenhouse",
    "slug": "tenstorrent"
@@ -3551,7 +4003,11 @@
    "ats": "greenhouse",
    "slug": "lightmatter"
   },
-  "Silicon Labs": null,
+  "Silicon Labs": {
+   "ats": "workday",
+   "host": "silabs.wd1.myworkdayjobs.com",
+   "site": "SiliconLabsCareers"
+  },
   "d-Matrix": {
    "ats": "ashby",
    "slug": "d-matrix"
@@ -3577,7 +4033,9 @@
    }
   },
   "Ayar Labs": null,
-  "Google DeepMind": null,
+  "Google DeepMind": {
+   "duplicate_of": "workday||google.wd501.myworkdayjobs.com|gocjobs"
+  },
   "Safe Superintelligence": null,
   "Reflection AI": {
    "ats": "ashby",
@@ -3665,7 +4123,10 @@
    "slug": "hyperscience"
   },
   "SoundHound": null,
-  "ASAPP": null,
+  "ASAPP": {
+   "ats": "lever",
+   "slug": "asapp-2"
+  },
   "Instabase": null,
   "Wayve": {
    "ats": "ashby",
@@ -3687,7 +4148,10 @@
     "slug": "sequoia"
    }
   },
-  "Nuro Inc": null,
+  "Nuro Inc": {
+   "ats": "greenhouse",
+   "slug": "nuro"
+  },
   "Andreessen Horowitz": null,
   "STMicroelectronics": null,
   "Greylock": {
@@ -3697,7 +4161,13 @@
    "ats": "greenhouse",
    "slug": "accelschools"
   },
-  "Kleiner Perkins": null,
+  "Kleiner Perkins": {
+   "review": {
+    "ats": "workday",
+    "host": "perkinscoie.wd115.myworkdayjobs.com",
+    "site": "perkinscoieexternal"
+   }
+  },
   "Benchmark": {
    "ats": "workday",
    "host": "benchmark.wd1.myworkdayjobs.com",
@@ -3725,7 +4195,12 @@
     "site": "AU"
    }
   },
-  "Platinum Equity": null,
+  "Platinum Equity": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "platinumdermpapp"
+   }
+  },
   "Clayton Dubilier & Rice": {
    "review": {
     "ats": "workday",
@@ -3772,7 +4247,12 @@
    "host": "fortress.wd503.myworkdayjobs.com",
    "site": "Careers"
   },
-  "Lightspeed Venture Partners": null,
+  "Lightspeed Venture Partners": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "lightspeedsystems"
+   }
+  },
   "Sixth Street": {
    "ats": "workday",
    "host": "sixthstreet.wd1.myworkdayjobs.com",
@@ -3860,8 +4340,13 @@
    "host": "usaa.wd1.myworkdayjobs.com",
    "site": "USAAJOBSWD"
   },
-  "Walmart": null,
-  "Marqeta": null,
+  "Walmart": {
+   "duplicate_of": "workday||walmart.wd504.myworkdayjobs.com|walmartexternal"
+  },
+  "Marqeta": {
+   "ats": "ashby",
+   "slug": "marqeta-inc"
+  },
   "Comcast": {
    "ats": "workday",
    "host": "comcast.wd115.myworkdayjobs.com",

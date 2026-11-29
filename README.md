@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,238 open roles** at **1,929 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 07:36 PM ET
+**5,239 open roles** at **1,929 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 28, 2026 08:36 PM ET
 
-By level: Director 2807 · VP 893 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
+By level: Director 2807 · VP 894 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,7 +40,7 @@ By level: Director 2807 · VP 893 · Sr. Director 683 · Head 345 · C-level 187
 - [🤠 Houston area (178)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (370)](#security-risk-technology)
-- [🧠 Data & AI (1283)](#data-ai)
+- [🧠 Data & AI (1284)](#data-ai)
 - [🚦 Reliability & Operations (370)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (462)](#cloud-infrastructure)
 - [🏛️ Architecture (154)](#architecture)
@@ -62,7 +62,7 @@ By level: Director 2807 · VP 893 · Sr. Director 683 · Head 345 · C-level 187
 | ADP | 🆕 Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/xpiciYT5piIerHjrPhmDi-twDRNdcPHs3h8YvTHOBYE=) |
 | SLR Consulting | 🆕 Chief Technology Leader – Americas | C-level | Remote, USA |  | 2d | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) [alt](https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
 | Genentech | 🆕 Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco, California, United St |  | 2d | [Apply](https://careers.gene.com/us/en/job/GENEUS202611129939EXTERNALENUS) |
-| Darwinbox | 🆕 Head of Security | Head | Remote, USA | $250K–$275K | 2d | [Apply](https://buyersedgeplatform.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6ae9dca41442f) |
+| MUFG | 🆕 Vice President – Analytics and AI Enablement | VP | 2 Locations |  | 3d | [Apply](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Walnut-Creek-CA/Vice-President---Analytics-and-AI-Enablement_10081036-WD) |
 
 <a name="houston-area"></a>
 
@@ -460,7 +460,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | General Dynamics Information Technology | 🆕 Senior Director, Cyber Defense & Network Operations | Sr. Director | Remote, USA | $212K–$288K | 1d | [Apply](https://www.gdit.com/careers/job/437532b86/senior-director-cyber-defense-network-operations/) |
-| Darwinbox | 🆕 Head of Security | Head | Remote, USA | $250K–$275K | 2d | [Apply](https://buyersedgeplatform.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6ae9dca41442f) |
+| Darwinbox | Head of Security | Head | Remote, USA | $250K–$275K | 2d | [Apply](https://buyersedgeplatform.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6ae9dca41442f) |
 | Levi Strauss | Director, Security Operations | Director |  |  | 3d | [Apply](https://levistraussandco.wd5.myworkdayjobs.com/en-US/External/job/Remote---USA/Director--Security-Operations_R-0160043) |
 | LevelBlue | Cyber Technical Director, Testing | Director | USA | $190K–$250K | 3d | [Apply](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/3959) |
 | OpenText | Security Director - UK Public Sector | Director | Reading, GBR |  | 3d | [Apply](https://careers.opentext.com/us/en/job/OPJOPEUS54428EXTERNALENUS) |
@@ -732,6 +732,7 @@ _120 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | AWS Data Analytics Services Product Manager Vice President | VP | Plano, TX, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811512) |
 | State Street ⭐ | Head of Data Products Investor Services - Managing Director | MD | 3 Locations |  | 2d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/London-England/Head-of-Data-Products-Investor-Services---Managing-Director_R-801614-1) |
 | FTI Consulting, Inc. | Director (m/w/d) / Data & Analytics / Forensic & Litigation Consulting | Director | 2 Locations |  | 2d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Frankfurt-Germany/Director--m-w-d----Data---Analytics---Forensic---Litigation-Consulting_JR260MC-TEE) |
+| MUFG | 🆕 Vice President – Analytics and AI Enablement | VP | 2 Locations |  | 3d | [Apply](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Walnut-Creek-CA/Vice-President---Analytics-and-AI-Enablement_10081036-WD) |
 | BlackRock ⭐ | Data Engineer, Vice President | VP | 2 Locations |  | 3d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Data-Engineer--Vice-President_R267165) |
 | Lambda | VP, Engineering - Data Center Design | VP | Remote, USA | $400K–$500K | 3d | [Apply](https://jobs.ashbyhq.com/Lambda/8d9e41af-f726-43dc-adec-8b29f8074202) ⚡ |
 | Lambda | VP, Data Center Power & Site Development | VP | Remote, USA | $400K–$500K | 3d | [Apply](https://jobs.ashbyhq.com/Lambda/a55429d0-baeb-4ce2-af9f-22cc6bd52318) ⚡ |
@@ -967,9 +968,8 @@ _120 older roles in this section are in data/roles.json on the `data` branch._
 | Cumming Group | Senior Director - Data Center Project Management | Sr. Director | 2 Locations |  | 11d | [Apply](https://cumminggroup.wd1.myworkdayjobs.com/en-US/CGC/job/Abilene-TX/Senior-Director---Data-Center-Project-Management_JR104203-1) |
 | ServiceTitan | Senior Director, Product - Data & AI | Sr. Director | US Remote |  | 11d | [Apply](https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Senior-Director--Product---Data---AI_JR116572-1) |
 | State Street ⭐ | CDAIO Agentic AI Engineer, Vice President | VP | 4 Locations |  | 11d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/CDAIO-Agentic-AI-Engineer--Vice-President_R-801291-1) |
-| Insmed Incorporated | Director, Commercial Data Innovation & AI Strategy | Director | NJ Corporate Headquarters · Remote |  | 11d | [Apply](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Director--Data-Innovation---Strategy_R3610) |
 
-_1033 older roles in this section are in data/roles.json on the `data` branch._
+_1034 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

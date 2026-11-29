@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,239 open roles** at **1,930 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 12:27 AM ET
+**5,239 open roles** at **1,930 companies** · **7 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 01:26 AM ET
 
 By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 

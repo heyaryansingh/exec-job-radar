@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,239 open roles** at **1,930 companies** · **4 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 05:41 AM ET
+**5,240 open roles** at **1,930 companies** · **4 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 06:16 AM ET
 
-By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
+By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 2808 · VP 894 · Sr. Director 683 · Head 344 · C-level 187
 - [☁️ Cloud & Infrastructure (462)](#cloud-infrastructure)
 - [🏛️ Architecture (154)](#architecture)
 - [🔄 Transformation & Delivery (647)](#transformation-delivery)
-- [🛠️ Engineering & Software (1387)](#engineering-software)
+- [🛠️ Engineering & Software (1388)](#engineering-software)
 - [📌 Other Senior Roles (371)](#other-senior-roles)
 - [🔒 Recently closed (1216)](#recently-closed)
 - Daily digests: [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md)
@@ -1927,6 +1927,7 @@ _397 older roles in this section are in data/roles.json on the `data` branch._
 | insightsoftware | Director - Engineering | Director |  |  | 3d | [Apply](https://magnitudesoftware.wd1.myworkdayjobs.com/en-US/External/job/Director---Engineering_REQ001405) |
 | Mars | Product Line Director, Omnichannel Experiences and D2C Commerce Technology | Director | Chicago, IL, USA | $170K–$234K | 3d | [Apply](https://careers.mars.com/global/en/job/R173530) |
 | Qualys | Vice President, Threat Research Engineering | VP | Foster City |  | 3d | [Apply](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Foster-City/Vice-President--Threat-Research-Engineering_R0004721) |
+| NAVBLUE US, Inc. | Head of Future Programmes & Software (m/w/d) | Head | Immenstaad am Bodensee +3 |  | 4d | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Immenstaad-am-Bodensee/Head-of-Future-Programmes---Software--m-w-d-_JR10459855) |
 | Early Warning Services | Senior Director, Product Engineering - Paze | Sr. Director | Chicago +1 | $206K–$275K | 4d | [Apply](https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Chicago/Senior-Director--Product-Engineering---Paze_REQ20261091) |
 | Northrop Grumman ⭐ | Director 2 - Intelligence Systems Division (ISD) Engineering Execution Lead | Director | United States-California-Redondo Beach |  | 4d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Director-2---Intelligence-Systems-Division--ISD--Engineering-Execution-Lead_R10262219) |
 | Centene | Vice President, Engineering - Member Management | VP | 2 Locations |  | 4d | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Vice-President--Engineering---Member-Management_1677698) |
@@ -2162,9 +2163,8 @@ _397 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | 🔁 Senior Director, Application Software Engineering (req 351004) | Sr. Director | United States | $150K–$355K | 10d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351004) |
 | Independence Blue Cross | Executive Director Government Markets Technology - Hybrid (PA/NJ/DE) | ED | Philadelphia, PA, USA |  | 10d | [Apply](https://ibxhome.referrals.selectminds.com/jobs/executive-director-government-markets-technology-hybrid-pa-nj-de-7404) |
 | ON Semiconductor | Senior Director, IGBT Technology Development | Sr. Director | Scottsdale, AZ, United States |  | 10d | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506920) |
-| Anduril Industries | Director of Repair Engineering | Director | Costa Mesa, California, United States | $220K–$292K | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296819007?gh_jid=5296819007) ⚡ |
 
-_1137 older roles in this section are in data/roles.json on the `data` branch._
+_1138 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

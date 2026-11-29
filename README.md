@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,240 open roles** at **1,930 companies** · **4 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 10:09 AM ET
+**5,239 open roles** at **1,930 companies** · **4 new in the last 24 hours** · 6,252 company career sites watched · updated hourly · last update Nov 29, 2026 11:09 AM ET
 
-By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
+By level: Director 2808 · VP 894 · Sr. Director 682 · Head 345 · C-level 187 · EVP/SVP 149 · ED 118 · MD 55
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,10 +44,10 @@ By level: Director 2808 · VP 894 · Sr. Director 683 · Head 345 · C-level 187
 - [🚦 Reliability & Operations (370)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (462)](#cloud-infrastructure)
 - [🏛️ Architecture (154)](#architecture)
-- [🔄 Transformation & Delivery (647)](#transformation-delivery)
+- [🔄 Transformation & Delivery (646)](#transformation-delivery)
 - [🛠️ Engineering & Software (1388)](#engineering-software)
 - [📌 Other Senior Roles (371)](#other-senior-roles)
-- [🔒 Recently closed (1216)](#recently-closed)
+- [🔒 Recently closed (1217)](#recently-closed)
 - Daily digests: [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1857,7 +1857,6 @@ _212 older roles in this section are in data/roles.json on the `data` branch._
 | Capgemini | frog, Director - Service/Contact Center Transformation | Director | Atlanta, GA, USA | $180K–$270K | 17d | [Apply](https://www.capgemini.com/jobs/595313-en_US_SAPBTP/) |
 | Foxconn Industrial Internet - FII | Program Management Director | Director | Houston, TX, USA |  | 17d | [Apply](https://foxconnggroup.applytojob.com/apply/Zvj7gdASg0/Program-Management-Director?source=INDE&~) |
 | Rich Products | VP, Science, Technology & Digital | VP | Buffalo, NY, USA | $230K–$427K | 17d | [Apply](https://careers.rich.com/job/Buffalo-VP%2C-Science%2C-Technology-&-Digital-NY-14213/1449937100/) |
-| Honeywell ⭐ | Senior Director Program Management, GAPMO | Sr. Director | Atlanta, GA, United States |  | 17d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161914) |
 | Lawrence Group People, LLC | Director of Digital Practice | Director | St. Louis, MO, USA |  | 18d | [Apply](http://j.brt.mv/jb.do?reqGK=27788900) |
 | Dollar Shave Club | VP, Digital Products and Technology | VP | Durham, NC, USA | $270K–$300K | 18d | [Apply](https://grnh.se/i2khzf496us) |
 | Nasdaq ⭐ | Senior Director, Financial Planning & Analysis – Digital Liquidity Networks | Sr. Director | USA - New York City - New York | $129K–$239K | 18d | [Apply](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---New-York-City---New-York/Senior-Director--Financial-Planning---Analysis---Digital-Liquidity-Networks_R0027167) |
@@ -1904,8 +1903,9 @@ _212 older roles in this section are in data/roles.json on the `data` branch._
 | Anduril Industries | Director of MRO Transformation | Director | Ashville, Ohio, United States | $181K–$240K | 20d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289565007?gh_jid=5289565007) ⚡ |
 | Huron Consulting | Digital Consulting Sr. Director, Oracle I&M | Sr. Director | Chicago - 550 Van Buren |  | 20d | [Apply](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Digital-Consulting-Sr-Director--Oracle-I-M_JR-0017145) |
 | LSEG ⭐ | Director, Program Management | Director | New York, United States +1 | $163K–$271K | 20d | [Apply](https://lseg.wd3.myworkdayjobs.com/Careers/job/New-York-United-States/Director--Program-Management_R0124467) |
+| Amentum | VP, Finance Excellence and Transformation | VP | Remote, USA |  | 21d | [Apply](https://www.amentumcareers.com/jobs/vp-finance-excellence-and-transformation-remote-united-states-732d56fb-94e4-4ea1-acf7-91d63c5e7e12?source=Indeed+Feed) |
 
-_397 older roles in this section are in data/roles.json on the `data` branch._
+_396 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2433,6 +2433,7 @@ _121 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Honeywell ⭐ | 🔒 Senior Director Program Management, GAPMO | Sr. Director | Atlanta, GA, United States |  | 17d | Closed |
 | Embedding VC | 🔒 Head of Security | Head | San Francisco Bay Area |  | 47d | Closed |
 | Alvarez & Marsal | 🔒 Director, PEPI — Data, Cloud & AI Architecture | Director | Houston, TX, USA | $150K–$225K | 32d | Closed [alt](https://careers.alvarezandmarsal.com/en/jobs/18417375-director-pepi-data-cloud-and-ai-architecture?tm_job=202604639-OTHLOC-Cu2bYfwp&tm_event=view&tm_company=47710) |
 | Alvarez & Marsal | 🔒 Director, PEPI — Data, Cloud & AI Architecture | Director | Charlotte, NC, USA | $150K–$225K | 31d | Closed |
@@ -2732,7 +2733,6 @@ _121 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | 🔒 FLEX Director, Technology Transformation Execution Lead | Director | Bethesda, MD, United States |  | 54d | Closed |
 | Ensono | 🔒 Chief Technology Advisor | C-level | Remote - United States | $151K–$205K | 55d | Closed |
 | SK hynix America | 🔒 AI Solution Architecture Director | Director | San Jose, CA | $250K–$320K | 20d | Closed |
-| Tallgrass Energy | 🔒 Senior Director-Systems Integration Power Generation | Sr. Director | Lakewood, CO, United States | $190K–$250K | 48d | Closed |
 
 </details>
 

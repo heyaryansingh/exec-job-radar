@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,645 open roles** at **2,115 companies** · **42 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 29, 2026 07:18 PM ET
+**5,647 open roles** at **2,115 companies** · **42 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 29, 2026 08:18 PM ET
 
-By level: Director 3061 · VP 925 · Sr. Director 731 · Head 393 · C-level 195 · EVP/SVP 154 · ED 127 · MD 58
+By level: Director 3062 · VP 925 · Sr. Director 732 · Head 393 · C-level 195 · EVP/SVP 154 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -39,15 +39,15 @@ By level: Director 3061 · VP 925 · Sr. Director 731 · Head 393 · C-level 195
 - [🆕 New in the last 24 hours (42)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (407)](#security-risk-technology)
-- [🧠 Data & AI (1352)](#data-ai)
+- [🛡️ Security & Risk Technology (408)](#security-risk-technology)
+- [🧠 Data & AI (1354)](#data-ai)
 - [🚦 Reliability & Operations (415)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (507)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
-- [🔄 Transformation & Delivery (699)](#transformation-delivery)
+- [🔄 Transformation & Delivery (698)](#transformation-delivery)
 - [🛠️ Engineering & Software (1511)](#engineering-software)
 - [📌 Other Senior Roles (390)](#other-senior-roles)
-- [🔒 Recently closed (1287)](#recently-closed)
+- [🔒 Recently closed (1288)](#recently-closed)
 - Daily digests: [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -73,7 +73,7 @@ By level: Director 3061 · VP 925 · Sr. Director 731 · Head 393 · C-level 195
 | Adventhealth | 🆕 Director, Study Intake Program Management | Director | 01 ZE ONE ORLANDO CENTRE |  | 1d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/01-ZE-ONE-ORLANDO-CENTRE/Director--Study-Intake-Program-Management_R-0413054) |
 | Mango | 🆕 DIGITAL ANALYTICS & INSIGHTS DIRECTOR | Director |  |  | 1d | [Apply](https://mango.wd3.myworkdayjobs.com/en-US/Mango_Work_Your_Passion/job/Palau-solit-i-Plegamans-Catalonia-Spain/DIGITAL-ANALYTICS---INSIGHTS-DIRECTOR_JR138994) |
 | Acuren | 🆕 Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 1d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
-| Playlab | 🆕 Head of Machine Learning | Head | Remote | $220K–$260K | 2d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
+| RBC | 🆕 Director EIAM Strategy &Technical Product Management (Global Security) | Director | 3 Locations |  | 3d | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/16-YORK-STTORONTO/Director-EIAM-Strategy---Product-Management--Global-Security-_R-0000187708-1) |
 | Roche | 🆕 Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Therapeutic-Area-Insights---Analytics-Director---Immunology--Data-Analytics-_202611-129939-1) |
 | SAPINC Saputo | 🆕 IT Director, Enterprise Applications - Finance | Director | Montréal, QC +1 | $164K–$215K | 3d | [Apply](https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers/job/Montral-QC/IT-Director--Enterprise-Applications---Finance_JR68757-1) |
 | Cast AI | 🆕 VP Channel / USA | VP | United States |  | 3d | [Apply](https://cast.ai/careers/apply/?gh_jid=4525064009) ⚡ |
@@ -507,6 +507,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | NorthMark | 🆕 Director of Offensive Security | Director | Dallas TX |  | 1d | [Apply](https://northmark.wd108.myworkdayjobs.com/en-US/NMS/job/Dallas-TX/Director-of-Offensive-Security_R13192) |
 | General Dynamics Information Technology | Senior Director, Cyber Defense & Network Operations | Sr. Director | Remote, USA | $212K–$288K | 2d | [Apply](https://www.gdit.com/careers/job/437532b86/senior-director-cyber-defense-network-operations/) |
+| RBC | 🆕 Director EIAM Strategy &Technical Product Management (Global Security) | Director | 3 Locations |  | 3d | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/16-YORK-STTORONTO/Director-EIAM-Strategy---Product-Management--Global-Security-_R-0000187708-1) |
 | Gdit | 🆕 Senior Director, Cyber Defense & Network Operations | Sr. Director | Any Location / Remote |  | 3d | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Any-Location--Remote/Senior-Director--Cyber-Defense---Network-Operations_RQ232929-1) |
 | Darwinbox | Head of Security | Head | Remote, USA | $250K–$275K | 3d | [Apply](https://buyersedgeplatform.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6ae9dca41442f) |
 | Steeleurope | Head of Cyber Defense Center / Cyber Security Responsible (CSR) (m/w/d) | Head | Hamborn |  | 4d | [Apply](https://steeleurope.wd3.myworkdayjobs.com/en-US/Job_Board/job/Hamborn/Head-of-Cyber-Defense-Center---Cyber-Security-Responsible--CSR---m-w-d-_JR0000014087) |
@@ -754,9 +755,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | UMB Financial Corporation | Head of AI Security Governance and Data Security | Head | Kansas City, MO, USA | $221K–$325K | 27d | [Apply](https://umb.wd1.myworkdayjobs.com/en-US/UMBExternal/job/Kansas-City-MO/Head-of-AI-Security-Governance-and-Data-Security_R-9680) |
 | Nghs | Director-Security and Emergency Preparedness | Director | Gainesville, GA |  | 27d | [Apply](https://nghs.wd1.myworkdayjobs.com/External/job/Gainesville-GA/Director-Security-and-Emergency-Preparedness_R30948-1) |
 | Cornerstone Capital Bank | Director, Integrated Security | Director | Houston, TX, USA |  | 27d | [Apply](https://recruiting2.ultipro.com/COR1029CHLI/JobBoard/91ecc0f9-b3ab-48c5-85d8-67154b89ba17/OpportunityDetail?opportunityId=3b62a936-5f91-4392-a913-1c2d0848298b&postingId=161f6d85-90db-4e00-af9f-63047122a34b) |
-| Dataprise | Associate VP, Information Security | VP | Remote, USA | $150K–$200K | 27d | [Apply](https://secure7.saashr.com/ta/6196830.careers?ShowJob=638043400) |
 
-_157 older roles in this section are in data/roles.json on the `data` branch._
+_158 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -769,7 +769,7 @@ _157 older roles in this section are in data/roles.json on the `data` branch._
 | Sggovterp | 🆕 Deputy/Assistant Director, AI Strategy & Governance (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Strategy---Governance--Contract-_JR-10000057757) |
 | Zayo | 🆕 Director, Software Engineering – Network Automation and AI Solutions | Director | United States |  | 1d | [Apply](https://zayo.wd1.myworkdayjobs.com/en-US/Zayo_Careers/job/United-States/Director--Software-Engineering---Network-Automation-and-AI-Solutions_R0017180) |
 | Mango | 🆕 DIGITAL ANALYTICS & INSIGHTS DIRECTOR | Director |  |  | 1d | [Apply](https://mango.wd3.myworkdayjobs.com/en-US/Mango_Work_Your_Passion/job/Palau-solit-i-Plegamans-Catalonia-Spain/DIGITAL-ANALYTICS---INSIGHTS-DIRECTOR_JR138994) |
-| Playlab | 🆕 Head of Machine Learning | Head | Remote | $220K–$260K | 2d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
+| Playlab | Head of Machine Learning | Head | Remote | $220K–$260K | 2d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
 | AMD | Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 2d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | ADP | Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 2d | [Apply](https://click.appcast.io/t/xpiciYT5piIerHjrPhmDi-twDRNdcPHs3h8YvTHOBYE=) |
 | Roche | 🆕 Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Therapeutic-Area-Insights---Analytics-Director---Immunology--Data-Analytics-_202611-129939-1) |
@@ -1015,7 +1015,7 @@ _157 older roles in this section are in data/roles.json on the `data` branch._
 | Aspire Public Schools | Senior Director, AI, Data & Systems Engineering | Sr. Director | Oakland, CA, USA | $168K–$216K | 10d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o1O7Afwg&s=Indeed) |
 | Consumer Technology Association | Senior Director of Data and Analytics | Sr. Director | Arlington, VA, USA | $175K–$200K | 10d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f6281961-94a1-468a-8b53-78b84cc3a14c&ccId=19000101_000001&jobId=599556&source=IN&lang=en_US) |
 
-_1102 older roles in this section are in data/roles.json on the `data` branch._
+_1104 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1960,7 +1960,7 @@ _257 older roles in this section are in data/roles.json on the `data` branch._
 | Foxconn Industrial Internet - FII | Program Management Director | Director | Houston, TX, USA |  | 18d | [Apply](https://foxconnggroup.applytojob.com/apply/Zvj7gdASg0/Program-Management-Director?source=INDE&~) |
 | Rich Products | VP, Science, Technology & Digital | VP | Buffalo, NY, USA | $230K–$427K | 18d | [Apply](https://careers.rich.com/job/Buffalo-VP%2C-Science%2C-Technology-&-Digital-NY-14213/1449937100/) |
 
-_449 older roles in this section are in data/roles.json on the `data` branch._
+_448 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2488,6 +2488,7 @@ _140 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Chubb ⭐ | 🔒 Director, Digital Partnerships | Director | Viet Nam |  | 20d | Closed |
 | 12M & Ed Tech Recruiting | 🔒 Chief Technology Officer | C-level | New York, NY, USA | $250K–$300K | 31d | Closed |
 | AMD | 🔒 Director, CPU Silicon Engineering | Director | Fort Collins, CO, USA |  | 31d | Closed |
 | Amtrak | 🔒 Sr Director Architecture - Train Operations - Remote | Sr. Director | USA · Remote | $206K–$267K | 31d | Closed |
@@ -2787,7 +2788,6 @@ _140 older roles in this section are in data/roles.json on the `data` branch._
 | DESRI | 🔒 Director Information Technology | Director | Houston, Texas | $200K–$250K | 36d | Closed |
 | Goldman Sachs | 🔒 GBM Private, IB Classic, Natural Resources Coverage, Vice President -New York New York · · Vice[...] | VP | Houston, Texas |  | 35d | Closed |
 | Greenbrier & Russel, Inc. | 🔒 Oracle COE Director: Cloud Transformation & Growth; Remote | Director | Remote | $152K–$204K | 36d | Closed |
-| RealTruck.com | 🔒 Vice President of AI, Data & Analytics | VP | Ann Arbor, Michigan |  | 36d | Closed |
 
 </details>
 

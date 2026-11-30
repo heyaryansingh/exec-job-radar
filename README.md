@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,669 open roles** at **2,115 companies** · **44 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 12:01 AM ET
+**5,679 open roles** at **2,115 companies** · **54 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 01:03 AM ET
 
-By level: Director 3076 · VP 925 · Sr. Director 740 · Head 393 · C-level 195 · EVP/SVP 154 · ED 127 · MD 58
+By level: Director 3079 · VP 925 · Sr. Director 741 · Head 394 · C-level 198 · EVP/SVP 156 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (44)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (54)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
-- [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
-- [🧠 Data & AI (1363)](#data-ai)
+- [🧠 Data & AI (1365)](#data-ai)
 - [🚦 Reliability & Operations (416)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (511)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
-- [🔄 Transformation & Delivery (700)](#transformation-delivery)
-- [🛠️ Engineering & Software (1516)](#engineering-software)
+- [🔄 Transformation & Delivery (702)](#transformation-delivery)
+- [🛠️ Engineering & Software (1519)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
-- [🔒 Recently closed (1289)](#recently-closed)
+- [🔒 Recently closed (1287)](#recently-closed)
 - Daily digests: [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,11 +56,21 @@ By level: Director 3076 · VP 925 · Sr. Director 740 · Head 393 · C-level 195
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
+| Jobgether | 🆕 Head of Machine Learning | Head | US · Remote | $220K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/bd8c1945-53a2-4503-a531-3769e46c772b) ⚡ |
+| Mastercard ⭐ | 🆕 Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York |  | 0d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) |
+| Labcorp | 🆕 Senior Director - Software Engineering | Sr. Director | 2 Locations |  | 0d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818) |
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/065eb4e1-d4fb-4a2f-89d8-e4ddfb823eca) ⚡ |
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/56958f15-4e94-4f06-a7fe-86a0e42742af) ⚡ |
 | Sggovterp | 🆕 Technical Delivery/ Project Deputy Director (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Program-Director--Technology---Contract-_JR-10000045861) |
 | American Express | 🆕 Director - AI Engineering - Mobile Engineering | Director | New York, NY, United States |  | 0d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012455) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Data Governance officer (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Associate-Assistant-Director--Data-Governance-officer--Contract-_JR-10000054911) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Enterprise Data Governance (2-Year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--Enterprise-Data-Governance--2-Year-Contract-_JR-10000056859) |
 | Sggovterp | 🆕 Deputy/Assistant Director, AI Strategy & Governance (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Strategy---Governance--Contract-_JR-10000057757) |
+| SpaceX ⭐ | 🆕 Regional Director, AI Deployment | Director | New York City, NY | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946041002?gh_jid=8946041002) ⚡ |
+| SpaceX ⭐ | 🆕 Regional Director, Field Engineering | Director | Remote, United States | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946133002?gh_jid=8946133002) ⚡ |
+| SpaceX ⭐ | 🆕 Regional Director, Forward Deployed Engineering - Public Sector | Director | Washington, DC | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946158002?gh_jid=8946158002) ⚡ |
+| Mastercard (Phenom) ⭐ | 🆕 Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York, United States of Ameri |  | 1d | [Apply](https://careers.mastercard.com/us/en/job/MASRUSR295808EXTERNALENUS) |
 | Zayo | 🆕 Director, Software Engineering – Network Automation and AI Solutions | Director | United States |  | 1d | [Apply](https://zayo.wd1.myworkdayjobs.com/en-US/Zayo_Careers/job/United-States/Director--Software-Engineering---Network-Automation-and-AI-Solutions_R0017180) |
 | NorthMark | 🆕 Director of Offensive Security | Director | Dallas TX |  | 1d | [Apply](https://northmark.wd108.myworkdayjobs.com/en-US/NMS/job/Dallas-TX/Director-of-Offensive-Security_R13192) |
 | NorthMark | 🆕 Director, Operational Technology (OT) Engineering | Director | 2 Locations |  | 1d | [Apply](https://northmark.wd108.myworkdayjobs.com/en-US/NMS/job/Spartanburg-SC/Director--Operational-Technology--OT--Engineering_R13334) |
@@ -297,6 +307,9 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/065eb4e1-d4fb-4a2f-89d8-e4ddfb823eca) ⚡ |
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/56958f15-4e94-4f06-a7fe-86a0e42742af) ⚡ |
 | Adventhealth | 🆕 Chief Data and Insights Officer | C-level | ADVENTHEALTH HEADQUARTERS |  | 1d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Chief-Data-and-Insights-Officer_R-0409460-1) |
 | SLR Consulting | Chief Technology Leader – Americas | C-level | Remote, USA |  | 3d | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) [alt](https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
 | Jobgether | Chief Technology Officer | C-level | US · Remote |  | 4d | [Apply](https://jobs.lever.co/jobgether/2f8f7806-9060-4f8d-8383-fdf970eb108b) ⚡ |
@@ -766,10 +779,12 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Head of Machine Learning | Head | US · Remote | $220K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/bd8c1945-53a2-4503-a531-3769e46c772b) ⚡ |
 | American Express | 🆕 Director - AI Engineering - Mobile Engineering | Director | New York, NY, United States |  | 0d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012455) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Data Governance officer (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Associate-Assistant-Director--Data-Governance-officer--Contract-_JR-10000054911) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Enterprise Data Governance (2-Year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--Enterprise-Data-Governance--2-Year-Contract-_JR-10000056859) |
 | Sggovterp | 🆕 Deputy/Assistant Director, AI Strategy & Governance (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Strategy---Governance--Contract-_JR-10000057757) |
+| SpaceX ⭐ | 🆕 Regional Director, AI Deployment | Director | New York City, NY | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946041002?gh_jid=8946041002) ⚡ |
 | Zayo | 🆕 Director, Software Engineering – Network Automation and AI Solutions | Director | United States |  | 1d | [Apply](https://zayo.wd1.myworkdayjobs.com/en-US/Zayo_Careers/job/United-States/Director--Software-Engineering---Network-Automation-and-AI-Solutions_R0017180) |
 | Mango | 🆕 DIGITAL ANALYTICS & INSIGHTS DIRECTOR | Director |  |  | 1d | [Apply](https://mango.wd3.myworkdayjobs.com/en-US/Mango_Work_Your_Passion/job/Palau-solit-i-Plegamans-Catalonia-Spain/DIGITAL-ANALYTICS---INSIGHTS-DIRECTOR_JR138994) |
 | Playlab | Head of Machine Learning | Head | Remote | $220K–$260K | 2d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
@@ -1014,10 +1029,8 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | Senior Principal AI Engineer - Senior Vice President | EVP/SVP | Tampa Florida United States |  | 10d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Principal-AI-Engineer---Senior-Vice-President_261009533) |
 | Google | Head of CX AI and Knowledge, gTech Ads | Head | Boulder, CO, USA | $224K–$311K | 10d | [Apply](https://careers.google.com/jobs/results/75956932891812550-head-of-cx-ai-and-knowledge/) |
 | Accordion | Director of Data Science & Strategy | Director | Atlanta +7 | $170K–$240K | 10d | [Apply](https://job-boards.greenhouse.io/accordion/jobs/8406041) ⚡ |
-| AECOM | AI Advisory Director – Technology Strategy Lead | Director | Dallas, TX, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000162756088-ai-advisory-director-technology-strategy-lead) ⚡ |
-| Lenovo | Executive Director, Large Complex AI Deals COE | ED | Morrisville, NC, USA |  | 10d | [Apply](https://jobs.lenovo.com/en_US/careers/JobDetail/Executive-Director-Large-Complex-AI-Deals-COE/84274) |
 
-_1113 older roles in this section are in data/roles.json on the `data` branch._
+_1115 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1711,7 +1724,9 @@ _261 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Mastercard ⭐ | 🆕 Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York |  | 0d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) |
 | Sggovterp | 🆕 Technical Delivery/ Project Deputy Director (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Program-Director--Technology---Contract-_JR-10000045861) |
+| Mastercard (Phenom) ⭐ | 🆕 Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York, United States of Ameri |  | 1d | [Apply](https://careers.mastercard.com/us/en/job/MASRUSR295808EXTERNALENUS) |
 | Adventhealth | 🆕 Director Strategic Program Management | Director | AH SUPPORT CENTER |  | 1d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/AH-SUPPORT-CENTER/Director-Strategic-Program-Management_R-0410499) |
 | Adventhealth | 🆕 Director, Study Intake Program Management | Director | 01 ZE ONE ORLANDO CENTRE |  | 1d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/01-ZE-ONE-ORLANDO-CENTRE/Director--Study-Intake-Program-Management_R-0413054) |
 | Hcld | 🆕 SVP - MarTech.RBG - Digital Squad - Engagement & Content.Retail Banking Group | EVP/SVP | United Arab Emirates |  | 3d | [Apply](https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7396) |
@@ -1959,10 +1974,8 @@ _261 older roles in this section are in data/roles.json on the `data` branch._
 | UnitedHealth Group ⭐ | Senior Director, Strategy & Transformation, Integrated Specialty Care - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 18d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-strategy-and-transformation-integrated-specialty-care-remote/34088/103211516304) |
 | National Academy of Sciences | Senior Program Director - Science and Technology Policy and Law | Director | Keck Center | $166K–$290K | 18d | [Apply](https://nas.wd1.myworkdayjobs.com/NAS_Careers/job/Keck-Center/Senior-Program-Director---Science-and-Technology-Policy-and-Law_R0002842) |
 | DXC Technology | Transition & Transformation Director | Director | GBR - ANY CITY |  | 18d | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/GBR---ANY-CITY/Transition---Transformation-Director_51592625) |
-| MUFG | Senior Audit Portfolio Manager (Head of IT Audit) | Head | New York, NY | $180K–$232K | 18d | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/Senior-Audit-Portfolio-Manager--Head-of-IT-Audit-_10080513-WD-1) |
-| Capgemini | frog, Director - Service/Contact Center Transformation | Director | Atlanta, GA, USA | $180K–$270K | 18d | [Apply](https://www.capgemini.com/jobs/595313-en_US_SAPBTP/) |
 
-_450 older roles in this section are in data/roles.json on the `data` branch._
+_452 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -1970,6 +1983,9 @@ _450 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Labcorp | 🆕 Senior Director - Software Engineering | Sr. Director | 2 Locations |  | 0d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818) |
+| SpaceX ⭐ | 🆕 Regional Director, Field Engineering | Director | Remote, United States | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946133002?gh_jid=8946133002) ⚡ |
+| SpaceX ⭐ | 🆕 Regional Director, Forward Deployed Engineering - Public Sector | Director | Washington, DC | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946158002?gh_jid=8946158002) ⚡ |
 | NorthMark | 🆕 Director, Operational Technology (OT) Engineering | Director | 2 Locations |  | 1d | [Apply](https://northmark.wd108.myworkdayjobs.com/en-US/NMS/job/Spartanburg-SC/Director--Operational-Technology--OT--Engineering_R13334) |
 | Netskope | 🆕 Sr. Director, Engineering, DSPM | Sr. Director | Santa Clara, California, United States | $180K–$366K | 1d | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8427850) ⚡ |
 | Parsons | 🆕 Director - Systems Engineering & Integration | Director |  |  | 1d | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/CA---BC-Burnaby/Director---Systems-Engineering---Integration_R187935) |
@@ -2217,11 +2233,8 @@ _450 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | Assistant Director of Engineering | Director | Philadelphia, PA, United States |  | 10d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26152550) |
 | WWE | Senior Director, Broadcast Engineering | Sr. Director | Remote/Road/Home Office |  | 10d | [Apply](https://wwecorp.wd5.myworkdayjobs.com/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) [alt](https://wwecorp.wd5.myworkdayjobs.com/en-US/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) |
 | AbbVie ⭐ | Head of Process Engineering Peptides API | Head | North Chicago, IL, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011122-head-of-process-engineering-peptides-api) ⚡ |
-| AbbVie ⭐ | Head of Process Engineering Peptides API | Head | Durham, NC, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011606-head-of-process-engineering-peptides-api) ⚡ |
-| AbbVie ⭐ | Head of Process Engineering Peptides API | Head | Worcester, MA, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011676-head-of-process-engineering-peptides-api) ⚡ |
-| AbbVie ⭐ | Director, Process Engineering (North Carolina) | Director | Durham, NC, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017012756-director-process-engineering-north-carolina-) ⚡ |
 
-_1266 older roles in this section are in data/roles.json on the `data` branch._
+_1269 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

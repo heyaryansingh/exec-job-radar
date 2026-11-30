@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,685 open roles** at **2,115 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 02:57 AM ET
+**5,686 open roles** at **2,116 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 03:59 AM ET
 
-By level: Director 3080 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
+By level: Director 3081 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,7 +40,7 @@ By level: Director 3080 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
-- [🧠 Data & AI (1365)](#data-ai)
+- [🧠 Data & AI (1366)](#data-ai)
 - [🚦 Reliability & Operations (417)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (512)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
@@ -930,6 +930,7 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 | UnitedHealth Group ⭐ | Sr Director, UX Product Design-AI and Product Office - Remote in Boston, Houston, Indianapolis or Southern California | Sr. Director | Boston, Massachusetts, United States +4 · Remote | $159K–$273K | 6d | [Apply](https://careers.unitedhealthgroup.com/job/boston/sr-director-ux-product-design-ai-and-product-office-remote-in-boston-houston-indianapolis-or-southe/34088/103711347232) |
 | Information Technology Senior Management Forum | Director, Operations Data Strategy | Director | Fort Worth, TX, USA |  | 6d | [Apply](https://jobs.itsmfleaders.org/job/ccrg9g/director-operations-data-strategy/fort-worth/-) |
 | JPMorgan Chase ⭐ | 🔁 Data Owner -  Wholesale Credit Risk Product - Vice President | VP | Plano, TX, United States |  | 6d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811555) |
+| Zealand Pharma | Director, Applied AI/ML and Statistics, Research | Director | Cambridge | $190K–$235K | 7d | [Apply](https://zealandpharma.wd3.myworkdayjobs.com/External/job/Cambridge/Director--Applied-AI-ML-and-Statistics--Research_JR430-1) |
 | GSK ⭐ | Product Director, Commercial Data Platforms | Director | USA - Pennsylvania - Philadelphia +2 · Remote |  | 7d | [Apply](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/Product-Director--Commercial-Data-Platforms_450778) |
 | Walmart Global Tech ⭐ | Senior Director, Data Science | Sr. Director | (USA) SUNNYVALE TECH CORNERS CA SUNNYVALE  +1 |  | 7d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-SUNNYVALE-TECH-CORNERS-CA-SUNNYVALE-Home-Office/Senior-Director--Data-Science_R-2716410) |
 | Rgare | Executive Director, AI Gateway Service | ED | United States, Creve Coeur, MO, CityPlace |  | 7d | [Apply](https://rgare.wd1.myworkdayjobs.com/en-US/careers/job/United-States-Creve-Coeur-MO-CityPlace/Executive-Director--AI-Gateway-Service_J28668) |
@@ -1038,9 +1039,8 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 | City and County of San Francisco | Power BI and City Data Project IT Director, MADI (1070-Technology Product Director)–DPH-166752 | Director | San Francisco, CA, us | $171K–$215K | 10d | [Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016999377-power-bi-and-city-data-project-it-director-madi-1070-technology-product-director-dph-166752) ⚡ |
 | Citi ⭐ | Senior Principal AI Engineer - Senior Vice President | EVP/SVP | Tampa Florida United States |  | 10d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Principal-AI-Engineer---Senior-Vice-President_261009533) |
 | Google | Head of CX AI and Knowledge, gTech Ads | Head | Boulder, CO, USA | $224K–$311K | 10d | [Apply](https://careers.google.com/jobs/results/75956932891812550-head-of-cx-ai-and-knowledge/) |
-| Accordion | Director of Data Science & Strategy | Director | Atlanta +7 | $170K–$240K | 10d | [Apply](https://job-boards.greenhouse.io/accordion/jobs/8406041) ⚡ |
 
-_1115 older roles in this section are in data/roles.json on the `data` branch._
+_1116 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

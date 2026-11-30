@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,679 open roles** at **2,115 companies** · **54 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 01:03 AM ET
+**5,683 open roles** at **2,115 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 02:01 AM ET
 
-By level: Director 3079 · VP 925 · Sr. Director 741 · Head 394 · C-level 198 · EVP/SVP 156 · ED 127 · MD 58
+By level: Director 3078 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (54)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (59)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
-- [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
 - [🧠 Data & AI (1365)](#data-ai)
 - [🚦 Reliability & Operations (416)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (511)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
 - [🔄 Transformation & Delivery (702)](#transformation-delivery)
-- [🛠️ Engineering & Software (1519)](#engineering-software)
+- [🛠️ Engineering & Software (1518)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
-- [🔒 Recently closed (1287)](#recently-closed)
+- [🔒 Recently closed (1285)](#recently-closed)
 - Daily digests: [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,12 +56,17 @@ By level: Director 3079 · VP 925 · Sr. Director 741 · Head 394 · C-level 198
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area) | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/526ee7f9-fe4d-4e69-9fc8-8c410a872f25) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle) | C-level | Seattle, WA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/62533046-ecd3-4553-99e2-b66af9bfab7c) ⚡ |
 | Jobgether | 🆕 Head of Machine Learning | Head | US · Remote | $220K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/bd8c1945-53a2-4503-a531-3769e46c772b) ⚡ |
-| Mastercard ⭐ | 🆕 Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York |  | 0d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) |
-| Labcorp | 🆕 Senior Director - Software Engineering | Sr. Director | 2 Locations |  | 0d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818) |
+| Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
 | Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/065eb4e1-d4fb-4a2f-89d8-e4ddfb823eca) ⚡ |
 | Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/56958f15-4e94-4f06-a7fe-86a0e42742af) ⚡ |
+| Labcorp | 🆕 Senior Director - Software Engineering | Sr. Director | 2 Locations |  | 0d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818) |
+| Mastercard ⭐ | 🆕 Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York |  | 0d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) |
 | Sggovterp | 🆕 Technical Delivery/ Project Deputy Director (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Program-Director--Technology---Contract-_JR-10000045861) |
 | American Express | 🆕 Director - AI Engineering - Mobile Engineering | Director | New York, NY, United States |  | 0d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012455) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Data Governance officer (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Associate-Assistant-Director--Data-Governance-officer--Contract-_JR-10000054911) |
@@ -307,6 +312,11 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area) | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/526ee7f9-fe4d-4e69-9fc8-8c410a872f25) ⚡ |
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle) | C-level | Seattle, WA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/62533046-ecd3-4553-99e2-b66af9bfab7c) ⚡ |
 | Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
 | Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/065eb4e1-d4fb-4a2f-89d8-e4ddfb823eca) ⚡ |
 | Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/56958f15-4e94-4f06-a7fe-86a0e42742af) ⚡ |
@@ -2234,7 +2244,7 @@ _452 older roles in this section are in data/roles.json on the `data` branch._
 | WWE | Senior Director, Broadcast Engineering | Sr. Director | Remote/Road/Home Office |  | 10d | [Apply](https://wwecorp.wd5.myworkdayjobs.com/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) [alt](https://wwecorp.wd5.myworkdayjobs.com/en-US/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) |
 | AbbVie ⭐ | Head of Process Engineering Peptides API | Head | North Chicago, IL, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011122-head-of-process-engineering-peptides-api) ⚡ |
 
-_1269 older roles in this section are in data/roles.json on the `data` branch._
+_1268 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2503,6 +2513,7 @@ _141 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| AbbVie ⭐ | 🔒 Director, Process Engineering (North Carolina) | Director | Durham, NC, us |  | 10d | Closed |
 | Baseten | 🔒 Head of North Amercia - Enterprise | Head | San Francisco · Remote |  | 4d | Closed |
 | Chubb ⭐ | 🔒 Director, Digital Partnerships | Director | Viet Nam |  | 20d | Closed |
 | 12M & Ed Tech Recruiting | 🔒 Chief Technology Officer | C-level | New York, NY, USA | $250K–$300K | 31d | Closed |
@@ -2802,7 +2813,6 @@ _141 older roles in this section are in data/roles.json on the `data` branch._
 | VulcanForms Inc. | 🔒 Director, Product Development Engineering (CNC Machining) | Director | Devens, MA, USA | $176K–$242K | 34d | Closed |
 | Walmart | 🔒 (USA) Senior Director, Technology Operations | Sr. Director | Bentonville, AR, USA | $130K–$260K | 34d | Closed |
 | DESRI | 🔒 Director Information Technology | Director | Houston, Texas | $200K–$250K | 36d | Closed |
-| Goldman Sachs | 🔒 GBM Private, IB Classic, Natural Resources Coverage, Vice President -New York New York · · Vice[...] | VP | Houston, Texas |  | 35d | Closed |
 
 </details>
 

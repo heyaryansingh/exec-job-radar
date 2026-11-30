@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,666 open roles** at **2,115 companies** · **44 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 29, 2026 11:14 PM ET
+**5,669 open roles** at **2,115 companies** · **44 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 12:01 AM ET
 
-By level: Director 3075 · VP 925 · Sr. Director 738 · Head 393 · C-level 195 · EVP/SVP 154 · ED 127 · MD 58
+By level: Director 3076 · VP 925 · Sr. Director 740 · Head 393 · C-level 195 · EVP/SVP 154 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,15 +40,15 @@ By level: Director 3075 · VP 925 · Sr. Director 738 · Head 393 · C-level 195
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
-- [🧠 Data & AI (1361)](#data-ai)
+- [🧠 Data & AI (1363)](#data-ai)
 - [🚦 Reliability & Operations (416)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (511)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
 - [🔄 Transformation & Delivery (700)](#transformation-delivery)
-- [🛠️ Engineering & Software (1515)](#engineering-software)
+- [🛠️ Engineering & Software (1516)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
 - [🔒 Recently closed (1289)](#recently-closed)
-- Daily digests: [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md) · [11-23](data/daily/2026-11-23.md)
+- Daily digests: [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -794,6 +794,7 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | AWS Data Analytics Services Product Manager Vice President | VP | Plano, TX, United States |  | 3d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811512) |
 | State Street ⭐ | Head of Data Products Investor Services - Managing Director | MD | 3 Locations |  | 3d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/London-England/Head-of-Data-Products-Investor-Services---Managing-Director_R-801614-1) |
 | FTI Consulting, Inc. | Director (m/w/d) / Data & Analytics / Forensic & Litigation Consulting | Director | 2 Locations |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Frankfurt-Germany/Director--m-w-d----Data---Analytics---Forensic---Litigation-Consulting_JR260MC-TEE) |
+| Eli Lilly | Director/Principal, Real-world Data and Healthcare Analytics Lead | Director | US: USA Remote | $171K–$330K | 4d | [Apply](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-USA-Remote/Director-Principal--Real-world-Data-and-Healthcare-Analytics-Lead_R-114502) |
 | Jobgether | Director, Data Partnerships Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote | $180K–$248K | 4d | [Apply](https://jobs.lever.co/jobgether/0b6b8048-ac19-45a4-888b-9f89d5136cf4) ⚡ |
 | Jobgether | Director, Data Partnerships Remote (Atlanta) | Director | Atlanta · Remote | $180K–$248K | 4d | [Apply](https://jobs.lever.co/jobgether/24ec9875-3d47-4dea-8834-10b9a989c0de) ⚡ |
 | Jobgether | Director, Data Partnerships Remote (Boston) | Director | Boston, MA · Remote | $180K–$248K | 4d | [Apply](https://jobs.lever.co/jobgether/25964792-34f5-4b2b-9ee3-cb1c0fdfbc23) ⚡ |
@@ -1015,9 +1016,8 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 | Accordion | Director of Data Science & Strategy | Director | Atlanta +7 | $170K–$240K | 10d | [Apply](https://job-boards.greenhouse.io/accordion/jobs/8406041) ⚡ |
 | AECOM | AI Advisory Director – Technology Strategy Lead | Director | Dallas, TX, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000162756088-ai-advisory-director-technology-strategy-lead) ⚡ |
 | Lenovo | Executive Director, Large Complex AI Deals COE | ED | Morrisville, NC, USA |  | 10d | [Apply](https://jobs.lenovo.com/en_US/careers/JobDetail/Executive-Director-Large-Complex-AI-Deals-COE/84274) |
-| Revolution Medicines | Executive Director, Global Data and Analytics | ED | Remote, USA | $252K–$315K | 10d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8209410003) |
 
-_1111 older roles in this section are in data/roles.json on the `data` branch._
+_1113 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1982,6 +1982,7 @@ _450 older roles in this section are in data/roles.json on the `data` branch._
 | Ezee Fiber | Director, IT Systems | Director | Houston, TX, USA |  | 3d | [Apply](https://careers-ezeefiber.icims.com/jobs/1662/job) |
 | LSEG ⭐ | Director - Software Engineering | Director | IND-BLR-Divyasree Technopolis |  | 3d | [Apply](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Director---Software-Engineering_R0123739) |
 | RED Gate | Director of Engineering | Director | Cambridge · Remote |  | 3d | [Apply](https://jobs.ashbyhq.com/red-gate/8753f030-44ed-4874-9036-e60076602ee8) ⚡ |
+| Eli Lilly | Senior Director, Global Parenteral Drug Product Technical Services (MSAT) | Sr. Director | US, Indianapolis IN | $168K–$246K | 4d | [Apply](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Senior-Director--Global-Parenteral-Drug-Product-Technical-Services--MSAT-_R-105818) |
 | Agropur | Director, Whey Process Technology | Director | USA Minnesota Le Sueur | $154K–$230K | 4d | [Apply](https://agropur.wd3.myworkdayjobs.com/Agropur_Careers/job/USA-Minnesota-Le-Sueur/Director-Process-Technology_JR34439) |
 | Siegfried | Head of Engineering & Maintenance | Head | Evionnaz |  | 4d | [Apply](https://siegfried.wd103.myworkdayjobs.com/external/job/Evionnaz/Head-of-Engineering---Maintenance_R26_818) |
 | Jobgether | VP Engineering - Remote (Austin) | VP | Austin, TX · Remote | $215K–$268K | 4d | [Apply](https://jobs.lever.co/jobgether/0ed0c172-f2d9-43da-837c-9413d136b081) ⚡ |
@@ -2219,9 +2220,8 @@ _450 older roles in this section are in data/roles.json on the `data` branch._
 | AbbVie ⭐ | Head of Process Engineering Peptides API | Head | Durham, NC, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011606-head-of-process-engineering-peptides-api) ⚡ |
 | AbbVie ⭐ | Head of Process Engineering Peptides API | Head | Worcester, MA, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011676-head-of-process-engineering-peptides-api) ⚡ |
 | AbbVie ⭐ | Director, Process Engineering (North Carolina) | Director | Durham, NC, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017012756-director-process-engineering-north-carolina-) ⚡ |
-| Harvard University | Managing Director, IT Strategic Planning & Governance (req 3743990017011986) | MD | Boston, MA, us | $217K–$222K | 10d | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017011986-managing-director-it-strategic-planning-governance) ⚡ |
 
-_1265 older roles in this section are in data/roles.json on the `data` branch._
+_1266 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

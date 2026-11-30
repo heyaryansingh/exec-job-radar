@@ -5,9 +5,9 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | # | Score | Company | Role | Location | Pay | How | Questions |
 |---:|---:|---|---|---|---|---|---:|
 | 1 | 80 | OpenAI | [Creative Director, Digital Platforms](https://jobs.ashbyhq.com/openai/9d54a8e7-295c-4827-b1f4-aaeb5abb5476) | New York City | $318,000 | ⚡ quick form |  |
-| 2 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston)](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) | Boston, MA |  | ⚡ quick form |  |
-| 3 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago)](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) | Chicago |  | ⚡ quick form |  |
-| 4 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York)](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) | New York, NY |  | ⚡ quick form |  |
+| 2 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York)](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) | New York, NY |  | ⚡ quick form |  |
+| 3 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston)](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) | Boston, MA |  | ⚡ quick form |  |
+| 4 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago)](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) | Chicago |  | ⚡ quick form |  |
 | 5 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/526ee7f9-fe4d-4e69-9fc8-8c410a872f25) | San Francisco Bay Area |  | ⚡ quick form |  |
 | 6 | 78 | Jobgether | [SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle)](https://jobs.lever.co/jobgether/62533046-ecd3-4553-99e2-b66af9bfab7c) | Seattle, WA |  | ⚡ quick form |  |
 | 7 | 76 | JPMorgan Chase | [AWS Data Analytics Services Product Manager Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811512) | Plano, TX, United States |  | account |  |

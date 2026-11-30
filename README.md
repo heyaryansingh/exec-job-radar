@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,683 open roles** at **2,115 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 02:01 AM ET
+**5,685 open roles** at **2,115 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 02:57 AM ET
 
-By level: Director 3078 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
+By level: Director 3080 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -41,8 +41,8 @@ By level: Director 3078 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 - [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
 - [🧠 Data & AI (1365)](#data-ai)
-- [🚦 Reliability & Operations (416)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (511)](#cloud-infrastructure)
+- [🚦 Reliability & Operations (417)](#reliability-operations)
+- [☁️ Cloud & Infrastructure (512)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
 - [🔄 Transformation & Delivery (702)](#transformation-delivery)
 - [🛠️ Engineering & Software (1518)](#engineering-software)
@@ -56,9 +56,9 @@ By level: Director 3078 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
-| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area) | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/526ee7f9-fe4d-4e69-9fc8-8c410a872f25) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle) | C-level | Seattle, WA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/62533046-ecd3-4553-99e2-b66af9bfab7c) ⚡ |
 | Jobgether | 🆕 Head of Machine Learning | Head | US · Remote | $220K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/bd8c1945-53a2-4503-a531-3769e46c772b) ⚡ |
@@ -312,9 +312,9 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
-| Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area) | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/526ee7f9-fe4d-4e69-9fc8-8c410a872f25) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle) | C-level | Seattle, WA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/62533046-ecd3-4553-99e2-b66af9bfab7c) ⚡ |
 | Jobgether | 🆕 AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
@@ -1185,6 +1185,7 @@ _1115 older roles in this section are in data/roles.json on the `data` branch._
 | Gilead Sciences ⭐ | Director, Process Engineering - Head of Internal Operations | Head | United States - California - Foster City +1 |  | 17d | [Apply](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Director--Process-Engineering---Head-of-Internal-Operations_R0056538-1) |
 | Plansee Group | Head of Production Planning & Logistics | Head | Franklin, MA, USA |  | 17d | [Apply](https://myhr.wd3.myworkdayjobs.com/PlanseeGroup_Career/job/Franklin-MA-USA/Logistics-Manager_JR-12465) |
 | Alaska Airlines | Director, Quality & Reliability Engineering | Director | SeaTac, WA, USA | $198K–$308K | 17d | [Apply](https://corporatejobs-alaskaair.icims.com/jobs/23395/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Myhrabc | Director of Technical Operations | Director | Conshohocken, PA +1 · Remote |  | 18d | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Director-of-Technical-Operations_R2613205) |
 | SAAB | Head of Enterprise Systems & Production Technology till Saab Aeronautics | Head | Linköping - Bröderna Ugglas Gata |  | 18d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Enterprise-Systems---Production-Technology-till-Saab-Aeronautics_REQ_46919) |
 | SAAB | Head of Business IT Support Services till Saab Aeronautics | Head | Linköping - Bröderna Ugglas Gata |  | 18d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Business-IT-Support-Services-till-Saab-Aeronautics_REQ_46923) |
 | SouthEast Alaska Regional Health Consortium | System Director of Technology Operations and Governance | Director | WA - Renton |  | 18d | [Apply](https://searhc.wd5.myworkdayjobs.com/en-US/SEARHC/job/WA---Renton/System-Director-of-Technology-Operations-and-Governance_JR102997-1) |
@@ -1297,9 +1298,8 @@ _1115 older roles in this section are in data/roles.json on the `data` branch._
 | Freeman | Director Technology Support | Director | Dallas, TX, USA |  | 26d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=freemanP1&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=94861&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=eKWPGtsh0ZYw4mWUQBE1hFLRhEtEkY94In9Iri1DZLs%3d) |
 | Terumo Neuro | Director, Quality Engineering Production Support | Director | Aliso Viejo, CA, USA | $180K–$225K | 26d | [Apply](https://www.microvention.com/jobs/15046BR) |
 | McCain Foods | VP Engineering North America (Potato & Support Services) | VP | Chicago, Illinois, United States of Americ |  | 27d | [Apply](https://careers.mccain.com/us/en/job/MFOMFBUS44726EXTERNALENUS) |
-| Gartner | VP, Associate Support & Digital Experience | VP | Stamford, CT +1 |  | 27d | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/VP--Associate-Support---Digital-Experience_112516) |
 
-_166 older roles in this section are in data/roles.json on the `data` branch._
+_167 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -1506,6 +1506,7 @@ _166 older roles in this section are in data/roles.json on the `data` branch._
 | Barclays | VP - Platform Portfolio Lead | VP | Whippany, NJ, USA | $155K–$225K | 19d | [Apply](https://search.jobs.barclays/job/whippany/vp-platform-portfolio-lead/13015/97110685040) |
 | Hudson Automotive Group | Infrastructure and Engineering Director | Director | Charleston, SC, USA |  | 19d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/0D90FB4D87BB9B02D42F814BFFCE490F/jobs/515409?source=Indeed) |
 | d-Matrix | Head of Platform Software | Head | Santa Clara · Remote | $220K–$330K | 19d | [Apply](https://jobs.ashbyhq.com/d-Matrix/78c45cb3-fdb0-4485-8095-fcedf84b0dad) ⚡ |
+| MSD | Director, Global Laboratory Digital Platform | Director | USA - Pennsylvania - West Point |  | 20d | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/Director--Global-Laboratory-Digital-Platform_R407548) |
 | A-Alpha Bio | Head of Product, Atlas Software Platform | Head | Seattle, Washington, United States | $190K–$232K | 20d | [Apply](https://www.aalphabio.com/careers?gh_jid=6254362004) ⚡ |
 | FIL | Director, Systems & Platform Integration, FCC | Director | 2 Locations |  | 20d | [Apply](https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Mississauga-Office/Director--Systems---Platform-Integration--FCC_J72282) |
 | FA Evlf Saasfaprod1 | Director, Franchise Platform | Director | Atlanta, GA, United States |  | 20d | [Apply](https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44305) |
@@ -1556,9 +1557,8 @@ _166 older roles in this section are in data/roles.json on the `data` branch._
 | RingCentral | Director, Agent Platform PM | Director | Belmont, California |  | 24d | [Apply](https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Belmont-California/Director--Agent-Platform-PM_R078742) |
 | Ross Dress For Less | Director, IT (Buying Office Client Services & Infrastructure) | Director | New York, NY, USA | $137K–$259K | 24d | [Apply](https://jobs.rossstores.com/search/jobdetails/director-it-buying-office-client-services--infrastructure/5092a7b7-c033-42c4-8dfb-07ee5798c27e?utm_source=indeed&utm_medium=organic_job_board&utm_campaign=indeed_organic) |
 | Verizon ⭐ | Senior Director-Internal Audit (Network) | Sr. Director | Basking Ridge, New Jersey +3 |  | 24d | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Senior-Director-Internal-Audit--Network-_R-1102896-1) |
-| Year Up United | Director, People Platforms (HRIS) | Director | Atlanta +4 |  | 24d | [Apply](https://yearup.wd503.myworkdayjobs.com/YearUp/job/Atlanta/Director--People-Platforms--HRIS-_R3115) |
 
-_261 older roles in this section are in data/roles.json on the `data` branch._
+_262 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 

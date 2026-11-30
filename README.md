@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,693 open roles** at **2,118 companies** · **65 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 06:45 AM ET
+**5,693 open roles** at **2,118 companies** · **65 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 07:14 AM ET
 
 By level: Director 3084 · VP 927 · Sr. Director 741 · Head 396 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
@@ -56,11 +56,11 @@ By level: Director 3084 · VP 927 · Sr. Director 741 · Head 396 · C-level 203
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 Director, Implementation Engineering | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/cc726d1a-c676-42b3-89f4-dbc9404f0237) ⚡ |
-| Jobgether | 🆕 Director, Implementation Engineering - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/15cac5c7-e7ed-44db-8b4c-cd7e48d8920d) ⚡ |
-| Jobgether | 🆕 VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
-| Jobgether | 🆕 VP, Engineering - Data Center Design - Remote (San Francisco Bay Area) | VP | San Francisco Bay Area · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/28f74777-50fe-42e7-974e-8721e9c8232a) ⚡ |
 | Georgetown University | 🆕 Head of Law Library Technology | Head | Washington, DC, USA |  | 0d | [Apply](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Law-Center/Head-of-Law-Library-Technology_JR28244) |
+| Jobgether | 🆕 Director, Implementation Engineering - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/15cac5c7-e7ed-44db-8b4c-cd7e48d8920d) ⚡ |
+| Jobgether | 🆕 VP, Engineering - Data Center Design - Remote (San Francisco Bay Area) | VP | San Francisco Bay Area · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/28f74777-50fe-42e7-974e-8721e9c8232a) ⚡ |
+| Jobgether | 🆕 VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
+| Jobgether | 🆕 Director, Implementation Engineering | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/cc726d1a-c676-42b3-89f4-dbc9404f0237) ⚡ |
 | Eon | 🆕 Director of Alliances | Director | NY/CA |  | 0d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
@@ -795,8 +795,8 @@ _158 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
 | Jobgether | 🆕 VP, Engineering - Data Center Design - Remote (San Francisco Bay Area) | VP | San Francisco Bay Area · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/28f74777-50fe-42e7-974e-8721e9c8232a) ⚡ |
+| Jobgether | 🆕 VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 0d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
 | Jobgether | 🆕 Head of Machine Learning | Head | US · Remote | $220K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/bd8c1945-53a2-4503-a531-3769e46c772b) ⚡ |
 | American Express | 🆕 Director - AI Engineering - Mobile Engineering | Director | New York, NY, United States |  | 0d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012455) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Data Governance officer (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Associate-Assistant-Director--Data-Governance-officer--Contract-_JR-10000054911) |
@@ -1999,9 +1999,9 @@ _452 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 Director, Implementation Engineering | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/cc726d1a-c676-42b3-89f4-dbc9404f0237) ⚡ |
-| Jobgether | 🆕 Director, Implementation Engineering - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/15cac5c7-e7ed-44db-8b4c-cd7e48d8920d) ⚡ |
 | Georgetown University | 🆕 Head of Law Library Technology | Head | Washington, DC, USA |  | 0d | [Apply](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Law-Center/Head-of-Law-Library-Technology_JR28244) |
+| Jobgether | 🆕 Director, Implementation Engineering - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/15cac5c7-e7ed-44db-8b4c-cd7e48d8920d) ⚡ |
+| Jobgether | 🆕 Director, Implementation Engineering | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/cc726d1a-c676-42b3-89f4-dbc9404f0237) ⚡ |
 | Labcorp | 🆕 Senior Director - Software Engineering | Sr. Director | 2 Locations |  | 0d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818) |
 | SpaceX ⭐ | 🆕 Regional Director, Field Engineering | Director | Remote, United States | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946133002?gh_jid=8946133002) ⚡ |
 | SpaceX ⭐ | 🆕 Regional Director, Forward Deployed Engineering - Public Sector | Director | Washington, DC | $350K–$400K | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946158002?gh_jid=8946158002) ⚡ |

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,686 open roles** at **2,116 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 03:59 AM ET
+**5,687 open roles** at **2,116 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 04:47 AM ET
 
-By level: Director 3081 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
+By level: Director 3082 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 3081 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 - [☁️ Cloud & Infrastructure (512)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
 - [🔄 Transformation & Delivery (702)](#transformation-delivery)
-- [🛠️ Engineering & Software (1518)](#engineering-software)
+- [🛠️ Engineering & Software (1519)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
 - [🔒 Recently closed (1285)](#recently-closed)
 - Daily digests: [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md)
@@ -2244,7 +2244,7 @@ _452 older roles in this section are in data/roles.json on the `data` branch._
 | WWE | Senior Director, Broadcast Engineering | Sr. Director | Remote/Road/Home Office |  | 10d | [Apply](https://wwecorp.wd5.myworkdayjobs.com/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) [alt](https://wwecorp.wd5.myworkdayjobs.com/en-US/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) |
 | AbbVie ⭐ | Head of Process Engineering Peptides API | Head | North Chicago, IL, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011122-head-of-process-engineering-peptides-api) ⚡ |
 
-_1268 older roles in this section are in data/roles.json on the `data` branch._
+_1269 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

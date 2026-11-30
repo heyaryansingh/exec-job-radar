@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,694 open roles** at **2,119 companies** · **66 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 07:45 AM ET
+**5,695 open roles** at **2,119 companies** · **67 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 08:46 AM ET
 
-By level: Director 3085 · VP 927 · Sr. Director 741 · Head 396 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
+By level: Director 3086 · VP 927 · Sr. Director 741 · Head 396 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (66)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (67)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
 - [🧠 Data & AI (1369)](#data-ai)
-- [🚦 Reliability & Operations (418)](#reliability-operations)
+- [🚦 Reliability & Operations (419)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (512)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
 - [🔄 Transformation & Delivery (702)](#transformation-delivery)
@@ -56,6 +56,7 @@ By level: Director 3085 · VP 927 · Sr. Director 741 · Head 396 · C-level 203
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Extreme Networks | 🆕 Director, Cloud Operations | Director | San Jose, United States |  | 0d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/en-US/Extreme_Networks/job/San-Jose-United-States/Director--Cloud-Operations_JR100046) |
 | Ejwe | 🆕 Assistant Director-AI Enablement | Director | United Arab Emirates |  | 0d | [Apply](https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31867) |
 | Georgetown University | 🆕 Head of Law Library Technology | Head | Washington, DC, USA |  | 0d | [Apply](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Law-Center/Head-of-Law-Library-Technology_JR28244) |
 | Jobgether | 🆕 Director, Implementation Engineering - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/15cac5c7-e7ed-44db-8b4c-cd7e48d8920d) ⚡ |
@@ -1055,6 +1056,7 @@ _1119 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Extreme Networks | 🆕 Director, Cloud Operations | Director | San Jose, United States |  | 0d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/en-US/Extreme_Networks/job/San-Jose-United-States/Director--Cloud-Operations_JR100046) |
 | Primerica | 🆕 Vice President, Infrastructure & Operations | VP | Duluth, GA |  | 1d | [Apply](https://primerica.wd1.myworkdayjobs.com/en-US/PRI/job/Duluth-GA/Vice-President--Infrastructure---Operations_R-422092026) |
 | Lloyds Bank | 🆕 Head of Performance, Transformation and Operations - Homes Service Delivery | Head | 9 Locations |  | 3d | [Apply](https://lbg.wd3.myworkdayjobs.com/en-US/LBG_Careers/job/Edinburgh/Head-of-Performance--Transformation-and-Operations---Homes-Service-Delivery_166458-1) |
 | Hkex | 🆕 Vice President, Network Engineering & Architecture -  (System & Network Operations) - IT | VP | HK-TKO 5/F +1 |  | 3d | [Apply](https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage/job/HK-TKO-5F/Vice-President--Network-Engineering---Architecture-----System---Network-Operations----IT_R004489) |
@@ -1304,9 +1306,8 @@ _1119 older roles in this section are in data/roles.json on the `data` branch._
 | Runware | Head of Infrastructure Operations | Head | USA · Remote |  | 26d | [Apply](https://apply.workable.com/j/1CCBE764B0) |
 | The Estate Lawyers APC | Director of Operations and Technology | Director | Irvine, CA, USA | $175K–$220K | 26d | [Apply](https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=393af692-b33b-4d1c-b643-23b35220ef0d&ccId=19000101_000001&jobId=16018&source=IN&lang=en_US) |
 | Freeman | Director Technology Support | Director | Dallas, TX, USA |  | 26d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=freemanP1&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=94861&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=eKWPGtsh0ZYw4mWUQBE1hFLRhEtEkY94In9Iri1DZLs%3d) |
-| Terumo Neuro | Director, Quality Engineering Production Support | Director | Aliso Viejo, CA, USA | $180K–$225K | 26d | [Apply](https://www.microvention.com/jobs/15046BR) |
 
-_168 older roles in this section are in data/roles.json on the `data` branch._
+_169 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 

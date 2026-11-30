@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-181 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+182 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Honeywell ⭐ | 🆕 Director, Connected Services | Director | Houston, TX, United States |  | 0d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163196) |
 | Acuren | Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 1d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Ezee Fiber | Director, IT Systems | Director | Houston, TX, USA |  | 3d | [Apply](https://careers-ezeefiber.icims.com/jobs/1662/job) |
 | FTI Consulting, Inc. | Director, eDiscovery - Technology Consulting | Director | Washington, DC +7 |  | 6d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Director--eDiscovery---Technology-Consulting_JR261711) |

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,687 open roles** at **2,116 companies** · **59 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 04:47 AM ET
+**5,687 open roles** at **2,117 companies** · **60 new in the last 24 hours** · 12,000 company career sites watched · updated hourly · last update Nov 30, 2026 05:47 AM ET
 
 By level: Director 3082 · VP 925 · Sr. Director 741 · Head 394 · C-level 203 · EVP/SVP 156 · ED 127 · MD 58
 
@@ -36,7 +36,7 @@ By level: Director 3082 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 
 ## Contents
 
-- [🆕 New in the last 24 hours (59)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (60)](#new-in-the-last-24-hours)
 - [🤠 Houston area (181)](#houston-area)
 - [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (408)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3082 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 - [☁️ Cloud & Infrastructure (512)](#cloud-infrastructure)
 - [🏛️ Architecture (161)](#architecture)
 - [🔄 Transformation & Delivery (702)](#transformation-delivery)
-- [🛠️ Engineering & Software (1519)](#engineering-software)
-- [📌 Other Senior Roles (391)](#other-senior-roles)
-- [🔒 Recently closed (1285)](#recently-closed)
+- [🛠️ Engineering & Software (1518)](#engineering-software)
+- [📌 Other Senior Roles (392)](#other-senior-roles)
+- [🔒 Recently closed (1286)](#recently-closed)
 - Daily digests: [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3082 · VP 925 · Sr. Director 741 · Head 394 · C-level 203
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Eon | 🆕 Director of Alliances | Director | NY/CA |  | 0d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
 | Jobgether | 🆕 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
@@ -2244,7 +2245,7 @@ _452 older roles in this section are in data/roles.json on the `data` branch._
 | WWE | Senior Director, Broadcast Engineering | Sr. Director | Remote/Road/Home Office |  | 10d | [Apply](https://wwecorp.wd5.myworkdayjobs.com/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) [alt](https://wwecorp.wd5.myworkdayjobs.com/en-US/wwecorp/job/RemoteRoadHome-Office/Senior-Director--Broadcast-Engineering_R0008619-1) |
 | AbbVie ⭐ | Head of Process Engineering Peptides API | Head | North Chicago, IL, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017011122-head-of-process-engineering-peptides-api) ⚡ |
 
-_1269 older roles in this section are in data/roles.json on the `data` branch._
+_1268 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2252,6 +2253,7 @@ _1269 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Eon | 🆕 Director of Alliances | Director | NY/CA |  | 0d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
 | Cast AI | 🆕 VP Channel / USA | VP | United States |  | 3d | [Apply](https://cast.ai/careers/apply/?gh_jid=4525064009) ⚡ |
 | Sggovterp | [PUB-FD] Sr Fin Mgr/Asst Director (Accting, Systems & Claims), FD Dept | Director | PUB - ENV BLDG #08-01 |  | 4d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/PUB---ENV-BLDG-08-01/XMLNAME--PUB-FD--Sr-Fin-Mgr-Asst-Director--Accting--Systems---Claims---FD-Dept_JR-10000057889) |
 | LSI | Head of Reporting, Planning & Systems | Head | 4 Locations |  | 4d | [Apply](https://lsi.wd3.myworkdayjobs.com/en-US/Arxada_Careers/job/CH---Basel/Head-of-Reporting--Planning---Systems_R54126) |
@@ -2501,9 +2503,8 @@ _1269 older roles in this section are in data/roles.json on the `data` branch._
 | BNY ⭐ | Vice President, Full-Stack Engineer (req 81916) | VP | Pittsburgh, PA, United States |  | 28d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/81916) |
 | Huntington National Bank | Tech Risk & Control Director: Resiliency & Third-Party | Director | Houston, Texas | $150K–$210K | 29d | [Apply](https://www.jobleads.com/us/job/tech-risk-control-director-resiliency-third-party--houston--e6cc06820d26aca8346f04a58326c6cd5) |
 | Hewlett Packard Enterprise / HPE | Global Head of Employee Mobility | Head | Spring, TX, USA | $166K–$354K | 30d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1218166EXTERNALENUS/Global-Head-of-Employee-Mobility?utm_source=indeed&utm_medium=phenom-feeds) |
-| McCarthy Building | Design Integration Director | Director | Newport Beach, CA, USA | $185K–$210K | 30d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=ort2Afwg&s=Indeed) |
 
-_141 older roles in this section are in data/roles.json on the `data` branch._
+_142 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2513,6 +2514,7 @@ _141 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marriott International ⭐ | 🔒 Director of Engineering- The Ritz-Carlton Hotel Marrakech (Pre-Opening) | Director | Marrakesh, Morocco, Morocco |  | 18d | Closed |
 | AbbVie ⭐ | 🔒 Director, Process Engineering (North Carolina) | Director | Durham, NC, us |  | 10d | Closed |
 | Baseten | 🔒 Head of North Amercia - Enterprise | Head | San Francisco · Remote |  | 4d | Closed |
 | Chubb ⭐ | 🔒 Director, Digital Partnerships | Director | Viet Nam |  | 20d | Closed |
@@ -2812,7 +2814,6 @@ _141 older roles in this section are in data/roles.json on the `data` branch._
 | Valor Hospitality | 🔒 Resort Director of Engineering & Facilites | Director | Rising Fawn, GA, USA |  | 35d | Closed |
 | VulcanForms Inc. | 🔒 Director, Product Development Engineering (CNC Machining) | Director | Devens, MA, USA | $176K–$242K | 34d | Closed |
 | Walmart | 🔒 (USA) Senior Director, Technology Operations | Sr. Director | Bentonville, AR, USA | $130K–$260K | 34d | Closed |
-| DESRI | 🔒 Director Information Technology | Director | Houston, Texas | $200K–$250K | 36d | Closed |
 
 </details>
 

@@ -10,7 +10,7 @@
 | Southwest Water | 🆕 Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 1d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
 | Ketjen | 🆕 Data, Analytics & AI Director | Director | Houston, TX, USA |  | 1d | [Apply](https://albemarle.wd5.myworkdayjobs.com/en-US/KetjenExternal/job/Houston-Texas-United-States-of-America/Data--Analytics---AI-Director_REQ-31953) |
 | Hanwha Energy USA | 🆕 Director, Project Development | Director | Houston, TX, USA | $220K–$240K | 1d | [Apply](https://grnh.se/ofx5p7bo9us) |
-| Honeywell ⭐ | 🆕 Director, Connected Services | Director | Houston, TX, United States |  | 1d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163196) |
+| Honeywell ⭐ | Director, Connected Services | Director | Houston, TX, United States |  | 1d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163196) |
 | Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
 | Acuren | Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 2d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Honeywell Technologies | 🆕 ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 3d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |

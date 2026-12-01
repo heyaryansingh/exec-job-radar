@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,763 open roles** at **2,125 companies** · **178 new in the last 24 hours** · 12,016 company career sites watched · updated hourly · last update Dec 01, 2026 04:02 AM ET
+**5,763 open roles** at **2,125 companies** · **178 new in the last 24 hours** · 12,016 company career sites watched · updated hourly · last update Dec 01, 2026 04:51 AM ET
 
 By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
 
@@ -56,13 +56,13 @@ By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 Product Director, Observability | Director | US · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/6835c495-b8eb-4a2c-9574-f134b2a2327a) ⚡ |
-| Jobgether | 🆕 Product Director, Observability - Remote (Atlanta) | Director | Atlanta · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/3b0482ab-6811-4c18-ac49-68bbc1dcd4bd) ⚡ |
-| Jobgether | 🆕 Product Director, Observability - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/b7a72531-6ec0-4c0a-8213-317d591f1e7f) ⚡ |
 | Spectrum | 🆕 VP, Engineering, Intelligence Ventures | VP | Dallas, TX, USA |  | 0d | [Apply](https://jobs.spectrum.com/job/-/-/4673/104006854144) |
 | BAE Systems USA | 🆕 P&S Vice President - Information Technology & Digital Officer | VP | Louisville, Kentucky |  | 0d | [Apply](https://www.recruit.net/job/p-vice-president-information-technology-jobs/B273283B7B739A68) |
 | Cenlar | 🆕 Director, Cloud Infrastructure and Engineering Operations | Director | Harrisburg, Pennsylvania |  | 0d | [Apply](https://www.recruit.net/job/director-cloud-infrastructure-engineering-operations-jobs/7713135DC9D85B88) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Watkins, Minnesota |  | 0d | [Apply](https://www.recruit.net/job/program-director-cloud-infrastructure-security-jobs/21415776B9B71FBB) |
+| Jobgether | 🆕 Product Director, Observability - Remote (Atlanta) | Director | Atlanta · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/3b0482ab-6811-4c18-ac49-68bbc1dcd4bd) ⚡ |
+| Jobgether | 🆕 Product Director, Observability | Director | US · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/6835c495-b8eb-4a2c-9574-f134b2a2327a) ⚡ |
+| Jobgether | 🆕 Product Director, Observability - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/b7a72531-6ec0-4c0a-8213-317d591f1e7f) ⚡ |
 | Armed Services YMCA of the USA | 🆕 Director, IT Operations | Director | Remote, USA |  | 0d | [Apply](https://asymca.applytojob.com/apply/nopdUje6U3/Director-IT-Operations?source=INDE&~) |
 | Bitzer US | 🆕 Director of Engineering | Director | Flowery Branch, GA, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697909/Bitzer-US/Director-of-Engineering?source=Indeed_Feed) |
 | BV Teck | 🆕 Senior Director of Modeling and Analytics, Platforms/Products | Sr. Director | Plano, TX, USA | $200K–$269K | 0d | [Apply](https://brightvisiontechnologies.applytojob.com/apply/mEG8kzs11g/Senior-Director-Of-Modeling-And-Analytics-PlatformsProducts?source=INDE&~) |
@@ -94,15 +94,15 @@ By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200
 | Trystar | 🆕 Vice President of Engineering | VP | Cypress, TX, USA | $260K–$315K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) |
 | HP | 🆕 Edge AI & Solutions Director | Director | Spring, Texas, United States of America |  | 0d | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Edge-AI---Solutions-Director_3170329-1) |
 | TP-Link | 🆕 Senior Director, Regulatory Compliance Engineering | Sr. Director | Irvine, California |  | 0d | [Apply](https://tplink.wd503.myworkdayjobs.com/en-US/External/job/Irvine-California/Senior-Director--Regulatory-Compliance-Engineering_R26_0000000188-1) |
+| Citigroup Inc | 🆕 Controls Lead CTO & Technology Infrastructure | C-level | New York, New York |  | 1d | [Apply](https://www.talent.com/view?id=648229428703865633) |
+| Confidential | 🆕 Vice President, Global Technology Services | VP | San Diego, California |  | 1d | [Apply](https://www.recruit.net/job/vice-president-global-technology-services-jobs/43F12007DFE426C7) |
+| Confidential | 🆕 Chief Technology Officer (CTO), Field | C-level | Charlotte, North Carolina |  | 1d | [Apply](https://www.recruit.net/job/chief-technology-officer-cto-field-jobs/3426A597E5DF4CEA) |
+| Exyte GmbH | 🆕 Vice President Operations - Data Center (USA) | VP | Dallas, Texas |  | 1d | [Apply](https://careers.exyte.net/global/en/job/EGQEGGGLOBAL23930EXTERNALENGLOBAL/Vice-President-Operations-Data-Center-USA) |
+| New York Life | 🆕 Corporate Vice President - Senior Manager of Enterprise Vulnerability & Remediation | VP | New York, New York | $148K–$211K | 1d | [Apply](https://www.linkedin.com/jobs/view/corporate-vice-president-senior-manager-of-enterprise-vulnerability-remediation-at-new-york-life-4496389770) |
+| Southwest Water | 🆕 Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 1d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
+| Wendy's | 🆕 VP - Technology Services | VP | Dublin, Ohio |  | 1d | [Apply](https://www.talent.com/view?id=640659274437821355) |
 | Early Warning Services | 🆕 Director, Product Security Engineering | Director | Scottsdale |  | 1d | [Apply](https://earlywarning.wd5.myworkdayjobs.com/en-US/earlywarningcareers/job/Scottsdale/Director--Product-Security-Engineering_REQ20261092) |
 | University of Miami | 🆕 Executive Director, Network & Telecommunications | ED | Miami, FL |  | 1d | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Executive-Director--Network---Telecommunications_R100095359) |
-| New York Life | 🆕 Corporate Vice President - Senior Manager of Enterprise Vulnerability & Remediation | VP | New York, New York | $148K–$211K | 1d | [Apply](https://www.linkedin.com/jobs/view/corporate-vice-president-senior-manager-of-enterprise-vulnerability-remediation-at-new-york-life-4496389770) |
-| Wendy's | 🆕 VP - Technology Services | VP | Dublin, Ohio |  | 1d | [Apply](https://www.talent.com/view?id=640659274437821355) |
-| Confidential | 🆕 Vice President, Global Technology Services | VP | San Diego, California |  | 1d | [Apply](https://www.recruit.net/job/vice-president-global-technology-services-jobs/43F12007DFE426C7) |
-| Exyte GmbH | 🆕 Vice President Operations - Data Center (USA) | VP | Dallas, Texas |  | 1d | [Apply](https://careers.exyte.net/global/en/job/EGQEGGGLOBAL23930EXTERNALENGLOBAL/Vice-President-Operations-Data-Center-USA) |
-| Confidential | 🆕 Chief Technology Officer (CTO), Field | C-level | Charlotte, North Carolina |  | 1d | [Apply](https://www.recruit.net/job/chief-technology-officer-cto-field-jobs/3426A597E5DF4CEA) |
-| Citigroup Inc | 🆕 Controls Lead CTO & Technology Infrastructure | C-level | New York, New York |  | 1d | [Apply](https://www.talent.com/view?id=648229428703865633) |
-| Southwest Water | 🆕 Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 1d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
 | Delta Precision Components, LLC | 🆕 Director, Engineering | Director | Livonia, MI, USA |  | 1d | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7887aca1f5f45001a22d1e95d44840&source=Indeed+Free) |
 | Siemens | 🆕 Head of Engineering – Core Business Services (CBS) | Head | Charlotte, NC, USA | $213K–$383K | 1d | [Apply](https://jobs.siemens.com/externaljobs/JobDetail/531085?source=Indeed) |
 | UPS | 🆕 AI Product Director, UPS Digital – Cognitive Logistics Solutions | Director | ALPHARETTA, Georgia, United States of Amer |  | 1d | [Apply](https://www.jobs-ups.com/us/en/job/UPBUPSGLOBALR26044376EXTERNALENUS) |
@@ -230,10 +230,10 @@ By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200
 | Jobgether | 🆕 VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 1d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
 | Jobgether | 🆕 Director, Implementation Engineering | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/cc726d1a-c676-42b3-89f4-dbc9404f0237) ⚡ |
 | Eon | 🆕 Director of Alliances | Director | NY/CA |  | 1d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
-| DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
-| Offices-to-go | 🆕 Assistant CIO Technology. | C-level | Washington, District of Columbia |  | 3d | [Apply](https://www.linkedin.com/jobs/view/assistant-cio-technology-at-offices-to-go-4496032163) |
+| DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Honeywell Technologies | 🆕 ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 3d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
+| Offices-to-go | 🆕 Assistant CIO Technology. | C-level | Washington, District of Columbia |  | 3d | [Apply](https://www.linkedin.com/jobs/view/assistant-cio-technology-at-offices-to-go-4496032163) |
 
 <a name="houston-area"></a>
 
@@ -434,8 +434,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | Jobgether | 🆕 Chief Technology Officer | C-level | United Arab Emirates · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/365a53f3-efff-472f-96bd-fc4a27a47681) ⚡ |
 | TransformativeMed | 🆕 Chief Technology Officer | C-level | Seattle, WA, USA | $195K–$225K | 0d | [Apply](https://www.indeed.com/viewjob?jk=e02fd8b66e4ade24) |
-| Confidential | 🆕 Chief Technology Officer (CTO), Field | C-level | Charlotte, North Carolina |  | 1d | [Apply](https://www.recruit.net/job/chief-technology-officer-cto-field-jobs/3426A597E5DF4CEA) |
 | Citigroup Inc | 🆕 Controls Lead CTO & Technology Infrastructure | C-level | New York, New York |  | 1d | [Apply](https://www.talent.com/view?id=648229428703865633) |
+| Confidential | 🆕 Chief Technology Officer (CTO), Field | C-level | Charlotte, North Carolina |  | 1d | [Apply](https://www.recruit.net/job/chief-technology-officer-cto-field-jobs/3426A597E5DF4CEA) |
 | Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
 | Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
 | Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
@@ -444,8 +444,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Jobgether | AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
 | Jobgether | AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/065eb4e1-d4fb-4a2f-89d8-e4ddfb823eca) ⚡ |
 | Jobgether | AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/56958f15-4e94-4f06-a7fe-86a0e42742af) ⚡ |
-| DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
+| DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Adventhealth | Chief Data and Insights Officer | C-level | ADVENTHEALTH HEADQUARTERS |  | 2d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Chief-Data-and-Insights-Officer_R-0409460-1) |
 | Offices-to-go | 🆕 Assistant CIO Technology. | C-level | Washington, District of Columbia |  | 3d | [Apply](https://www.linkedin.com/jobs/view/assistant-cio-technology-at-offices-to-go-4496032163) |
 | SLR Consulting | Chief Technology Leader – Americas | C-level | Remote, USA |  | 4d | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) [alt](https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
@@ -1165,10 +1165,10 @@ _1138 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 Product Director, Observability | Director | US · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/6835c495-b8eb-4a2c-9574-f134b2a2327a) ⚡ |
-| Jobgether | 🆕 Product Director, Observability - Remote (Atlanta) | Director | Atlanta · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/3b0482ab-6811-4c18-ac49-68bbc1dcd4bd) ⚡ |
-| Jobgether | 🆕 Product Director, Observability - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/b7a72531-6ec0-4c0a-8213-317d591f1e7f) ⚡ |
 | Cenlar | 🆕 Director, Cloud Infrastructure and Engineering Operations | Director | Harrisburg, Pennsylvania |  | 0d | [Apply](https://www.recruit.net/job/director-cloud-infrastructure-engineering-operations-jobs/7713135DC9D85B88) |
+| Jobgether | 🆕 Product Director, Observability - Remote (Atlanta) | Director | Atlanta · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/3b0482ab-6811-4c18-ac49-68bbc1dcd4bd) ⚡ |
+| Jobgether | 🆕 Product Director, Observability | Director | US · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/6835c495-b8eb-4a2c-9574-f134b2a2327a) ⚡ |
+| Jobgether | 🆕 Product Director, Observability - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote | $195K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/b7a72531-6ec0-4c0a-8213-317d591f1e7f) ⚡ |
 | Armed Services YMCA of the USA | 🆕 Director, IT Operations | Director | Remote, USA |  | 0d | [Apply](https://asymca.applytojob.com/apply/nopdUje6U3/Director-IT-Operations?source=INDE&~) |
 | Western Alliance Bank | 🆕 Senior Director of Site Reliability Engineering | Sr. Director | Phoenix, AZ +1 |  | 1d | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Senior-Director-of-Site-Reliability-Engineering_R14305) |
 | Revolution Medicines | 🆕 Director, IT Operations | Director | Redwood City, CA, USA | $211K–$264K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8208905003) |
@@ -1425,8 +1425,8 @@ _173 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Barclays | 🆕 Platform Engineer - VP | VP | Whippany, NJ, USA | $170K–$230K | 0d | [Apply](https://search.jobs.barclays/job/whippany/platform-engineer-vp/13015/104013322032) |
-| University of Miami | 🆕 Executive Director, Network & Telecommunications | ED | Miami, FL |  | 1d | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Executive-Director--Network---Telecommunications_R100095359) |
 | Southwest Water | 🆕 Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 1d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
+| University of Miami | 🆕 Executive Director, Network & Telecommunications | ED | Miami, FL |  | 1d | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Executive-Director--Network---Telecommunications_R100095359) |
 | Fidelity ⭐ | 🆕 Director, Product Management – Wealthscape Mobile Platform | Director | Durham, NC |  | 1d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Durham-NC/Director--Product-Management---Wealthscape-Mobile-Platform_2138429-1) |
 | Oncourse Home Solutions | 🆕 Senior Director - Platform Engineering | Sr. Director | Naperville, IL, USA |  | 1d | [Apply](https://oncoursehome.rec.pro.ukg.net/AME1507ARCW/JobBoard/91a0afbb-1e7d-4b17-8f53-b261bff79276/OpportunityDetail?opportunityId=b018243c-9758-4e2b-ba73-041ea184c56b&postingId=2841350f-d54f-4a9c-baa4-be2cf2d77c52) |
 | Leidos Holdings | 🆕 Senior Director Enterprise Cloud Program Manager | Sr. Director | 2 Locations |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Senior-Director-Enterprise-Cloud-Program-Manager_R-00197908) |
@@ -2136,8 +2136,8 @@ _459 older roles in this section are in data/roles.json on the `data` branch._
 | Greenstate Credit Union | 🆕 VP Technology Solutions | VP | North Liberty, IA, USA | $262K–$306K | 0d | [Apply](https://careers-greenstate.icims.com/jobs/5427/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Trystar | 🆕 Vice President of Engineering | VP | Cypress, TX, USA | $260K–$315K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) |
 | TP-Link | 🆕 Senior Director, Regulatory Compliance Engineering | Sr. Director | Irvine, California |  | 0d | [Apply](https://tplink.wd503.myworkdayjobs.com/en-US/External/job/Irvine-California/Senior-Director--Regulatory-Compliance-Engineering_R26_0000000188-1) |
-| Wendy's | 🆕 VP - Technology Services | VP | Dublin, Ohio |  | 1d | [Apply](https://www.talent.com/view?id=640659274437821355) |
 | Confidential | 🆕 Vice President, Global Technology Services | VP | San Diego, California |  | 1d | [Apply](https://www.recruit.net/job/vice-president-global-technology-services-jobs/43F12007DFE426C7) |
+| Wendy's | 🆕 VP - Technology Services | VP | Dublin, Ohio |  | 1d | [Apply](https://www.talent.com/view?id=640659274437821355) |
 | Delta Precision Components, LLC | 🆕 Director, Engineering | Director | Livonia, MI, USA |  | 1d | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7887aca1f5f45001a22d1e95d44840&source=Indeed+Free) |
 | Siemens | 🆕 Head of Engineering – Core Business Services (CBS) | Head | Charlotte, NC, USA | $213K–$383K | 1d | [Apply](https://jobs.siemens.com/externaljobs/JobDetail/531085?source=Indeed) |
 | Jabil | 🆕 Director of Engineering - Automation, Industrial Engineering, and Material Flow (Growth Enablement) | Director | Salisbury, NC +6 | $160K–$287K | 1d | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Salisbury-NC/Director-of-Engineering---Automation--Industrial-Engineering--and-Material-Flow--Growth-Enablement-_J2472636-1) |

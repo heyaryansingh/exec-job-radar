@@ -66,8 +66,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 60 | 65 | Mastercard | [Senior Vice President, Finance Transformation](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) | Purchase, New York |  | account |  |
 | 61 | 65 | JLL | [Senior Director, HSSEQ (Health, Safety, Security, Environment & Quality)](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Dallas-TX/Senior-Director--HSSEQ--Health--Safety--Security--Environment---Quality-_REQ551257) | Dallas, TX; Montgomery, AL |  | account |  |
 | 62 | 64 | Jobgether | [Chief Technology Officer](https://jobs.lever.co/jobgether/2f8f7806-9060-4f8d-8383-fdf970eb108b) | US |  | ⚡ quick form |  |
-| 63 | 64 | Jobgether | [Product Director, Observability](https://jobs.lever.co/jobgether/6835c495-b8eb-4a2c-9574-f134b2a2327a) | US | $300,300 | ⚡ quick form |  |
-| 64 | 64 | Jobgether | [Product Director, Observability - Remote (Atlanta)](https://jobs.lever.co/jobgether/3b0482ab-6811-4c18-ac49-68bbc1dcd4bd) | Atlanta | $300,300 | ⚡ quick form |  |
+| 63 | 64 | Jobgether | [Product Director, Observability - Remote (Atlanta)](https://jobs.lever.co/jobgether/3b0482ab-6811-4c18-ac49-68bbc1dcd4bd) | Atlanta | $300,300 | ⚡ quick form |  |
+| 64 | 64 | Jobgether | [Product Director, Observability](https://jobs.lever.co/jobgether/6835c495-b8eb-4a2c-9574-f134b2a2327a) | US | $300,300 | ⚡ quick form |  |
 | 65 | 64 | Jobgether | [Product Director, Observability - Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/b7a72531-6ec0-4c0a-8213-317d591f1e7f) | San Francisco Bay Area | $300,300 | ⚡ quick form |  |
 | 66 | 64 | CVS Health (Phenom) | [Executive Director of Architecture](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1046105EXTERNALENUS) | Work at Home, Massachusetts, United Stat |  | account |  |
 | 67 | 64 | Walmart Global Tech | [(USA) Director, Technology Operations](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Main-Home-Office-Building-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2720430) | (USA) Main Home Office Building AR BENTO |  | account |  |
@@ -139,8 +139,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 133 | 60 | Revolution Medicines | [Director, IT Operations](https://www.revmed.com/careers-list/?gh_jid=8208905003) | Redwood City, CA, USA | $264,000 | via job board |  |
 | 134 | 60 | Fidelity Investments | [VP, Emerging Technology Consultant](https://jobs.fidelity.com/en/jobs/2138447/vp-emerging-technology-consultant/) | Merrimack, NH, USA | $264,000 | via job board |  |
 | 135 | 60 | VetsEZ | [Director of AI Automation (Remote Opportunitiy)](https://vetsez.breezy.hr/p/4ae28ee8143c01-director-of-ai-automation-remote-opportunitiy?source=indeed) | Remote, USA |  | via job board |  |
-| 136 | 60 | Offices-to-go | [Assistant CIO Technology.](https://www.linkedin.com/jobs/view/assistant-cio-technology-at-offices-to-go-4496032163) | Washington, District of Columbia |  | via job board |  |
-| 137 | 60 | Confidential | [Managing Director, Chief Technology Officers Practice, Retained Search](https://jooble.org/jdp/-1920013322297237524) | Houston, Texas |  | via job board |  |
+| 136 | 60 | Confidential | [Managing Director, Chief Technology Officers Practice, Retained Search](https://jooble.org/jdp/-1920013322297237524) | Houston, Texas |  | via job board |  |
+| 137 | 60 | Offices-to-go | [Assistant CIO Technology.](https://www.linkedin.com/jobs/view/assistant-cio-technology-at-offices-to-go-4496032163) | Washington, District of Columbia |  | via job board |  |
 | 138 | 59 | Company 1 - The Manufacturers Life Insurance | [Head of Technology Transformation](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Makati-City/Head-of-Technology-Transformation_JR26100327-1) | Makati City |  | account |  |
 | 139 | 59 | BV Teck | [Senior Director of Modeling and Analytics, Platforms/Products](https://brightvisiontechnologies.applytojob.com/apply/mEG8kzs11g/Senior-Director-Of-Modeling-And-Analytics-PlatformsProducts?source=INDE&~) | Plano, TX, USA | $269,000 | via job board |  |
 | 140 | 59 | Confidential | [Chief Technology Officer (CTO), Field](https://www.recruit.net/job/chief-technology-officer-cto-field-jobs/3426A597E5DF4CEA) | Charlotte, North Carolina |  | via job board |  |
@@ -214,8 +214,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 208 | 50 | Georgetown University | [Head of Law Library Technology](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Law-Center/Head-of-Law-Library-Technology_JR28244) | Washington, DC, USA |  | via job board |  |
 | 209 | 50 | Mastery Logistics Systems, Inc. | [Director, Performance & Reliability](https://ats.rippling.com/mastery-logistics-systems/jobs/ddd4a9e6-6c2d-4b21-b31d-76afb605b107?jobSite=Indeed) | Lake Forest, IL, USA |  | via job board |  |
 | 210 | 50 | Vantor | [Director, Business Transformation & Program Delivery](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Westminster-CO/Director--Business-Transformation---Program-Delivery_R24916) | Westminster, CO, USA | $242,000 | via job board |  |
-| 211 | 50 | Wendy's | [VP - Technology Services](https://www.talent.com/view?id=640659274437821355) | Dublin, Ohio |  | via job board |  |
-| 212 | 50 | Confidential | [Vice President, Global Technology Services](https://www.recruit.net/job/vice-president-global-technology-services-jobs/43F12007DFE426C7) | San Diego, California |  | via job board |  |
+| 211 | 50 | Confidential | [Vice President, Global Technology Services](https://www.recruit.net/job/vice-president-global-technology-services-jobs/43F12007DFE426C7) | San Diego, California |  | via job board |  |
+| 212 | 50 | Wendy's | [VP - Technology Services](https://www.talent.com/view?id=640659274437821355) | Dublin, Ohio |  | via job board |  |
 | 213 | 49 | Cast AI | [VP Channel / USA](https://cast.ai/careers/apply/?gh_jid=4525064009) | United States |  | ⚡ quick form | 5 |
 | 214 | 48 | Sanity | [Director, Solution Architecture](https://jobs.ashbyhq.com/sanity/0e82adb0-8b0a-4040-bd6c-c555bb539e12) | Remote in the United States; New York Ci |  | ⚡ quick form |  |
 | 215 | 48 | Adventhealth | [Chief Data and Insights Officer](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Chief-Data-and-Insights-Officer_R-0409460-1) | ADVENTHEALTH HEADQUARTERS |  | account |  |

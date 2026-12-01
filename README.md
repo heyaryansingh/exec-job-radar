@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,773 open roles** at **2,129 companies** · **181 new in the last 24 hours** · 12,017 company career sites watched · updated hourly · last update Dec 01, 2026 07:53 AM ET
+**5,775 open roles** at **2,129 companies** · **182 new in the last 24 hours** · 12,017 company career sites watched · updated hourly · last update Dec 01, 2026 08:55 AM ET
 
-By level: Director 3116 · VP 943 · Sr. Director 769 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
+By level: Director 3118 · VP 943 · Sr. Director 769 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (181)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (182)](#new-in-the-last-24-hours)
 - [🤠 Houston area (182)](#houston-area)
 - [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (410)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3116 · VP 943 · Sr. Director 769 · Head 395 · C-level 200
 - [☁️ Cloud & Infrastructure (508)](#cloud-infrastructure)
 - [🏛️ Architecture (169)](#architecture)
 - [🔄 Transformation & Delivery (710)](#transformation-delivery)
-- [🛠️ Engineering & Software (1563)](#engineering-software)
+- [🛠️ Engineering & Software (1565)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
-- [🔒 Recently closed (1386)](#recently-closed)
+- [🔒 Recently closed (1385)](#recently-closed)
 - Daily digests: [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3116 · VP 943 · Sr. Director 769 · Head 395 · C-level 200
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marriott International ⭐ | 🆕 Director of Engineering | Director | Muscat, Oman |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26156941) |
+| NVIDIA ⭐ | 🆕 Director, Graphics Systems Software | Director | US, CA, Santa Clara |  | 0d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Graphics-Systems-Software_JR2030917) |
 | Agilent Technologies | 🆕 Director of Hardware Engineering | Director | Annapolis, MD, USA · Remote | $181K–$283K | 0d | [Apply](https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MD-Remote-Location/Director-of-Hardware-Engineering_4040974) |
 | Electronic Arts | 🆕 Directeur.trice technique principal.e / Principal Technical Director | Director | Redwood City, CA, USA | $205K–$345K | 0d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director/216086) |
 | FICO | 🆕 Senior Director - Product Management - Platform Composability | Sr. Director | Remote, USA | $164K–$258K | 0d | [Apply](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Senior-Director---Product-Management---Platform-Composability_32438) |
@@ -232,7 +234,6 @@ By level: Director 3116 · VP 943 · Sr. Director 769 · Head 395 · C-level 200
 | Magna | 🆕 European IT Director / Regional Business Relationship Management (m/f/x) | Director | Sailauf, DE +2 |  | 1d | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Sailauf-DE/European-IT-Director---Regional-Business-Relationship-Management--m-f-x-_R00248437) |
 | Wells Fargo ⭐ | 🆕 Executive Director - Technology Engineering | ED | CHARLOTTE, NC +2 |  | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Executive-Director---Technology-Engineering_R-586547-1) |
 | Flagship Pioneering, Inc. | 🆕 Director/Senior Director, Data Engineering & Platform Technology | Sr. Director | Watertown, MA USA | $192K–$294K | 1d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8958415002?gh_jid=8958415002) ⚡ |
-| Extreme Networks | 🆕 Director, Cloud Operations | Director | San Jose, United States |  | 1d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/en-US/Extreme_Networks/job/San-Jose-United-States/Director--Cloud-Operations_JR100046) |
 | Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
 | DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Honeywell Technologies | 🆕 ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 3d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
@@ -1180,7 +1181,7 @@ _1141 older roles in this section are in data/roles.json on the `data` branch._
 | Walmart Global Tech ⭐ | 🆕 (USA) Director, Technology Operations | Director | (USA) Main Home Office Building AR BENTONV |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Main-Home-Office-Building-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2720430) |
 | Infoblox | 🆕 Product Director, Observability | Director | United States | $195K–$300K | 1d | [Apply](https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8317) |
 | CALVIN KLEIN | 🆕 Sr. Director, Production - Calvin Klein | Sr. Director | New York, New York, United States of Ameri |  | 1d | [Apply](https://careers.pvh.com/us/en/job/PCAPCAUSR66872EXTERNALENUS) |
-| Extreme Networks | 🆕 Director, Cloud Operations | Director | San Jose, United States |  | 1d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/en-US/Extreme_Networks/job/San-Jose-United-States/Director--Cloud-Operations_JR100046) |
+| Extreme Networks | Director, Cloud Operations | Director | San Jose, United States |  | 1d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/en-US/Extreme_Networks/job/San-Jose-United-States/Director--Cloud-Operations_JR100046) |
 | Primerica | Vice President, Infrastructure & Operations | VP | Duluth, GA |  | 2d | [Apply](https://primerica.wd1.myworkdayjobs.com/en-US/PRI/job/Duluth-GA/Vice-President--Infrastructure---Operations_R-422092026) |
 | Lloyds Bank | Head of Performance, Transformation and Operations - Homes Service Delivery | Head | 9 Locations |  | 4d | [Apply](https://lbg.wd3.myworkdayjobs.com/en-US/LBG_Careers/job/Edinburgh/Head-of-Performance--Transformation-and-Operations---Homes-Service-Delivery_166458-1) |
 | Hkex | Vice President, Network Engineering & Architecture -  (System & Network Operations) - IT | VP | HK-TKO 5/F +1 |  | 4d | [Apply](https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage/job/HK-TKO-5F/Vice-President--Network-Engineering---Architecture-----System---Network-Operations----IT_R004489) |
@@ -2121,6 +2122,8 @@ _460 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marriott International ⭐ | 🆕 Director of Engineering | Director | Muscat, Oman |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26156941) |
+| NVIDIA ⭐ | 🆕 Director, Graphics Systems Software | Director | US, CA, Santa Clara |  | 0d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Graphics-Systems-Software_JR2030917) |
 | Agilent Technologies | 🆕 Director of Hardware Engineering | Director | Annapolis, MD, USA · Remote | $181K–$283K | 0d | [Apply](https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MD-Remote-Location/Director-of-Hardware-Engineering_4040974) |
 | Electronic Arts | 🆕 Directeur.trice technique principal.e / Principal Technical Director | Director | Redwood City, CA, USA | $205K–$345K | 0d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director/216086) |
 | Hilton ⭐ | 🆕 Cluster Director of Engineering - Hilton Phu Quoc | Director | Viet Nam |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232868) |
@@ -2369,10 +2372,8 @@ _460 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Full Stack Java Tech Lead - Credit Risk - Markets Technology VP | VP | Rutherford, NJ, US |  | 8d | [Apply](https://jobs.citi.com/job/rutherford/full-stack-java-tech-lead-credit-risk-markets-technology-vp/287/103700901520) |
 | Computershare | Head of Quality Engineering | Head | Saint Paul, MN, United States |  | 8d | [Apply](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13502) |
 | CSC | Technology Director - Business Intelligence | Director | Wilmington, DE, United States |  | 8d | [Apply](https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17299) |
-| Stellar Health | Director, Technical Implementations | Director | Remote | $190K–$200K | 8d | [Apply](https://jobs.ashbyhq.com/stellar-health/0e7a1330-de16-40e7-aa94-a224a86da21d) ⚡ |
-| American Credit Acceptance | Sr. VP, Information Technology | VP | Spartanburg, SC, USA |  | 8d | [Apply](https://careers.americancreditacceptance.com/en/jobs/18504773-sr-vp-information-technology?tm_job=615&tm_event=view&tm_company=94100) |
 
-_1313 older roles in this section are in data/roles.json on the `data` branch._
+_1315 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

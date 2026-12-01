@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,712 open roles** at **2,100 companies** · **135 new in the last 24 hours** · 12,008 company career sites watched · updated hourly · last update Nov 30, 2026 07:11 PM ET
+**5,714 open roles** at **2,100 companies** · **136 new in the last 24 hours** · 12,008 company career sites watched · updated hourly · last update Nov 30, 2026 08:10 PM ET
 
-By level: Director 3093 · VP 924 · Sr. Director 758 · Head 395 · C-level 194 · EVP/SVP 154 · ED 134 · MD 59
+By level: Director 3093 · VP 924 · Sr. Director 760 · Head 395 · C-level 194 · EVP/SVP 154 · ED 134 · MD 59
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (135)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (136)](#new-in-the-last-24-hours)
 - [🤠 Houston area (176)](#houston-area)
 - [👑 Executive Technology Leadership (202)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (409)](#security-risk-technology)
-- [🧠 Data & AI (1379)](#data-ai)
-- [🚦 Reliability & Operations (418)](#reliability-operations)
+- [🧠 Data & AI (1380)](#data-ai)
+- [🚦 Reliability & Operations (419)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (506)](#cloud-infrastructure)
 - [🏛️ Architecture (169)](#architecture)
 - [🔄 Transformation & Delivery (708)](#transformation-delivery)
@@ -57,8 +57,9 @@ By level: Director 3093 · VP 924 · Sr. Director 758 · Head 395 · C-level 194
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | TP-Link | 🆕 Senior Director, Regulatory Compliance Engineering | Sr. Director | Irvine, California |  | 0d | [Apply](https://tplink.wd503.myworkdayjobs.com/en-US/External/job/Irvine-California/Senior-Director--Regulatory-Compliance-Engineering_R26_0000000188-1) |
-| USAA ⭐ | 🆕 Director, Software Engineering - AI and P&C Claims | Director | Plano Legacy |  | 1d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Director--Software-Engineering---AI-and-P-C-Claims_R0122618) |
+| Western Alliance Bank | 🆕 Senior Director of Site Reliability Engineering | Sr. Director | Phoenix, AZ +1 |  | 1d | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Senior-Director-of-Site-Reliability-Engineering_R14305) |
 | FA Erqb Saasfaprod1 | 🆕 Director AI ML | Director | Irving, TX, United States |  | 1d | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3021758) |
+| USAA ⭐ | 🆕 Director, Software Engineering - AI and P&C Claims | Director | Plano Legacy |  | 1d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Director--Software-Engineering---AI-and-P-C-Claims_R0122618) |
 | Applied Materials | 🆕 Director - AI Materials Research | Director | Santa Clara, CA, USA | $218K–$300K | 1d | [Apply](https://careers.appliedmaterials.com/careers/job/790319814271) |
 | Barclays | 🆕 Head of US Securities Settlements Technology | Head | Whippany, NJ, USA | $220K–$300K | 1d | [Apply](https://search.jobs.barclays/job/whippany/head-of-us-securities-settlements-technology/13015/103999983504) |
 | Bitdeer Technologies Group | 🆕 AI Infrastructure Facility Director/Lead | Director | Austin, TX, USA |  | 1d | [Apply](https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead) |
@@ -851,8 +852,8 @@ _159 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| USAA ⭐ | 🆕 Director, Software Engineering - AI and P&C Claims | Director | Plano Legacy |  | 1d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Director--Software-Engineering---AI-and-P-C-Claims_R0122618) |
 | FA Erqb Saasfaprod1 | 🆕 Director AI ML | Director | Irving, TX, United States |  | 1d | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3021758) |
+| USAA ⭐ | 🆕 Director, Software Engineering - AI and P&C Claims | Director | Plano Legacy |  | 1d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Director--Software-Engineering---AI-and-P-C-Claims_R0122618) |
 | Applied Materials | 🆕 Director - AI Materials Research | Director | Santa Clara, CA, USA | $218K–$300K | 1d | [Apply](https://careers.appliedmaterials.com/careers/job/790319814271) |
 | Bitdeer Technologies Group | 🆕 AI Infrastructure Facility Director/Lead | Director | Austin, TX, USA |  | 1d | [Apply](https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead) |
 | Fidelity Investments | 🆕 Director, Database Engineering & AI Automation | Director | Boston, MA, USA | $126K–$255K | 1d | [Apply](https://jobs.fidelity.com/en/jobs/2137681/director-database-engineering-ai-automation/) |
@@ -1102,7 +1103,7 @@ _159 older roles in this section are in data/roles.json on the `data` branch._
 | Integral Ad Science | Director, Data Science | Director | New York, NY, USA | $187K–$320K | 11d | [Apply](https://integralads.wd1.myworkdayjobs.com/IAScareers/job/US---New-York-NY/Director--Data-Science_R-101554-1) |
 | Meta | Finance Director, Infrastructure & AI Business Operations | Director | New York, NY, USA | $253K–$314K | 11d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004rXBUAY_1003&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1467868595268107%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dc21f944e-e4ff-11f1-aeef-1fb2f02dbbfd%26rx_job%3Da1KiE0000004rXBUAY_1003%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261121T000410Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 
-_1129 older roles in this section are in data/roles.json on the `data` branch._
+_1130 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1110,6 +1111,7 @@ _1129 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Western Alliance Bank | 🆕 Senior Director of Site Reliability Engineering | Sr. Director | Phoenix, AZ +1 |  | 1d | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Senior-Director-of-Site-Reliability-Engineering_R14305) |
 | Revolution Medicines | 🆕 Director, IT Operations | Director | Redwood City, CA, USA | $211K–$264K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8208905003) |
 | Revolut | 🆕 Director, IT Operations | Director | Redwood City, California, United States | $211K–$264K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8208905003) ⚡ |
 | Mastery Logistics Systems, Inc. | 🆕 Director, Performance & Reliability | Director | Lake Forest, IL, USA |  | 1d | [Apply](https://ats.rippling.com/mastery-logistics-systems/jobs/ddd4a9e6-6c2d-4b21-b31d-76afb605b107?jobSite=Indeed) |
@@ -1359,9 +1361,8 @@ _1129 older roles in this section are in data/roles.json on the `data` branch._
 | Cambridge Investment Research, Inc. | Director, Application & Production Operations | Director | Phoenix, AZ +1 |  | 27d | [Apply](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Director--Application---Production-Operations_R-2025-290) [alt](https://cir.wd108.myworkdayjobs.com/en-US/CIR_External_Career_Site/job/Phoenix-AZ/Director--Application---Production-Operations_R-2025-290) |
 | Fidelity ⭐ | Director, Digital Assets Operations - InvestOne & Registered Funds | Director | Boston, MA |  | 27d | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Boston-MA/Director--Digital-Assets-Accounting_2130920) |
 | University of Virginia | Director of Operations, Department of Systems and Information Engineering (SIE) | Director | Charlottesville, Virginia, United States o |  | 27d | [Apply](https://careers.uvahealth.org/us/en/job/UOVUNIUSR0088930EXTERNALENUS) |
-| Anduril Industries | Program Director, Missiles (Production) | Director | Costa Mesa, California, United States | $241K–$319K | 27d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5284917007?gh_jid=5284917007) ⚡ |
 
-_168 older roles in this section are in data/roles.json on the `data` branch._
+_169 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 

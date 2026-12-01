@@ -28,27 +28,27 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,734 open roles** at **2,113 companies** · **160 new in the last 24 hours** · 12,011 company career sites watched · updated hourly · last update Nov 30, 2026 11:14 PM ET
+**5,738 open roles** at **2,114 companies** · **163 new in the last 24 hours** · 12,015 company career sites watched · updated hourly · last update Dec 01, 2026 12:04 AM ET
 
-By level: Director 3101 · VP 932 · Sr. Director 764 · Head 394 · C-level 195 · EVP/SVP 154 · ED 134 · MD 59
+By level: Director 3102 · VP 935 · Sr. Director 764 · Head 394 · C-level 195 · EVP/SVP 154 · ED 134 · MD 59
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (160)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (163)](#new-in-the-last-24-hours)
 - [🤠 Houston area (179)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (409)](#security-risk-technology)
-- [🧠 Data & AI (1384)](#data-ai)
+- [🧠 Data & AI (1386)](#data-ai)
 - [🚦 Reliability & Operations (418)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (505)](#cloud-infrastructure)
 - [🏛️ Architecture (169)](#architecture)
 - [🔄 Transformation & Delivery (708)](#transformation-delivery)
-- [🛠️ Engineering & Software (1546)](#engineering-software)
+- [🛠️ Engineering & Software (1548)](#engineering-software)
 - [📌 Other Senior Roles (392)](#other-senior-roles)
-- [🔒 Recently closed (1383)](#recently-closed)
-- Daily digests: [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md) · [11-24](data/daily/2026-11-24.md)
+- [🔒 Recently closed (1381)](#recently-closed)
+- Daily digests: [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -56,11 +56,13 @@ By level: Director 3101 · VP 932 · Sr. Director 764 · Head 394 · C-level 195
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Live Nation | 🆕 Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) - International | Sr. Director | 5 Locations |  | 0d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Texas/Senior-Manager--Technical-Service-Delivery_JR-83938) |
+| JPMorgan Chase ⭐ | 🆕 Data Science Vice President - Wealth Management | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805683) |
+| Jobgether | 🆕 VP, Software Engineering, Quality and Developer Experience | VP | US · Remote | $249K–$355K | 0d | [Apply](https://jobs.lever.co/jobgether/bfd8a0be-58a3-4261-907c-47bdd1680e82) ⚡ |
 | Barclays | 🆕 Platform Engineer - VP | VP | Whippany, NJ, USA | $170K–$230K | 0d | [Apply](https://search.jobs.barclays/job/whippany/platform-engineer-vp/13015/104013322032) |
 | Bitdeer Technologies Group | 🆕 AI Infrastructure Facility Director/Lead | Director | Dallas, TX, USA |  | 0d | [Apply](https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead?source=indeed) |
 | Komgo | 🆕 Director of Financial Technology | Director | Remote, USA | $200K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=43cd556f3e17f606) |
 | Paradigm Design | 🆕 Director of Technical Practice | Director | Grand Rapids, MI, USA |  | 0d | [Apply](https://paradigmae.bamboohr.com/careers/194?source=indeed&src=indeed&postedDate=2026-11-30) |
+| Live Nation | 🆕 Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) - International | Sr. Director | 5 Locations |  | 0d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Texas/Senior-Manager--Technical-Service-Delivery_JR-83938) |
 | Cotiviti | 🆕 Senior Director Software Engineering | Sr. Director | Remote, USA | $207K–$247K | 0d | [Apply](https://careers-cotiviti.icims.com/jobs/24315/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Cox Automotive | 🆕 Senior Director, Software Engineering - Logistics | Sr. Director | Atlanta, GA, USA | $198K–$329K | 0d | [Apply](https://click.appcast.io/t/GRkGQiwwM3HGwMgxn_o1yxS3ImpusX-MLfSIfF73DCg=) |
 | Information Technology Senior Management Forum | 🆕 IT Audit Senior Director – Integrated IT Audits | Sr. Director | Reston, VA, USA | $200K–$269K | 0d | [Apply](https://jobs.itsmfleaders.org/job/by44lj/it-audit-senior-director-integrated-it-audits/reston/va) |
@@ -77,6 +79,7 @@ By level: Director 3101 · VP 932 · Sr. Director 764 · Head 394 · C-level 195
 | Trystar | 🆕 Vice President of Engineering | VP | Cypress, TX, USA | $260K–$315K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) |
 | HP | 🆕 Edge AI & Solutions Director | Director | Spring, Texas, United States of America |  | 0d | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Edge-AI---Solutions-Director_3170329-1) |
 | TP-Link | 🆕 Senior Director, Regulatory Compliance Engineering | Sr. Director | Irvine, California |  | 0d | [Apply](https://tplink.wd503.myworkdayjobs.com/en-US/External/job/Irvine-California/Senior-Director--Regulatory-Compliance-Engineering_R26_0000000188-1) |
+| UPS | 🆕 AI Product Director, UPS Digital – Cognitive Logistics Solutions | Director | ALPHARETTA, Georgia, United States of Amer |  | 1d | [Apply](https://www.jobs-ups.com/us/en/job/UPBUPSGLOBALR26044376EXTERNALENUS) |
 | The Cigna Group | 🆕 Director of Data Enablement, PX&O - Evernorth - Remote | Director | Remote, US |  | 1d | [Apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26014418EXTERNALENUS) |
 | Jabil | 🆕 Director of Engineering - Automation, Industrial Engineering, and Material Flow (Growth Enablement) | Director | Salisbury, NC +6 | $160K–$287K | 1d | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Salisbury-NC/Director-of-Engineering---Automation--Industrial-Engineering--and-Material-Flow--Growth-Enablement-_J2472636-1) |
 | Semtech | 🆕 Director, Test Engineering | Director | USA - Camarillo, CA +1 | $153K–$240K | 1d | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/USA---Camarillo-CA/Director--Test-Engineering_REQ3726-1) |
@@ -880,11 +883,13 @@ _159 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🆕 Data Science Vice President - Wealth Management | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805683) |
 | Bitdeer Technologies Group | 🆕 AI Infrastructure Facility Director/Lead | Director | Dallas, TX, USA |  | 0d | [Apply](https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead?source=indeed) |
 | VetsEZ | 🆕 Director of AI Automation (Remote Opportunitiy) | Director | Remote, USA |  | 0d | [Apply](https://vetsez.breezy.hr/p/4ae28ee8143c01-director-of-ai-automation-remote-opportunitiy?source=indeed) |
 | Information Technology Senior Management Forum | 🆕 Director, AI & Emerging Technology Risk | Director | OH, USA | $137K–$211K | 0d | [Apply](https://jobs.itsmfleaders.org/job/dlyyqa/director-ai-emerging-technology-risk/-/oh) |
 | Oak View Group | 🆕 Vice President, Enterprise Data & AI / Full-Time / Denver Tech Center | VP | Denver, CO, USA | $290K–$350K | 0d | [Apply](https://teamwork-ovg.icims.com/jobs/38479/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | HP | 🆕 Edge AI & Solutions Director | Director | Spring, Texas, United States of America |  | 0d | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Edge-AI---Solutions-Director_3170329-1) |
+| UPS | 🆕 AI Product Director, UPS Digital – Cognitive Logistics Solutions | Director | ALPHARETTA, Georgia, United States of Amer |  | 1d | [Apply](https://www.jobs-ups.com/us/en/job/UPBUPSGLOBALR26044376EXTERNALENUS) |
 | The Cigna Group | 🆕 Director of Data Enablement, PX&O - Evernorth - Remote | Director | Remote, US |  | 1d | [Apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26014418EXTERNALENUS) |
 | Ketjen | 🆕 Data, Analytics & AI Director | Director | Houston, TX, USA |  | 1d | [Apply](https://albemarle.wd5.myworkdayjobs.com/en-US/KetjenExternal/job/Houston-Texas-United-States-of-America/Data--Analytics---AI-Director_REQ-31953) |
 | FA Erqb Saasfaprod1 | 🆕 Director AI ML | Director | Irving, TX, United States |  | 1d | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3021758) |
@@ -1128,10 +1133,8 @@ _159 older roles in this section are in data/roles.json on the `data` branch._
 | Njit | Assistant Director of Systems & Analytics (Office of the Registrar) | Director | Parking Deck |  | 11d | [Apply](https://njit.wd108.myworkdayjobs.com/en-US/NJIT_Careers/job/Parking-Deck/Assistant-Director-of-Systems---Analytics--Office-of-the-Registrar-_JR100714) |
 | MUFG | Senior Data Platform Engineer , Vice President | VP | 3 Locations |  | 11d | [Apply](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Jersey-City-NJ/Senior-Data-Platform-Engineer---Vice-President_10080509-WD) |
 | TD | Vice President - Data Product Owner - Transaction Banking Product, TD Securities | VP | Charlotte, North Carolina | $145K–$225K | 11d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Charlotte-North-Carolina/Vice-President---Data-Product-Owner---Transaction-Banking-Product--TD-Securities_R_1523509) |
-| Kcura | Vice President, Data Pipeline | VP | 7 Locations |  | 11d | [Apply](https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Lesser-Poland/Vice-President--Data-Pipeline_26-0540-1) |
-| Cambiumlearning | Director, Data & Analytics | Director | Remote |  | 11d | [Apply](https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Director--Data---Analytics_REQ-4712) |
 
-_1134 older roles in this section are in data/roles.json on the `data` branch._
+_1136 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2092,9 +2095,10 @@ _458 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Live Nation | 🆕 Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) - International | Sr. Director | 5 Locations |  | 0d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Texas/Senior-Manager--Technical-Service-Delivery_JR-83938) |
+| Jobgether | 🆕 VP, Software Engineering, Quality and Developer Experience | VP | US · Remote | $249K–$355K | 0d | [Apply](https://jobs.lever.co/jobgether/bfd8a0be-58a3-4261-907c-47bdd1680e82) ⚡ |
 | Komgo | 🆕 Director of Financial Technology | Director | Remote, USA | $200K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=43cd556f3e17f606) |
 | Paradigm Design | 🆕 Director of Technical Practice | Director | Grand Rapids, MI, USA |  | 0d | [Apply](https://paradigmae.bamboohr.com/careers/194?source=indeed&src=indeed&postedDate=2026-11-30) |
+| Live Nation | 🆕 Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) - International | Sr. Director | 5 Locations |  | 0d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Texas/Senior-Manager--Technical-Service-Delivery_JR-83938) |
 | Cotiviti | 🆕 Senior Director Software Engineering | Sr. Director | Remote, USA | $207K–$247K | 0d | [Apply](https://careers-cotiviti.icims.com/jobs/24315/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Cox Automotive | 🆕 Senior Director, Software Engineering - Logistics | Sr. Director | Atlanta, GA, USA | $198K–$329K | 0d | [Apply](https://click.appcast.io/t/GRkGQiwwM3HGwMgxn_o1yxS3ImpusX-MLfSIfF73DCg=) |
 | Information Technology Senior Management Forum | 🆕 IT Audit Senior Director – Integrated IT Audits | Sr. Director | Reston, VA, USA | $200K–$269K | 0d | [Apply](https://jobs.itsmfleaders.org/job/by44lj/it-audit-senior-director-integrated-it-audits/reston/va) |
@@ -2341,9 +2345,8 @@ _458 older roles in this section are in data/roles.json on the `data` branch._
 | Anduril Industries | Director of Engineering, Modular Payload Systems | Director | Costa Mesa, California, United States | $260K–$302K | 8d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5307009007?gh_jid=5307009007) ⚡ |
 | CVS Health ⭐ | Lead Director - Software Engineering | Director | IRL - Galway |  | 8d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Lead-Director---Software-Engineering_R1091096) |
 | Charm Industrial | Senior Director of Engineering | Sr. Director | Fort Lupton, CO | $200K–$268K | 8d | [Apply](https://jobs.lever.co/charmindustrial/6f5c1333-8683-4083-bb65-b6fabd574366) ⚡ |
-| Oracle | VP Engineering, Physical Networking | VP | United States | $225K–$481K | 8d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/337336) |
 
-_1296 older roles in this section are in data/roles.json on the `data` branch._
+_1298 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

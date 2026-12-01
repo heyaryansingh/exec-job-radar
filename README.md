@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,763 open roles** at **2,125 companies** · **178 new in the last 24 hours** · 12,016 company career sites watched · updated hourly · last update Dec 01, 2026 04:51 AM ET
+**5,765 open roles** at **2,125 companies** · **179 new in the last 24 hours** · 12,016 company career sites watched · updated hourly · last update Dec 01, 2026 05:52 AM ET
 
-By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
+By level: Director 3113 · VP 942 · Sr. Director 765 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (178)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (179)](#new-in-the-last-24-hours)
 - [🤠 Houston area (182)](#houston-area)
 - [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (410)](#security-risk-technology)
-- [🧠 Data & AI (1388)](#data-ai)
+- [🧠 Data & AI (1389)](#data-ai)
 - [🚦 Reliability & Operations (423)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (507)](#cloud-infrastructure)
 - [🏛️ Architecture (169)](#architecture)
 - [🔄 Transformation & Delivery (709)](#transformation-delivery)
-- [🛠️ Engineering & Software (1558)](#engineering-software)
+- [🛠️ Engineering & Software (1559)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
 - [🔒 Recently closed (1386)](#recently-closed)
 - Daily digests: [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md) · [11-25](data/daily/2026-11-25.md)
@@ -56,6 +56,8 @@ By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi (jobs.citi.com) ⭐ | 🆕 Java Applications Development - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/java-applications-development-vice-president/287/104025756208) |
+| Sggovterp | 🆕 Deputy/Assistant Director, Data Management (SMTA) (1-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--Data-Management--SMTA---1-year-Contract-_JR-10000058013) |
 | Spectrum | 🆕 VP, Engineering, Intelligence Ventures | VP | Dallas, TX, USA |  | 0d | [Apply](https://jobs.spectrum.com/job/-/-/4673/104006854144) |
 | BAE Systems USA | 🆕 P&S Vice President - Information Technology & Digital Officer | VP | Louisville, Kentucky |  | 0d | [Apply](https://www.recruit.net/job/p-vice-president-information-technology-jobs/B273283B7B739A68) |
 | Cenlar | 🆕 Director, Cloud Infrastructure and Engineering Operations | Director | Harrisburg, Pennsylvania |  | 0d | [Apply](https://www.recruit.net/job/director-cloud-infrastructure-engineering-operations-jobs/7713135DC9D85B88) |
@@ -229,7 +231,6 @@ By level: Director 3112 · VP 941 · Sr. Director 765 · Head 395 · C-level 200
 | Jobgether | 🆕 VP, Engineering - Data Center Design - Remote (San Francisco Bay Area) | VP | San Francisco Bay Area · Remote | $400K–$500K | 1d | [Apply](https://jobs.lever.co/jobgether/28f74777-50fe-42e7-974e-8721e9c8232a) ⚡ |
 | Jobgether | 🆕 VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 1d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
 | Jobgether | 🆕 Director, Implementation Engineering | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/cc726d1a-c676-42b3-89f4-dbc9404f0237) ⚡ |
-| Eon | 🆕 Director of Alliances | Director | NY/CA |  | 1d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
 | Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
 | DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Honeywell Technologies | 🆕 ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 3d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
@@ -906,6 +907,7 @@ _160 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Sggovterp | 🆕 Deputy/Assistant Director, Data Management (SMTA) (1-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--Data-Management--SMTA---1-year-Contract-_JR-10000058013) |
 | BV Teck | 🆕 Senior Director of Modeling and Analytics, Platforms/Products | Sr. Director | Plano, TX, USA | $200K–$269K | 0d | [Apply](https://brightvisiontechnologies.applytojob.com/apply/mEG8kzs11g/Senior-Director-Of-Modeling-And-Analytics-PlatformsProducts?source=INDE&~) |
 | Cigna ⭐ | 🆕 Director of Data Enablement, PX&O - Evernorth - Remote | Director | 6 Locations |  | 0d | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/United-States-Work-at-Home/Director-of-Data-Enablement--PX-O---Evernorth---Remote_26014418) |
 | JPMorgan Chase ⭐ | 🆕 Data Science Vice President - Wealth Management | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805683) |
@@ -1155,9 +1157,8 @@ _160 older roles in this section are in data/roles.json on the `data` branch._
 | Meredith | SVP, Data Operations | EVP/SVP | New York, NY - 225 Liberty Street |  | 11d | [Apply](https://meredith.wd5.myworkdayjobs.com/en-US/EXT/job/New-York-NY---225-Liberty-Street/Senior-Vice-President--Data-Platform_JR15471-1) |
 | Fanatics Collectibles | Senior Director, AI Deployment | Sr. Director | Los Angeles, CA, United States +1 | $270K–$320K | 11d | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4514016009) ⚡ |
 | Golden Gate Institute for AI | Director/Senior Director of Government Affairs - Golden Gate Institute for AI | Sr. Director | San Francisco Bay Area | $185K–$240K | 11d | [Apply](https://job-boards.greenhouse.io/goldengateinstituteforai/jobs/4516899009) ⚡ |
-| Asurion | Director, Data Engineering | Director | 3 Locations |  | 11d | [Apply](https://asurion.wd5.myworkdayjobs.com/en-US/AsurionCareers_US/job/US-Headquarters/Director--Software-Engineering_ASU0021999) |
 
-_1138 older roles in this section are in data/roles.json on the `data` branch._
+_1139 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2118,6 +2119,7 @@ _459 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi (jobs.citi.com) ⭐ | 🆕 Java Applications Development - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/java-applications-development-vice-president/287/104025756208) |
 | Spectrum | 🆕 VP, Engineering, Intelligence Ventures | VP | Dallas, TX, USA |  | 0d | [Apply](https://jobs.spectrum.com/job/-/-/4673/104006854144) |
 | Bitzer US | 🆕 Director of Engineering | Director | Flowery Branch, GA, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697909/Bitzer-US/Director-of-Engineering?source=Indeed_Feed) |
 | Kaiser Permanente | 🆕 SVP, Member, Care, and Coverage Application Services | EVP/SVP | Pleasanton, CA, USA | $405K–$506K | 0d | [Apply](https://www.kaiserpermanentejobs.org/job/-/-/641/104017278672) |
@@ -2367,9 +2369,8 @@ _459 older roles in this section are in data/roles.json on the `data` branch._
 | CoVolt | Director of Engineering (HV) | Director | USA |  | 8d | [Apply](https://recruiting.ultipro.com/SIG1007SGEN/JobBoard/1d63bc67-2233-4c90-b4e5-2ebdcffb3021/OpportunityDetail?opportunityId=5684d177-1db9-4395-8a92-ff7258c0c727&postingId=ac9236ae-ac3b-475a-8ecc-73111953761f) |
 | Rocket EMS | Director of Engineering | Director | Carson City, NV, USA | $150K–$200K | 8d | [Apply](https://grnh.se/94sg49gh9us) |
 | Computershare | Head of Engineering Enablement | Head | Saint Paul, MN, United States |  | 8d | [Apply](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13503) [alt](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/13503) |
-| Marriott International ⭐ | Assistant Director of Engineering | Director | Detroit, MI, United States |  | 8d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26148143) |
 
-_1308 older roles in this section are in data/roles.json on the `data` branch._
+_1309 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2386,7 +2387,7 @@ _1308 older roles in this section are in data/roles.json on the `data` branch._
 | Atoms | 🆕 Senior Director - Finance Systems | Sr. Director | San Francisco, CA | $240K–$290K | 1d | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8961612002) ⚡ |
 | Wells Fargo ⭐ | 🆕 Executive Director, Senior Lead Securities Product Manager | ED | NEW YORK, NY |  | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Executive-Director--Senior-Lead-Securities-Product-Manager_R-582764) |
 | Honeywell ⭐ | 🆕 Director, Connected Services | Director | Houston, TX, United States |  | 1d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163196) |
-| Eon | 🆕 Director of Alliances | Director | NY/CA |  | 1d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
+| Eon | Director of Alliances | Director | NY/CA |  | 1d | [Apply](https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101) ⚡ |
 | Cast AI | VP Channel / USA | VP | United States |  | 4d | [Apply](https://cast.ai/careers/apply/?gh_jid=4525064009) ⚡ |
 | Sggovterp | [PUB-FD] Sr Fin Mgr/Asst Director (Accting, Systems & Claims), FD Dept | Director | PUB - ENV BLDG #08-01 |  | 5d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/PUB---ENV-BLDG-08-01/XMLNAME--PUB-FD--Sr-Fin-Mgr-Asst-Director--Accting--Systems---Claims---FD-Dept_JR-10000057889) |
 | LSI | Head of Reporting, Planning & Systems | Head | 4 Locations |  | 5d | [Apply](https://lsi.wd3.myworkdayjobs.com/en-US/Arxada_Careers/job/CH---Basel/Head-of-Reporting--Planning---Systems_R54126) |

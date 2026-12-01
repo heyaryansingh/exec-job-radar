@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,772 open roles** at **2,129 companies** · **181 new in the last 24 hours** · 12,016 company career sites watched · updated hourly · last update Dec 01, 2026 06:55 AM ET
+**5,773 open roles** at **2,129 companies** · **181 new in the last 24 hours** · 12,017 company career sites watched · updated hourly · last update Dec 01, 2026 07:53 AM ET
 
-By level: Director 3116 · VP 942 · Sr. Director 769 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
+By level: Director 3116 · VP 943 · Sr. Director 769 · Head 395 · C-level 200 · EVP/SVP 155 · ED 135 · MD 59
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,7 +44,7 @@ By level: Director 3116 · VP 942 · Sr. Director 769 · Head 395 · C-level 200
 - [🚦 Reliability & Operations (423)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (508)](#cloud-infrastructure)
 - [🏛️ Architecture (169)](#architecture)
-- [🔄 Transformation & Delivery (709)](#transformation-delivery)
+- [🔄 Transformation & Delivery (710)](#transformation-delivery)
 - [🛠️ Engineering & Software (1563)](#engineering-software)
 - [📌 Other Senior Roles (391)](#other-senior-roles)
 - [🔒 Recently closed (1386)](#recently-closed)
@@ -56,12 +56,12 @@ By level: Director 3116 · VP 942 · Sr. Director 769 · Head 395 · C-level 200
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Hilton ⭐ | 🆕 Cluster Director of Engineering - Hilton Phu Quoc | Director | Viet Nam |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232868) |
-| First Citizens Bank | 🆕 Senior Director- Enterprise Data (Hybrid) | Sr. Director | Raleigh, NC, USA |  | 0d | [Apply](https://jobs.firstcitizens.com/jobs/38075/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| FICO | 🆕 Senior Director - Product Management - Platform Composability | Sr. Director | Remote, USA | $164K–$258K | 0d | [Apply](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Senior-Director---Product-Management---Platform-Composability_32438) |
-| Veracity Ventures Inc. | 🆕 Senior Director of Modeling and Analytics - Platforms & Products | Sr. Director | Reston, VA, USA | $150K–$250K | 0d | [Apply](https://veracity-ventures-inc.careerplug.com/j/037weeo) |
-| Electronic Arts | 🆕 Directeur.trice technique principal.e / Principal Technical Director | Director | Redwood City, CA, USA | $205K–$345K | 0d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director/216086) |
 | Agilent Technologies | 🆕 Director of Hardware Engineering | Director | Annapolis, MD, USA · Remote | $181K–$283K | 0d | [Apply](https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MD-Remote-Location/Director-of-Hardware-Engineering_4040974) |
+| Electronic Arts | 🆕 Directeur.trice technique principal.e / Principal Technical Director | Director | Redwood City, CA, USA | $205K–$345K | 0d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director/216086) |
+| FICO | 🆕 Senior Director - Product Management - Platform Composability | Sr. Director | Remote, USA | $164K–$258K | 0d | [Apply](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Senior-Director---Product-Management---Platform-Composability_32438) |
+| First Citizens Bank | 🆕 Senior Director- Enterprise Data (Hybrid) | Sr. Director | Raleigh, NC, USA |  | 0d | [Apply](https://jobs.firstcitizens.com/jobs/38075/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Veracity Ventures Inc. | 🆕 Senior Director of Modeling and Analytics - Platforms & Products | Sr. Director | Reston, VA, USA | $150K–$250K | 0d | [Apply](https://veracity-ventures-inc.careerplug.com/j/037weeo) |
+| Hilton ⭐ | 🆕 Cluster Director of Engineering - Hilton Phu Quoc | Director | Viet Nam |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232868) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Java Applications Development - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/java-applications-development-vice-president/287/104025756208) |
 | Sggovterp | 🆕 Deputy/Assistant Director, Data Management (SMTA) (1-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--Data-Management--SMTA---1-year-Contract-_JR-10000058013) |
 | Spectrum | 🆕 VP, Engineering, Intelligence Ventures | VP | Dallas, TX, USA |  | 0d | [Apply](https://jobs.spectrum.com/job/-/-/4673/104006854144) |
@@ -102,6 +102,7 @@ By level: Director 3116 · VP 942 · Sr. Director 769 · Head 395 · C-level 200
 | Trystar | 🆕 Vice President of Engineering | VP | Cypress, TX, USA | $260K–$315K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) |
 | HP | 🆕 Edge AI & Solutions Director | Director | Spring, Texas, United States of America |  | 0d | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Edge-AI---Solutions-Director_3170329-1) |
 | TP-Link | 🆕 Senior Director, Regulatory Compliance Engineering | Sr. Director | Irvine, California |  | 0d | [Apply](https://tplink.wd503.myworkdayjobs.com/en-US/External/job/Irvine-California/Senior-Director--Regulatory-Compliance-Engineering_R26_0000000188-1) |
+| Broadridge | 🆕 VP Advisor, Investor Digital Engagement | VP | 2 Locations |  | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ/VP-Advisor--Investor-Digital-Engagement_JR1087633) |
 | Cox | 🆕 Senior Director, Software Engineering - Logistics | Sr. Director | Atlanta GA |  | 1d | [Apply](https://cox.wd1.myworkdayjobs.com/en-US/Cox_External_Career_Site_1/job/Atlanta-GA/Senior-Director--Software-Engineering---Logistics_R202685315) |
 | Citigroup Inc | 🆕 Controls Lead CTO & Technology Infrastructure | C-level | New York, New York |  | 1d | [Apply](https://www.talent.com/view?id=648229428703865633) |
 | Confidential | 🆕 Vice President, Global Technology Services | VP | San Diego, California |  | 1d | [Apply](https://www.recruit.net/job/vice-president-global-technology-services-jobs/43F12007DFE426C7) |
@@ -232,7 +233,6 @@ By level: Director 3116 · VP 942 · Sr. Director 769 · Head 395 · C-level 200
 | Wells Fargo ⭐ | 🆕 Executive Director - Technology Engineering | ED | CHARLOTTE, NC +2 |  | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Executive-Director---Technology-Engineering_R-586547-1) |
 | Flagship Pioneering, Inc. | 🆕 Director/Senior Director, Data Engineering & Platform Technology | Sr. Director | Watertown, MA USA | $192K–$294K | 1d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8958415002?gh_jid=8958415002) ⚡ |
 | Extreme Networks | 🆕 Director, Cloud Operations | Director | San Jose, United States |  | 1d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/en-US/Extreme_Networks/job/San-Jose-United-States/Director--Cloud-Operations_JR100046) |
-| Ejwe | 🆕 Assistant Director-AI Enablement | Director | United Arab Emirates |  | 1d | [Apply](https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31867) |
 | Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
 | DarrowEverett LLP | 🆕 Chief Technology Officer | C-level | Providence, Rhode Island |  | 2d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Honeywell Technologies | 🆕 ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 3d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
@@ -953,7 +953,7 @@ _160 older roles in this section are in data/roles.json on the `data` branch._
 | The Quality Group | 🆕 Head of Data Warehouse (gn) | Head | Deutschland, remote |  | 1d | [Apply](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4988692101) ⚡ |
 | Cboe Global Markets | 🆕 VP, Head of Data Architecture and Applied AI Engineering | VP | Chicago, Illinois, United States of Americ |  | 1d | [Apply](https://careers.cboe.com/us/en/job/CBJCGMUSR4666EXTERNALENUS) |
 | Flagship Pioneering, Inc. | 🆕 Director/Senior Director, Data Engineering & Platform Technology | Sr. Director | Watertown, MA USA | $192K–$294K | 1d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8958415002?gh_jid=8958415002) ⚡ |
-| Ejwe | 🆕 Assistant Director-AI Enablement | Director | United Arab Emirates |  | 1d | [Apply](https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31867) |
+| Ejwe | Assistant Director-AI Enablement | Director | United Arab Emirates |  | 1d | [Apply](https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31867) |
 | Jobgether | VP, Engineering - Data Center Design - Remote (San Francisco Bay Area) | VP | San Francisco Bay Area · Remote | $400K–$500K | 1d | [Apply](https://jobs.lever.co/jobgether/28f74777-50fe-42e7-974e-8721e9c8232a) ⚡ |
 | Jobgether | VP, Engineering - Data Center Design | VP | US · Remote | $400K–$500K | 1d | [Apply](https://jobs.lever.co/jobgether/9a2ba418-4737-41e1-a9be-554ae4c42b7b) ⚡ |
 | Jobgether | Head of Machine Learning | Head | US · Remote | $220K–$260K | 1d | [Apply](https://jobs.lever.co/jobgether/bd8c1945-53a2-4503-a531-3769e46c772b) ⚡ |
@@ -1863,6 +1863,7 @@ _258 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | BAE Systems USA | 🆕 P&S Vice President - Information Technology & Digital Officer | VP | Louisville, Kentucky |  | 0d | [Apply](https://www.recruit.net/job/p-vice-president-information-technology-jobs/B273283B7B739A68) |
+| Broadridge | 🆕 VP Advisor, Investor Digital Engagement | VP | 2 Locations |  | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ/VP-Advisor--Investor-Digital-Engagement_JR1087633) |
 | Eeho | 🆕 VP, Strategic Client Delivery – Enterprise Transformation | VP | United States | $170K–$355K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351943) |
 | Oracle | 🆕 VP, Strategic Client Delivery – Enterprise Transformation | VP | United States | $170K–$355K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351943) |
 | DocuSign | 🆕 Director, Process Transformation | Director | CA, USA | $287K–$424K | 1d | [Apply](https://careers.docusign.com/careers-home/jobs/31485?lang=en-us&previousLocale=en-US) |
@@ -2111,9 +2112,8 @@ _258 older roles in this section are in data/roles.json on the `data` branch._
 | PwC | Digital Grid Modernization Lead, Director | Director | Houston, TX, USA | $155K–$410K | 18d | [Apply](https://jobs-us.pwc.com/us/en/job/773693WD/Digital-Grid-Modernization-Lead-Director) |
 | Apple | Head of Emerging Technology Strategy & Partnerships | Head | Cupertino, CA, USA | $234K–$352K | 18d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200694075-0836-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200694075-0836%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dcbaa4676-def9-11f1-b49c-95b359edb48f%26rx_job%3D200694075-0836-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261113T080414Z%26rx_vp%3Dcpc) |
 | Colibri Group | VP, Business Transformation | VP | United States · Remote |  | 19d | [Apply](https://jobs.ashbyhq.com/colibri-group/cbadd829-dadf-408a-9bbb-40e904b1b6cc) ⚡ |
-| FA Exhh Saasfaprod1 | Director Digital - Personalization & Discovery | Director | Framingham, MA, United States |  | 19d | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/77521) |
 
-_459 older roles in this section are in data/roles.json on the `data` branch._
+_460 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2121,9 +2121,9 @@ _459 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Hilton ⭐ | 🆕 Cluster Director of Engineering - Hilton Phu Quoc | Director | Viet Nam |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232868) |
-| Electronic Arts | 🆕 Directeur.trice technique principal.e / Principal Technical Director | Director | Redwood City, CA, USA | $205K–$345K | 0d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director/216086) |
 | Agilent Technologies | 🆕 Director of Hardware Engineering | Director | Annapolis, MD, USA · Remote | $181K–$283K | 0d | [Apply](https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MD-Remote-Location/Director-of-Hardware-Engineering_4040974) |
+| Electronic Arts | 🆕 Directeur.trice technique principal.e / Principal Technical Director | Director | Redwood City, CA, USA | $205K–$345K | 0d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director/216086) |
+| Hilton ⭐ | 🆕 Cluster Director of Engineering - Hilton Phu Quoc | Director | Viet Nam |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232868) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Java Applications Development - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/java-applications-development-vice-president/287/104025756208) |
 | Spectrum | 🆕 VP, Engineering, Intelligence Ventures | VP | Dallas, TX, USA |  | 0d | [Apply](https://jobs.spectrum.com/job/-/-/4673/104006854144) |
 | Bitzer US | 🆕 Director of Engineering | Director | Flowery Branch, GA, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697909/Bitzer-US/Director-of-Engineering?source=Indeed_Feed) |

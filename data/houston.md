@@ -1,9 +1,11 @@
 # 🤠 Senior technology roles in the Houston area
 
-184 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+186 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Invesco | 🆕 Director, Data Security & Strategy Execution | Director | Atlanta, Georgia +1 |  | 0d | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Director--Data-Security---Strategy-Execution_R-16079) |
+| Alvarez & Marsal | 🆕 Director, Telecom & Digital Infrastructure Practice | Director | Houston, TX, USA | $150K–$225K | 0d | [Apply](https://careers.alvarezandmarsal.com/jobs/18536774) |
 | Memorial Hermann Health System | 🆕 VP, Enterprise Experience Technology | VP | Houston, Texas, United States of America |  | 0d | [Apply](https://jobs.memorialhermann.org/us/en/job/MHHSUS100190178EXTERNALENUS) |
 | CCI Systems, Inc. | 🆕 Director of Data Center Operations | Director | Houston, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5386931e-8aec-4979-9b93-4b7f26ef0a13&ccId=19000101_000001&jobId=601442&source=IN&lang=en_US) |
 | C3 AI | 🆕 Industry Solution Director - Asset Performance | Director | Houston, TX, USA |  | 0d | [Apply](https://grnh.se/esgq1l7q2us) |

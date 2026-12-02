@@ -70,11 +70,11 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 64 | 69 | ZenBusiness Inc. | [Director of Engineering - Platform & Integrations](https://job-boards.greenhouse.io/zenbusiness/jobs/5313344007) | Remote | $269,000 | ⚡ quick form | 8 |
 | 65 | 69 | TiDB | [Chief Information Security Officer (Part-time)](https://job-boards.greenhouse.io/pingcap/jobs/4523963009) | Remote - United States |  | ⚡ quick form | 7 |
 | 66 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Atlanta)](https://jobs.lever.co/jobgether/9674e093-e3a9-43bc-be55-2d8136b8a0fa) | Atlanta | $219,000 | ⚡ quick form |  |
-| 67 | 69 | Jobgether | [Director IT Field Infrastructure](https://jobs.lever.co/jobgether/c09ff37e-d057-40ea-b603-967e4de6aa4c) | US | $219,000 | ⚡ quick form |  |
-| 68 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Austin)](https://jobs.lever.co/jobgether/e4b080f2-057f-46ad-8db1-572839157a28) | Austin, TX | $219,000 | ⚡ quick form |  |
-| 69 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Boston)](https://jobs.lever.co/jobgether/70c36e72-e038-4e43-b1cb-6ec371269688) | Boston, MA | $219,000 | ⚡ quick form |  |
-| 70 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Chicago)](https://jobs.lever.co/jobgether/10a09415-145a-4812-b8ae-15fedfbde1c9) | Chicago | $219,000 | ⚡ quick form |  |
-| 71 | 69 | Jobgether | [Director IT Field Infrastructure Remote (New York)](https://jobs.lever.co/jobgether/9b891d1d-82f8-47d7-a45b-417a11e420d6) | New York, NY | $219,000 | ⚡ quick form |  |
+| 67 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Chicago)](https://jobs.lever.co/jobgether/10a09415-145a-4812-b8ae-15fedfbde1c9) | Chicago | $219,000 | ⚡ quick form |  |
+| 68 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Boston)](https://jobs.lever.co/jobgether/70c36e72-e038-4e43-b1cb-6ec371269688) | Boston, MA | $219,000 | ⚡ quick form |  |
+| 69 | 69 | Jobgether | [Director IT Field Infrastructure Remote (New York)](https://jobs.lever.co/jobgether/9b891d1d-82f8-47d7-a45b-417a11e420d6) | New York, NY | $219,000 | ⚡ quick form |  |
+| 70 | 69 | Jobgether | [Director IT Field Infrastructure](https://jobs.lever.co/jobgether/c09ff37e-d057-40ea-b603-967e4de6aa4c) | US | $219,000 | ⚡ quick form |  |
+| 71 | 69 | Jobgether | [Director IT Field Infrastructure Remote (Austin)](https://jobs.lever.co/jobgether/e4b080f2-057f-46ad-8db1-572839157a28) | Austin, TX | $219,000 | ⚡ quick form |  |
 | 72 | 69 | Walmart Global Tech | [Senior Director, Technology Operations](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Trust-Building-AR-Bentonville-Home-Office/Senior-Director--Technology-Operations_R-2711604) | (USA) Trust Building AR Bentonville Home |  | account |  |
 | 73 | 69 | BNY | [Senior Vice President, Data Privacy](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84601) | Pittsburgh, PA, United States |  | account |  |
 | 74 | 69 | Walmart Global Tech | [Senior Director, Technology Operations-  Emerging Threats](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Senior-Director--Technology-Operations---Emerging-Threats_R-2375144-1) | Bentonville, AR; Sunnyvale, CA |  | account |  |

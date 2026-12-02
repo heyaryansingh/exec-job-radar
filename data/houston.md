@@ -1,22 +1,23 @@
 # 🤠 Senior technology roles in the Houston area
 
-183 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+184 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | CCI Systems, Inc. | 🆕 Director of Data Center Operations | Director | Houston, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5386931e-8aec-4979-9b93-4b7f26ef0a13&ccId=19000101_000001&jobId=601442&source=IN&lang=en_US) |
 | C3 AI | 🆕 Industry Solution Director - Asset Performance | Director | Houston, TX, USA |  | 0d | [Apply](https://grnh.se/esgq1l7q2us) |
+| Confidential | 🆕 Head of Digital & Intelligent Solutions | Head | Houston, Texas |  | 1d | [Apply](https://www.recruit.net/job/head-digital-intelligent-solutions-jobs/2C9AC2F2A57F8BE8) |
 | Sterling Construction Company | 🆕 Director of Enterprise Artificial Intelligence | Director | The Woodlands, TX, USA |  | 1d | [Apply](https://strlco-hff.viewpointforcloud.com/Careers/JobDetails/33e8d54d-9312-48f1-a338-39608b433d48) |
 | Talisman Advisory Partners | 🆕 Director of Firm Power Development | Director | The Woodlands, TX, USA |  | 1d | [Apply](https://talismanap.com/jobs/director-of-firm-power-development-7471/) |
 | Prime Communications | 🆕 Executive Director Business Systems | ED | Sugar Land, TX, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001240913506&c=2180207&d=PrimeCommunicationsExternalCareerSite&rb=INDEED&idUnique=5001240913506) |
 | Crane Worldwide Logistics | 🆕 Director of Transport Engineering | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting2.ultipro.com/CRA1009CRWL/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=4e899c63-cbed-4c32-a5ac-e012c702a99e&postingId=c7891311-8e6e-4c5e-8cd1-fb9a729a5b0e) |
 | Trystar | Vice President of Engineering | VP | Cypress, TX, USA | $260K–$315K | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) |
 | HP | Edge AI & Solutions Director | Director | Spring, Texas, United States of America |  | 1d | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Edge-AI---Solutions-Director_3170329-1) |
-| Southwest Water | 🆕 Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 2d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
+| Southwest Water | Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 2d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
 | Ketjen | Data, Analytics & AI Director | Director | Houston, TX, USA |  | 2d | [Apply](https://albemarle.wd5.myworkdayjobs.com/en-US/KetjenExternal/job/Houston-Texas-United-States-of-America/Data--Analytics---AI-Director_REQ-31953) |
 | Hanwha Energy USA | Director, Project Development | Director | Houston, TX, USA | $220K–$240K | 2d | [Apply](https://grnh.se/ofx5p7bo9us) |
 | Honeywell ⭐ | Director, Connected Services | Director | Houston, TX, United States |  | 2d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163196) |
-| Confidential | 🆕 Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 3d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
+| Confidential | Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 3d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
 | Acuren | Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 3d | [Apply](https://ogrehr.com/job/director-technical-excellence-remote-and-robotics-inspection/) |
 | Honeywell Technologies | ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 4d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
 | Ezee Fiber | Director, IT Systems | Director | Houston, TX, USA |  | 5d | [Apply](https://careers-ezeefiber.icims.com/jobs/1662/job) |

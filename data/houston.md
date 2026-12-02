@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-182 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+183 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CCI Systems, Inc. | 🆕 Director of Data Center Operations | Director | Houston, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5386931e-8aec-4979-9b93-4b7f26ef0a13&ccId=19000101_000001&jobId=601442&source=IN&lang=en_US) |
 | C3 AI | 🆕 Industry Solution Director - Asset Performance | Director | Houston, TX, USA |  | 0d | [Apply](https://grnh.se/esgq1l7q2us) |
 | Sterling Construction Company | 🆕 Director of Enterprise Artificial Intelligence | Director | The Woodlands, TX, USA |  | 1d | [Apply](https://strlco-hff.viewpointforcloud.com/Careers/JobDetails/33e8d54d-9312-48f1-a338-39608b433d48) |
 | Talisman Advisory Partners | 🆕 Director of Firm Power Development | Director | The Woodlands, TX, USA |  | 1d | [Apply](https://talismanap.com/jobs/director-of-firm-power-development-7471/) |

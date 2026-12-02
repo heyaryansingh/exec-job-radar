@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**5,936 open roles** at **2,178 companies** · **230 new in the last 24 hours** · 12,023 company career sites watched · updated hourly · last update Dec 02, 2026 07:00 AM ET
+**5,938 open roles** at **2,178 companies** · **231 new in the last 24 hours** · 12,023 company career sites watched · updated hourly · last update Dec 02, 2026 08:02 AM ET
 
-By level: Director 3196 · VP 982 · Sr. Director 791 · Head 403 · C-level 203 · EVP/SVP 159 · ED 138 · MD 62
+By level: Director 3197 · VP 982 · Sr. Director 792 · Head 403 · C-level 203 · EVP/SVP 159 · ED 138 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (230)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (231)](#new-in-the-last-24-hours)
 - [🤠 Houston area (184)](#houston-area)
 - [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (432)](#security-risk-technology)
 - [🧠 Data & AI (1429)](#data-ai)
 - [🚦 Reliability & Operations (430)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (531)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (532)](#cloud-infrastructure)
 - [🏛️ Architecture (179)](#architecture)
 - [🔄 Transformation & Delivery (723)](#transformation-delivery)
-- [🛠️ Engineering & Software (1597)](#engineering-software)
+- [🛠️ Engineering & Software (1598)](#engineering-software)
 - [📌 Other Senior Roles (404)](#other-senior-roles)
 - [🔒 Recently closed (1422)](#recently-closed)
 - Daily digests: [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md) · [11-26](data/daily/2026-11-26.md)
@@ -56,6 +56,8 @@ By level: Director 3196 · VP 982 · Sr. Director 791 · Head 403 · C-level 203
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Global Business Office Director - Power Infrastructure | Director | US · Remote | $170K–$235K | 0d | [Apply](https://jobs.lever.co/jobgether/43926ccb-e048-4283-9b3b-a49e757d4732) ⚡ |
+| Jobgether | 🆕 Senior Director Software Engineering | Sr. Director | US · Remote | $207K–$247K | 0d | [Apply](https://jobs.lever.co/jobgether/1800f4b3-7e58-443a-8a10-5dca511b7f37) ⚡ |
 | JustMarkets | 🆕 Head of Product Engineering | Head | Remote |  | 0d | [Apply](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5056949101) ⚡ |
 | Jobgether | 🆕 Vice President of Technology | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/f63169cb-265d-497d-a607-d5bce297e4b6) ⚡ |
 | FICO | 🆕 Sr. Director - Financial Crime Product Management – Transaction Monitoring, Investigations & SAR Filing | Sr. Director | Remote, USA | $164K–$258K | 0d | [Apply](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Work-from-Home-United-States/Sr-Director---Financial-Crime-Product-Management---Transaction-Monitoring--Investigations---SAR-Filing_32441) |
@@ -285,7 +287,6 @@ By level: Director 3196 · VP 982 · Sr. Director 791 · Head 403 · C-level 203
 | Esri | 🆕 Art Director, Team Lead - Digital/Web | Director | Redlands, CA | $133K–$216K | 2d | [Apply](https://www.esri.com/careers/5298436007?gh_jid=5298436007) ⚡ |
 | Optiv | 🆕 Practice Director - Infrastructure & SOC - Optiv Consulting / Remote, USA | Director | 2 Locations |  | 2d | [Apply](https://optiv.wd5.myworkdayjobs.com/en-US/Optiv_Careers/job/Wilmington-Delaware/Practice-Director---Infrastructure---SOC---Optiv-Consulting---Remote--USA_2026-14209) |
 | PVH | 🆕 Sr. Director, Production - Calvin Klein | Sr. Director | New York, NY Calvin Klein Office |  | 2d | [Apply](https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/New-York-NY-Calvin-Klein-Office/Sr-Director--Production---Calvin-Klein_R66872) |
-| Broadridge | 🆕 VP Advisor, Investor Digital Engagement | VP | 2 Locations |  | 2d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ/VP-Advisor--Investor-Digital-Engagement_JR1087633) |
 
 <a name="houston-area"></a>
 
@@ -1481,6 +1482,7 @@ _180 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Global Business Office Director - Power Infrastructure | Director | US · Remote | $170K–$235K | 0d | [Apply](https://jobs.lever.co/jobgether/43926ccb-e048-4283-9b3b-a49e757d4732) ⚡ |
 | REI | 🆕 Director, Core Infrastructure | Director | Seattle, WA, USA · Remote | $161K–$274K | 0d | [Apply](https://www.rei.jobs/jobs/31920/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Staples | 🆕 Director IT Field Infrastructure | Director | Remote, USA | $155K–$219K | 0d | [Apply](https://careers.staples.com/job/-/-/44412/104050364688) |
 | Exclusive Resorts LLC | 🆕 VP, Infrastructure & IT | VP | Denver, CO, USA | $180K–$210K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e93792a5-2af7-40bb-b1fa-abdad47c8897&ccId=19000101_000001&jobId=1012709&source=IN&lang=en_US) |
@@ -1730,9 +1732,8 @@ _180 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Senior Director, Platform Software Engineering | Sr. Director | Seattle, WA, United States | $141K–$414K | 22d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350242) |
 | Marvell ⭐ | Software Engineering Director - Switching/Routing, Layer 1, PHY, Kernel, Platform area | Director | Santa Clara, CA |  | 22d | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Engineering-Director---Switching-Routing--Layer-1--PHY--Kernel--Platform-area_2602109) |
 | Micron ⭐ | Micron Research Labs Infrastructure, Director | Director | Boise, ID - Main Site |  | 22d | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Micron-Research-Labs-Infrastructure--Director_JR116726-1) |
-| Zelis Healthcare | Director, Cloud Engineering - Hands On Technical Leader | Director | Remote, Missouri, United States of America |  | 22d | [Apply](https://careers.zelis.com/us/en/job/ZOBZDHUSJR111928EXTERNALENUS) |
 
-_281 older roles in this section are in data/roles.json on the `data` branch._
+_282 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -1944,7 +1945,7 @@ _281 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | 🆕 Executive Director, Administrative Standards and Transformation | ED | Brooklyn, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804097) |
 | BAE Systems USA | P&S Vice President - Information Technology & Digital Officer | VP | Louisville, Kentucky |  | 1d | [Apply](https://www.recruit.net/job/p-vice-president-information-technology-jobs/B273283B7B739A68) |
 | Esri | 🆕 Art Director, Team Lead - Digital/Web | Director | Redlands, CA | $133K–$216K | 2d | [Apply](https://www.esri.com/careers/5298436007?gh_jid=5298436007) ⚡ |
-| Broadridge | 🆕 VP Advisor, Investor Digital Engagement | VP | 2 Locations |  | 2d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ/VP-Advisor--Investor-Digital-Engagement_JR1087633) |
+| Broadridge | VP Advisor, Investor Digital Engagement | VP | 2 Locations |  | 2d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ/VP-Advisor--Investor-Digital-Engagement_JR1087633) |
 | Eeho | VP, Strategic Client Delivery – Enterprise Transformation | VP | United States | $170K–$355K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351943) |
 | Oracle | VP, Strategic Client Delivery – Enterprise Transformation | VP | United States | $170K–$355K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351943) |
 | DocuSign | Director, Process Transformation | Director | CA, USA | $287K–$424K | 2d | [Apply](https://careers.docusign.com/careers-home/jobs/31485?lang=en-us&previousLocale=en-US) |
@@ -2185,6 +2186,7 @@ _473 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Senior Director Software Engineering | Sr. Director | US · Remote | $207K–$247K | 0d | [Apply](https://jobs.lever.co/jobgether/1800f4b3-7e58-443a-8a10-5dca511b7f37) ⚡ |
 | JustMarkets | 🆕 Head of Product Engineering | Head | Remote |  | 0d | [Apply](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5056949101) ⚡ |
 | Jobgether | 🆕 Vice President of Technology | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/f63169cb-265d-497d-a607-d5bce297e4b6) ⚡ |
 | L3Harris | 🆕 Director, Engineering 1 | Director | Nashville, TN, USA |  | 0d | [Apply](https://careers.harris.com/job/-/-/4832/104037537696) |
@@ -2434,9 +2436,8 @@ _473 older roles in this section are in data/roles.json on the `data` branch._
 | Vidmob | Senior Director, Engineering | Sr. Director | Remote, United States |  | 8d | [Apply](https://jobs.ashbyhq.com/Vidmob/6fb31fb1-9fb4-4352-86f0-a63ebc5fee6e) ⚡ |
 | Marvell ⭐ | Vice President, Custom Silicon - Functional Systems Engineering | VP | Santa Clara, CA |  | 8d | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Vice-President--Custom-Silicon---Functional-Systems-Engineering_2605492) |
 | Marvell ⭐ | Vice President, Custom Silicon Hardware Engineering | VP | 4 Locations |  | 8d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Vice-President--Custom-Silicon-Hardware-Engineering_2605539-1) |
-| Mastercard ⭐ | Director, Software Engineering | Director | O'Fallon, Missouri |  | 8d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/OFallon-Missouri/Director--Software-Engineering_R-294386) |
 
-_1347 older roles in this section are in data/roles.json on the `data` branch._
+_1348 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

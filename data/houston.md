@@ -14,8 +14,8 @@
 | Memorial Hermann Health System | 🆕 VP, Enterprise Experience Technology | VP | Houston, Texas, United States of America |  | 1d | [Apply](https://jobs.memorialhermann.org/us/en/job/MHHSUS100190178EXTERNALENUS) |
 | CCI Systems, Inc. | Director of Data Center Operations | Director | Houston, TX, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5386931e-8aec-4979-9b93-4b7f26ef0a13&ccId=19000101_000001&jobId=601442&source=IN&lang=en_US) |
 | C3 AI | Industry Solution Director - Asset Performance | Director | Houston, TX, USA |  | 1d | [Apply](https://grnh.se/esgq1l7q2us) |
-| PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Clear Lake, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=648508240228587195) |
 | Confidential | 🆕 Vice President, Digital Experience & AI Service Operations | VP | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-5098526640493580665) |
+| PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Clear Lake, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=648508240228587195) |
 | Confidential | Head of Digital & Intelligent Solutions | Head | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/head-digital-intelligent-solutions-jobs/2C9AC2F2A57F8BE8) |
 | Sterling Construction Company | Director of Enterprise Artificial Intelligence | Director | The Woodlands, TX, USA |  | 2d | [Apply](https://strlco-hff.viewpointforcloud.com/Careers/JobDetails/33e8d54d-9312-48f1-a338-39608b433d48) |
 | Talisman Advisory Partners | Director of Firm Power Development | Director | The Woodlands, TX, USA |  | 2d | [Apply](https://talismanap.com/jobs/director-of-firm-power-development-7471/) |

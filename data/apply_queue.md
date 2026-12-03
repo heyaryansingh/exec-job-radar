@@ -126,8 +126,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 120 | 67 | Fidelity | [Director, Software Engineering](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Merrimack-NH/Director--Software-Engineering_2137298) | Merrimack, NH |  | account |  |
 | 121 | 67 | Citigroup Inc | [Controls Lead CTO & Technology Infrastructure](https://www.talent.com/view?id=648229422515694369) | Jersey City, New Jersey |  | via job board |  |
 | 122 | 67 | 20/20 Foresight Executive Talent Solutions | [SVP of Technology](https://www.linkedin.com/jobs/view/svp-of-technology-at-20-20-foresight-executive-talent-solutions-4496680567) | Salt Lake City, Utah | $350,000 | via job board |  |
-| 123 | 67 | Confidential | [Vice President, Digital Experience & AI Service Operations](https://jooble.org/jdp/-5098526640493580665) | Houston, Texas |  | via job board |  |
-| 124 | 67 | Confidential | [Chief AI Officer](https://www.talent.com/view?id=645793185167120704) | Houston, Texas |  | via job board |  |
+| 123 | 67 | Confidential | [Chief AI Officer](https://www.talent.com/view?id=645793185167120704) | Houston, Texas |  | via job board |  |
+| 124 | 67 | Confidential | [Vice President, Digital Experience & AI Service Operations](https://jooble.org/jdp/-5098526640493580665) | Houston, Texas |  | via job board |  |
 | 125 | 66 | SpaceX | [Regional Director, Forward Deployed Engineering](https://boards.greenhouse.io/spacex/jobs/8946156002?gh_jid=8946156002) | San Francisco, CA | $400,000 | ⚡ quick form | 17 |
 | 126 | 66 | SpaceX | [Regional Director, Forward Deployed Engineering](https://boards.greenhouse.io/spacex/jobs/8950883002?gh_jid=8950883002) | New York City, NY | $400,000 | ⚡ quick form | 17 |
 | 127 | 66 | AlphaSense | [Head of People AI & Automation](https://job-boards.greenhouse.io/alphasense/jobs/8965497002) | Remote - United States | $203,000 | ⚡ quick form | 7 |
@@ -197,8 +197,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 191 | 63 | Leaderpromos | [TECHNOLOGY LEADER (CTO or VP of Technology)](https://www.leaderpromosagency.com/careers?gnk=job&gni=8a7885a8a1f5f45301a23879f19e0bdb&gns=Indeed+Free) | Columbus, OH, USA |  | via job board |  |
 | 192 | 63 | Pluribus Digital | [Chief Technology Officer](https://grnh.se/u1ldq92j3us) | Washington, DC, USA |  | via job board |  |
 | 193 | 63 | Gregory Poole Equipment Company | [Vice President of IT and Digital Services](https://jobs.dayforcehcm.com/en-US/gpec/CANDIDATEPORTAL/jobs/15901) | Raleigh, NC, USA |  | via job board |  |
-| 194 | 63 | People First Federal Credit Union | [Vice President of Information Technology - Now Hiring](https://www.snagajob.com/jobs/1319496289) | Northampton, Pennsylvania |  | via job board |  |
-| 195 | 63 | People First Federal Credit Union | [Vice President of Information Technology](https://www.linkedin.com/jobs/view/vice-president-of-information-technology-at-people-first-federal-credit-union-4495166186) | Valley, Alabama |  | via job board |  |
+| 194 | 63 | People First Federal Credit Union | [Vice President of Information Technology](https://www.linkedin.com/jobs/view/vice-president-of-information-technology-at-people-first-federal-credit-union-4495166186) | Valley, Alabama |  | via job board |  |
+| 195 | 63 | People First Federal Credit Union | [Vice President of Information Technology - Now Hiring](https://www.snagajob.com/jobs/1319496289) | Northampton, Pennsylvania |  | via job board |  |
 | 196 | 62 | Red Bull | [Head of Information & Business Technology](https://jobs.smartrecruiters.com/RedBull/744000164379519-head-of-information-business-technology) | Harrison, NJ, us | $225,000 | ⚡ quick form |  |
 | 197 | 62 | Redesign%20health | [VP of Product and Engineering](https://jobs.ashbyhq.com/Redesign%20Health/009847a6-ea85-4171-b09c-c3af3e9c0cea) | Redesign Health |  | ⚡ quick form |  |
 | 198 | 62 | Jobgether | [Director of AI Automation Remote (Austin)](https://jobs.lever.co/jobgether/7b29cf6b-0d28-4b08-8123-391d6d8a3189) | Austin, TX |  | ⚡ quick form |  |
@@ -312,8 +312,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 70 | Trystar | [Vice President of Engineering](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) | $315,000 | via job board |
 | 68 | Invesco | [Director, Data Security & Strategy Execution](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Director--Data-Security---Strategy-Execution_R-16079) |  | account |
 | 68 | Alvarez & Marsal | [Director, Telecom & Digital Infrastructure Practice](https://careers.alvarezandmarsal.com/jobs/18536774) | $225,000 | via job board |
-| 67 | Confidential | [Vice President, Digital Experience & AI Service Operations](https://jooble.org/jdp/-5098526640493580665) |  | via job board |
 | 67 | Confidential | [Chief AI Officer](https://www.talent.com/view?id=645793185167120704) |  | via job board |
+| 67 | Confidential | [Vice President, Digital Experience & AI Service Operations](https://jooble.org/jdp/-5098526640493580665) |  | via job board |
 | 63 | Ketjen | [Data, Analytics & AI Director](https://albemarle.wd5.myworkdayjobs.com/en-US/KetjenExternal/job/Houston-Texas-United-States-of-America/Data--Analytics---AI-Director_REQ-31953) |  | via job board |
 | 63 | Southwest Water | [Director, IT Infrastructure and Operational Technology](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |  | via job board |
 | 62 | Prime Communications | [Executive Director Business Systems](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001240913506&c=2180207&d=PrimeCommunicationsExternalCareerSite&rb=INDEED&idUnique=5001240913506) |  | via job board |

@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-188 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+187 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -99,7 +99,6 @@
 | Burns & McDonnell | Director, Enterprise Architecture - Corporate IT | Director | Houston, TX, USA | $240K–$390K | 23d | [Apply](https://rr.jobsyn.org/A4F8B49E686F4EEB80FD0F6E0DDD95C81554) |
 | HPE | Director of Enterprise Cyber Security Architecture | Director | Spring, Texas, United States of America +3 |  | 23d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Director-of-Enterprise-Cyber-Security-Architecture_1209229) [alt](https://careers.hpe.com/us/en/job/HPE1US1209229EXTERNALENUS) |
 | KSBJ | Director, Data Science & Analytics | Director | Houston, TX, USA |  | 23d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4654078) |
-| WSP | National Director of Airline Infrastructure Programs | Director | Houston, TX, United States |  | 23d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99160) |
 | Parsons | Program Director, Roads and Highways, Houston | Director | Houston, TX, USA | $158K–$284K | 23d | [Apply](https://jobs.parsons.com/jobs/program-director-roads-and-highways-houston-houston-r-188454-jobs--project-program-management--) |
 | FTI Consulting, Inc. | Senior Director, Review Manager (Cyber Incident Response/Breach) - Acuity | Sr. Director | New York, NY +7 |  | 24d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Director--Review-Manager--Cyber-Incident-Response-Breach----Acuity_JR261817-1) |
 | Iris Energy | Director, Facility and OT Security | Director | Houston, Texas | $200K–$300K | 24d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5611752889/e/) |

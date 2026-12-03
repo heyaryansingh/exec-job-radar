@@ -1,11 +1,12 @@
 # 🤠 Senior technology roles in the Houston area
 
-185 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+188 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Enchanted Rock | 🆕 Director, Revenue Operations | Director | Houston, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706392/Enchanted-Rock-Management-LLC/Director-Revenue-Operations?source=Indeed_Feed) |
 | Enchanted Rock | 🆕 Director, Utility Partnerships | Director | Houston, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706369/Enchanted-Rock-Management-LLC/Director-Utility-Partnerships?source=Indeed_Feed) |
+| Confidential | 🆕 Chief AI Officer | C-level | Houston, Texas |  | 1d | [Apply](https://www.talent.com/view?id=645793185167120704) |
 | FTI Consulting, Inc. | 🆕 Senior Director, Transformation | Sr. Director | Boston, MA +7 |  | 1d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Boston-MA/Senior-Director--Finance-Transformation_JR260031) |
 | Phillips 66 | 🆕 Director, Cybersecurity, Governance, Risk and Compliance | Director | Houston, TX, USA | $220K–$270K | 1d | [Apply](https://careers.phillips66.com/job/Houston-Director%2C-Cybersecurity%2C-Governance%2C-Risk-and-Compliance-TX-77042/1455223200/) |
 | Alvarez & Marsal | 🆕 Director, Telecom & Digital Infrastructure Practice | Director | Houston, TX, USA | $150K–$225K | 1d | [Apply](https://careers.alvarezandmarsal.com/jobs/18536774) |
@@ -13,7 +14,9 @@
 | Memorial Hermann Health System | 🆕 VP, Enterprise Experience Technology | VP | Houston, Texas, United States of America |  | 1d | [Apply](https://jobs.memorialhermann.org/us/en/job/MHHSUS100190178EXTERNALENUS) |
 | CCI Systems, Inc. | Director of Data Center Operations | Director | Houston, TX, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5386931e-8aec-4979-9b93-4b7f26ef0a13&ccId=19000101_000001&jobId=601442&source=IN&lang=en_US) |
 | C3 AI | Industry Solution Director - Asset Performance | Director | Houston, TX, USA |  | 1d | [Apply](https://grnh.se/esgq1l7q2us) |
-| Confidential | 🆕 Head of Digital & Intelligent Solutions | Head | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/head-digital-intelligent-solutions-jobs/2C9AC2F2A57F8BE8) |
+| PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Clear Lake, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=648508240228587195) |
+| Confidential | 🆕 Vice President, Digital Experience & AI Service Operations | VP | Houston, Texas |  | 2d | [Apply](https://jooble.org/jdp/-5098526640493580665) |
+| Confidential | Head of Digital & Intelligent Solutions | Head | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/head-digital-intelligent-solutions-jobs/2C9AC2F2A57F8BE8) |
 | Sterling Construction Company | Director of Enterprise Artificial Intelligence | Director | The Woodlands, TX, USA |  | 2d | [Apply](https://strlco-hff.viewpointforcloud.com/Careers/JobDetails/33e8d54d-9312-48f1-a338-39608b433d48) |
 | Talisman Advisory Partners | Director of Firm Power Development | Director | The Woodlands, TX, USA |  | 2d | [Apply](https://talismanap.com/jobs/director-of-firm-power-development-7471/) |
 | Prime Communications | Executive Director Business Systems | ED | Sugar Land, TX, USA |  | 2d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001240913506&c=2180207&d=PrimeCommunicationsExternalCareerSite&rb=INDEED&idUnique=5001240913506) |

@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,033 open roles** at **2,217 companies** · **193 new in the last 24 hours** · 12,050 company career sites watched · updated hourly · last update Dec 03, 2026 10:46 PM ET
+**6,035 open roles** at **2,218 companies** · **192 new in the last 24 hours** · 12,050 company career sites watched · updated hourly · last update Dec 03, 2026 11:48 PM ET
 
-By level: Director 3253 · VP 993 · Sr. Director 804 · Head 409 · C-level 202 · EVP/SVP 163 · ED 138 · MD 69
+By level: Director 3253 · VP 993 · Sr. Director 805 · Head 410 · C-level 202 · EVP/SVP 163 · ED 138 · MD 69
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (193)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (192)](#new-in-the-last-24-hours)
 - [🤠 Houston area (183)](#houston-area)
 - [👑 Executive Technology Leadership (210)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (420)](#security-risk-technology)
@@ -45,7 +45,7 @@ By level: Director 3253 · VP 993 · Sr. Director 804 · Head 409 · C-level 202
 - [☁️ Cloud & Infrastructure (546)](#cloud-infrastructure)
 - [🏛️ Architecture (182)](#architecture)
 - [🔄 Transformation & Delivery (734)](#transformation-delivery)
-- [🛠️ Engineering & Software (1630)](#engineering-software)
+- [🛠️ Engineering & Software (1632)](#engineering-software)
 - [📌 Other Senior Roles (409)](#other-senior-roles)
 - [🔒 Recently closed (1213)](#recently-closed)
 - Daily digests: [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md) · [11-27](data/daily/2026-11-27.md)
@@ -56,11 +56,13 @@ By level: Director 3253 · VP 993 · Sr. Director 804 · Head 409 · C-level 202
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Children's Wisconsin | 🆕 Director of Data Warehousing & Engineering | Director | West Allis, WI, USA |  | 0d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/West-Allis-WI/Director-of-Data-Warehousing---Engineering_R17355-1) |
-| Charles Schwab | 🆕 Director, AI Engineering Enablement & Adoption | Director | San Francisco, CA, USA | $121K–$270K | 0d | [Apply](https://www.schwabjobs.com/job/san-francisco/director-ai-engineering-enablement-and-adoption/33727/104145490624) |
+| FA Evax Saasfaprod1 | 🆕 Head of Technology, Owner CRM | Head | GA, United States |  | 0d | [Apply](https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/171950) |
+| Bentley Systems | 🆕 Senior Director of Solution Engineering, EMEA | Sr. Director | 3 Locations |  | 0d | [Apply](https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/London-London-United-Kingdom/Senior-Director-of-Solution-Engineering--EMEA_R237) |
 | ASSA ABLOY Group | 🆕 Director, IT Enterprise Architecture | Director | Carrollton, TX, USA |  | 0d | [Apply](https://assaabloy.jobs2web.com/job/Carrollton-Director%2C-IT-Enterprise-Architecture-TX-75006/1463192733/) |
-| Maryland Energy Advisors | 🆕 VP of Energy Infrastructure | VP | Baltimore, MD, USA | $195K–$225K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=940ca09d-5bf0-42cd-96fc-f4e2644c6e83&ccId=19000101_000001&jobId=625008&source=IN&lang=en_US) |
+| Charles Schwab | 🆕 Director, AI Engineering Enablement & Adoption | Director | San Francisco, CA, USA | $121K–$270K | 0d | [Apply](https://www.schwabjobs.com/job/san-francisco/director-ai-engineering-enablement-and-adoption/33727/104145490624) |
+| Children's Wisconsin | 🆕 Director of Data Warehousing & Engineering | Director | West Allis, WI, USA |  | 0d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/West-Allis-WI/Director-of-Data-Warehousing---Engineering_R17355-1) |
 | Houston Dynamo FC | 🆕 Sr. Director, Information Technology | Sr. Director | Houston, TX, USA |  | 0d | [Apply](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990?source=Indeed) |
+| Maryland Energy Advisors | 🆕 VP of Energy Infrastructure | VP | Baltimore, MD, USA | $195K–$225K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=940ca09d-5bf0-42cd-96fc-f4e2644c6e83&ccId=19000101_000001&jobId=625008&source=IN&lang=en_US) |
 | Coherent Corp. | 🆕 Vice President of Engineering – Optical Circuit Switch (OCS) | VP | Sunnyvale, CA, United States |  | 0d | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016150) |
 | JPMorgan Chase ⭐ | 🆕 Vice President, Product Manager - Data Management | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814064) |
 | CHL Systems, Inc. | 🆕 Director of Information Technology | Director | Souderton, PA, USA |  | 0d | [Apply](https://chlsystems.com/about/careers/?gnk=job&gni=8a78859fa2397f4601a23daf30b02ce1&gns=Indeed+Free) |
@@ -203,9 +205,6 @@ By level: Director 3253 · VP 993 · Sr. Director 804 · Head 409 · C-level 202
 | Ironsite AI | 🆕 Head of Machine Learning Engineering | Head | San Francisco | $200K–$330K | 1d | [Apply](https://jobs.ashbyhq.com/ironsite/ac3ff84b-e653-4d65-9c14-ef71290a1319) ⚡ |
 | Ironsite AI | 🆕 Head of Platform | Head | San Francisco | $300K–$375K | 1d | [Apply](https://jobs.ashbyhq.com/ironsite/b74f1d23-e893-479a-b29d-83c577582741) ⚡ |
 | Aviatrix | 🆕 Vice President, Engineering | VP | Santa Clara, CA | $368K–$433K | 1d | [Apply](https://aviatrix.com/careers/?gh_jid=4758454005) ⚡ |
-| Huron Consulting | 🆕 Digital Consulting Director, Oracle Cloud Financials Higher Education | Director | Chicago - 550 Van Buren |  | 1d | [Apply](https://huron.wd1.myworkdayjobs.com/en-US/huroncareers/job/Chicago---550-Van-Buren/Digital-Consulting-Director--Oracle-Cloud-Financials-Higher-Education_JR-0017338) |
-| Northrop Grumman ⭐ | 🆕 Director Systems Engineering 1 - SE&I Lead - Interceptor Development | Director | United States-Arizona-Chandler |  | 1d | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/Director-Systems-Engineering-1---SE-I-Lead---Interceptor-Development_R10262690) |
-| RBC | 🆕 Managing Director, Data Product Lead - COO Group | MD | Jersey City, New Jersey, United States of  |  | 1d | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/Jersey-City-New-Jersey-United-States-of-America/Managing-Director--Data-Product-Lead_R-0000182298-1) |
 | McKesson | 🆕 Sr. Director, Infrastructure Operations | Sr. Director | CAN, ON, Mississauga | $151K–$202K | 2d | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Sr-Director--Infrastructure-Operations_JR0148134) |
 | Parsons | 🆕 Vice President, Federal Design and Engineering | VP | US - GA, Atlanta |  | 2d | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---GA-Atlanta/Vice-President--Federal-Design-and-Engineering_R188331) |
 | SYSTEM West Virginia University Health System | 🆕 Director - Health System Integration | Director | Peak Health Administrative Building |  | 2d | [Apply](https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Peak-Health-Administrative-Building/Director---Health-System-Integration_JR26-51436) |
@@ -924,8 +923,8 @@ _170 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Children's Wisconsin | 🆕 Director of Data Warehousing & Engineering | Director | West Allis, WI, USA |  | 0d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/West-Allis-WI/Director-of-Data-Warehousing---Engineering_R17355-1) |
 | Charles Schwab | 🆕 Director, AI Engineering Enablement & Adoption | Director | San Francisco, CA, USA | $121K–$270K | 0d | [Apply](https://www.schwabjobs.com/job/san-francisco/director-ai-engineering-enablement-and-adoption/33727/104145490624) |
+| Children's Wisconsin | 🆕 Director of Data Warehousing & Engineering | Director | West Allis, WI, USA |  | 0d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/West-Allis-WI/Director-of-Data-Warehousing---Engineering_R17355-1) |
 | JPMorgan Chase ⭐ | 🆕 Vice President, Product Manager - Data Management | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814064) |
 | Information Technology Senior Management Forum | 🆕 Healthcare AI & Data Enterprise Architect Director | Director | Chicago, IL, USA | $123K–$338K | 0d | [Apply](https://jobs.itsmfleaders.org/job/hczzeu/healthcare-ai-data-enterprise-architect-director/chicago/il) |
 | Cushman & Wakefield | 🆕 Program Director, AI Commercial Enablement | Director | Remote CW Site - USA - CA - Virtual San Fr |  | 0d | [Apply](https://cw.wd1.myworkdayjobs.com/en-US/External/job/Remote-CW-Site---USA---CA---Virtual-San-Francisco-California/Program-Director--AI-Commercial-Enablement_R343248-1) |
@@ -978,7 +977,7 @@ _170 older roles in this section are in data/roles.json on the `data` branch._
 | Barclays | 🆕 Senior AI Engineer – VP | VP | Whippany, NJ, USA | $170K–$230K | 1d | [Apply](https://search.jobs.barclays/job/whippany/senior-ai-engineer-vp/13015/104103161392) |
 | Meta | 🆕 Director, Data Engineering | Director | Menlo Park, CA, USA | $253K–$314K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005diHUAQ&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1788234746348915%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D68dba77f-ee6d-11f1-a3a8-e3746c20238f%26rx_job%3Da1KiE0000005diHUAQ%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T060406Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Ironsite AI | 🆕 Head of Machine Learning Engineering | Head | San Francisco | $200K–$330K | 1d | [Apply](https://jobs.ashbyhq.com/ironsite/ac3ff84b-e653-4d65-9c14-ef71290a1319) ⚡ |
-| RBC | 🆕 Managing Director, Data Product Lead - COO Group | MD | Jersey City, New Jersey, United States of  |  | 1d | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/Jersey-City-New-Jersey-United-States-of-America/Managing-Director--Data-Product-Lead_R-0000182298-1) |
+| RBC | Managing Director, Data Product Lead - COO Group | MD | Jersey City, New Jersey, United States of  |  | 1d | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/Jersey-City-New-Jersey-United-States-of-America/Managing-Director--Data-Product-Lead_R-0000182298-1) |
 | Aviation Capital Group | Director, Data and Development -Newport Beach, CA | Director | Newport Beach, CA, USA | $180K–$215K | 1d | [Apply](https://www.aviationcapitalgroup.com/careers/) |
 | Blood Cancer United | Vice President AI and Advanced Analytics | VP | Remote, USA | $177K–$225K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/llsorg/CANDIDATEPORTAL/jobs/8219) |
 | Meta | Director, Data Engineering | Director | New York, NY, USA | $253K–$314K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005diHUAQ_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1788234746348915%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D68dc034c-ee6d-11f1-9f17-e3746c20238f%26rx_job%3Da1KiE0000005diHUAQ_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000404Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
@@ -1457,7 +1456,7 @@ _181 older roles in this section are in data/roles.json on the `data` branch._
 | Sony Pictures Entertainment | 🆕 VP, Software Engineering & Platform | VP | Culver City, CA, USA | $255K–$320K | 1d | [Apply](https://www.sonypicturesjobs.com/job/culver-city/vp-software-engineering-and-platform/22978/104111222144) |
 | SAAB | 🆕 Head of Section Intelligence Analysis Platform | Head | 2 Locations |  | 1d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Head-of-Section-Intelligence-Analysis-Platform_REQ_46719) |
 | Ironsite AI | 🆕 Head of Platform | Head | San Francisco | $300K–$375K | 1d | [Apply](https://jobs.ashbyhq.com/ironsite/b74f1d23-e893-479a-b29d-83c577582741) ⚡ |
-| Huron Consulting | 🆕 Digital Consulting Director, Oracle Cloud Financials Higher Education | Director | Chicago - 550 Van Buren |  | 1d | [Apply](https://huron.wd1.myworkdayjobs.com/en-US/huroncareers/job/Chicago---550-Van-Buren/Digital-Consulting-Director--Oracle-Cloud-Financials-Higher-Education_JR-0017338) |
+| Huron Consulting | Digital Consulting Director, Oracle Cloud Financials Higher Education | Director | Chicago - 550 Van Buren |  | 1d | [Apply](https://huron.wd1.myworkdayjobs.com/en-US/huroncareers/job/Chicago---550-Van-Buren/Digital-Consulting-Director--Oracle-Cloud-Financials-Higher-Education_JR-0017338) |
 | Blood Cancer United | Vice President Digital Platforms and Engineering | VP | Remote, USA | $191K–$235K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/llsorg/CANDIDATEPORTAL/jobs/8223) |
 | Alvarez & Marsal | 🆕 Director, Telecom & Digital Infrastructure Practice | Director | Seattle, WA, USA | $150K–$225K | 2d | [Apply](https://careers.alvarezandmarsal.com/jobs/18536769) |
 | Customized Services Administrators, Inc. | Director, Application Platforms | Director | San Diego, CA, USA |  | 2d | [Apply](https://apply.clearcompany.com/csa?jobId=98232b7e-c3e1-3e26-c4d0-b8291b320ba9&source=JB-1014) |
@@ -2149,6 +2148,8 @@ _484 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Evax Saasfaprod1 | 🆕 Head of Technology, Owner CRM | Head | GA, United States |  | 0d | [Apply](https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/171950) |
+| Bentley Systems | 🆕 Senior Director of Solution Engineering, EMEA | Sr. Director | 3 Locations |  | 0d | [Apply](https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/London-London-United-Kingdom/Senior-Director-of-Solution-Engineering--EMEA_R237) |
 | Houston Dynamo FC | 🆕 Sr. Director, Information Technology | Sr. Director | Houston, TX, USA |  | 0d | [Apply](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990?source=Indeed) |
 | Coherent Corp. | 🆕 Vice President of Engineering – Optical Circuit Switch (OCS) | VP | Sunnyvale, CA, United States |  | 0d | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016150) |
 | CHL Systems, Inc. | 🆕 Director of Information Technology | Director | Souderton, PA, USA |  | 0d | [Apply](https://chlsystems.com/about/careers/?gnk=job&gni=8a78859fa2397f4601a23daf30b02ce1&gns=Indeed+Free) |
@@ -2183,7 +2184,7 @@ _484 older roles in this section are in data/roles.json on the `data` branch._
 | Four Seasons | 🆕 Assistant Director of Information Technology | Director | Bahrain Bay, Bahrain Bay, Bahrain |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10399843EXTERNALENUS) |
 | Jobgether | 🆕 Director of IT & Cybersecurity | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/3278c7c5-50da-457e-9773-9e59ec9e5ec0) ⚡ |
 | Aviatrix | 🆕 Vice President, Engineering | VP | Santa Clara, CA | $368K–$433K | 1d | [Apply](https://aviatrix.com/careers/?gh_jid=4758454005) ⚡ |
-| Northrop Grumman ⭐ | 🆕 Director Systems Engineering 1 - SE&I Lead - Interceptor Development | Director | United States-Arizona-Chandler |  | 1d | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/Director-Systems-Engineering-1---SE-I-Lead---Interceptor-Development_R10262690) |
+| Northrop Grumman ⭐ | Director Systems Engineering 1 - SE&I Lead - Interceptor Development | Director | United States-Arizona-Chandler |  | 1d | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/Director-Systems-Engineering-1---SE-I-Lead---Interceptor-Development_R10262690) |
 | METEORA | Director of Technology | Director | Richardson, TX, USA | $163K–$228K | 1d | [Apply](https://www.indeed.com/viewjob?jk=cf61f2e65d84952a) |
 | West Shore Home | Director of Business Systems Engineering | Director | Atlanta, GA, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/westshorehome/CANDIDATEPORTAL/jobs/29399) |
 | Elevance Health ⭐ | Director II, Technology Services & Client Solutions | Director | 4 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-II--Technology-Services---Client-Solutions_JR212151-1) |
@@ -2397,10 +2398,8 @@ _484 older roles in this section are in data/roles.json on the `data` branch._
 | Robert Half | Branch Director (Technology) | Director | SAN MATEO |  | 9d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/SAN-MATEO/Branch-Director--Technology-_JR-262257) |
 | NAVBLUE US, Inc. | Head of Future Programmes & Software (m/w/d) | Head | Immenstaad am Bodensee +3 |  | 9d | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Immenstaad-am-Bodensee/Head-of-Future-Programmes---Software--m-w-d-_JR10459855) |
 | Early Warning Services | Senior Director, Product Engineering - Paze | Sr. Director | Chicago +1 | $206K–$275K | 9d | [Apply](https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Chicago/Senior-Director--Product-Engineering---Paze_REQ20261091) |
-| Northrop Grumman ⭐ | Director 2 - Intelligence Systems Division (ISD) Engineering Execution Lead | Director | United States-California-Redondo Beach |  | 9d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Director-2---Intelligence-Systems-Division--ISD--Engineering-Execution-Lead_R10262219) |
-| Centene | Vice President, Engineering - Member Management | VP | 2 Locations |  | 9d | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Vice-President--Engineering---Member-Management_1677698) |
 
-_1380 older roles in this section are in data/roles.json on the `data` branch._
+_1382 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,060 open roles** at **2,229 companies** · **183 new in the last 24 hours** · 12,051 company career sites watched · updated hourly · last update Dec 04, 2026 04:36 AM ET
+**6,061 open roles** at **2,229 companies** · **184 new in the last 24 hours** · 12,051 company career sites watched · updated hourly · last update Dec 04, 2026 05:08 AM ET
 
-By level: Director 3259 · VP 1005 · Sr. Director 807 · Head 411 · C-level 204 · EVP/SVP 164 · ED 138 · MD 70
+By level: Director 3260 · VP 1005 · Sr. Director 807 · Head 411 · C-level 204 · EVP/SVP 164 · ED 138 · MD 70
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (183)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (184)](#new-in-the-last-24-hours)
 - [🤠 Houston area (186)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (421)](#security-risk-technology)
@@ -44,10 +44,10 @@ By level: Director 3259 · VP 1005 · Sr. Director 807 · Head 411 · C-level 20
 - [🚦 Reliability & Operations (432)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (550)](#cloud-infrastructure)
 - [🏛️ Architecture (184)](#architecture)
-- [🔄 Transformation & Delivery (735)](#transformation-delivery)
+- [🔄 Transformation & Delivery (736)](#transformation-delivery)
 - [🛠️ Engineering & Software (1639)](#engineering-software)
 - [📌 Other Senior Roles (410)](#other-senior-roles)
-- [🔒 Recently closed (1212)](#recently-closed)
+- [🔒 Recently closed (1211)](#recently-closed)
 - Daily digests: [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md) · [11-28](data/daily/2026-11-28.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,8 +56,8 @@ By level: Director 3259 · VP 1005 · Sr. Director 807 · Head 411 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| EY | 🆕 Government and Infrastructure - Azure Senior Platform Engineer - Assistant Director | Director | Boca Raton, Florida | $153K–$260K | 0d | [Apply](https://www.linkedin.com/jobs/view/government-and-infrastructure-azure-senior-platform-engineer-assistant-director-at-ey-4495706322) |
 | Berkley Accident and Health (a Berkley Company) | 🆕 VP, Technology and Data Solutions | VP | Marlborough, Massachusetts | $200K–$225K | 0d | [Apply](https://www.linkedin.com/jobs/view/vp-technology-and-data-solutions-at-berkley-accident-and-health-a-berkley-company-4473559418) |
+| EY | 🆕 Government and Infrastructure - Azure Senior Platform Engineer - Assistant Director | Director | Boca Raton, Florida | $153K–$260K | 0d | [Apply](https://www.linkedin.com/jobs/view/government-and-infrastructure-azure-senior-platform-engineer-assistant-director-at-ey-4495706322) |
 | Medisolv, Inc. | 🆕 Sr. Director, Platform Engineering | Sr. Director |  |  | 0d | [Apply](https://www.linkedin.com/jobs/view/sr-director-platform-engineering-at-medisolv-inc-4480570037) |
 | Amtech | 🆕 Chief Technology Officer | C-level | Tempe, AZ, USA |  | 0d | [Apply](https://amtechsystems.recruiterbox.com/jobs/fk0z4wg?fjb_hash=ezLpq610) |
 | TELEWORLD SOLUTIONS INC | 🆕 Vice President - Infrastructure Deployment & Fiber | VP | Chantilly, VA, USA |  | 0d | [Apply](https://careers-teleworldsolutions.icims.com/jobs/4062/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
@@ -91,11 +91,12 @@ By level: Director 3259 · VP 1005 · Sr. Director 807 · Head 411 · C-level 20
 | Cushman & Wakefield | 🆕 Managing Director, IFM Platform | MD | Charlotte, North Carolina, USA |  | 0d | [Apply](https://cw.wd1.myworkdayjobs.com/en-US/External/job/Charlotte-North-Carolina-USA/Managing-Director--IFM-Platform_R342826) |
 | Cushman & Wakefield | 🆕 Program Director, AI Commercial Enablement | Director | Remote CW Site - USA - CA - Virtual San Fr |  | 0d | [Apply](https://cw.wd1.myworkdayjobs.com/en-US/External/job/Remote-CW-Site---USA---CA---Virtual-San-Francisco-California/Program-Director--AI-Commercial-Enablement_R343248-1) |
 | factory | 🆕 Head of Digital Natives | Head | San Francisco, CA |  | 0d | [Apply](https://jobs.ashbyhq.com/factory/112758b1-52cf-459a-b2cc-b07ceca061fd) ⚡ |
-| People First Federal Credit Union | 🆕 Vice President of Information Technology | VP | Stiles, Pennsylvania |  | 1d | [Apply](https://www.snagajob.com/jobs/1319511880) |
+| Fiserv ⭐ | 🆕 Director of Product for Digital Currencies | Director | 2 Locations |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Dublin-Ireland/Director-of-Product-for-Digital-Currencies_R-10407485) |
 | Berkley Accident and Health (a Berkley Company) | 🆕 🔁 VP, Technology and Data Solutions | VP | Harleysville, Pennsylvania | $200K–$225K | 1d | [Apply](https://www.linkedin.com/jobs/view/vp-technology-and-data-solutions-at-berkley-accident-and-health-a-berkley-company-4473552642) |
-| SAS | 🆕 Vice President, Enterprise Technologies | VP | Cary, North Carolina |  | 1d | [Apply](https://careers-sas.icims.com/jobs/43010/vice-president%2C-enterprise-technologies/job) |
-| PrimeFlight Aviation Services, Inc. | 🆕 Chief Information Officer | C-level | Sugar Land, Texas |  | 1d | [Apply](https://www.simplyhired.com/job/a1lf_QAwZ8DsR4CHCDB6Mg6taKd-PjDd_pWCuhIu0hfLXY0_Bc5iUg) |
 | KPMG US | 🆕 Managing Director, Data Intelligence & Analytics | MD | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/managing-director-data-intelligence-analytics-at-kpmg-us-4496987155) |
+| People First Federal Credit Union | 🆕 Vice President of Information Technology | VP | Stiles, Pennsylvania |  | 1d | [Apply](https://www.snagajob.com/jobs/1319511880) |
+| PrimeFlight Aviation Services, Inc. | 🆕 Chief Information Officer | C-level | Sugar Land, Texas |  | 1d | [Apply](https://www.simplyhired.com/job/a1lf_QAwZ8DsR4CHCDB6Mg6taKd-PjDd_pWCuhIu0hfLXY0_Bc5iUg) |
+| SAS | 🆕 Vice President, Enterprise Technologies | VP | Cary, North Carolina |  | 1d | [Apply](https://careers-sas.icims.com/jobs/43010/vice-president%2C-enterprise-technologies/job) |
 | LPL Financial | 🆕 VP, Software Engineering Lead | VP | 2 Locations |  | 1d | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/en-US/External/job/Fort-MillCharlotte/VP--Software-Engineering-Lead_R-055236-1) |
 | State Street ⭐ | 🆕 AI Systems Design Architect, Vice President | VP | Quincy, Massachusetts +3 | $120K–$218K | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/XMLNAME--AI-System-Design-Architect--Vice-President_R-799046-2) |
 | GE Vernova ⭐ | 🆕 🔁 Refuel Floor Technical Director | Director | Remote |  | 1d | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Refuel-Floor-Technical-Director_R5058329-2) |
@@ -249,8 +250,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Houston Dynamo FC | 🆕 Sr. Director, Information Technology | Sr. Director | Houston, TX, USA |  | 0d | [Apply](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990?source=Indeed) [alt](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990) |
-| PrimeFlight Aviation Services, Inc. | 🆕 Chief Information Officer | C-level | Sugar Land, Texas |  | 1d | [Apply](https://www.simplyhired.com/job/a1lf_QAwZ8DsR4CHCDB6Mg6taKd-PjDd_pWCuhIu0hfLXY0_Bc5iUg) |
 | KPMG US | 🆕 Managing Director, Data Intelligence & Analytics | MD | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/managing-director-data-intelligence-analytics-at-kpmg-us-4496987155) |
+| PrimeFlight Aviation Services, Inc. | 🆕 Chief Information Officer | C-level | Sugar Land, Texas |  | 1d | [Apply](https://www.simplyhired.com/job/a1lf_QAwZ8DsR4CHCDB6Mg6taKd-PjDd_pWCuhIu0hfLXY0_Bc5iUg) |
 | PrimeFlight Aviation | 🆕 Chief Information Officer | C-level | Sugar Land, TX, USA |  | 1d | [Apply](https://recruiting2.ultipro.com/PRI1027PFAS/JobBoard/77b3fc1f-af0c-4943-b588-446adc55a407/OpportunityDetail?opportunityId=5d8a9c2e-4de1-40b9-9d65-620031dcc3b2&postingId=3bba8a71-1f1c-4479-957e-8c2ff2203e45) |
 | CenterPoint Energy | 🆕 Director Reliability and Resilience | Director | Houston, TX, USA |  | 1d | [Apply](https://careers.centerpointenergy.com/job/Houston-Director-Reliability-and-Resilience-TX-77002/1455663400/) |
 | Venus Aerospace | 🆕 VP of Program Management | VP | Houston, TX |  | 1d | [Apply](https://jobs.lever.co/venusaero/5e05de97-b9d3-478b-981b-42a70a093907) ⚡ [alt](https://jobs.lever.co/venusaero/5e05de97-b9d3-478b-981b-42a70a093907?lever-source=Indeed) |
@@ -1889,6 +1890,7 @@ _300 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Jobgether | 🆕 VP, Software Engineering & Delivery | VP | US · Remote | $260K–$280K | 0d | [Apply](https://jobs.lever.co/jobgether/3d25ec2a-aea5-4fe4-bfa9-08284f85debd) ⚡ |
 | factory | 🆕 Head of Digital Natives | Head | San Francisco, CA |  | 0d | [Apply](https://jobs.ashbyhq.com/factory/112758b1-52cf-459a-b2cc-b07ceca061fd) ⚡ |
+| Fiserv ⭐ | 🆕 Director of Product for Digital Currencies | Director | 2 Locations |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Dublin-Ireland/Director-of-Product-for-Digital-Currencies_R-10407485) |
 | Thermo Fisher Scientific ⭐ | 🆕 Sr Director, IT Portfolio & Service Delivery | Sr. Director | Pittsburgh, Pennsylvania, United States of |  | 1d | [Apply](https://jobs.thermofisher.com/us/en/job/TFSCGLOBALR01377422EXTERNALENGLOBAL) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Program Management Lead, VP | VP | Toronto, ON, CA |  | 1d | [Apply](https://jobs.citi.com/job/toronto/program-management-lead-vp/287/104136308768) |
 | Optum | 🆕 Sr. Director Digital Product, Consumer Experience - OI Product - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401604&lang=en) |
@@ -2136,9 +2138,8 @@ _300 older roles in this section are in data/roles.json on the `data` branch._
 | Panelmatic Inc. | Business Transformation Director | Director | Houston, TX, USA |  | 17d | [Apply](https://apply.workable.com/j/D7D45068EB) |
 | WSP | Vice President, Project & Program Management | VP | New York, NY, United States |  | 17d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99568) |
 | Morgan Stanley ⭐ | Business Transformation SVS (Company Management) : Job Level - Executive Director | ED | New York, New York, United States of Ameri +1 |  | 17d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Business-Transformation-SVS--Company-Management----Job-Level---Executive-Director_PT-JR040844) |
-| JPMorgan Chase ⭐ | Director of Software Engineering - DPR Portfolio Lead | Director | Plano, TX, United States |  | 17d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795303) |
 
-_485 older roles in this section are in data/roles.json on the `data` branch._
+_486 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

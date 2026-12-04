@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-182 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+183 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Houston Dynamo FC | 🆕 Sr. Director, Information Technology | Sr. Director | Houston, TX, USA |  | 0d | [Apply](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990?source=Indeed) |
 | PrimeFlight Aviation | 🆕 Chief Information Officer | C-level | Sugar Land, TX, USA |  | 1d | [Apply](https://recruiting2.ultipro.com/PRI1027PFAS/JobBoard/77b3fc1f-af0c-4943-b588-446adc55a407/OpportunityDetail?opportunityId=5d8a9c2e-4de1-40b9-9d65-620031dcc3b2&postingId=3bba8a71-1f1c-4479-957e-8c2ff2203e45) |
 | CenterPoint Energy | 🆕 Director Reliability and Resilience | Director | Houston, TX, USA |  | 1d | [Apply](https://careers.centerpointenergy.com/job/Houston-Director-Reliability-and-Resilience-TX-77002/1455663400/) |
 | Venus Aerospace | 🆕 VP of Program Management | VP | Houston, TX |  | 1d | [Apply](https://jobs.lever.co/venusaero/5e05de97-b9d3-478b-981b-42a70a093907) ⚡ [alt](https://jobs.lever.co/venusaero/5e05de97-b9d3-478b-981b-42a70a093907?lever-source=Indeed) |

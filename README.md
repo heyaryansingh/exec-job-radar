@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,124 open roles** at **2,237 companies** · **114 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 02:22 PM ET
+**6,125 open roles** at **2,237 companies** · **114 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 02:39 PM ET
 
-By level: Director 3289 · VP 1008 · Sr. Director 838 · Head 412 · C-level 208 · EVP/SVP 160 · ED 140 · MD 67
+By level: Director 3289 · VP 1009 · Sr. Director 838 · Head 412 · C-level 208 · EVP/SVP 160 · ED 140 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,7 +44,7 @@ By level: Director 3289 · VP 1008 · Sr. Director 838 · Head 412 · C-level 20
 - [🚦 Reliability & Operations (432)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (555)](#cloud-infrastructure)
 - [🏛️ Architecture (185)](#architecture)
-- [🔄 Transformation & Delivery (736)](#transformation-delivery)
+- [🔄 Transformation & Delivery (737)](#transformation-delivery)
 - [🛠️ Engineering & Software (1656)](#engineering-software)
 - [📌 Other Senior Roles (415)](#other-senior-roles)
 - [🔒 Recently closed (1226)](#recently-closed)
@@ -56,8 +56,8 @@ By level: Director 3289 · VP 1008 · Sr. Director 838 · Head 412 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Rapid Ratings International | 🆕 Head of Information Security | Head | New York, NY, USA | $175K–$225K | 0d | [Apply](https://ats.rippling.com/rapidratings/jobs/63ac647e-5aa5-447b-a6f7-f0deffb7a8e7?jobSite=Indeed) |
 | Ninjabotics | 🆕 Chief Information Officer (CIO) | C-level | Vancouver, WA, USA | $250K–$290K | 0d | [Apply](https://www.indeed.com/viewjob?jk=f33234001e03a718) |
+| Rapid Ratings International | 🆕 Head of Information Security | Head | New York, NY, USA | $175K–$225K | 0d | [Apply](https://ats.rippling.com/rapidratings/jobs/63ac647e-5aa5-447b-a6f7-f0deffb7a8e7?jobSite=Indeed) |
 | CBRE | 🆕 D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Jacksonville, FL, USA | $230K–$260K | 0d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | South Brunswick Township, NJ, USA | $180K–$270K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
 | Osaic | 🆕 VP FP Workplace Technology | VP | La Vista, NE, USA | $200K–$210K | 0d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
@@ -1917,6 +1917,7 @@ _305 older roles in this section are in data/roles.json on the `data` branch._
 | Adventhealth | Director Strategic Program Management | Director | AH SUPPORT CENTER |  | 6d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/AH-SUPPORT-CENTER/Director-Strategic-Program-Management_R-0410499) |
 | Adventhealth | Director, Study Intake Program Management | Director | 01 ZE ONE ORLANDO CENTRE |  | 6d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/01-ZE-ONE-ORLANDO-CENTRE/Director--Study-Intake-Program-Management_R-0413054) |
 | Honeywell Technologies | ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 7d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
+| TD | Vice President - Program Management - Supplier Enablement - Transaction Banking Product, TD Securities | VP | 2 Locations |  | 8d | [Apply](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/New-York-New-York/Vice-President---Program-Management---Supplier-Enablement---Transaction-Banking-Product--TD-Securities_R_1524598) |
 | Walmart Global Tech ⭐ | (IND) SENIOR DIRECTOR, TECHNICAL PROGRAM MANAGEMENT | Sr. Director | IN KA BANGALORE Home Office PTPP1 |  | 8d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR-DIRECTOR--TECHNICAL-PROGRAM-MANAGEMENT_R-2611361-1) |
 | Hcld | SVP - MarTech.RBG - Digital Squad - Engagement & Content.Retail Banking Group | EVP/SVP | United Arab Emirates |  | 8d | [Apply](https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7396) |
 | Citi ⭐ | Program Management Lead, Vice President (req 261012009) | VP | 2 Locations |  | 8d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Program-Management-Lead--Vice-President_261012009) |
@@ -2076,9 +2077,8 @@ _305 older roles in this section are in data/roles.json on the `data` branch._
 | Parsons | Program Director, Rail and Transit Connectivity & Advanced Systems | Director | Remote, USA | $158K–$284K | 17d | [Apply](https://jobs.parsons.com/jobs/program-director-rail-and-transit-connectivity-advanced-systems-virtual-r-188731-jobs--project-program-management--) |
 | QinetiQ | Director - Army Program Management | Director | Franklin, MA, USA | $170K–$240K | 17d | [Apply](https://careers-qinetiqus.icims.com/jobs/12450/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Vision Technologies, Inc | Vice President, Technology Delivery | VP | Glen Burnie, MD, USA |  | 17d | [Apply](https://vision-technologies.app.loxo.co/job/NDQ3NzYtMzduNHo3b2FxaTA1bXN3Mg==?source_type=indeed&t=1794963669) |
-| Argenx | Director, Digital Capability Lead-Patient Experience | Director | United States - Remote |  | 18d | [Apply](https://argenx.wd3.myworkdayjobs.com/en-US/External_Careers/job/United-States---Remote/Director--Digital-Capability-Lead-Patient-Experience_REQ-4859) |
 
-_486 older roles in this section are in data/roles.json on the `data` branch._
+_487 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

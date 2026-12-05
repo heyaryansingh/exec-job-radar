@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,130 open roles** at **2,240 companies** · **91 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 04:18 PM ET
+**6,123 open roles** at **2,240 companies** · **86 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 05:15 PM ET
 
-By level: Director 3292 · VP 1009 · Sr. Director 839 · Head 413 · C-level 208 · EVP/SVP 160 · ED 140 · MD 67
+By level: Director 3291 · VP 1009 · Sr. Director 839 · Head 413 · C-level 202 · EVP/SVP 160 · ED 140 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (91)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (86)](#new-in-the-last-24-hours)
 - [🤠 Houston area (190)](#houston-area)
-- [👑 Executive Technology Leadership (216)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (210)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (437)](#security-risk-technology)
 - [🧠 Data & AI (1494)](#data-ai)
 - [🚦 Reliability & Operations (432)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (555)](#cloud-infrastructure)
 - [🏛️ Architecture (185)](#architecture)
 - [🔄 Transformation & Delivery (740)](#transformation-delivery)
-- [🛠️ Engineering & Software (1656)](#engineering-software)
+- [🛠️ Engineering & Software (1655)](#engineering-software)
 - [📌 Other Senior Roles (415)](#other-senior-roles)
-- [🔒 Recently closed (1226)](#recently-closed)
+- [🔒 Recently closed (1233)](#recently-closed)
 - Daily digests: [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -130,11 +130,6 @@ By level: Director 3292 · VP 1009 · Sr. Director 839 · Head 413 · C-level 20
 | PayPal ⭐ | 🆕 Director, Platform and API Security | Director | Virginia, United States of America (Virtua +2 |  | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Virginia-United-States-of-America-Virtual/Director--Platform-and-API-Security_R0139531) |
 | Rockwell Automation | 🆕 Director, IT Salesforce Implementation | Director | 2 Locations |  | 1d | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Director--IT-Salesforce-Implementation_R26-8228-2) |
 | Walmart Global Tech ⭐ | 🆕 Group Director, Technology Operations | Director | (USA) Change Building AR Bentonville Home  |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/Group-Director--Technology-Operations_R-2683014) |
-| PayNearMe, Inc. | 🆕 VP, Platform Engineering | VP | United States | $290K–$325K | 1d | [Apply](https://job-boards.greenhouse.io/paynearmeinc/jobs/4535029009) ⚡ |
-| The Emily Program | 🆕 Chief Information Officer | C-level | TEP Management, LLC. (TEPM) | $270K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5502343008) ⚡ |
-| Verisk | 🆕 Director, Strategic Data Partnerships & Product Strategy | Director | Lehi, UT, United States |  | 1d | [Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4702) |
-| Broadridge | 🆕 VP, Lean Process Transformation | VP | New York, NY |  | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/New-York-NY/VP--Lean-Process-Transformation_JR1088156) |
-| Cushman & Wakefield | 🆕 Director, Data Engineering Delivery | Director | Chatham, New Jersey, USA · Remote |  | 1d | [Apply](https://cw.wd1.myworkdayjobs.com/External/job/Chatham-New-Jersey-USA/Director--Data-Engineering-Delivery_R344991) |
 | Extreme Networks | 🆕 VP OF ENGINEERING | VP | San Jose, United States |  | 2d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks/job/San-Jose-United-States/VP-OF-ENGINEERING_JR100360-1) |
 | Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 2d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
 | Visa | 🆕 Director Data Analytics Delivery & AI - VCA X | Director | IN - Bengaluru, India |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director-Data-Analytics-Delivery---AI---VCA-X_REF088852W-1) |
@@ -357,7 +352,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Decentral Holding Corporation | 🆕 Chief Technology Officer (CTO) | C-level | Remote, USA | $160K–$225K | 0d | [Apply](https://www.indeed.com/viewjob?jk=5dcfee6de9d8550b) |
 | GSA | 🆕 Network Security Lead (INFOSEC) - Office of the Chief Information Officer | C-level | Fort Worth, Texas |  | 0d | [Apply](https://www.linkedin.com/jobs/view/network-security-lead-infosec-office-of-the-chief-information-officer-at-gsa-4498185511) |
 | HumanIT Digital Consulting | 🆕 Chief Technology Officer (Java / Agentic AI), Europe Full Remote (Portugal pref | C-level |  |  | 0d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-java-agentic-ai-europe-full-remote-portugal-pref--united-states--eb8afe9f1b2a9b6485aa6f81d87036eab) |
-| The Emily Program | 🆕 Chief Information Officer | C-level | TEP Management, LLC. (TEPM) | $270K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5502343008) ⚡ |
+| The Emily Program | Chief Information Officer | C-level | TEP Management, LLC. (TEPM) | $270K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5502343008) ⚡ |
 | General Dynamics Information Technology | Software Engineering SME - IR&D / CTO | C-level | Herndon, VA, USA | $215K–$291K | 1d | [Apply](https://www.gdit.com/careers/job/3b6b4d91a/software-engineering-sme-ird-cto/) |
 | Citi (jobs.citi.com) ⭐ | Head of Experience Architecture and Engineering — Chief Architect, Experience Platform Director | C-level | New York, NY, US |  | 1d | [Apply](https://jobs.citi.com/job/new-york/head-of-experience-architecture-and-engineering-chief-architect-experience-platform-director/287/104179663504) |
 | Citi ⭐ | Head of Experience Architecture and Engineering — Chief Architect, Experience Platform Director | C-level | New York New York United States |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Head-of-Experience-Architecture-and-Engineering---Chief-Architect--Experience-Platform-Director_261006078) |
@@ -394,14 +389,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Citigroup Inc | Controls Lead CTO & Technology Infrastructure | C-level | Jersey City, New Jersey |  | 5d | [Apply](https://www.talent.com/view?id=648229422515694369) |
 | Citigroup Inc | Controls Lead CTO & Technology Infrastructure | C-level | New York, New York |  | 5d | [Apply](https://www.talent.com/view?id=648229428703865633) |
 | Confidential | Chief Technology Officer (CTO), Field | C-level | Charlotte, North Carolina |  | 5d | [Apply](https://www.recruit.net/job/chief-technology-officer-cto-field-jobs/3426A597E5DF4CEA) |
-| Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/2ab40b0b-ad46-4a8c-8266-417681646aa7) ⚡ |
-| Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/37d2896f-a754-4433-8d62-48d98c818cd3) ⚡ |
 | Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (Chicago) | C-level | Chicago · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/486ea916-938a-4bd0-9407-2652e5f022cd) ⚡ |
-| Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area) | C-level | San Francisco Bay Area · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/526ee7f9-fe4d-4e69-9fc8-8c410a872f25) ⚡ |
-| Jobgether | SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle) | C-level | Seattle, WA · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/62533046-ecd3-4553-99e2-b66af9bfab7c) ⚡ |
 | Jobgether | AI Research Lab Co-Founder / CTO | C-level | United Arab Emirates · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/e9f179d1-c58f-48f0-9194-65e9693bfc4f) ⚡ |
-| Jobgether | AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/065eb4e1-d4fb-4a2f-89d8-e4ddfb823eca) ⚡ |
-| Jobgether | AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 5d | [Apply](https://jobs.lever.co/jobgether/56958f15-4e94-4f06-a7fe-86a0e42742af) ⚡ |
 | Confidential | Managing Director, Chief Technology Officers Practice, Retained Search | C-level | Houston, Texas |  | 6d | [Apply](https://jooble.org/jdp/-1920013322297237524) |
 | DarrowEverett LLP | Chief Technology Officer | C-level | Providence, Rhode Island |  | 6d | [Apply](https://www.ziprecruiter.com/c/darroweverett/Job/Chief-Technology-Officer/-in-Providence,RI?jid=8821ebc2dcbf4e0e) |
 | Adventhealth | Chief Data and Insights Officer | C-level | ADVENTHEALTH HEADQUARTERS |  | 6d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Chief-Data-and-Insights-Officer_R-0409460-1) |
@@ -843,8 +832,8 @@ _187 older roles in this section are in data/roles.json on the `data` branch._
 | Veho | 🆕 Director, AI Products | Director | New York City Office · Remote | $250K–$300K | 1d | [Apply](https://jobs.ashbyhq.com/veho-tech-inc/49b8f990-d897-4cf7-8eae-84db26efd859) ⚡ |
 | GSK ⭐ | 🆕 Principal (Senior Director), Commercial Enterprise AI Product Mgmt., Field Force Effectiveness | Sr. Director | USA - Pennsylvania - Philadelphia +3 · Remote | $196K–$326K | 1d | [Apply](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/Principal--Senior-Director---Commercial-Enterprise-AI-Product-Mgmt--Field-Force-Effectiveness_449602) |
 | GSK ⭐ | 🆕 Principal (Senior Director), Commercial Enterprise AI Product Mgmt. - Knowledge Foundation and Insights Acceleration | Sr. Director | USA - Pennsylvania - Philadelphia +3 · Remote | $196K–$326K | 1d | [Apply](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/Principal--Senior-Director---Commercial-Enterprise-AI-Product-Mgmt---Knowledge-Foundation-and-Insights-Acceleration_449604) |
-| Verisk | 🆕 Director, Strategic Data Partnerships & Product Strategy | Director | Lehi, UT, United States |  | 1d | [Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4702) |
-| Cushman & Wakefield | 🆕 Director, Data Engineering Delivery | Director | Chatham, New Jersey, USA · Remote |  | 1d | [Apply](https://cw.wd1.myworkdayjobs.com/External/job/Chatham-New-Jersey-USA/Director--Data-Engineering-Delivery_R344991) |
+| Verisk | Director, Strategic Data Partnerships & Product Strategy | Director | Lehi, UT, United States |  | 1d | [Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4702) |
+| Cushman & Wakefield | Director, Data Engineering Delivery | Director | Chatham, New Jersey, USA · Remote |  | 1d | [Apply](https://cw.wd1.myworkdayjobs.com/External/job/Chatham-New-Jersey-USA/Director--Data-Engineering-Delivery_R344991) |
 | Citadel Credit Union | Director Enterprise AI | Director | Exton, PA, USA |  | 1d | [Apply](https://recruiting.ultipro.com/CIT1012CITAD/JobBoard/69156559-163e-4102-92c8-43771e19e8e5/OpportunityDetail?opportunityId=ae2310bf-29b0-401a-8b53-fade636ff429&postingId=b559a047-f3da-44d5-8f00-4be20774a40a) |
 | KPMG | Managing Director, Global AI Operations Lead | MD | Boston, MA, USA |  | 1d | [Apply](https://www.kpmguscareers.com/jobdetail/?jobId=140376) |
 | Waylin Partners | Director - Applied AI | Director | Remote, USA |  | 1d | [Apply](https://waylin-partners-llc.breezy.hr/p/feb95650db0c-director-applied-ai?source=indeed) |
@@ -1363,7 +1352,7 @@ _182 older roles in this section are in data/roles.json on the `data` branch._
 | CBRE | 🆕 D&T Sr. Director, Platform Engineering, CIS | Sr. Director | New York, NY, USA | $230K–$260K | 0d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | CBRE | 🆕 D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Remote, USA | $230K–$260K | 0d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | Rippling | 🆕 Director of Engineering, HRIS Platform | Director | San Francisco, CA, USA | $340K–$378K | 1d | [Apply](https://ats.rippling.com/rippling/jobs/fef11b6a-690d-4391-9a5e-efcd8ee023ba?jobSite=Indeed) |
-| PayNearMe, Inc. | 🆕 VP, Platform Engineering | VP | United States | $290K–$325K | 1d | [Apply](https://job-boards.greenhouse.io/paynearmeinc/jobs/4535029009) ⚡ |
+| PayNearMe, Inc. | VP, Platform Engineering | VP | United States | $290K–$325K | 1d | [Apply](https://job-boards.greenhouse.io/paynearmeinc/jobs/4535029009) ⚡ |
 | Applied Materials | Head of Hardware Engineering – New Product Platform | Head | Santa Clara, CA, USA | $200K–$275K | 1d | [Apply](https://careers.appliedmaterials.com/careers/job/790319879540) |
 | Hilton ⭐ | Director Platform Architecture | Director | Memphis, TN, United States · Remote | $145K–$210K | 1d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230830) |
 | JPMorgan Chase ⭐ | Paymments-Digital Banking-Entitlements & Permissions Platform-Product Manager-Vice President | VP | Palo Alto, CA, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810586) |
@@ -1810,7 +1799,7 @@ _305 older roles in this section are in data/roles.json on the `data` branch._
 | Independence Pet | 🆕 Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 1d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
 | TD | 🆕 Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York | $170K–$225K | 1d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
 | Genesys | 🆕 Director, Transformation Intelligence | Director | Virtual Office (Maryland) +2 |  | 1d | [Apply](https://genesys.wd1.myworkdayjobs.com/Genesys/job/Virtual-Office-Maryland/Director--Transformation-Intelligence_JR113033) |
-| Broadridge | 🆕 VP, Lean Process Transformation | VP | New York, NY |  | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/New-York-NY/VP--Lean-Process-Transformation_JR1088156) |
+| Broadridge | VP, Lean Process Transformation | VP | New York, NY |  | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/New-York-NY/VP--Lean-Process-Transformation_JR1088156) |
 | Rowan | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO Office +1 · Remote | $200K–$250K | 1d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658) ⚡ |
 | Kailera Therapeutics, Inc. | Director, Program Management Regulatory Submissions (opening #2) | Director | US-Remote | $204K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/kailera/jobs/5502984008) ⚡ |
 | Marriott International ⭐ | FLEX Senior Director, Learning - Transformation Initiatives | Sr. Director | Bethesda, MD, United States |  | 1d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26151948) |
@@ -2314,7 +2303,7 @@ _490 older roles in this section are in data/roles.json on the `data` branch._
 | SpaceX ⭐ | Regional Director, Forward Deployed Engineering | Director | New York City, NY | $350K–$400K | 5d | [Apply](https://boards.greenhouse.io/spacex/jobs/8950883002?gh_jid=8950883002) ⚡ |
 | Squarespace | Director of Enterprise Technology | Director | New York City | $256K–$412K | 5d | [Apply](http://www.squarespace.com/about/careers?gh_jid=8429737) ⚡ |
 
-_1406 older roles in this section are in data/roles.json on the `data` branch._
+_1405 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2583,6 +2572,13 @@ _165 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🔒 AI Research Lab Co-Founder / CTO | C-level | Czechia · Remote |  | 5d | Closed |
+| Jobgether | 🔒 Director, Implementation Engineering - Remote (San Francisco Bay Area) | Director | San Francisco Bay Area · Remote |  | 5d | Closed |
+| Jobgether | 🔒 SVP/Director/Global Head/VP/Chief Technology Officer Remote (New York) | C-level | New York, NY · Remote |  | 5d | Closed |
+| Jobgether | 🔒 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Boston) | C-level | Boston, MA · Remote |  | 5d | Closed |
+| Jobgether | 🔒 SVP/Director/Global Head/VP/Chief Technology Officer Remote (San Francisco Bay Area) | C-level | San Francisco Bay Area · Remote |  | 5d | Closed |
+| Jobgether | 🔒 AI Research Lab Co-Founder / CTO | C-level | Slovenia · Remote |  | 5d | Closed |
+| Jobgether | 🔒 SVP/Director/Global Head/VP/Chief Technology Officer Remote (Seattle) | C-level | Seattle, WA · Remote |  | 5d | Closed |
 | Santander ⭐ | 🔒 VP,  Murex Application Development | VP | Madison Ave Corp |  | 17d | Closed |
 | Anduril Industries | 🔒 Head of Production, Imaging | Head | Waltham, Massachusetts, United States | $261K–$346K | 52d | Closed |
 | Moog, Inc | 🔒 Global Digital Workplace and End-User Services Director | Director | Buffalo, NY |  | 12d | Closed |
@@ -2876,13 +2872,6 @@ _165 older roles in this section are in data/roles.json on the `data` branch._
 | Newcode.ai | 🔒 Head of Forward Deployed Engineering | Head | Chicago, IL, USA |  | 33d | Closed |
 | NTT DATA | 🔒 Managing Director, Data & AI | MD | Baltimore, MD, USA | $150K–$350K | 33d | Closed |
 | Statara Solutions | 🔒 Director, Data Solutions & Engineering | Director | USA · Remote |  | 33d | Closed |
-| Stellantis | 🔒 Director, AI/ML Engineering | Director | Auburn Hills, MI, USA |  | 33d | Closed [alt](https://careers.stellantis.com/job/24097833/director-ai-ml-engineering/) |
-| Stellantis | 🔒 Baltimore Transformation Center Director | Director | Baltimore, MD, USA |  | 33d | Closed [alt](https://careers.stellantis.com/job/24097842/baltimore-transformation-center-director/) |
-| American Physical Society | 🔒 Chief digital information officer; CDIO | C-level | New York, New York | $290K–$395K | 35d | Closed |
-| Averro | 🔒 Staff Vice President, Technology Operations | VP | Washington, District of Columbia | $185K–$215K | 34d | Closed |
-| Caturus | 🔒 Head of IT & Cybersecurity for Enterprise Transformation | Head | Houston, Texas | $180K–$280K | 34d | Closed |
-| Confidential | 🔒 Vice Chancellor for Information Technology Services and Chief Information Officer - Confidential | C-level | Greensboro, North Carolina |  | 35d | Closed |
-| Harrison Clarke | 🔒 Chief Technology Officer | C-level | Richmond, Virginia |  | 35d | Closed |
 
 </details>
 

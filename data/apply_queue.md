@@ -145,8 +145,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 139 | 66 | CBRE | [D&T Sr. Director, Platform Engineering, CIS](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) | New Orleans, LA, USA | $260,000 | via job board |  |
 | 140 | 66 | CBRE | [D&T Sr. Director, Platform Engineering, CIS](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) | Philadelphia, PA, USA | $260,000 | via job board |  |
 | 141 | 66 | CBRE | [D&T Sr. Director, Platform Engineering, CIS](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) | New York, NY, USA | $260,000 | via job board |  |
-| 142 | 66 | FranklinCovey | [Director of Engineering](https://apply.clearcompany.com/franklincovey?jobId=4f02121c-48a1-5122-ae47-35495a1b0cf2&source=JB-1014) | Remote, USA | $250,000 | via job board |  |
-| 143 | 66 | CBRE | [D&T Sr. Director, Platform Engineering, CIS](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) | Miami, FL, USA | $260,000 | via job board |  |
+| 142 | 66 | CBRE | [D&T Sr. Director, Platform Engineering, CIS](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) | Miami, FL, USA | $260,000 | via job board |  |
+| 143 | 66 | FranklinCovey | [Director of Engineering](https://apply.clearcompany.com/franklincovey?jobId=4f02121c-48a1-5122-ae47-35495a1b0cf2&source=JB-1014) | Remote, USA | $250,000 | via job board |  |
 | 144 | 65 | The Emily Program | [Chief Information Officer](https://job-boards.greenhouse.io/the858emily123program/jobs/5502343008) | TEP Management, LLC. (TEPM) | $300,000 | ⚡ quick form | 17 |
 | 145 | 65 | Baystate Administrative Svc | [Chief Data and AI Officer](https://baystatehealth.wd12.myworkdayjobs.com/en-US/External_Careers/job/Springfield-Massachusetts/Chief-Data-and-AI-Officer_R46404) | Springfield, Massachusetts |  | account |  |
 | 146 | 65 | Providence | [Director IS Applications Engineering - Oracle Cloud EPM and Reporting](https://providence.jobs/839D0953705C4520B26DF0A2CBBEDBAF/job/?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed) | Irvine, CA, USA | $308,568 | via job board |  |
@@ -236,8 +236,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 230 | 61 | Berkley Accident and Health (a Berkley Company) | [VP, Technology and Data Solutions](https://www.linkedin.com/jobs/view/vp-technology-and-data-solutions-at-berkley-accident-and-health-a-berkley-company-4473559418) | Marlborough, Massachusetts | $225,000 | via job board |  |
 | 231 | 61 | HomeServe USA | [Director of IT, Integration and Middleware](https://recruiting.ultipro.com/HOM1007HSUC/JobBoard/04366c17-7ee4-499a-a9e9-38ae46d03ef6/OpportunityDetail?opportunityId=5c5d6551-0477-4791-81a1-daf8fae21ca0&postingId=5cf8a2af-7d2f-4c45-9421-1e26dcc47537) | Norwalk, CT, USA | $210,123 | via job board |  |
 | 232 | 61 | Bausch + Lomb | [Director, Software Engineering & Connected Devices](https://careers.bauschlomb.com/job/US-MO-Saint-Louis-Kirkwood-Director%2C-Software-Engineering-&-Connected-Devices-OH/1379353457/) | St. Louis, MO, USA | $250,000 | via job board |  |
-| 233 | 61 | OnTrac | [Director of Software Development (HYBRID / Remote)](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) | Miami, FL, USA | $270,000 | via job board |  |
-| 234 | 61 | OnTrac | [Director of Software Development (HYBRID / Remote)](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) | Louisville, KY, USA | $270,000 | via job board |  |
+| 233 | 61 | OnTrac | [Director of Software Development (HYBRID / Remote)](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) | Louisville, KY, USA | $270,000 | via job board |  |
+| 234 | 61 | OnTrac | [Director of Software Development (HYBRID / Remote)](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) | Miami, FL, USA | $270,000 | via job board |  |
 | 235 | 60 | Apex Technology, Inc. | [VP, Engineering](https://jobs.ashbyhq.com/apex-technology-inc/79c4e137-2541-41a6-b10a-25ed33ae51d6) | Los Angeles | $350,000 | ⚡ quick form |  |
 | 236 | 60 | ATOMS Careers page | [Finance Data Engineering Director](https://job-boards.greenhouse.io/cssmerge/jobs/8971328002) | San Francisco, CA | $250,000 | ⚡ quick form | 5 |
 | 237 | 60 | Atoms | [Finance Data Engineering Director](https://job-boards.greenhouse.io/atoms/jobs/8967951002) | San Francisco, CA | $250,000 | ⚡ quick form | 5 |
@@ -302,8 +302,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 296 | 56 | Jobgether | [Head of Data Science](https://jobs.lever.co/jobgether/668231ff-599e-437e-8254-30baeb76b59f) | US |  | ⚡ quick form |  |
 | 297 | 56 | JustMarkets | [Head of Product Engineering](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5056949101) | Remote |  | ⚡ quick form | 3 |
 | 298 | 56 | Jobgether | [Global Business Office Director - Power Infrastructure](https://jobs.lever.co/jobgether/43926ccb-e048-4283-9b3b-a49e757d4732) | US | $235,000 | ⚡ quick form |  |
-| 299 | 56 | Clearway Energy | [Managing Director, Fleet Reliability](https://job-boards.greenhouse.io/clearwayjobs/jobs/5312308007) | Scottsdale, Arizona, United States | $250,000 | ⚡ quick form | 23 |
-| 300 | 56 | Flagship Pioneering, Inc. | [Senior Director, Head of Computational Biology Omics and Data Science](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8967149002?gh_jid=8967149002) | Cambridge, MA USA | $294,250 | ⚡ quick form | 6 |
+| 299 | 56 | Flagship Pioneering, Inc. | [Senior Director, Head of Computational Biology Omics and Data Science](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8967149002?gh_jid=8967149002) | Cambridge, MA USA | $294,250 | ⚡ quick form | 6 |
+| 300 | 56 | Beeline Medicines | [Director, Regulatory Information Management and Technology Transformation](https://job-boards.greenhouse.io/beelinemedicines/jobs/4531186009) | Cambridge, Massachusetts, United States | $258,500 | ⚡ quick form | 7 |
 
 ## Houston area (13)
 

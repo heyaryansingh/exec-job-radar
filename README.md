@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,102 open roles** at **2,228 companies** · **159 new in the last 24 hours** · 12,059 company career sites watched · updated hourly · last update Dec 05, 2026 01:45 AM ET
+**6,104 open roles** at **2,229 companies** · **160 new in the last 24 hours** · 12,059 company career sites watched · updated hourly · last update Dec 05, 2026 02:50 AM ET
 
-By level: Director 3282 · VP 1002 · Sr. Director 835 · Head 410 · C-level 204 · EVP/SVP 160 · ED 140 · MD 67
+By level: Director 3282 · VP 1004 · Sr. Director 835 · Head 410 · C-level 204 · EVP/SVP 160 · ED 140 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (159)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (160)](#new-in-the-last-24-hours)
 - [🤠 Houston area (189)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (431)](#security-risk-technology)
@@ -45,7 +45,7 @@ By level: Director 3282 · VP 1002 · Sr. Director 835 · Head 410 · C-level 20
 - [☁️ Cloud & Infrastructure (552)](#cloud-infrastructure)
 - [🏛️ Architecture (185)](#architecture)
 - [🔄 Transformation & Delivery (737)](#transformation-delivery)
-- [🛠️ Engineering & Software (1648)](#engineering-software)
+- [🛠️ Engineering & Software (1650)](#engineering-software)
 - [📌 Other Senior Roles (414)](#other-senior-roles)
 - [🔒 Recently closed (1222)](#recently-closed)
 - Daily digests: [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md)
@@ -56,6 +56,9 @@ By level: Director 3282 · VP 1002 · Sr. Director 835 · Head 410 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Denver, CO, USA | $180K–$270K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
+| Makana Partners | 🆕 VP of Engineering | VP | Kanda, WY, USA |  | 0d | [Apply](https://makanapartners.com/job-details.html?job=vp-of-engineering&id=3157438) |
+| Osaic | 🆕 VP FP Workplace Technology | VP | Atlanta, GA, USA | $200K–$210K | 0d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
 | Binary Defense | 🆕 SOC Director - REMOTE | Director | Houston, TX, USA · Remote |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713074/Binary-Defense/SOC-Director-REMOTE?source=Indeed_Feed) |
 | Logic, Inc. | 🆕 Engagement Director - Warehouse Management Systems (WMS) | Director | Houston, TX, USA | $151K–$434K | 0d | [Apply](https://www.accenture.com/us-en/careers/jobdetails?id=R00373292_en&title=Engagement+Director+-+Warehouse+Management+Systems+%28WMS%29) |
 | OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Bethel, PA, USA | $180K–$270K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
@@ -191,7 +194,6 @@ By level: Director 3282 · VP 1002 · Sr. Director 835 · Head 410 · C-level 20
 | Amtech | 🆕 Chief Technology Officer | C-level | Tempe, AZ, USA |  | 1d | [Apply](https://amtechsystems.recruiterbox.com/jobs/fk0z4wg?fjb_hash=ezLpq610) |
 | TELEWORLD SOLUTIONS INC | 🆕 Vice President - Infrastructure Deployment & Fiber | VP | Chantilly, VA, USA |  | 1d | [Apply](https://careers-teleworldsolutions.icims.com/jobs/4062/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Jobgether | 🆕 Vice President Digital Platforms and Engineering | VP | US · Remote | $191K–$235K | 1d | [Apply](https://jobs.lever.co/jobgether/44bc36f9-2906-413a-a52b-a20ac563ac1b) ⚡ |
-| Jobgether | 🆕 VP, Software Engineering & Delivery | VP | US · Remote | $260K–$280K | 1d | [Apply](https://jobs.lever.co/jobgether/3d25ec2a-aea5-4fe4-bfa9-08284f85debd) ⚡ |
 | Visa | 🆕 Director Data Analytics Delivery & AI - VCA X | Director | IN - Bengaluru, India |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director-Data-Analytics-Delivery---AI---VCA-X_REF088852W-1) |
 | Visa | 🆕 Director, Risk M&A Diligence & Integration | Director | US - San Francisco, CA |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Director--Risk-M-A-Diligence---Integration_REF091138W-1) |
 | Visa | 🆕 Director, Enterprise Data Products & Analytics | Director | US - Foster City, CA |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--Enterprise-Data-Products---Analytics_REF091240W) |
@@ -214,7 +216,6 @@ By level: Director 3282 · VP 1002 · Sr. Director 835 · Head 410 · C-level 20
 | Haleon | 🆕 Head of Software Development Commercial Excellence | Head | Poznan Business Garden |  | 3d | [Apply](https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Poznan-Business-Garden/Head-of-Software-Development-Commercial-Excellence_549274-1) |
 | Confidential | 🆕 Senior Vice President of IT Operations | EVP/SVP | Portland, Oregon |  | 3d | [Apply](https://www.talent.com/view?id=648621045123520187) |
 | SailPoint Technologies Holdings, Inc. | 🆕 VP, Enterprise AI & Technology Transformation | VP | Houston, Texas | $215K–$362K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5681286528/e/) |
-| CVS Health ⭐ | 🆕 Lead Director - Data Engineering & Platforms | Director | Work At Home-Texas +6 · Remote |  | 3d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Texas/Lead-Director---Data-Engineering---Platforms_R1091699) |
 
 <a name="houston-area"></a>
 
@@ -993,7 +994,7 @@ _181 older roles in this section are in data/roles.json on the `data` branch._
 | BlackLine | Director, Data & AI | Director |  |  | 2d | [Apply](https://blackline.wd108.myworkdayjobs.com/en-US/BlackLineCareers/job/Director--Software-Engineering_001822) |
 | MassMutual ⭐ | Master Data Management & Operations Director | Director | 2 Locations |  | 2d | [Apply](https://massmutual.wd1.myworkdayjobs.com/en-US/mmcareers/job/Springfield-MA/Master-Data-Management---Operations-Director_R21198-1) |
 | SailPoint Technologies Holdings, Inc. | 🆕 VP, Enterprise AI & Technology Transformation | VP | Houston, Texas | $215K–$362K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5681286528/e/) |
-| CVS Health ⭐ | 🆕 Lead Director - Data Engineering & Platforms | Director | Work At Home-Texas +6 · Remote |  | 3d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Texas/Lead-Director---Data-Engineering---Platforms_R1091699) |
+| CVS Health ⭐ | Lead Director - Data Engineering & Platforms | Director | Work At Home-Texas +6 · Remote |  | 3d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Texas/Lead-Director---Data-Engineering---Platforms_R1091699) |
 | Everfox | Vice President, Mission AI | VP | USA_VA_Herndon |  | 3d | [Apply](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/Senior-Director--Mission-AI_JR500802) |
 | Ares Insurance Solutions | Vice President, AI Engineering | VP | New York, NY | $225K–$250K | 3d | [Apply](https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Senior-Associate--AI-Engineering_R8773) |
 | Cisco | Director, AI Engineering | Director | San Jose, California, US |  | 3d | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Director--AI-Engineering_2032819) |
@@ -1885,7 +1886,7 @@ _302 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | 🆕 Technology Delivery Director (req 261013046) | Director | Irving Texas United States |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology-Delivery-Director_261013046-1) |
 | Renesas | 🆕 Director, Digital Design & Verification | Director | Chandler, Arizona, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165243960-director-digital-design-verification-) ⚡ |
 | Jobgether | 🆕 Director of Program Management Office | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/7a5ea7cd-4ad2-413e-aafd-bccf83963f38) ⚡ |
-| Jobgether | 🆕 VP, Software Engineering & Delivery | VP | US · Remote | $260K–$280K | 1d | [Apply](https://jobs.lever.co/jobgether/3d25ec2a-aea5-4fe4-bfa9-08284f85debd) ⚡ |
+| Jobgether | VP, Software Engineering & Delivery | VP | US · Remote | $260K–$280K | 1d | [Apply](https://jobs.lever.co/jobgether/3d25ec2a-aea5-4fe4-bfa9-08284f85debd) ⚡ |
 | factory | Head of Digital Natives | Head | San Francisco, CA |  | 1d | [Apply](https://jobs.ashbyhq.com/factory/112758b1-52cf-459a-b2cc-b07ceca061fd) ⚡ |
 | Coca-Cola ⭐ | 🆕 Senior Director II, RGM Retail Strategy & Digital Capabilities | Sr. Director | US - GA - Atlanta |  | 2d | [Apply](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Senior-Director-II--RGM-Retail-Strategy---Digital-Capabilities_R-149739) |
 | Fiserv ⭐ | 🆕 Director of Product for Digital Currencies | Director | 2 Locations |  | 2d | [Apply](https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Dublin-Ireland/Director-of-Product-for-Digital-Currencies_R-10407485) |
@@ -2126,6 +2127,9 @@ _487 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Denver, CO, USA | $180K–$270K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
+| Makana Partners | 🆕 VP of Engineering | VP | Kanda, WY, USA |  | 0d | [Apply](https://makanapartners.com/job-details.html?job=vp-of-engineering&id=3157438) |
+| Osaic | 🆕 VP FP Workplace Technology | VP | Atlanta, GA, USA | $200K–$210K | 0d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
 | OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Bethel, PA, USA | $180K–$270K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
 | OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Phoenix, AZ, USA | $180K–$270K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
 | Osaic | 🆕 VP FP Workplace Technology | VP | Saint Petersburg, FL, USA | $200K–$210K | 0d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
@@ -2239,7 +2243,7 @@ _487 older roles in this section are in data/roles.json on the `data` branch._
 | Central York School District | Assistant Director of Technology | Director | York, PA, USA | $87K–$252K | 3d | [Apply](https://www.applitrack.com/cysd/onlineapp/default.aspx?all=1&AppliTrackJobId=3895) |
 | Deckers Brands | Director, Quality Engineering | Director | CA, USA · Remote | $155K–$209K | 3d | [Apply](https://deckers.wd5.myworkdayjobs.com/en-US/Deckers/job/US---California-Remote/Director--Quality-Engineering_22172) |
 | Puma | Director Technology Service Management & Governance Solutions | Director | PUMA Way Headquarters |  | 3d | [Apply](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Director-Technology-Service-Management---Governance-Solutions_R44698) |
-| Marriott International ⭐ | Director of Engineering (req 26157672) | Director | Lexington, KY, United States |  | 3d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26157672) |
+| Marriott International ⭐ | Director of Engineering (opening #2) | Director | Lexington, KY, United States |  | 3d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26157672) |
 | Goldmark Property Management | Director of IT | Director | Fargo, ND, USA |  | 3d | [Apply](https://jobs.dayforcehcm.com/en-US/goldmark/CANDIDATEPORTAL/jobs/10147) |
 | OnTrac | Director of Software Development | Director | Remote, USA | $180K–$270K | 3d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/79988) |
 | RE Build | Director – Forward Deployed Engineering | Director | Remote, USA |  | 3d | [Apply](https://grnh.se/uzy43zvy5us) |
@@ -2373,11 +2377,8 @@ _487 older roles in this section are in data/roles.json on the `data` branch._
 | University of Virginia | Head of Technical Services, Special Collections | Head | Charlottesville, Virginia, United States o |  | 5d | [Apply](https://careers.uvahealth.org/us/en/job/UOVUNIUSR0088681EXTERNALENUS) |
 | Lakeshore Learning Materials | Senior Director / Vice President Global Engineering (Onsite) (req 744000164353192) | VP | Carson, CA, us | $175K–$285K | 5d | [Apply](https://jobs.smartrecruiters.com/Lakeshore/744000164353192-senior-director-vice-president-global-engineering-onsite-) ⚡ |
 | Morgan Stanley ⭐ | Director, Strategic Software Sourcing | Director | Dallas, Texas, United States of America |  | 5d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/Dallas-Texas-United-States-of-America/Software-Sourcing-Manager_PT-JR045584) |
-| Fannie Mae | IT Audit Senior Director – Integrated IT Audits | Sr. Director | 3 Locations |  | 5d | [Apply](https://fanniemae.wd1.myworkdayjobs.com/en-US/FannieMaeCareers/job/Reston-VA/AKA-IT-Audit-Senior-Director---Integrated-IT-Audits_JR3061) |
-| Modernizing Medicine, Inc. | Director, Software Engineering | Director | Boca Raton, FL |  | 5d | [Apply](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Director--Software-Engineering_R5356) |
-| Vega | Head of Engineering | Head | New York, NY · Remote |  | 5d | [Apply](https://jobs.ashbyhq.com/vegatech/99d964ba-d1bb-4a88-9688-edb2c7a9ffb9) ⚡ |
 
-_1398 older roles in this section are in data/roles.json on the `data` branch._
+_1400 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2646,6 +2647,7 @@ _164 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marriott International ⭐ | 🔒 Director of Engineering | Director | Lexington, KY, United States |  | 46d | Closed |
 | American Express | 🔒 Director - Financial Crimes Investigation Data | Director | New York, NY, United States |  | 4d | Closed |
 | Clearway Energy | 🔒 Managing Director, Fleet Reliability | MD | Scottsdale, Arizona, United States | $225K–$250K | 3d | Closed |
 | GE Vernova ⭐ | 🔒 Directeur / Directrice - Cybersécurité et conformité, Wind DT (h/f), Wind DT Cyber and Compliance Director | Director | Remote |  | 10d | Closed |
@@ -2945,7 +2947,6 @@ _164 older roles in this section are in data/roles.json on the `data` branch._
 | Viventium Software | 🔒 VP, Information Technology | VP | Remote |  | 35d | Closed |
 | CVS Health (Phenom) ⭐ | 🔒 Lead Director - Network and Data Center Engineering | Director | 161 Avenue of the Americas, New York, New  |  | 33d | Closed |
 | CVS Health (Phenom) ⭐ | 🔒 Executive Director, VBC Analytics Shared Services, Reporting & Technology | ED | 151 Farmington Avenue, Hartford, Connectic |  | 33d | Closed |
-| Eli Lilly | 🔒 Senior Director, Engineering - Advanced Therapies | Sr. Director | Lebanon, Indiana, United States of America |  | 33d | Closed |
 
 </details>
 

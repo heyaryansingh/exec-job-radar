@@ -28,25 +28,25 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,112 open roles** at **2,233 companies** · **149 new in the last 24 hours** · 12,061 company career sites watched · updated hourly · last update Dec 05, 2026 07:32 AM ET
+**6,114 open roles** at **2,233 companies** · **146 new in the last 24 hours** · 12,061 company career sites watched · updated hourly · last update Dec 05, 2026 08:30 AM ET
 
-By level: Director 3282 · VP 1007 · Sr. Director 836 · Head 411 · C-level 207 · EVP/SVP 160 · ED 140 · MD 67
+By level: Director 3283 · VP 1007 · Sr. Director 837 · Head 411 · C-level 207 · EVP/SVP 160 · ED 140 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (149)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (146)](#new-in-the-last-24-hours)
 - [🤠 Houston area (190)](#houston-area)
 - [👑 Executive Technology Leadership (215)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (433)](#security-risk-technology)
-- [🧠 Data & AI (1491)](#data-ai)
+- [🧠 Data & AI (1492)](#data-ai)
 - [🚦 Reliability & Operations (432)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (554)](#cloud-infrastructure)
 - [🏛️ Architecture (185)](#architecture)
 - [🔄 Transformation & Delivery (737)](#transformation-delivery)
 - [🛠️ Engineering & Software (1651)](#engineering-software)
-- [📌 Other Senior Roles (414)](#other-senior-roles)
+- [📌 Other Senior Roles (415)](#other-senior-roles)
 - [🔒 Recently closed (1225)](#recently-closed)
 - Daily digests: [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md)
 
@@ -190,16 +190,13 @@ By level: Director 3282 · VP 1007 · Sr. Director 836 · Head 411 · C-level 20
 | Citi ⭐ | 🆕 Technology Delivery Director (req 261013046) | Director | Irving Texas United States |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology-Delivery-Director_261013046-1) |
 | Snap ⭐ | 🆕 Director, ML & AI Platform Engineering | Director | Los Angeles, California +2 | $334K–$500K | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Director--ML---AI-Platform-Engineering_R0047688-1) |
 | Renesas | 🆕 Director, Digital Design & Verification | Director | Chandler, Arizona, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165243960-director-digital-design-verification-) ⚡ |
-| Alvarez & Marsal | 🆕 Director, AI Marketplace | Director | New York, NY, USA | $190K–$215K | 1d | [Apply](https://careers.alvarezandmarsal.com/en/jobs/18541794-director-ai-marketplace?tm_job=202605586-OTHLOC-Cz2bYfwu&tm_event=view&tm_company=47710) |
-| NetApp | 🆕 Director, Software Engineer | Director | San Jose, CA, USA | $293K–$339K | 1d | [Apply](https://careers.netapp.com/job/san-jose/director-software-engineer/27600/104161584000) |
-| White Lodging | 🆕 Program Director, AI and Data | Director | Merrillville, IN, USA |  | 1d | [Apply](https://careers.whitelodging.com/en/jobs/18545358-program-director-ai-and-data?tm_job=75-INFOR-28513&tm_event=view&tm_company=95241) |
-| Voyager Technologies, Inc. | 🆕 Senior Director, Advanced Technology | Sr. Director | Los Angeles, CA +1 | $225K–$275K | 1d | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530745009) ⚡ |
-| Viavisolutions | 🆕 Director / Sr. Principal Architect Silicon Photonics | Director | Ottawa, CAN +2 |  | 1d | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Ottawa-CAN/Director---Sr-Principal-Architect-Silicon-Photonics_260005339-1) |
+| Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 2d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
 | Visa | 🆕 Director Data Analytics Delivery & AI - VCA X | Director | IN - Bengaluru, India |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director-Data-Analytics-Delivery---AI---VCA-X_REF088852W-1) |
 | Visa | 🆕 Director, Risk M&A Diligence & Integration | Director | US - San Francisco, CA |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Director--Risk-M-A-Diligence---Integration_REF091138W-1) |
 | Visa | 🆕 Director, Enterprise Data Products & Analytics | Director | US - Foster City, CA |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--Enterprise-Data-Products---Analytics_REF091240W) |
 | Coca-Cola ⭐ | 🆕 Senior Director II, RGM Retail Strategy & Digital Capabilities | Sr. Director | US - GA - Atlanta |  | 2d | [Apply](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Senior-Director-II--RGM-Retail-Strategy---Digital-Capabilities_R-149739) |
 | Maxar | 🆕 Director, Data Architecture & Engineering Lead | Director | Remote (United States) |  | 2d | [Apply](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Director--Data-Architecture---Engineering-Lead_R24917) |
+| Vertex Pharmaceuticals | 🆕 Director, AI Product Delivery Owner (req REQ-30770) | Director | Boston, MA | $219K–$329K | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1) |
 | HNTB Corporation | 🆕 Transit Architecture Project Director - East Region | Director | New York, NY |  | 3d | [Apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/New-York-NY/Transit-Architecture-Project-Director---East-Region_R-32601-1) |
 | HNTB Corporation | 🆕 Transit Architecture Project Director - West Region | Director | Los Angeles, CA (Figueroa Street) |  | 3d | [Apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Los-Angeles-CA-Figueroa-Street/Transit-Architecture-Project-Director---West-Region_R-32611) |
 | Neros Technologies | 🆕 Head of IT | Head | Torrance, California, United States | $210K–$293K | 3d | [Apply](https://job-boards.greenhouse.io/nerostechnologies/jobs/5313863007) ⚡ |
@@ -915,8 +912,8 @@ _183 older roles in this section are in data/roles.json on the `data` branch._
 | Comcast (CC) of Willow Grove | 🆕 🔁 Executive Director, Data & AI Governance, Architecture and Products | ED | West Chester, PA, USA | $296K–$464K | 1d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Data---AI-Governance--Architecture-and-Products_R447890) |
 | Comcast (CC) of Willow Grove | 🆕 🔁 Executive Director, Data & AI Governance, Architecture and Products | ED | Philadelphia, PA, USA | $296K–$464K | 1d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Data---AI-Governance--Architecture-and-Products_R447890) |
 | Snap ⭐ | 🆕 Director, ML & AI Platform Engineering | Director | Los Angeles, California +2 | $334K–$500K | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Director--ML---AI-Platform-Engineering_R0047688-1) |
-| Alvarez & Marsal | 🆕 Director, AI Marketplace | Director | New York, NY, USA | $190K–$215K | 1d | [Apply](https://careers.alvarezandmarsal.com/en/jobs/18541794-director-ai-marketplace?tm_job=202605586-OTHLOC-Cz2bYfwu&tm_event=view&tm_company=47710) |
-| White Lodging | 🆕 Program Director, AI and Data | Director | Merrillville, IN, USA |  | 1d | [Apply](https://careers.whitelodging.com/en/jobs/18545358-program-director-ai-and-data?tm_job=75-INFOR-28513&tm_event=view&tm_company=95241) |
+| Alvarez & Marsal | Director, AI Marketplace | Director | New York, NY, USA | $190K–$215K | 1d | [Apply](https://careers.alvarezandmarsal.com/en/jobs/18541794-director-ai-marketplace?tm_job=202605586-OTHLOC-Cz2bYfwu&tm_event=view&tm_company=47710) |
+| White Lodging | Program Director, AI and Data | Director | Merrillville, IN, USA |  | 1d | [Apply](https://careers.whitelodging.com/en/jobs/18545358-program-director-ai-and-data?tm_job=75-INFOR-28513&tm_event=view&tm_company=95241) |
 | BNY ⭐ | Vice President, Client Service Data Insights & Analytics | VP | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82985) |
 | Alvarez & Marsal | Director, AI Marketplace | Director | Washington, DC, USA | $190K–$215K | 1d | [Apply](https://careers.alvarezandmarsal.com/en/jobs/18541793-director-ai-marketplace?tm_job=202605586-OTHLOC-CG2bYfwB&tm_event=view&tm_company=47710) |
 | Green Dream Earth | Senior Program / Portfolio Director – Data, Analytics & Cloud | Director | Charlotte, NC, USA | $146K–$255.84M | 1d | [Apply](https://www.indeed.com/viewjob?jk=fe22f6e3c90089d3) |
@@ -989,6 +986,7 @@ _183 older roles in this section are in data/roles.json on the `data` branch._
 | Meta | Director, Data Engineering | Director | New York, NY, USA | $253K–$314K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005diHUAQ_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1788234746348915%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D68dc034c-ee6d-11f1-9f17-e3746c20238f%26rx_job%3Da1KiE0000005diHUAQ_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000404Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | BlackLine | Director, Data & AI | Director |  |  | 2d | [Apply](https://blackline.wd108.myworkdayjobs.com/en-US/BlackLineCareers/job/Director--Software-Engineering_001822) |
 | MassMutual ⭐ | Master Data Management & Operations Director | Director | 2 Locations |  | 2d | [Apply](https://massmutual.wd1.myworkdayjobs.com/en-US/mmcareers/job/Springfield-MA/Master-Data-Management---Operations-Director_R21198-1) |
+| Vertex Pharmaceuticals | 🆕 Director, AI Product Delivery Owner (req REQ-30770) | Director | Boston, MA | $219K–$329K | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1) |
 | SailPoint Technologies Holdings, Inc. | VP, Enterprise AI & Technology Transformation | VP | Houston, Texas | $215K–$362K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5681286528/e/) |
 | CVS Health ⭐ | Lead Director - Data Engineering & Platforms | Director | Work At Home-Texas +6 · Remote |  | 3d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Texas/Lead-Director---Data-Engineering---Platforms_R1091699) |
 | Everfox | Vice President, Mission AI | VP | USA_VA_Herndon |  | 3d | [Apply](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/Senior-Director--Mission-AI_JR500802) |
@@ -1141,9 +1139,8 @@ _183 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | Data Scientist Lead - Vice President | VP | Jersey City, NJ, United States |  | 8d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812720) |
 | Citi ⭐ | Senior Architect - Java and Generative AI - Vice President | VP | 1/124, SHIVAJI GARDENS, MOONLI |  | 8d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/1124-SHIVAJI-GARDENS-MOONLI/Senior-Architect---Java-and-Generative-AI---Vice-President_261005422) |
 | Citi (jobs.citi.com) ⭐ | Risk Data Management and Reporting - Vice President | VP | Gurgaon, HR, IN |  | 8d | [Apply](https://jobs.citi.com/job/gurgaon/risk-data-management-and-reporting-vice-president/287/103869656640) |
-| JPMorgan Chase ⭐ | Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 8d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810684) |
 
-_1241 older roles in this section are in data/roles.json on the `data` branch._
+_1242 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1672,7 +1669,7 @@ _304 older roles in this section are in data/roles.json on the `data` branch._
 | PwC | 🆕 Banking Transformation - Technology Modernization & Architecture - Director | Director | GA-Atlanta |  | 1d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS778453WDEXTERNALENUS) |
 | Amazon ⭐ | 🆕 Head of Solutions Architecture, DHS, Infra, Justice | Head | Arlington, Virginia, USA |  | 1d | [Apply](https://www.amazon.jobs/en/jobs/10620909/head-of-solutions-architecture-dhs-infra-justice) |
 | BNY ⭐ | 🆕 Senior Director, Solution Architect | Sr. Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84014) |
-| Viavisolutions | 🆕 Director / Sr. Principal Architect Silicon Photonics | Director | Ottawa, CAN +2 |  | 1d | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Ottawa-CAN/Director---Sr-Principal-Architect-Silicon-Photonics_260005339-1) |
+| Viavisolutions | Director / Sr. Principal Architect Silicon Photonics | Director | Ottawa, CAN +2 |  | 1d | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Ottawa-CAN/Director---Sr-Principal-Architect-Silicon-Photonics_260005339-1) |
 | Barclays | Head of Architecture & Modernization – US Consumer Bank | Head | Whippany, NJ, USA | $220K–$300K | 1d | [Apply](https://search.jobs.barclays/job/whippany/head-of-architecture-and-modernization-us-consumer-bank/13015/104147275136) |
 | SHI International | Sr. Director - Solution Architecture & Governance MWS | Sr. Director | Remote, USA | $245K–$305K | 1d | [Apply](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---TX---Home-Office/Sr-Director---Solution-Architecture---Governance-MWS_JR4176) |
 | ASSA ABLOY Group | Director, IT Enterprise Architecture | Director | Carrollton, TX, USA |  | 1d | [Apply](https://assaabloy.jobs2web.com/job/Carrollton-Director%2C-IT-Enterprise-Architecture-TX-75006/1463192733/) |
@@ -2158,8 +2155,8 @@ _487 older roles in this section are in data/roles.json on the `data` branch._
 | Five Below | 🆕 Director of Software Engineering – Corporate Systems | Director | Remote, California, United States of Ameri |  | 1d | [Apply](https://careers.fivebelow.com/us/en/job/FBNFBJUSJR103877EXTERNALENUS) |
 | Snowflake ⭐ | 🆕 Director, Solution Engineering (Majors) | Director | DE-Berlin-Trion Building |  | 1d | [Apply](https://jobs.ashbyhq.com/snowflake/410d8092-640b-47f5-aa0c-e8cebdd093ad) ⚡ |
 | Icfcjb | 🆕 Director of Quality Control Engineering | Director | Torrance, CA, United States | $203K–$254K | 1d | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99119416) |
-| NetApp | 🆕 Director, Software Engineer | Director | San Jose, CA, USA | $293K–$339K | 1d | [Apply](https://careers.netapp.com/job/san-jose/director-software-engineer/27600/104161584000) |
-| Voyager Technologies, Inc. | 🆕 Senior Director, Advanced Technology | Sr. Director | Los Angeles, CA +1 | $225K–$275K | 1d | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530745009) ⚡ |
+| NetApp | Director, Software Engineer | Director | San Jose, CA, USA | $293K–$339K | 1d | [Apply](https://careers.netapp.com/job/san-jose/director-software-engineer/27600/104161584000) |
+| Voyager Technologies, Inc. | Senior Director, Advanced Technology | Sr. Director | Los Angeles, CA +1 | $225K–$275K | 1d | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530745009) ⚡ |
 | Chambers County Public Hospital District No 1 | IT DIRECTOR | Director | Anahuac, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709221/Chambers-County-Public-Hospital/IT-DIRECTOR?source=Indeed_Feed) |
 | DoorDash ⭐ | Director of Engineering, Search | Director | San Francisco, CA +2 | $269K–$395K | 1d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8444929) ⚡ |
 | Aspen Technology | Director, Project Engineering | Director | 4 Locations |  | 1d | [Apply](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Reading/Director--Project-Engineering_R9339) |
@@ -2389,6 +2386,7 @@ _1401 older roles in this section are in data/roles.json on the `data` branch._
 | Gen Digital Inc. | 🆕 Director, Red Team - Penetration Testing | Director | USA - Remote |  | 1d | [Apply](https://jobs.ashbyhq.com/gen-digital/3fc3a53d-45e3-4209-8e3f-409c6a61f5c3) ⚡ |
 | Docker | 🆕 Director, Partner Solution Engineer | Director | Canada +1 · Remote | $226K–$323K | 1d | [Apply](https://jobs.ashbyhq.com/docker/3458c40b-e757-4bb3-8b53-235c392fcab0) ⚡ |
 | Tactile Medical | 🆕 Director, Enterprise Health Systems | Director | Minneapolis, Minnesota | $133K–$215K | 1d | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4503918009) ⚡ |
+| Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 2d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
 | Visa | 🆕 Director, Risk M&A Diligence & Integration | Director | US - San Francisco, CA |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Director--Risk-M-A-Diligence---Integration_REF091138W-1) |
 | SAS | Vice President, Enterprise Technologies | VP | Cary, North Carolina |  | 2d | [Apply](https://careers-sas.icims.com/jobs/43010/vice-president%2C-enterprise-technologies/job) |
 | Cockroach Labs | Director, Strategic Finance | Director | New York, NY +1 | $205K–$250K | 2d | [Apply](https://www.cockroachlabs.com/careers/job/?gh_jid=8444455) ⚡ |
@@ -2628,9 +2626,8 @@ _1401 older roles in this section are in data/roles.json on the `data` branch._
 | DTCC ⭐ | Problem Management Director | Director | TX, United States |  | 29d | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215167) |
 | Capital One ⭐ | Director, Full-Stack Engineer - AML (Anti Money Laundering) | Director | New York, NY +2 | $294K–$335K | 29d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Director--Full-Stack-Engineer---AML--Anti-Money-Laundering-_R1005391-1) |
 | Kcura | Director, Innovation and Enablement | Director | Virginia |  | 29d | [Apply](https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Virginia/Director--Innovation-and-Enablement_26-0527-1) |
-| Citi (jobs.citi.com) ⭐ | Lead Java Developer - Vice President | VP | Toronto, ON, CA |  | 29d | [Apply](https://jobs.citi.com/job/toronto/lead-java-developer-vice-president/287/102946876864) |
 
-_164 older roles in this section are in data/roles.json on the `data` branch._
+_165 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 

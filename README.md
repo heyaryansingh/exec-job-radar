@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,055 open roles** at **2,211 companies** · **68 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 07:11 PM ET
+**6,055 open roles** at **2,211 companies** · **66 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 08:00 PM ET
 
 By level: Director 3254 · VP 998 · Sr. Director 833 · Head 408 · C-level 198 · EVP/SVP 157 · ED 138 · MD 67
 
@@ -36,7 +36,7 @@ By level: Director 3254 · VP 998 · Sr. Director 833 · Head 408 · C-level 198
 
 ## Contents
 
-- [🆕 New in the last 24 hours (68)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (66)](#new-in-the-last-24-hours)
 - [🤠 Houston area (186)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (432)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3254 · VP 998 · Sr. Director 833 · Head 408 · C-level 198
 - [🔄 Transformation & Delivery (732)](#transformation-delivery)
 - [🛠️ Engineering & Software (1633)](#engineering-software)
 - [📌 Other Senior Roles (412)](#other-senior-roles)
-- [🔒 Recently closed (1305)](#recently-closed)
+- [🔒 Recently closed (1237)](#recently-closed)
 - Daily digests: [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -116,8 +116,6 @@ By level: Director 3254 · VP 998 · Sr. Director 833 · Head 408 · C-level 198
 | Prestage | 🆕 Director of Plant Engineering | Director | Eagle Grove, IA, USA |  | 2d | [Apply](https://apply.workable.com/j/8B39130521) |
 | NOBULL | 🆕 Director, Information Security | Director | Boston, Massachusetts | $160K–$200K | 2d | [Apply](https://jobs.lever.co/nobullproject/e9d5f8fd-fbc0-4626-bf88-f4691dcec557) ⚡ [alt](https://jobs.lever.co/nobullproject/e9d5f8fd-fbc0-4626-bf88-f4691dcec557) |
 | Genesys | 🆕 Director, Transformation Intelligence | Director | Virtual Office (Maryland) +2 |  | 2d | [Apply](https://genesys.wd1.myworkdayjobs.com/Genesys/job/Virtual-Office-Maryland/Director--Transformation-Intelligence_JR113033) |
-| Lightmatter | 🆕 Senior Director of System Engineering | Sr. Director | Boston, MA +1 | $300K–$380K | 2d | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5498542008?gh_jid=5498542008) ⚡ |
-| Dollar Tree | 🆕 Director, Payroll Operations & Systems | Director | Chesapeake, Virginia, United States of Ame |  | 2d | [Apply](https://careers.dollartree.com/us/en/job/DTYDTJUSR334963EXTERNALENUS) |
 | Extreme Networks | 🆕 VP OF ENGINEERING | VP | San Jose, United States |  | 3d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks/job/San-Jose-United-States/VP-OF-ENGINEERING_JR100360-1) |
 | Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
 | Visa | 🆕 Director Data Analytics Delivery & AI - VCA X | Director | IN - Bengaluru, India |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director-Data-Analytics-Delivery---AI---VCA-X_REF088852W-1) |
@@ -1059,7 +1057,7 @@ _1231 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Meta | 🆕 Director Production Engineering, Monetization | Director | Bellevue, WA, USA | $271K–$347K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006HXdUAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1675758154048526%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Da9663a4c-f0c8-11f1-a56b-9368d21b81c7%26rx_job%3Da1KiE0000006HXdUAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T000405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Anduril Industries | 🆕 Head of Production, Imaging (opening #2) | Head | Waltham, Massachusetts, United States | $261K–$346K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5318017007?gh_jid=5318017007) ⚡ |
-| Dollar Tree | 🆕 Director, Payroll Operations & Systems | Director | Chesapeake, Virginia, United States of Ame |  | 2d | [Apply](https://careers.dollartree.com/us/en/job/DTYDTJUSR334963EXTERNALENUS) |
+| Dollar Tree | Director, Payroll Operations & Systems | Director | Chesapeake, Virginia, United States of Ame |  | 2d | [Apply](https://careers.dollartree.com/us/en/job/DTYDTJUSR334963EXTERNALENUS) |
 | CEL - Critical Power | Director, Production - Continuous Improvement, Process Implementation & Training | Director | Williamsburg, VA, USA |  | 2d | [Apply](https://apply.workable.com/j/5A51FE27B6) |
 | Walmart Global Tech ⭐ | Group Director, Technology Operations | Director | (USA) Change Building AR Bentonville Home  |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/Group-Director--Technology-Operations_R-2683014) |
 | Ciena | Director, Service Operations Repair Engineering | Director | Remote-US | $144K–$230K | 2d | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-US/Director--Service-Operations-Repair-Engineering_R031959) |
@@ -2043,7 +2041,7 @@ _482 older roles in this section are in data/roles.json on the `data` branch._
 | NetApp | 🆕 Senior Director, Partner Technical Solutions & Services | Sr. Director | San Jose, CA, USA | $369K–$477K | 1d | [Apply](https://careers.netapp.com/job/san-jose/senior-director-partner-technical-solutions-and-services/27600/104184028224) |
 | The High Companies | 🆕 Director of Engineering | Director | Lancaster, PA, USA |  | 2d | [Apply](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS/Director-of-Engineering?utm_source=indeed&utm_medium=phenom-feeds) [alt](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS) |
 | Prestage | 🆕 Director of Plant Engineering | Director | Eagle Grove, IA, USA |  | 2d | [Apply](https://apply.workable.com/j/8B39130521) |
-| Lightmatter | 🆕 Senior Director of System Engineering | Sr. Director | Boston, MA +1 | $300K–$380K | 2d | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5498542008?gh_jid=5498542008) ⚡ |
+| Lightmatter | Senior Director of System Engineering | Sr. Director | Boston, MA +1 | $300K–$380K | 2d | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5498542008?gh_jid=5498542008) ⚡ |
 | Endurance Energy | Director of Engineering, Generators | Director | Seattle, WA | $225K–$275K | 2d | [Apply](https://jobs.ashbyhq.com/endurance-energy/9bd9c56d-475c-40a2-ac80-5bd36642f520) ⚡ |
 | Western Digital | Director, IT Strategic Sourcing | Director | San Jose, CA, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165340489-director-it-strategic-sourcing) ⚡ |
 | Bausch + Lomb | Director, Software Engineering & Connected Devices | Director | St. Louis, MO, USA | $190K–$250K | 2d | [Apply](https://careers.bauschlomb.com/job/US-MO-Saint-Louis-Kirkwood-Director%2C-Software-Engineering-&-Connected-Devices-OH/1379353457/) |

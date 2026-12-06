@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,078 open roles** at **2,221 companies** · **32 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 07:45 AM ET
+**6,079 open roles** at **2,221 companies** · **32 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 08:44 AM ET
 
-By level: Director 3268 · VP 1002 · Sr. Director 835 · Head 408 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
+By level: Director 3268 · VP 1002 · Sr. Director 836 · Head 408 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 3268 · VP 1002 · Sr. Director 835 · Head 408 · C-level 20
 - [☁️ Cloud & Infrastructure (550)](#cloud-infrastructure)
 - [🏛️ Architecture (183)](#architecture)
 - [🔄 Transformation & Delivery (733)](#transformation-delivery)
-- [🛠️ Engineering & Software (1638)](#engineering-software)
+- [🛠️ Engineering & Software (1639)](#engineering-software)
 - [📌 Other Senior Roles (413)](#other-senior-roles)
 - [🔒 Recently closed (1237)](#recently-closed)
 - Daily digests: [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md)
@@ -75,6 +75,7 @@ By level: Director 3268 · VP 1002 · Sr. Director 835 · Head 408 · C-level 20
 | Outset AI | 🆕 Director of AI Cloud Operations | Director | San Francisco, CA, USA | $188K–$232K | 1d | [Apply](https://www.indeed.com/viewjob?jk=017b362b48f7f484) |
 | Anduril Industries | 🆕 Head of Production, Imaging (opening #2) | Head | Waltham, Massachusetts, United States | $261K–$346K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5318017007?gh_jid=5318017007) ⚡ |
 | Cargill | 🆕 Director, SAP Security & Governance | Director | Atlanta, GA, USA | $175K–$215K | 1d | [Apply](https://careers.cargill.com/en/job/-/-/23251/104190636992) |
+| Natera | 🆕 Sr Director, Software Engineering | Sr. Director | US Remote |  | 2d | [Apply](https://job-boards.greenhouse.io/natera/jobs/6279869004) ⚡ |
 | Trinity Partners | 🆕 Sr. Director, Information Technology | Sr. Director | Waltham, MA - Headquarters +1 · Remote | $192K–$264K | 2d | [Apply](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Sr-Director--Information-Technology_JR100920) |
 | Keurig Dr Pepper | 🆕 Director, AI Security | Director | Frisco, TX, USA | $156K–$230K | 2d | [Apply](https://careers.keurigdrpepper.com/en/job/frisco/director-ai-security/42849/104187289504) |
 | WTW | 🆕 Head of AI & Application Security | Head | Stamford, CT, USA |  | 2d | [Apply](https://careers.wtwco.com/jobs/head-of-ai-application-security-london-england-united-kingdom-stamford-connecticut-united-states-ac531792-20d6-4e63-97c7-934cb2e2465a?source=indeed) |
@@ -87,7 +88,6 @@ By level: Director 3268 · VP 1002 · Sr. Director 835 · Head 408 · C-level 20
 | Uline | 🆕 Vice President of Information Security | VP | Pleasant Prairie, WI +4 |  | 3d | [Apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Vice-President-of-Information-Security_R268816) |
 | Baptist Health | 🆕 Director, Flex, Patient Care Logistics, Centralized Monitoring Unit, Contract Labor, Digital Solution Center | Director | Baptist IT Center |  | 3d | [Apply](https://baptistjax.wd1.myworkdayjobs.com/en-US/External_Careers/job/Baptist-IT-Center/Director--Flex--Patient-Care-Logistics--Centralized-Monitoring-Unit--Contract-Labor--Digital-Solution-Center_2026-809714) |
 | Extreme Networks | 🆕 VP OF ENGINEERING | VP | San Jose, United States |  | 3d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks/job/San-Jose-United-States/VP-OF-ENGINEERING_JR100360-1) |
-| Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
 
 <a name="houston-area"></a>
 
@@ -2013,6 +2013,7 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 | West Shore Home | Director of Business Systems Engineering | Director | Baltimore, MD, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/westshorehome/CANDIDATEPORTAL/jobs/29760) |
 | CTI Foods | Vice President, Information Technology | VP | Southlake, TX, USA | $225K–$270K | 1d | [Apply](https://careers-ctifoods.icims.com/jobs/3632/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | NetApp | Senior Director, Partner Technical Solutions & Services | Sr. Director | San Jose, CA, USA | $369K–$477K | 1d | [Apply](https://careers.netapp.com/job/san-jose/senior-director-partner-technical-solutions-and-services/27600/104184028224) |
+| Natera | 🆕 Sr Director, Software Engineering | Sr. Director | US Remote |  | 2d | [Apply](https://job-boards.greenhouse.io/natera/jobs/6279869004) ⚡ |
 | Trinity Partners | 🆕 Sr. Director, Information Technology | Sr. Director | Waltham, MA - Headquarters +1 · Remote | $192K–$264K | 2d | [Apply](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Sr-Director--Information-Technology_JR100920) |
 | The High Companies | 🆕 Director of Engineering | Director | Lancaster, PA, USA |  | 2d | [Apply](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS/Director-of-Engineering?utm_source=indeed&utm_medium=phenom-feeds) [alt](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS) |
 | Prestage | Director of Plant Engineering | Director | Eagle Grove, IA, USA |  | 2d | [Apply](https://apply.workable.com/j/8B39130521) |
@@ -2241,9 +2242,8 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 | Innovation Associates, Inc. | Director, Automation Engineering | Director | Johnson City, NY, USA | $176K–$238K | 6d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&ccId=9200669649151_3&jobId=581098&jwId=9200669649151_1&source=IN&lang=en_US) |
 | Union Community Care | Senior Director of Information Systems and Technology | Sr. Director | Lancaster, PA, USA |  | 6d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7D4C308D9E9D76C016568CB4239ED74C/jobs/332893?source=Indeed) |
 | Fidelity ⭐ | VP, Emerging Technology Consultant | VP | Work From Home +4 | $130K–$264K | 6d | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Work-From-Home/VP--Emerging-Technology-Consultant_2138447) |
-| Eeho | Senior Director, Application Software Engineering (req 351379) | Sr. Director | United States |  | 6d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351379) |
 
-_1388 older roles in this section are in data/roles.json on the `data` branch._
+_1389 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2261,7 +2261,7 @@ _1388 older roles in this section are in data/roles.json on the `data` branch._
 | Gen Digital Inc. | Director, Red Team - Penetration Testing | Director | USA - Remote |  | 2d | [Apply](https://jobs.ashbyhq.com/gen-digital/3fc3a53d-45e3-4209-8e3f-409c6a61f5c3) ⚡ |
 | Docker | Director, Partner Solution Engineer | Director | Canada +1 · Remote | $226K–$323K | 2d | [Apply](https://jobs.ashbyhq.com/docker/3458c40b-e757-4bb3-8b53-235c392fcab0) ⚡ |
 | Tactile Medical | Director, Enterprise Health Systems | Director | Minneapolis, Minnesota | $133K–$215K | 2d | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4503918009) ⚡ |
-| Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
+| Vertex Pharmaceuticals | Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
 | Visa | Director, Risk M&A Diligence & Integration | Director | US - San Francisco, CA |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Director--Risk-M-A-Diligence---Integration_REF091138W-1) |
 | SAS | Vice President, Enterprise Technologies | VP | Cary, North Carolina |  | 3d | [Apply](https://careers-sas.icims.com/jobs/43010/vice-president%2C-enterprise-technologies/job) |
 | Cockroach Labs | Director, Strategic Finance | Director | New York, NY +1 | $205K–$250K | 3d | [Apply](https://www.cockroachlabs.com/careers/job/?gh_jid=8444455) ⚡ |

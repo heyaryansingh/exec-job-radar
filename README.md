@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,072 open roles** at **2,220 companies** · **33 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 04:56 AM ET
+**6,073 open roles** at **2,220 companies** · **31 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 05:44 AM ET
 
-By level: Director 3264 · VP 1002 · Sr. Director 833 · Head 408 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
+By level: Director 3264 · VP 1002 · Sr. Director 834 · Head 408 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (33)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (31)](#new-in-the-last-24-hours)
 - [🤠 Houston area (188)](#houston-area)
 - [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (434)](#security-risk-technology)
 - [🧠 Data & AI (1484)](#data-ai)
-- [🚦 Reliability & Operations (431)](#reliability-operations)
+- [🚦 Reliability & Operations (432)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (550)](#cloud-infrastructure)
 - [🏛️ Architecture (183)](#architecture)
 - [🔄 Transformation & Delivery (733)](#transformation-delivery)
@@ -57,9 +57,9 @@ By level: Director 3264 · VP 1002 · Sr. Director 833 · Head 408 · C-level 20
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | EY | 🆕 Government and Infrastructure - Azure Senior Platform Engineer - Assistant Director | Director | Alpharetta, Georgia | $153K–$260K | 0d | [Apply](https://www.linkedin.com/jobs/view/government-and-infrastructure-azure-senior-platform-engineer-assistant-director-at-ey-4495499734) |
-| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | Houston Independent School District | 🆕 Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 0d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 0d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
+| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 0d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
 | Village Micro Fund | 🆕 Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
 | Quantexa | 🆕 Director of Information Technology | Director | Remote, USA | $230K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
@@ -76,8 +76,6 @@ By level: Director 3264 · VP 1002 · Sr. Director 833 · Head 408 · C-level 20
 | Anduril Industries | 🆕 Head of Production, Imaging (opening #2) | Head | Waltham, Massachusetts, United States | $261K–$346K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5318017007?gh_jid=5318017007) ⚡ |
 | Cargill | 🆕 Director, SAP Security & Governance | Director | Atlanta, GA, USA | $175K–$215K | 1d | [Apply](https://careers.cargill.com/en/job/-/-/23251/104190636992) |
 | Decentral Holding Corporation | 🆕 Chief Technology Officer (CTO) | C-level | Remote, USA | $160K–$225K | 1d | [Apply](https://www.indeed.com/viewjob?jk=5dcfee6de9d8550b) |
-| First Citizens Bank | 🆕 Senior Director Digital Product Management - Mosaic Platform (Remote, NC) | Sr. Director | Raleigh, NC, USA · Remote |  | 1d | [Apply](https://jobs.firstcitizens.com/jobs/39694/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| Sony Pictures Entertainment | 🆕 Executive Director, Information Security - Incident Response & Threat Management | ED | Culver City, CA, USA | $220K–$276K | 1d | [Apply](https://www.sonypicturesjobs.com/job/culver-city/executive-director-information-security-incident-response-and-threat-management/22978/104200646064) |
 | Keurig Dr Pepper | 🆕 Director, AI Security | Director | Frisco, TX, USA | $156K–$230K | 2d | [Apply](https://careers.keurigdrpepper.com/en/job/frisco/director-ai-security/42849/104187289504) |
 | WTW | 🆕 Head of AI & Application Security | Head | Stamford, CT, USA |  | 2d | [Apply](https://careers.wtwco.com/jobs/head-of-ai-application-security-london-england-united-kingdom-stamford-connecticut-united-states-ac531792-20d6-4e63-97c7-934cb2e2465a?source=indeed) |
 | Independence Pet | 🆕 Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 2d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
@@ -98,8 +96,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | Houston Independent School District | 🆕 Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 0d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
+| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | Relevant Industrial | 🆕 Director of Engineering | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |
 | Jobot | VP - Data Center Operations - Twin Cities Metro | VP | Houston, Texas | $225K–$400K | 1d | [Apply](https://www.linkedin.com/jobs/view/vp-data-center-operations-twin-cities-metro-at-jobot-4495195831) |
 | Binary Defense | SOC Director - REMOTE | Director | Houston, TX, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713074/Binary-Defense/SOC-Director-REMOTE?source=Indeed_Feed) |
@@ -510,7 +508,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | Rapid Ratings International | 🆕 Head of Information Security | Head | New York, NY, USA | $175K–$225K | 1d | [Apply](https://ats.rippling.com/rapidratings/jobs/63ac647e-5aa5-447b-a6f7-f0deffb7a8e7?jobSite=Indeed) |
 | Cargill | 🆕 Director, SAP Security & Governance | Director | Atlanta, GA, USA | $175K–$215K | 1d | [Apply](https://careers.cargill.com/en/job/-/-/23251/104190636992) |
-| Sony Pictures Entertainment | 🆕 Executive Director, Information Security - Incident Response & Threat Management | ED | Culver City, CA, USA | $220K–$276K | 1d | [Apply](https://www.sonypicturesjobs.com/job/culver-city/executive-director-information-security-incident-response-and-threat-management/22978/104200646064) |
+| Sony Pictures Entertainment | Executive Director, Information Security - Incident Response & Threat Management | ED | Culver City, CA, USA | $220K–$276K | 1d | [Apply](https://www.sonypicturesjobs.com/job/culver-city/executive-director-information-security-incident-response-and-threat-management/22978/104200646064) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Eden Valley, Minnesota |  | 1d | [Apply](https://bebee.com/us/jobs/program-director-cloud-infrastructure-security-services-pb-consulting-eden-valley--lensa-19327_5e3804017f2be054e8737f7878617bdcad07113902f07ef7344999e7dcbf5dd7) |
 | Keurig Dr Pepper | 🆕 Director, AI Security | Director | Frisco, TX, USA | $156K–$230K | 2d | [Apply](https://careers.keurigdrpepper.com/en/job/frisco/director-ai-security/42849/104187289504) |
 | WTW | 🆕 Head of AI & Application Security | Head | Stamford, CT, USA |  | 2d | [Apply](https://careers.wtwco.com/jobs/head-of-ai-application-security-london-england-united-kingdom-stamford-connecticut-united-states-ac531792-20d6-4e63-97c7-934cb2e2465a?source=indeed) |
@@ -1061,6 +1059,7 @@ _1234 older roles in this section are in data/roles.json on the `data` branch._
 | Washington University in St. Louis | Senior Director IT End User Experience & DCIO Operations (Hybrid) - WashU IT | Sr. Director | St. Louis, MO, USA | $130K–$228K | 4d | [Apply](https://wustl.wd1.myworkdayjobs.com/en-US/External/job/Washington-University-Medical-Campus/Senior-Director-IT-End-User-Experience---DCIO-Operations--Hybrid----WashU-IT_JR98846) |
 | CVS Health ⭐ | Lead Director, Broker Operations Transformation | Director | TN - Franklin |  | 4d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TN---Franklin/Lead-Director--Broker-Operations-Transformation_R1094532) |
 | Prism Vision Group | Sr. Director, Site Reliability and Support | Sr. Director | New Providence, NJ, USA |  | 4d | [Apply](https://careers-prismvisiongroup.icims.com/jobs/45531/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Jbtm | Senior Director, Field Service & Technical Support | Sr. Director | US - Lakeland, FL +21 · Remote |  | 5d | [Apply](https://jbtm.wd108.myworkdayjobs.com/JBT_Marel_Career_Site/job/US---Lakeland-FL/Senior-Director--Field-Service---Technical-Support_25944-1) |
 | Wustl | Senior Director IT End User Experience & DCIO Operations (Hybrid) - WashU IT | Sr. Director | Washington University Medical Campus |  | 5d | [Apply](https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Senior-Director-IT-End-User-Experience---DCIO-Operations--Hybrid----WashU-IT_JR98846) |
 | Paul Hastings LLP | Director, Finance and Operations Systems | Director | 3 Locations |  | 5d | [Apply](https://paulhastings.wd1.myworkdayjobs.com/en-US/PH-Staff/job/New-York/Director--Finance-and-Operations-Systems_R4628) |
 | Hkex | Vice President, Cloud Operations | VP | HK-DTH 9/F |  | 5d | [Apply](https://hkex.wd3.myworkdayjobs.com/en-US/HKEXCareerPage/job/HK-DTH-9F/Vice-President--Cloud-Operations_R004615) |
@@ -1275,9 +1274,8 @@ _1234 older roles in this section are in data/roles.json on the `data` branch._
 | Keeper Security | Director of IT Operations | Director | El Dorado Hills, California, United States |  | 27d | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4486507009) ⚡ |
 | GlobalFoundries ⭐ | Sr Manager / Dep Director Quantum Reliability | Director | USA - New York - Malta |  | 27d | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Sr-Manager---Dep-Director-Quantum-Reliability_JR-2606370) |
 | Direct One Inc | Director of Production Planning & Scheduling | Director | Winter Park, FL, USA |  | 27d | [Apply](https://www.indeed.com/viewjob?jk=c9eb9c448b38d9f5) |
-| Walmart | Senior Director, Technical Program Management - Partnerships Strategy and Operations | Sr. Director | San Bruno, CA, USA | $208K–$416K | 27d | [Apply](https://click.appcast.io/t/2KPl9rB-hgS1eBy4n87n0E82cJcJKMoMItLw-K7wGak=) |
 
-_181 older roles in this section are in data/roles.json on the `data` branch._
+_182 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -1287,7 +1285,7 @@ _181 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | EY | 🆕 Government and Infrastructure - Azure Senior Platform Engineer - Assistant Director | Director | Alpharetta, Georgia | $153K–$260K | 0d | [Apply](https://www.linkedin.com/jobs/view/government-and-infrastructure-azure-senior-platform-engineer-assistant-director-at-ey-4495499734) |
 | CBRE | 🆕 D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Jacksonville, FL, USA | $230K–$260K | 1d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
-| First Citizens Bank | 🆕 Senior Director Digital Product Management - Mosaic Platform (Remote, NC) | Sr. Director | Raleigh, NC, USA · Remote |  | 1d | [Apply](https://jobs.firstcitizens.com/jobs/39694/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| First Citizens Bank | Senior Director Digital Product Management - Mosaic Platform (Remote, NC) | Sr. Director | Raleigh, NC, USA · Remote |  | 1d | [Apply](https://jobs.firstcitizens.com/jobs/39694/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | GNC | Senior Director and Head of Infrastructure & Technology Services | Head |  |  | 1d | [Apply](https://www.linkedin.com/jobs/view/senior-director-and-head-of-infrastructure-technology-services-at-gnc-4464021184) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Miami, FL, USA | $230K–$260K | 1d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | New Orleans, LA, USA | $230K–$260K | 1d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
@@ -1993,8 +1991,8 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 0d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
+| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 0d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
 | Quantexa | 🆕 Director of Information Technology | Director | Remote, USA | $230K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
 | Relevant Industrial | 🆕 Director of Engineering | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |

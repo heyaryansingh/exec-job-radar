@@ -1,11 +1,13 @@
 # 🤠 Senior technology roles in the Houston area
 
-186 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+188 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 0d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
+| Houston Independent School District | 🆕 Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 0d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
 | Relevant Industrial | 🆕 Director of Engineering | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |
-| Jobot | 🆕 VP - Data Center Operations - Twin Cities Metro | VP | Houston, Texas | $225K–$400K | 1d | [Apply](https://www.linkedin.com/jobs/view/vp-data-center-operations-twin-cities-metro-at-jobot-4495195831) |
+| Jobot | VP - Data Center Operations - Twin Cities Metro | VP | Houston, Texas | $225K–$400K | 1d | [Apply](https://www.linkedin.com/jobs/view/vp-data-center-operations-twin-cities-metro-at-jobot-4495195831) |
 | Binary Defense | SOC Director - REMOTE | Director | Houston, TX, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713074/Binary-Defense/SOC-Director-REMOTE?source=Indeed_Feed) |
 | Logic, Inc. | Engagement Director - Warehouse Management Systems (WMS) | Director | Houston, TX, USA | $151K–$434K | 1d | [Apply](https://www.accenture.com/us-en/careers/jobdetails?id=R00373292_en&title=Engagement+Director+-+Warehouse+Management+Systems+%28WMS%29) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Houston, TX, USA | $230K–$260K | 1d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |

@@ -28,19 +28,19 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,065 open roles** at **2,216 companies** · **39 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 01:54 AM ET
+**6,066 open roles** at **2,217 companies** · **36 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 02:54 AM ET
 
-By level: Director 3259 · VP 1002 · Sr. Director 833 · Head 408 · C-level 199 · EVP/SVP 157 · ED 138 · MD 67
+By level: Director 3260 · VP 1002 · Sr. Director 833 · Head 408 · C-level 199 · EVP/SVP 157 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (39)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (36)](#new-in-the-last-24-hours)
 - [🤠 Houston area (186)](#houston-area)
 - [👑 Executive Technology Leadership (207)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (434)](#security-risk-technology)
-- [🧠 Data & AI (1481)](#data-ai)
+- [🧠 Data & AI (1482)](#data-ai)
 - [🚦 Reliability & Operations (431)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (549)](#cloud-infrastructure)
 - [🏛️ Architecture (183)](#architecture)
@@ -81,9 +81,6 @@ By level: Director 3259 · VP 1002 · Sr. Director 833 · Head 408 · C-level 19
 | GNC | 🆕 Senior Director and Head of Infrastructure & Technology Services | Head |  |  | 1d | [Apply](https://www.linkedin.com/jobs/view/senior-director-and-head-of-infrastructure-technology-services-at-gnc-4464021184) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Eden Valley, Minnesota |  | 1d | [Apply](https://bebee.com/us/jobs/program-director-cloud-infrastructure-security-services-pb-consulting-eden-valley--lensa-19327_5e3804017f2be054e8737f7878617bdcad07113902f07ef7344999e7dcbf5dd7) |
 | People First Federal Credit Union | 🆕 Vice President of Information Technology - Now Hiring | VP | Whitehall Township, Pennsylvania |  | 1d | [Apply](https://www.snagajob.com/jobs/1319496187) |
-| Makana Partners | 🆕 VP of Engineering | VP | Kanda, WY, USA |  | 1d | [Apply](https://makanapartners.com/job-details.html?job=vp-of-engineering&id=3157438) |
-| OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Denver, CO, USA | $180K–$270K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
-| Osaic | 🆕 VP FP Workplace Technology | VP | Atlanta, GA, USA | $200K–$210K | 1d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
 | Keurig Dr Pepper | 🆕 Director, AI Security | Director | Frisco, TX, USA | $156K–$230K | 2d | [Apply](https://careers.keurigdrpepper.com/en/job/frisco/director-ai-security/42849/104187289504) |
 | WTW | 🆕 Head of AI & Application Security | Head | Stamford, CT, USA |  | 2d | [Apply](https://careers.wtwco.com/jobs/head-of-ai-application-security-london-england-united-kingdom-stamford-connecticut-united-states-ac531792-20d6-4e63-97c7-934cb2e2465a?source=indeed) |
 | Independence Pet | 🆕 Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 2d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
@@ -870,6 +867,7 @@ _184 older roles in this section are in data/roles.json on the `data` branch._
 | Meta | Director, Data Engineering | Director | New York, NY, USA | $253K–$314K | 3d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005diHUAQ_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1788234746348915%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D68dc034c-ee6d-11f1-9f17-e3746c20238f%26rx_job%3Da1KiE0000005diHUAQ_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000404Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | BlackLine | Director, Data & AI | Director |  |  | 3d | [Apply](https://blackline.wd108.myworkdayjobs.com/en-US/BlackLineCareers/job/Director--Software-Engineering_001822) |
 | MassMutual ⭐ | Master Data Management & Operations Director | Director | 2 Locations |  | 3d | [Apply](https://massmutual.wd1.myworkdayjobs.com/en-US/mmcareers/job/Springfield-MA/Master-Data-Management---Operations-Director_R21198-1) |
+| Vcuhealth | Director, Data Engineering | Director | Richmond, VA |  | 4d | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Richmond-VA/Director--Data-Engineering_R47684) |
 | Vertex Pharmaceuticals | Director, Data & Software Engineering Portfolio Management | Director | Boston, MA | $186K–$278K | 4d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--Data---Software-Engineering-Portfolio-Management_REQ-30715-1) |
 | Vertex Pharmaceuticals | Director, AI Product Delivery Owner (req REQ-30770) | Director | Boston, MA | $219K–$329K | 4d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1) |
 | SailPoint Technologies Holdings, Inc. | VP, Enterprise AI & Technology Transformation | VP | Houston, Texas | $215K–$362K | 4d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5681286528/e/) |
@@ -1019,9 +1017,8 @@ _184 older roles in this section are in data/roles.json on the `data` branch._
 | Playlab | Head of Machine Learning | Head | Remote | $220K–$260K | 8d | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) ⚡ |
 | AMD | Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 8d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | ADP | Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 8d | [Apply](https://click.appcast.io/t/xpiciYT5piIerHjrPhmDi-twDRNdcPHs3h8YvTHOBYE=) |
-| Roche | Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco |  | 9d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Therapeutic-Area-Insights---Analytics-Director---Immunology--Data-Analytics-_202611-129939-1) |
 
-_1231 older roles in this section are in data/roles.json on the `data` branch._
+_1232 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2003,9 +2000,9 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 | Osaic | 🆕 VP FP Workplace Technology | VP | La Vista, NE, USA | $200K–$210K | 1d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
 | Ethos | 🆕 IT Vice President of Engineering | VP | Raleigh, North Carolina |  | 1d | [Apply](https://www.linkedin.com/jobs/view/it-vice-president-of-engineering-at-ethos-4478535699) |
 | People First Federal Credit Union | 🆕 Vice President of Information Technology - Now Hiring | VP | Whitehall Township, Pennsylvania |  | 1d | [Apply](https://www.snagajob.com/jobs/1319496187) |
-| Makana Partners | 🆕 VP of Engineering | VP | Kanda, WY, USA |  | 1d | [Apply](https://makanapartners.com/job-details.html?job=vp-of-engineering&id=3157438) |
-| OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | Denver, CO, USA | $180K–$270K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
-| Osaic | 🆕 VP FP Workplace Technology | VP | Atlanta, GA, USA | $200K–$210K | 1d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
+| Makana Partners | VP of Engineering | VP | Kanda, WY, USA |  | 1d | [Apply](https://makanapartners.com/job-details.html?job=vp-of-engineering&id=3157438) |
+| OnTrac | Director of Software Development (HYBRID / Remote) | Director | Denver, CO, USA | $180K–$270K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
+| Osaic | VP FP Workplace Technology | VP | Atlanta, GA, USA | $200K–$210K | 1d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |
 | OnTrac | Director of Software Development (HYBRID / Remote) | Director | Bethel, PA, USA | $180K–$270K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
 | OnTrac | Director of Software Development (HYBRID / Remote) | Director | Phoenix, AZ, USA | $180K–$270K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
 | Osaic | VP FP Workplace Technology | VP | Saint Petersburg, FL, USA | $200K–$210K | 1d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |

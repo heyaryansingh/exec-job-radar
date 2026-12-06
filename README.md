@@ -28,27 +28,27 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,058 open roles** at **2,213 companies** · **41 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 11:05 PM ET
+**6,061 open roles** at **2,215 companies** · **44 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 12:05 AM ET
 
-By level: Director 3255 · VP 1000 · Sr. Director 833 · Head 408 · C-level 198 · EVP/SVP 157 · ED 138 · MD 67
+By level: Director 3257 · VP 1000 · Sr. Director 833 · Head 408 · C-level 199 · EVP/SVP 157 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (41)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (44)](#new-in-the-last-24-hours)
 - [🤠 Houston area (186)](#houston-area)
-- [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (207)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (433)](#security-risk-technology)
-- [🧠 Data & AI (1480)](#data-ai)
+- [🧠 Data & AI (1481)](#data-ai)
 - [🚦 Reliability & Operations (431)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (546)](#cloud-infrastructure)
 - [🏛️ Architecture (183)](#architecture)
 - [🔄 Transformation & Delivery (733)](#transformation-delivery)
-- [🛠️ Engineering & Software (1634)](#engineering-software)
+- [🛠️ Engineering & Software (1635)](#engineering-software)
 - [📌 Other Senior Roles (412)](#other-senior-roles)
 - [🔒 Recently closed (1237)](#recently-closed)
-- Daily digests: [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md)
+- Daily digests: [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -56,7 +56,10 @@ By level: Director 3255 · VP 1000 · Sr. Director 833 · Head 408 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 0d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
+| Village Micro Fund | 🆕 Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
 | Quantexa | 🆕 Director of Information Technology | Director | Remote, USA | $230K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
+| Meta | 🆕 Director of Engineering, Machine Learning | Director | Bellevue, WA, USA | $271K–$347K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1d908-f0c8-11f1-b5bd-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T040411Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Meta | 🆕 Director Production Engineering, Monetization | Director | Bellevue, WA, USA | $271K–$347K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006HXdUAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1675758154048526%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Da9663a4c-f0c8-11f1-a56b-9368d21b81c7%26rx_job%3Da1KiE0000006HXdUAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T000405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Meta | 🆕 Director of Engineering, Machine Learning | Director | Menlo Park, CA, USA | $271K–$347K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1ec71-f0c8-11f1-9b43-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T000405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Relevant Industrial | 🆕 Director of Engineering | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |
@@ -299,6 +302,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Village Micro Fund | 🆕 Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
 | Ninjabotics | 🆕 Chief Information Officer (CIO) | C-level | Vancouver, WA, USA | $250K–$290K | 1d | [Apply](https://www.indeed.com/viewjob?jk=f33234001e03a718) |
 | Decentral Holding Corporation | 🆕 Chief Technology Officer (CTO) | C-level | Remote, USA | $160K–$225K | 1d | [Apply](https://www.indeed.com/viewjob?jk=5dcfee6de9d8550b) |
 | GSA | 🆕 Network Security Lead (INFOSEC) - Office of the Chief Information Officer | C-level | Fort Worth, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/network-security-lead-infosec-office-of-the-chief-information-officer-at-gsa-4498185511) |
@@ -771,6 +775,7 @@ _183 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Meta | 🆕 Director of Engineering, Machine Learning | Director | Bellevue, WA, USA | $271K–$347K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1d908-f0c8-11f1-b5bd-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T040411Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Meta | 🆕 Director of Engineering, Machine Learning | Director | Menlo Park, CA, USA | $271K–$347K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1ec71-f0c8-11f1-9b43-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T000405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Outset AI | 🆕 Director of AI Cloud Operations | Director | San Francisco, CA, USA | $188K–$232K | 1d | [Apply](https://www.indeed.com/viewjob?jk=017b362b48f7f484) |
 | Jobot | 🆕 VP - Data Center Operations - Twin Cities Metro | VP | Houston, Texas | $225K–$400K | 1d | [Apply](https://www.linkedin.com/jobs/view/vp-data-center-operations-twin-cities-metro-at-jobot-4495195831) |
@@ -1020,9 +1025,8 @@ _183 older roles in this section are in data/roles.json on the `data` branch._
 | AMD | Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 8d | [Apply](https://careers.amd.com/jobs/97844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | ADP | Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 8d | [Apply](https://click.appcast.io/t/xpiciYT5piIerHjrPhmDi-twDRNdcPHs3h8YvTHOBYE=) |
 | Roche | Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco |  | 9d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Therapeutic-Area-Insights---Analytics-Director---Immunology--Data-Analytics-_202611-129939-1) |
-| Elekta | Head of AI Strategy | Head | Crawley |  | 9d | [Apply](https://elekta.wd3.myworkdayjobs.com/en-US/Elekta_Careers/job/Crawley/Head-of-AI-Strategy_R2026-1730) |
 
-_1230 older roles in this section are in data/roles.json on the `data` branch._
+_1231 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1997,6 +2001,7 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 0d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
 | Quantexa | 🆕 Director of Information Technology | Director | Remote, USA | $230K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
 | Relevant Industrial | 🆕 Director of Engineering | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |
 | OnTrac | 🆕 Director of Software Development (HYBRID / Remote) | Director | South Brunswick Township, NJ, USA | $180K–$270K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
@@ -2246,9 +2251,8 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | 🔁 Senior Director, Application Software Engineering (req 351379) | Sr. Director | United States |  | 6d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351379) |
 | Red Bull | Head of Information & Business Technology (req 744000164379519) | Head | Harrison, NJ, us | $200K–$225K | 6d | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164379519-head-of-information-business-technology) ⚡ |
 | MassMutual ⭐ | Head of Business Technology & Solutions | Head | Springfield, MA |  | 6d | [Apply](https://massmutual.wd1.myworkdayjobs.com/en-US/mmcareers/job/Springfield-MA/Head-of-Business-Technology---Solutions_R21810-1) |
-| SpaceX ⭐ | Regional Director, Forward Deployed Engineering | Director | San Francisco, CA | $350K–$400K | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946156002?gh_jid=8946156002) ⚡ |
 
-_1384 older roles in this section are in data/roles.json on the `data` branch._
+_1385 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

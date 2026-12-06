@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,084 open roles** at **2,225 companies** · **28 new in the last 24 hours** · 12,060 company career sites watched · updated hourly · last update Dec 06, 2026 05:24 PM ET
+**6,085 open roles** at **2,226 companies** · **28 new in the last 24 hours** · 12,060 company career sites watched · updated hourly · last update Dec 06, 2026 06:25 PM ET
 
-By level: Director 3270 · VP 1006 · Sr. Director 834 · Head 409 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
+By level: Director 3271 · VP 1006 · Sr. Director 834 · Head 409 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 3270 · VP 1006 · Sr. Director 834 · Head 409 · C-level 20
 - [☁️ Cloud & Infrastructure (550)](#cloud-infrastructure)
 - [🏛️ Architecture (182)](#architecture)
 - [🔄 Transformation & Delivery (736)](#transformation-delivery)
-- [🛠️ Engineering & Software (1641)](#engineering-software)
+- [🛠️ Engineering & Software (1642)](#engineering-software)
 - [📌 Other Senior Roles (412)](#other-senior-roles)
 - [🔒 Recently closed (1244)](#recently-closed)
 - Daily digests: [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md)
@@ -2208,6 +2208,7 @@ _486 older roles in this section are in data/roles.json on the `data` branch._
 | Trystar | Vice President of Engineering | VP | Cypress, TX, USA | $260K–$315K | 5d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=626688&source=IN&lang=en_US) |
 | TP-Link | Senior Director, Regulatory Compliance Engineering | Sr. Director | Irvine, California |  | 5d | [Apply](https://tplink.wd503.myworkdayjobs.com/en-US/External/job/Irvine-California/Senior-Director--Regulatory-Compliance-Engineering_R26_0000000188-1) |
 | Fiserv ⭐ | Director, Clover Engineering Programs | Director | Sunnyvale, California |  | 5d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Clover-Engineering-Programs_R-10377304) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10377304EXTERNALENUS) |
+| Ffive | Director of Product Management - Big IP Software | Director | 2 Locations |  | 6d | [Apply](https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Seattle/Director-of-Product-Management---Big-IP-Software_RP1039431) |
 | Rohrback Cosasco Systems | Director of Information Technology | Director | Redmond |  | 6d | [Apply](https://halma.wd3.myworkdayjobs.com/en-US/Halma/job/Redmond/Director-of-Information-Technology_JR26_000939-1) |
 | Mezzetta | VP Technology | VP | American Canyon, California, United States |  | 6d | [Apply](https://job-boards.greenhouse.io/mezzettacareers/jobs/6274138004) ⚡ |
 | Georgetown | Head of Law Library Technology | Head | Law Center |  | 6d | [Apply](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Law-Center/Head-of-Law-Library-Technology_JR28244) |
@@ -2236,9 +2237,8 @@ _486 older roles in this section are in data/roles.json on the `data` branch._
 | Forgepoint | Head of Deployed Engineering and CX | Head | New York City | $200K–$240K | 6d | [Apply](https://jobs.ashbyhq.com/forgepoint/e1978216-dcb1-49cf-bfb7-ecfda67fb38b) ⚡ |
 | Delta Research | Director, Engineering | Director | Livonia, MI, USA |  | 6d | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7887aca1f5f45001a22d1e95d44840&source=Indeed+Free) |
 | Innovation Associates, Inc. | Director, Automation Engineering | Director | Johnson City, NY, USA | $176K–$238K | 6d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&ccId=9200669649151_3&jobId=581098&jwId=9200669649151_1&source=IN&lang=en_US) |
-| Union Community Care | Senior Director of Information Systems and Technology | Sr. Director | Lancaster, PA, USA |  | 6d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7D4C308D9E9D76C016568CB4239ED74C/jobs/332893?source=Indeed) |
 
-_1391 older roles in this section are in data/roles.json on the `data` branch._
+_1392 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

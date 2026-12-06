@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,087 open roles** at **2,224 companies** · **29 new in the last 24 hours** · 12,060 company career sites watched · updated hourly · last update Dec 06, 2026 02:52 PM ET
+**6,087 open roles** at **2,224 companies** · **27 new in the last 24 hours** · 12,060 company career sites watched · updated hourly · last update Dec 06, 2026 03:24 PM ET
 
 By level: Director 3273 · VP 1004 · Sr. Director 836 · Head 409 · C-level 200 · EVP/SVP 158 · ED 138 · MD 67
 
@@ -36,7 +36,7 @@ By level: Director 3273 · VP 1004 · Sr. Director 836 · Head 409 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (29)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (27)](#new-in-the-last-24-hours)
 - [🤠 Houston area (188)](#houston-area)
 - [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (435)](#security-risk-technology)
@@ -78,8 +78,6 @@ By level: Director 3273 · VP 1004 · Sr. Director 836 · Head 409 · C-level 20
 | Trinity Partners | 🆕 Sr. Director, Information Technology | Sr. Director | Waltham, MA - Headquarters +1 · Remote | $192K–$264K | 2d | [Apply](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Sr-Director--Information-Technology_JR100920) |
 | Keurig Dr Pepper | 🆕 Director, AI Security | Director | Frisco, TX, USA | $156K–$230K | 2d | [Apply](https://careers.keurigdrpepper.com/en/job/frisco/director-ai-security/42849/104187289504) |
 | WTW | 🆕 Head of AI & Application Security | Head | Stamford, CT, USA |  | 2d | [Apply](https://careers.wtwco.com/jobs/head-of-ai-application-security-london-england-united-kingdom-stamford-connecticut-united-states-ac531792-20d6-4e63-97c7-934cb2e2465a?source=indeed) |
-| Independence Pet | 🆕 Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 2d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
-| TD | 🆕 Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York | $170K–$225K | 2d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
 | CWI | 🆕 Director of Data Science | Director | West Allis, WI |  | 3d | [Apply](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/West-Allis-WI/Director-of-Data-Science_R17354-1) |
 | CWI | 🆕 Director of Data Warehousing & Engineering | Director | West Allis, WI |  | 3d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/West-Allis-WI/Director-of-Data-Warehousing---Engineering_R17355-1) |
 | Geaerospace | 🆕 Asset Data Domain Director | Director | West Chester |  | 3d | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/West-Chester/Asset-Data-Domain-Director_R5044051-2) |
@@ -1733,8 +1731,8 @@ _300 older roles in this section are in data/roles.json on the `data` branch._
 | Republic Finance | Director Enterprise Product Delivery | Director | Plano, TX, USA |  | 1d | [Apply](https://jobs.republicfinance.com/jobs/16937/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Seattle, WA, USA | $195K–$250K | 1d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
 | TD Bank ⭐ | 🆕 Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York |  | 2d | [Apply](https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
-| Independence Pet | 🆕 Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 2d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
-| TD | 🆕 Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York | $170K–$225K | 2d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
+| Independence Pet | Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 2d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
+| TD | Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York | $170K–$225K | 2d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
 | Genesys | Director, Transformation Intelligence | Director | Virtual Office (Maryland) +2 |  | 2d | [Apply](https://genesys.wd1.myworkdayjobs.com/Genesys/job/Virtual-Office-Maryland/Director--Transformation-Intelligence_JR113033) |
 | Broadridge | VP, Lean Process Transformation | VP | New York, NY |  | 2d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/New-York-NY/VP--Lean-Process-Transformation_JR1088156) |
 | Rowan | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO Office +1 · Remote | $200K–$250K | 2d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658) ⚡ |

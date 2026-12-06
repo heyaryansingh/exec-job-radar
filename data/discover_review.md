@@ -158,3 +158,4 @@ These responded with jobs but the address didn't clearly match the company name.
 - Lightspeed Venture Partners: - {name: "Lightspeed Venture Partners", ats: "greenhouse", slug: "lightspeedsystems", tier: 2, sector: "venture capital"}
 - Kleiner Perkins: - {name: "Kleiner Perkins", ats: "workday", host: "perkinscoie.wd115.myworkdayjobs.com", site: "perkinscoieexternal", tier: 2, sector: "venture capital"}
 - Platinum Equity: - {name: "Platinum Equity", ats: "greenhouse", slug: "platinumdermpapp", tier: 3, sector: "private equity"}
+- Victory Capital: - {name: "Victory Capital", ats: "workday", host: "artbrew.wd501.myworkdayjobs.com", site: "Victory_Brewing", tier: 3, sector: "asset management"}

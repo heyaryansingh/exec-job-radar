@@ -719,3 +719,11 @@
 - {name: "ASAPP", ats: "lever", slug: "asapp-2", tier: 3, sector: "AI"}
 - {name: "Nuro Inc", ats: "greenhouse", slug: "nuro", tier: 2, sector: "AI"}
 - {name: "Marqeta", ats: "ashby", slug: "marqeta-inc", tier: 3, sector: "fintech"}
+- {name: "RBC", ats: "workday", host: "rbc.wd3.myworkdayjobs.com", site: "rbcearlytalent1", tier: 1, sector: "bank"}
+- {name: "TD Bank", ats: "workday", host: "td.wd3.myworkdayjobs.com", site: "td_bank_careers", tier: 1, sector: "bank"}
+- {name: "SBA Communications", ats: "workday", host: "sbasite.wd5.myworkdayjobs.com", site: "sba_communications_careers", tier: 3, sector: "telecom"}
+- {name: "Syneos Health", ats: "workday", host: "syneoshealth.wd12.myworkdayjobs.com", site: "syneos_health_external_site", tier: 3, sector: "life sciences"}
+- {name: "Caterpillar", ats: "workday", host: "cat.wd5.myworkdayjobs.com", site: "CaterpillarCareers", tier: 1, sector: "industrial"}
+- {name: "Trane Technologies", ats: "workday", host: "tranetechnologies.wd12.myworkdayjobs.com", site: "Trane_Technologies_Careers", tier: 2, sector: "industrial"}
+- {name: "AutoNation", ats: "workday", host: "autonation.wd5.myworkdayjobs.com", site: "Careers", tier: 3, sector: "automotive"}
+- {name: "CF Industries", ats: "workday", host: "cfindustries.wd1.myworkdayjobs.com", site: "careers", tier: 3, sector: "chemicals"}

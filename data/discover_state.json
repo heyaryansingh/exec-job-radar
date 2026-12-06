@@ -127,7 +127,11 @@
     "slug": "creditgenie"
    }
   },
-  "RBC": null,
+  "RBC": {
+   "ats": "workday",
+   "host": "rbc.wd3.myworkdayjobs.com",
+   "site": "rbcearlytalent1"
+  },
   "Evercore": null,
   "Lazard": {
    "ats": "oracle",
@@ -226,7 +230,11 @@
    "ats": "greenhouse",
    "slug": "janestreet"
   },
-  "TD Bank": null,
+  "TD Bank": {
+   "ats": "workday",
+   "host": "td.wd3.myworkdayjobs.com",
+   "site": "td_bank_careers"
+  },
   "Jump Trading": {
    "ats": "greenhouse",
    "slug": "jumptrading"
@@ -539,7 +547,13 @@
    "site": "CorebridgeFinancial"
   },
   "Progressive": null,
-  "Victory Capital": null,
+  "Victory Capital": {
+   "review": {
+    "ats": "workday",
+    "host": "artbrew.wd501.myworkdayjobs.com",
+    "site": "Victory_Brewing"
+   }
+  },
   "Lincoln Financial": {
    "review": {
     "ats": "greenhouse",
@@ -1657,7 +1671,9 @@
   "Anthropic PBC": {
    "duplicate_of": "greenhouse|anthropic||"
   },
-  "Leidos": null,
+  "Leidos": {
+   "duplicate_of": "workday||leidos.wd5.myworkdayjobs.com|external"
+  },
   "SAIC": null,
   "Securonix": null,
   "Cohere": {
@@ -2202,7 +2218,11 @@
    }
   },
   "Cox Communications": null,
-  "SBA Communications": null,
+  "SBA Communications": {
+   "ats": "workday",
+   "host": "sbasite.wd5.myworkdayjobs.com",
+   "site": "sba_communications_careers"
+  },
   "PetSmart": null,
   "Kroger": null,
   "Petco": {
@@ -2706,7 +2726,11 @@
    "host": "iqvia.wd1.myworkdayjobs.com",
    "site": "IQVIA"
   },
-  "Syneos Health": null,
+  "Syneos Health": {
+   "ats": "workday",
+   "host": "syneoshealth.wd12.myworkdayjobs.com",
+   "site": "syneos_health_external_site"
+  },
   "Medpace": null,
   "Siemens Healthineers": null,
   "ExxonMobil": null,
@@ -2994,7 +3018,11 @@
   "Siemens Energy": null,
   "Air Products": null,
   "Lockheed Martin": null,
-  "Caterpillar": null,
+  "Caterpillar": {
+   "ats": "workday",
+   "host": "cat.wd5.myworkdayjobs.com",
+   "site": "CaterpillarCareers"
+  },
   "Honeywell": {
    "ats": "oracle",
    "host": "ibqbjb.fa.ocs.oraclecloud.com",
@@ -3026,7 +3054,11 @@
    "site": "Carriere",
    "tenant": "snam"
   },
-  "Trane Technologies": null,
+  "Trane Technologies": {
+   "ats": "workday",
+   "host": "tranetechnologies.wd12.myworkdayjobs.com",
+   "site": "Trane_Technologies_Careers"
+  },
   "Cummins": {
    "ats": "oracle",
    "host": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -3507,7 +3539,11 @@
     "site": "PfaffCareers"
    }
   },
-  "AutoNation": null,
+  "AutoNation": {
+   "ats": "workday",
+   "host": "autonation.wd5.myworkdayjobs.com",
+   "site": "Careers"
+  },
   "Hertz": null,
   "WESCO International": null,
   "PPG Industries": null,
@@ -3881,7 +3917,11 @@
    "host": "martinmarietta.wd5.myworkdayjobs.com",
    "site": "Martin_Marietta_Careers"
   },
-  "CF Industries": null,
+  "CF Industries": {
+   "ats": "workday",
+   "host": "cfindustries.wd1.myworkdayjobs.com",
+   "site": "careers"
+  },
   "CRH": null,
   "FMC": {
    "ats": "workday",

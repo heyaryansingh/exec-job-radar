@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,064 open roles** at **2,216 companies** · **39 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 12:54 AM ET
+**6,065 open roles** at **2,216 companies** · **39 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 01:54 AM ET
 
-By level: Director 3258 · VP 1002 · Sr. Director 833 · Head 408 · C-level 199 · EVP/SVP 157 · ED 138 · MD 67
+By level: Director 3259 · VP 1002 · Sr. Director 833 · Head 408 · C-level 199 · EVP/SVP 157 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -42,7 +42,7 @@ By level: Director 3258 · VP 1002 · Sr. Director 833 · Head 408 · C-level 19
 - [🛡️ Security & Risk Technology (434)](#security-risk-technology)
 - [🧠 Data & AI (1481)](#data-ai)
 - [🚦 Reliability & Operations (431)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (548)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (549)](#cloud-infrastructure)
 - [🏛️ Architecture (183)](#architecture)
 - [🔄 Transformation & Delivery (733)](#transformation-delivery)
 - [🛠️ Engineering & Software (1635)](#engineering-software)
@@ -1412,6 +1412,7 @@ _181 older roles in this section are in data/roles.json on the `data` branch._
 | Zettabyte | Director of DevOps | Director | Palo Alto, CA, USA | $240K–$310K | 11d | [Apply](https://www.indeed.com/viewjob?jk=3b421ebaae2f6c4c) |
 | Viasat | Senior Director - Engineering Platform & Services | Sr. Director | Carlsbad, CA, USA | $248K–$462K | 11d | [Apply](https://careers.viasat.com/jobs/8624?lang=en-us) [alt](http://careers.viasat.com/jobs/8624/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Oshkosh Corporation | Sr Director - Infrastructure (req R48629) | Sr. Director | Oshkosh, Wisconsin, United States |  | 11d | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Sr-Director---Infrastructure_R48629) [alt](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Sr-Director---Infrastructure_R48629) |
+| Uline | Director of IT Infrastructure - Hosting | Director | Pleasant Prairie, WI +4 |  | 12d | [Apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Director-of-IT-Infrastructure---Hosting_R269142-1) |
 | AEON | Head of IT Infrastructure & Cybersecurity | Head | Austin, TX |  | 12d | [Apply](https://jobs.lever.co/aeon/11725014-efdb-4b5e-9972-0efa109c0992) ⚡ |
 | Fair Isaac | Senior Director -  Frontend/UI Platform Engineering | Sr. Director | Work from Home, United States | $172K–$270K | 12d | [Apply](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Senior-Director----Frontend-UI-Platform-Engineering_32425) |
 | Edmentum | VP of Product (Platform) | VP | United States | $225K–$260K | 12d | [Apply](https://job-boards.greenhouse.io/edmentum/jobs/6266677004) ⚡ |
@@ -1537,9 +1538,8 @@ _181 older roles in this section are in data/roles.json on the `data` branch._
 | Meta | Director, Enterprise Platform | Director | Menlo Park, CA, USA | $242K–$296K | 22d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004pn7UAA&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1168031035721735%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dc3196c4f-dfa0-11f1-8ff8-51555dd77ec2%26rx_job%3Da1KiE0000004pn7UAA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261114T060421Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Eeho | Senior Director, Network Development | Sr. Director | Nashville, TN, United States | $170K–$355K | 23d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/343977) |
 | Webcor | Project Director (Infrastructure) | Director | Los Angeles, CA | $217K–$241K | 23d | [Apply](https://webcor.impl-wd503.myworkdayjobs.com/webcor/job/Los-Angeles-CA/Project-Director--Infrastructure-_JR1000206) |
-| Digital Science | VP of Technology, Platform | VP | North East, Maryland |  | 23d | [Apply](https://www.linkedin.com/jobs/view/vp-of-technology-platform-at-digital-science-4490518722) |
 
-_298 older roles in this section are in data/roles.json on the `data` branch._
+_299 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 

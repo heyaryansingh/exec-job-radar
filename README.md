@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,057 open roles** at **2,213 companies** · **50 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 09:25 PM ET
+**6,056 open roles** at **2,213 companies** · **49 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 05, 2026 10:06 PM ET
 
-By level: Director 3256 · VP 998 · Sr. Director 833 · Head 408 · C-level 198 · EVP/SVP 157 · ED 138 · MD 67
+By level: Director 3255 · VP 998 · Sr. Director 833 · Head 408 · C-level 198 · EVP/SVP 157 · ED 138 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (50)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (49)](#new-in-the-last-24-hours)
 - [🤠 Houston area (186)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (432)](#security-risk-technology)
-- [🧠 Data & AI (1481)](#data-ai)
+- [🧠 Data & AI (1480)](#data-ai)
 - [🚦 Reliability & Operations (431)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (545)](#cloud-infrastructure)
 - [🏛️ Architecture (183)](#architecture)
 - [🔄 Transformation & Delivery (733)](#transformation-delivery)
 - [🛠️ Engineering & Software (1634)](#engineering-software)
 - [📌 Other Senior Roles (412)](#other-senior-roles)
-- [🔒 Recently closed (1236)](#recently-closed)
+- [🔒 Recently closed (1237)](#recently-closed)
 - Daily digests: [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md) · [11-29](data/daily/2026-11-29.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -99,7 +99,6 @@ By level: Director 3256 · VP 998 · Sr. Director 833 · Head 408 · C-level 198
 | The High Companies | 🆕 Director of Engineering | Director | Lancaster, PA, USA |  | 2d | [Apply](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS/Director-of-Engineering?utm_source=indeed&utm_medium=phenom-feeds) [alt](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS) |
 | Home Depot ⭐ | 🆕 Director, Technology - AI Enablement | Director | Atlanta, GA, US · Remote |  | 2d | [Apply](https://careers.homedepot.com/job/24287351/director-technology-ai-enablement-remote/) |
 | MSD | 🆕 Director - Data Products | Director | 2 Locations |  | 2d | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Director---Data-Products_R406592) |
-| PwC | 🆕 Banking Transformation - Technology Modernization & Architecture - Director | Director | GA-Atlanta |  | 2d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS778453WDEXTERNALENUS) |
 | Baptist Health | 🆕 Director, Flex, Patient Care Logistics, Centralized Monitoring Unit, Contract Labor, Digital Solution Center | Director | Baptist IT Center |  | 3d | [Apply](https://baptistjax.wd1.myworkdayjobs.com/en-US/External_Careers/job/Baptist-IT-Center/Director--Flex--Patient-Care-Logistics--Centralized-Monitoring-Unit--Contract-Labor--Digital-Solution-Center_2026-809714) |
 | Extreme Networks | 🆕 VP OF ENGINEERING | VP | San Jose, United States |  | 3d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks/job/San-Jose-United-States/VP-OF-ENGINEERING_JR100360-1) |
 | Vertex Pharmaceuticals | 🆕 Senior Director, Knowledge & Grounding | Sr. Director | Boston, MA |  | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Knowledge---Grounding_REQ-30771) |
@@ -1031,7 +1030,7 @@ _182 older roles in this section are in data/roles.json on the `data` branch._
 | Roche | Therapeutic Area Insights & Analytics Director - Immunology (Data Analytics) | Director | South San Francisco |  | 9d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Therapeutic-Area-Insights---Analytics-Director---Immunology--Data-Analytics-_202611-129939-1) |
 | Elekta | Head of AI Strategy | Head | Crawley |  | 9d | [Apply](https://elekta.wd3.myworkdayjobs.com/en-US/Elekta_Careers/job/Crawley/Head-of-AI-Strategy_R2026-1730) |
 
-_1231 older roles in this section are in data/roles.json on the `data` branch._
+_1230 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1557,7 +1556,7 @@ _295 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| PwC | 🆕 Banking Transformation - Technology Modernization & Architecture - Director | Director | GA-Atlanta |  | 2d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS778453WDEXTERNALENUS) |
+| PwC | Banking Transformation - Technology Modernization & Architecture - Director | Director | GA-Atlanta |  | 2d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS778453WDEXTERNALENUS) |
 | Amazon ⭐ | Head of Solutions Architecture, DHS, Infra, Justice | Head | Arlington, Virginia, USA |  | 2d | [Apply](https://www.amazon.jobs/en/jobs/10620909/head-of-solutions-architecture-dhs-infra-justice) |
 | BNY ⭐ | Senior Director, Solution Architect | Sr. Director | New York, NY, United States |  | 2d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84014) |
 | Viavisolutions | Director / Sr. Principal Architect Silicon Photonics | Director | Ottawa, CAN +2 |  | 2d | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Ottawa-CAN/Director---Sr-Principal-Architect-Silicon-Photonics_260005339-1) |
@@ -2526,6 +2525,7 @@ _162 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| MUFG | 🔒 Director, Data Governance & Transformation | Director | New Jersey Office - 210 Hudson Street +1 |  | 42d | Closed |
 | 26th Street Partners | 🔒 Director of Digital Transformation | Director | Atlanta, GA, USA | $180K–$233K | 32d | Closed |
 | ActionStep | 🔒 Engineering Director- AI Products | Director | Denver, CO, USA | $200K–$225K | 31d | Closed |
 | Apple | 🔒 Director, Automation & Tools - Camera & Photos | Director | Cupertino, CA, USA | $311K–$497K | 32d | Closed |
@@ -2825,7 +2825,6 @@ _162 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | 🔒 Lead Data Platform & Database Administrator - Vice President | VP | Pune, MH, IN |  | 33d | Closed |
 | Eeho | 🔒 Director, Data Center Critical Infrastructure Execution | Director | Reston, VA, United States | $146K–$306K | 11d | Closed |
 | Oracle | 🔒 Director, Data Center Critical Infrastructure Execution | Director | Reston, VA, United States | $146K–$306K | 11d | Closed |
-| Welltheory | 🔒 Head of Engineering | Head | Remote - US | $205K–$230K | 44d | Closed |
 
 </details>
 

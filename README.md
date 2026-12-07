@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,014 open roles** at **2,192 companies** · **21 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 07, 2026 12:13 AM ET
+**6,016 open roles** at **2,192 companies** · **23 new in the last 24 hours** · 12,063 company career sites watched · updated hourly · last update Dec 07, 2026 01:02 AM ET
 
-By level: Director 3239 · VP 994 · Sr. Director 821 · Head 408 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
+By level: Director 3240 · VP 994 · Sr. Director 821 · Head 408 · C-level 197 · EVP/SVP 156 · ED 132 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (21)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (23)](#new-in-the-last-24-hours)
 - [🤠 Houston area (183)](#houston-area)
-- [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (431)](#security-risk-technology)
 - [🧠 Data & AI (1477)](#data-ai)
 - [🚦 Reliability & Operations (423)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (544)](#cloud-infrastructure)
 - [🏛️ Architecture (180)](#architecture)
-- [🔄 Transformation & Delivery (731)](#transformation-delivery)
+- [🔄 Transformation & Delivery (732)](#transformation-delivery)
 - [🛠️ Engineering & Software (1620)](#engineering-software)
 - [📌 Other Senior Roles (404)](#other-senior-roles)
-- [🔒 Recently closed (1243)](#recently-closed)
+- [🔒 Recently closed (1242)](#recently-closed)
 - Daily digests: [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3239 · VP 994 · Sr. Director 821 · Head 408 · C-level 196
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Project-Program-Management---Strategic-Programs_R1112607-1) |
 | Baseten | 🆕 Head of Global Safety & Security | Head | San Francisco · Remote | $250K–$330K | 0d | [Apply](https://jobs.ashbyhq.com/baseten/0574212c-fbdf-49e5-a34c-164530c93170) ⚡ |
 | Healthcare Realty | 🆕 Director of Infrastructure & Service Delivery | Director | Nashville, TN |  | 1d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Infrastructure---Service-Delivery_JR101128) |
 | Healthcare Realty | 🆕 Director of Security and Audit | Director | Nashville, TN |  | 1d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) [alt](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) |
@@ -67,8 +68,9 @@ By level: Director 3239 · VP 994 · Sr. Director 821 · Head 408 · C-level 196
 | Houston Independent School District | 🆕 Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 1d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 1d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
-| FTI Consulting, Inc. | 🆕 Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
+| Parsons | 🆕 Joint Staff CDO PM - TS/SCI | C-level | US - VA, Arlington |  | 3d | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Arlington/Joint-Staff-CDO-PM---TS-SCI_R189295) |
 | FTI Consulting, Inc. | 🆕 Director, Business Transformation / Corporate Finance | Director | Chicago, IL +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Chicago-IL/Director--Business-Transformation---Corporate-Finance_JR262000) |
+| FTI Consulting, Inc. | 🆕 Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
 | Homedepot | 🆕 Director, Technology - AI Enablement | Director | STORE SUPPORT CENTER, ATLANTA - 9090 · Remote |  | 3d | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Director--Technology---AI-Enablement_Req200691) |
 | GEICO | 🆕 Senior Director, Model and AI Review | Sr. Director | 3 Locations |  | 3d | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Senior-Director--Model-and-AI-Review_R0065683) |
 | Arch | 🆕 VP, Software Engineering - Hybrid (Preferred, Raleigh or Jersey City) OR Remote | VP | Raleigh, NC United States of America +1 | $155K–$280K | 3d | [Apply](https://archgroup.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC-United-States-of-America/VP--Software-Engineering_R26_302) |
@@ -282,6 +284,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Decentral Holding Corporation | Chief Technology Officer (CTO) | C-level | Remote, USA | $160K–$225K | 2d | [Apply](https://www.indeed.com/viewjob?jk=5dcfee6de9d8550b) |
 | GSA | Network Security Lead (INFOSEC) - Office of the Chief Information Officer | C-level | Fort Worth, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/network-security-lead-infosec-office-of-the-chief-information-officer-at-gsa-4498185511) |
 | HumanIT Digital Consulting | Chief Technology Officer (Java / Agentic AI), Europe Full Remote (Portugal pref | C-level |  |  | 2d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-java-agentic-ai-europe-full-remote-portugal-pref--united-states--eb8afe9f1b2a9b6485aa6f81d87036eab) |
+| Parsons | 🆕 Joint Staff CDO PM - TS/SCI | C-level | US - VA, Arlington |  | 3d | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Arlington/Joint-Staff-CDO-PM---TS-SCI_R189295) |
 | The Emily Program | Chief Information Officer | C-level | TEP Management, LLC. (TEPM) | $270K–$300K | 3d | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5502343008) ⚡ |
 | General Dynamics Information Technology | Software Engineering SME - IR&D / CTO | C-level | Herndon, VA, USA | $215K–$291K | 3d | [Apply](https://www.gdit.com/careers/job/3b6b4d91a/software-engineering-sme-ird-cto/) |
 | Citi (jobs.citi.com) ⭐ | Head of Experience Architecture and Engineering — Chief Architect, Experience Platform Director | C-level | New York, NY, US |  | 3d | [Apply](https://jobs.citi.com/job/new-york/head-of-experience-architecture-and-engineering-chief-architect-experience-platform-director/287/104179663504) |
@@ -1710,12 +1713,13 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Project-Program-Management---Strategic-Programs_R1112607-1) |
 | JPMorgan Chase ⭐ | 🆕 Vice President Lounge Program Management | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807968) |
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO, USA | $195K–$250K | 2d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
 | Republic Finance | Director Enterprise Product Delivery | Director | Plano, TX, USA |  | 2d | [Apply](https://jobs.republicfinance.com/jobs/16937/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Seattle, WA, USA | $195K–$250K | 2d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
-| FTI Consulting, Inc. | 🆕 Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
 | FTI Consulting, Inc. | 🆕 Director, Business Transformation / Corporate Finance | Director | Chicago, IL +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Chicago-IL/Director--Business-Transformation---Corporate-Finance_JR262000) |
+| FTI Consulting, Inc. | 🆕 Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
 | TD Bank ⭐ | 🆕 Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York |  | 3d | [Apply](https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
 | Independence Pet | Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 3d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
 | TD | Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York | $170K–$225K | 3d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
@@ -1959,9 +1963,8 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | PwC | Contact Center Transformation - Director | Director | NY-New York |  | 19d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS766786WDEXTERNALENUS) |
 | Freshworks | Director, Digital Experience (req 744000162406599) | Director | San Mateo, CA, us | $210K–$265K | 19d | [Apply](https://jobs.smartrecruiters.com/Freshworks/744000162406599-director-digital-experience) ⚡ |
 | AdventHealth Orlando Support | Director, Study Intake Program Management | Director | Orlando, FL, USA | $122K–$227K | 19d | [Apply](https://AdventHealth.contacthr.com/154268412) |
-| Atos | Service Delivery Director | Director | Aurora, IL, USA | $250K–$300K | 19d | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&navBarLevel=JOB_SEARCH&career_job_req_id=552461) |
 
-_481 older roles in this section are in data/roles.json on the `data` branch._
+_482 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

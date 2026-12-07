@@ -1,9 +1,11 @@
 # 🤠 Senior technology roles in the Houston area
 
-191 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+193 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Emcm | 🆕 Digital Planning Director | Director | Houston, TX, United States |  | 0d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356746) |
+| HJ Staffing | 🆕 Interim Chief Information Security Officer (Healthcare) | C-level | Houston, TX, USA |  | 0d | [Apply](https://harris-jones-staffing-recruiting-llc.breezy.hr/p/2f345e3cf8ed-interim-chief-information-security-officer-healthcare?source=indeed) |
 | AmeriSave | 🆕 EVP of Technology | EVP/SVP | Houston, Texas | $250K–$350K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5700115978/e/) |
 | Computationaldesign | 🆕 Regional Design Tech Director: BIM & Data-Driven Innovation | Director | Houston, Texas |  | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5703796428/e/) |
 | Confidential | 🆕 Head of Engineering /Head of IT | Head | Houston, Texas |  | 0d | [Apply](https://jooble.org/rjdp/-4020270349856443055) |

@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-194 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+195 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Third Coast Bank | 🆕 Chief Information Security Officer | C-level | Humble, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5bdddc39-8e77-4136-b616-9be18ec82e52&ccId=9200436546530_2&jobId=621540&source=IN&lang=en_US) |
 | Emcm | 🆕 Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 0d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356748) |
 | HJ Staffing | 🆕 Interim Chief Information Security Officer (Healthcare) | C-level | Houston, TX, USA |  | 0d | [Apply](https://harris-jones-staffing-recruiting-llc.breezy.hr/p/2f345e3cf8ed-interim-chief-information-security-officer-healthcare?source=indeed) |
 | Emcm | 🆕 Digital Planning Director | Director | Houston, TX, United States |  | 0d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356746) |

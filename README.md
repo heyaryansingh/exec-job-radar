@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,010 open roles** at **2,191 companies** · **22 new in the last 24 hours** · 12,061 company career sites watched · updated hourly · last update Dec 06, 2026 09:12 PM ET
+**6,010 open roles** at **2,191 companies** · **21 new in the last 24 hours** · 12,061 company career sites watched · updated hourly · last update Dec 06, 2026 09:31 PM ET
 
 By level: Director 3238 · VP 993 · Sr. Director 820 · Head 407 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
 
@@ -36,7 +36,7 @@ By level: Director 3238 · VP 993 · Sr. Director 820 · Head 407 · C-level 196
 
 ## Contents
 
-- [🆕 New in the last 24 hours (22)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (21)](#new-in-the-last-24-hours)
 - [🤠 Houston area (183)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (430)](#security-risk-technology)
@@ -68,7 +68,6 @@ By level: Director 3238 · VP 993 · Sr. Director 820 · Head 407 · C-level 196
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 1d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
 | Village Micro Fund | 🆕 Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 1d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
-| Quantexa | 🆕 Director of Information Technology | Director | Remote, USA | $230K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
 | Meta | 🆕 Director of Engineering, Machine Learning | Director | Bellevue, WA, USA | $271K–$347K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1d908-f0c8-11f1-b5bd-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T040411Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Homedepot | 🆕 Director, Technology - AI Enablement | Director | STORE SUPPORT CENTER, ATLANTA - 9090 · Remote |  | 3d | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Director--Technology---AI-Enablement_Req200691) |
 | GEICO | 🆕 Senior Director, Model and AI Review | Sr. Director | 3 Locations |  | 3d | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Senior-Director--Model-and-AI-Review_R0065683) |
@@ -1974,7 +1973,7 @@ _479 older roles in this section are in data/roles.json on the `data` branch._
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 1d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 1d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
-| Quantexa | 🆕 Director of Information Technology | Director | Remote, USA | $230K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
+| Quantexa | Director of Information Technology | Director | Remote, USA | $230K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
 | Relevant Industrial | Director of Engineering | Director | Houston, TX, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |
 | OnTrac | Director of Software Development (HYBRID / Remote) | Director | South Brunswick Township, NJ, USA | $180K–$270K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
 | Osaic | VP FP Workplace Technology | VP | La Vista, NE, USA | $200K–$210K | 2d | [Apply](https://careers.osaic.com/search/jobdetails/vp-fp-workplace-technology/69fe6d09-ec2d-4309-8c7d-890925ab0609?utm_campaign=indeed_organic&utm_source=indeed&utm_medium=organic_job_board) |

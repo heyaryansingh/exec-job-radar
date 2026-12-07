@@ -4,14 +4,14 @@
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Enable Ministry Partners | 🆕 IT Strategy Partner & Virtual CIO — Mission-Driven | C-level | Houston, Texas |  | 0d | [Apply](https://www.jobleads.com/us/job/it-strategy-partner-virtual-cio-mission-driven--houston--e1cbc4e222bfddbf3fc72aee9ac959610) |
+| AmeriSave | 🆕 EVP of Technology | EVP/SVP | Houston, Texas | $250K–$350K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5700115978/e/) |
 | Computationaldesign | 🆕 Regional Design Tech Director: BIM & Data-Driven Innovation | Director | Houston, Texas |  | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5703796428/e/) |
 | Confidential | 🆕 Head of Engineering /Head of IT | Head | Houston, Texas |  | 0d | [Apply](https://jooble.org/rjdp/-4020270349856443055) |
-| The Edge Group | 🆕 🔁 Director of AI Search & Organic Acquisition | Director | Houston, Texas |  | 0d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-search-organic-acquisition-at-the-edge-group-4498598247) |
-| AmeriSave | 🆕 EVP of Technology | EVP/SVP | Houston, Texas | $250K–$350K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5700115978/e/) |
 | Confidential | 🆕 Vice President of Product, Platform Architecture | VP | Houston, Texas |  | 0d | [Apply](https://jooble.org/jdp/-6452860470024150284) |
-| M3usa | 🆕 VP of Product & Engineering – AI-Native Healthtech | VP | Houston, Texas | $220K–$320K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/sales/5700347118/e/) |
+| Enable Ministry Partners | 🆕 IT Strategy Partner & Virtual CIO — Mission-Driven | C-level | Houston, Texas |  | 0d | [Apply](https://www.jobleads.com/us/job/it-strategy-partner-virtual-cio-mission-driven--houston--e1cbc4e222bfddbf3fc72aee9ac959610) |
 | EY-Parthenon | 🆕 EY-Parthenon - Strategy and Execution - Growth Platforms - Neuro-symbolic AI - Business -Sr Director | Sr. Director | Houston, Texas | $250K–$290K | 0d | [Apply](https://www.linkedin.com/jobs/view/ey-parthenon-strategy-and-execution-growth-platforms-neuro-symbolic-ai-business-sr-director-at-ey-parthenon-4452852413) |
+| M3usa | 🆕 VP of Product & Engineering – AI-Native Healthtech | VP | Houston, Texas | $220K–$320K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/sales/5700347118/e/) |
+| The Edge Group | 🆕 🔁 Director of AI Search & Organic Acquisition | Director | Houston, Texas |  | 0d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-search-organic-acquisition-at-the-edge-group-4498598247) |
 | Houston Independent School District | Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 1d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | Relevant Industrial | Director of Engineering | Director | Houston, TX, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,010 open roles** at **2,192 companies** · **22 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 10:14 PM ET
+**6,011 open roles** at **2,192 companies** · **22 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 11:15 PM ET
 
-By level: Director 3237 · VP 993 · Sr. Director 820 · Head 408 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
+By level: Director 3237 · VP 994 · Sr. Director 820 · Head 408 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,10 +44,10 @@ By level: Director 3237 · VP 993 · Sr. Director 820 · Head 408 · C-level 196
 - [🚦 Reliability & Operations (423)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (544)](#cloud-infrastructure)
 - [🏛️ Architecture (180)](#architecture)
-- [🔄 Transformation & Delivery (728)](#transformation-delivery)
+- [🔄 Transformation & Delivery (729)](#transformation-delivery)
 - [🛠️ Engineering & Software (1619)](#engineering-software)
 - [📌 Other Senior Roles (404)](#other-senior-roles)
-- [🔒 Recently closed (1244)](#recently-closed)
+- [🔒 Recently closed (1243)](#recently-closed)
 - Daily digests: [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1808,6 +1808,7 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | Adventhealth | Director Strategic Program Management | Director | AH SUPPORT CENTER |  | 8d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/AH-SUPPORT-CENTER/Director-Strategic-Program-Management_R-0410499) |
 | Adventhealth | Director, Study Intake Program Management | Director | 01 ZE ONE ORLANDO CENTRE |  | 8d | [Apply](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/01-ZE-ONE-ORLANDO-CENTRE/Director--Study-Intake-Program-Management_R-0413054) |
 | Honeywell Technologies | ISC Transformation Director PT | Director | Houston, Texas | $215K–$250K | 9d | [Apply](https://www.linkedin.com/jobs/view/isc-transformation-director-pt-at-honeywell-technologies-4463141764) |
+| TD Bank ⭐ | Vice President - Program Management - Supplier Enablement - Transaction Banking Product, TD Securities | VP | New York, New York +1 | $140K–$225K | 10d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Vice-President---Program-Management---Supplier-Enablement---Transaction-Banking-Product--TD-Securities_R_1524598) |
 | TD | Vice President - Program Management - Supplier Enablement - Transaction Banking Product, TD Securities | VP | 2 Locations |  | 10d | [Apply](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/New-York-New-York/Vice-President---Program-Management---Supplier-Enablement---Transaction-Banking-Product--TD-Securities_R_1524598) |
 | Walmart Global Tech ⭐ | (IND) SENIOR DIRECTOR, TECHNICAL PROGRAM MANAGEMENT | Sr. Director | IN KA BANGALORE Home Office PTPP1 |  | 10d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR-DIRECTOR--TECHNICAL-PROGRAM-MANAGEMENT_R-2611361-1) |
 | Hcld | SVP - MarTech.RBG - Digital Squad - Engagement & Content.Retail Banking Group | EVP/SVP | United Arab Emirates |  | 10d | [Apply](https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7396) |
@@ -1960,9 +1961,8 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | Atos | Service Delivery Director | Director | Aurora, IL, USA | $250K–$300K | 19d | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&navBarLevel=JOB_SEARCH&career_job_req_id=552461) |
 | Mass General Brigham ⭐ | Sr. Director, Digital Pathology and Specialty Applications | Sr. Director | Somerville-MA |  | 19d | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Somerville-MA/Sr-Director--Digital-Pathology-and-Specialty-Applications_RQ4086359) |
 | WSP | Technical Director, Project Management - Power Delivery | Director | New York, NY, United States | $180K–$245K | 19d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99753) |
-| Capital One ⭐ | Director, Technical Program Management (Remote-Eligible) | Director | Richmond, VA +1 · Remote | $210K–$239K | 19d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Director--Technical-Program-Management--Remote-Eligible-_R1006104-1) |
 
-_478 older roles in this section are in data/roles.json on the `data` branch._
+_479 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

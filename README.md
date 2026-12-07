@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,011 open roles** at **2,192 companies** · **22 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 11:15 PM ET
+**6,014 open roles** at **2,192 companies** · **21 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 07, 2026 12:13 AM ET
 
-By level: Director 3237 · VP 994 · Sr. Director 820 · Head 408 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
+By level: Director 3239 · VP 994 · Sr. Director 821 · Head 408 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (22)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (21)](#new-in-the-last-24-hours)
 - [🤠 Houston area (183)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (431)](#security-risk-technology)
@@ -44,11 +44,11 @@ By level: Director 3237 · VP 994 · Sr. Director 820 · Head 408 · C-level 196
 - [🚦 Reliability & Operations (423)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (544)](#cloud-infrastructure)
 - [🏛️ Architecture (180)](#architecture)
-- [🔄 Transformation & Delivery (729)](#transformation-delivery)
-- [🛠️ Engineering & Software (1619)](#engineering-software)
+- [🔄 Transformation & Delivery (731)](#transformation-delivery)
+- [🛠️ Engineering & Software (1620)](#engineering-software)
 - [📌 Other Senior Roles (404)](#other-senior-roles)
 - [🔒 Recently closed (1243)](#recently-closed)
-- Daily digests: [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md)
+- Daily digests: [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -67,9 +67,8 @@ By level: Director 3237 · VP 994 · Sr. Director 820 · Head 408 · C-level 196
 | Houston Independent School District | 🆕 Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 1d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 1d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
-| lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 1d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
-| Village Micro Fund | 🆕 Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 1d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
-| Meta | 🆕 Director of Engineering, Machine Learning | Director | Bellevue, WA, USA | $271K–$347K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1d908-f0c8-11f1-b5bd-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T040411Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
+| FTI Consulting, Inc. | 🆕 Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
+| FTI Consulting, Inc. | 🆕 Director, Business Transformation / Corporate Finance | Director | Chicago, IL +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Chicago-IL/Director--Business-Transformation---Corporate-Finance_JR262000) |
 | Homedepot | 🆕 Director, Technology - AI Enablement | Director | STORE SUPPORT CENTER, ATLANTA - 9090 · Remote |  | 3d | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Director--Technology---AI-Enablement_Req200691) |
 | GEICO | 🆕 Senior Director, Model and AI Review | Sr. Director | 3 Locations |  | 3d | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Senior-Director--Model-and-AI-Review_R0065683) |
 | Arch | 🆕 VP, Software Engineering - Hybrid (Preferred, Raleigh or Jersey City) OR Remote | VP | Raleigh, NC United States of America +1 | $155K–$280K | 3d | [Apply](https://archgroup.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC-United-States-of-America/VP--Software-Engineering_R26_302) |
@@ -278,7 +277,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Houston Independent School District | 🆕 Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 1d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
-| Village Micro Fund | 🆕 Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 1d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
+| Village Micro Fund | Chief Technology Officer | C-level | Atlanta, GA, USA | $201K–$250K | 1d | [Apply](https://www.indeed.com/viewjob?jk=b48a714aad93193c) |
 | Ninjabotics | Chief Information Officer (CIO) | C-level | Vancouver, WA, USA | $250K–$290K | 2d | [Apply](https://www.indeed.com/viewjob?jk=f33234001e03a718) |
 | Decentral Holding Corporation | Chief Technology Officer (CTO) | C-level | Remote, USA | $160K–$225K | 2d | [Apply](https://www.indeed.com/viewjob?jk=5dcfee6de9d8550b) |
 | GSA | Network Security Lead (INFOSEC) - Office of the Chief Information Officer | C-level | Fort Worth, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/network-security-lead-infosec-office-of-the-chief-information-officer-at-gsa-4498185511) |
@@ -749,7 +748,7 @@ _181 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Skyline Payment Systems | 🆕 Vice President of Artificial Intelligence | VP | Remote, USA | $255K–$320K | 1d | [Apply](https://www.indeed.com/viewjob?jk=d15715bb34a1ddd5) |
 | Efds | 🆕 Director, FCSD Data Analytics & Business Intelligence | Director | Dearborn, MI, United States |  | 1d | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/75113) |
-| Meta | 🆕 Director of Engineering, Machine Learning | Director | Bellevue, WA, USA | $271K–$347K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1d908-f0c8-11f1-b5bd-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T040411Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
+| Meta | Director of Engineering, Machine Learning | Director | Bellevue, WA, USA | $271K–$347K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1d908-f0c8-11f1-b5bd-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T040411Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Meta | Director of Engineering, Machine Learning | Director | Menlo Park, CA, USA | $271K–$347K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000004KL7UAM_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1834406821005384%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dabc1ec71-f0c8-11f1-9b43-9368d21b81c7%26rx_job%3Da1KiE0000004KL7UAM_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T000405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Outset AI | Director of AI Cloud Operations | Director | San Francisco, CA, USA | $188K–$232K | 2d | [Apply](https://www.indeed.com/viewjob?jk=017b362b48f7f484) |
 | Jobot | VP - Data Center Operations - Twin Cities Metro | VP | Houston, Texas | $225K–$400K | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-data-center-operations-twin-cities-metro-at-jobot-4495195831) |
@@ -1715,6 +1714,8 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO, USA | $195K–$250K | 2d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
 | Republic Finance | Director Enterprise Product Delivery | Director | Plano, TX, USA |  | 2d | [Apply](https://jobs.republicfinance.com/jobs/16937/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Seattle, WA, USA | $195K–$250K | 2d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
+| FTI Consulting, Inc. | 🆕 Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
+| FTI Consulting, Inc. | 🆕 Director, Business Transformation / Corporate Finance | Director | Chicago, IL +2 |  | 3d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Chicago-IL/Director--Business-Transformation---Corporate-Finance_JR262000) |
 | TD Bank ⭐ | 🆕 Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York |  | 3d | [Apply](https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
 | Independence Pet | Senior Director, Technology Delivery & Strategy | Sr. Director | IPG_OFFICE_Chicago +2 | $172K–$252K | 3d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/IPG_OFFICE_Chicago/Senior-Director--Technology-Leader_JR103080) |
 | TD | Director, Governance & Control — Transaction Banking Transformation | Director | New York, New York | $170K–$225K | 3d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Director--Governance---Control---Transaction-Banking-Transformation_R_1509594) |
@@ -1959,10 +1960,8 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | Freshworks | Director, Digital Experience (req 744000162406599) | Director | San Mateo, CA, us | $210K–$265K | 19d | [Apply](https://jobs.smartrecruiters.com/Freshworks/744000162406599-director-digital-experience) ⚡ |
 | AdventHealth Orlando Support | Director, Study Intake Program Management | Director | Orlando, FL, USA | $122K–$227K | 19d | [Apply](https://AdventHealth.contacthr.com/154268412) |
 | Atos | Service Delivery Director | Director | Aurora, IL, USA | $250K–$300K | 19d | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&navBarLevel=JOB_SEARCH&career_job_req_id=552461) |
-| Mass General Brigham ⭐ | Sr. Director, Digital Pathology and Specialty Applications | Sr. Director | Somerville-MA |  | 19d | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Somerville-MA/Sr-Director--Digital-Pathology-and-Specialty-Applications_RQ4086359) |
-| WSP | Technical Director, Project Management - Power Delivery | Director | New York, NY, United States | $180K–$245K | 19d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99753) |
 
-_479 older roles in this section are in data/roles.json on the `data` branch._
+_481 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -1973,7 +1972,7 @@ _479 older roles in this section are in data/roles.json on the `data` branch._
 | Evolve Construction & Metalworks LLC | 🆕 Vice President of Technology & Innovation | VP | USA | $299K–$420K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7a2db31fa6c0b445) |
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 1d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
-| lemon.markets | 🆕 Director of Technology | Director | Remote, USA | $230K–$325K | 1d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
+| lemon.markets | Director of Technology | Director | Remote, USA | $230K–$325K | 1d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
 | Quantexa | Director of Information Technology | Director | Remote, USA | $230K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
 | Relevant Industrial | Director of Engineering | Director | Houston, TX, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713460/Relevant-Industrial-LLC/Director-of-Engineering?source=Indeed_Feed) |
 | OnTrac | Director of Software Development (HYBRID / Remote) | Director | South Brunswick Township, NJ, USA | $180K–$270K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/ontrac/CANDIDATEPORTAL/jobs/80121) |
@@ -2124,6 +2123,7 @@ _479 older roles in this section are in data/roles.json on the `data` branch._
 | Total Quality Logistics (TQL) | Director of Software Engineering | Director | Cincinnati, OH, USA |  | 5d | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetailsPage?jobId=19977&source=Indeed) |
 | State Street ⭐ | Team Lead Software Engineering, VP | VP | Burlington Massachusetts |  | 5d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Team-Lead-Software-Engineering--VP_R-789108) |
 | MediQuant | Director, Information Technology | Director | Remote, USA |  | 5d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=35e6c783-42c6-456d-a2d7-5348ce39bd8d&ccId=19000101_000001&jobId=606813&source=IN&lang=en_US) |
+| Condé Nast | Director, Engineering | Director | MARKSQUARE, Bengaluru, IN |  | 6d | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/MARKSQUARE-Bengaluru-IN/Director--Engineering_R-25444) |
 | McKesson | Director, Product Implementation & Development, RetinaOS | Director | USA, IL, Remote +1 | $176K–$293K | 6d | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-IL-Remote/Director--Product-Implementation---Development--RetinaOS_JR0157978) |
 | GlobalFoundries ⭐ | Director, Advanced Package Assembly and Test Engineering — Taiwan Supplier Development | Director | Hsinchu |  | 6d | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Hsinchu/Director--Advanced-Package-Assembly-and-Test-Engineering---Taiwan-Supplier-Development_JR-2603297) |
 | Uasys | Regional Office Director for Arkansas Small Business and Technology Development Center | Director | Fayetteville, AR |  | 6d | [Apply](https://uasys.wd5.myworkdayjobs.com/UASYS/job/Fayetteville-AR/Regional-Office-Director-for-Arkansas-Small-Business-and-Technology-Development-Center_R0094008) |
@@ -2219,9 +2219,8 @@ _479 older roles in this section are in data/roles.json on the `data` branch._
 | Eeho | Senior Director, Application Software Engineering (req 351373) | Sr. Director | United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351373) |
 | Oracle | 🔁 Senior Director, Application Software Engineering (req 351373) | Sr. Director | United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351373) |
 | Forgepoint | Head of Deployed Engineering and CX | Head | New York City | $200K–$240K | 7d | [Apply](https://jobs.ashbyhq.com/forgepoint/e1978216-dcb1-49cf-bfb7-ecfda67fb38b) ⚡ |
-| Delta Research | Director, Engineering | Director | Livonia, MI, USA |  | 7d | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7887aca1f5f45001a22d1e95d44840&source=Indeed+Free) |
 
-_1369 older roles in this section are in data/roles.json on the `data` branch._
+_1370 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

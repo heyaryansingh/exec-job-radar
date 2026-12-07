@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,010 open roles** at **2,191 companies** · **21 new in the last 24 hours** · 12,061 company career sites watched · updated hourly · last update Dec 06, 2026 09:31 PM ET
+**6,010 open roles** at **2,192 companies** · **22 new in the last 24 hours** · 12,062 company career sites watched · updated hourly · last update Dec 06, 2026 10:14 PM ET
 
-By level: Director 3238 · VP 993 · Sr. Director 820 · Head 407 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
+By level: Director 3237 · VP 993 · Sr. Director 820 · Head 408 · C-level 196 · EVP/SVP 156 · ED 132 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (21)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (22)](#new-in-the-last-24-hours)
 - [🤠 Houston area (183)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (430)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (431)](#security-risk-technology)
 - [🧠 Data & AI (1477)](#data-ai)
 - [🚦 Reliability & Operations (423)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (544)](#cloud-infrastructure)
 - [🏛️ Architecture (180)](#architecture)
-- [🔄 Transformation & Delivery (729)](#transformation-delivery)
+- [🔄 Transformation & Delivery (728)](#transformation-delivery)
 - [🛠️ Engineering & Software (1619)](#engineering-software)
 - [📌 Other Senior Roles (404)](#other-senior-roles)
-- [🔒 Recently closed (1243)](#recently-closed)
+- [🔒 Recently closed (1244)](#recently-closed)
 - Daily digests: [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md) · [11-30](data/daily/2026-11-30.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3238 · VP 993 · Sr. Director 820 · Head 407 · C-level 196
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Baseten | 🆕 Head of Global Safety & Security | Head | San Francisco · Remote | $250K–$330K | 0d | [Apply](https://jobs.ashbyhq.com/baseten/0574212c-fbdf-49e5-a34c-164530c93170) ⚡ |
 | Healthcare Realty | 🆕 Director of Infrastructure & Service Delivery | Director | Nashville, TN |  | 1d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Infrastructure---Service-Delivery_JR101128) |
 | Healthcare Realty | 🆕 Director of Security and Audit | Director | Nashville, TN |  | 1d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) [alt](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) |
 | Skyline Payment Systems | 🆕 Vice President of Artificial Intelligence | VP | Remote, USA | $255K–$320K | 1d | [Apply](https://www.indeed.com/viewjob?jk=d15715bb34a1ddd5) |
@@ -487,6 +488,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Baseten | 🆕 Head of Global Safety & Security | Head | San Francisco · Remote | $250K–$330K | 0d | [Apply](https://jobs.ashbyhq.com/baseten/0574212c-fbdf-49e5-a34c-164530c93170) ⚡ |
 | Healthcare Realty | 🆕 Director of Security and Audit | Director | Nashville, TN |  | 1d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) [alt](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) |
 | Rapid Ratings International | Head of Information Security | Head | New York, NY, USA | $175K–$225K | 2d | [Apply](https://ats.rippling.com/rapidratings/jobs/63ac647e-5aa5-447b-a6f7-f0deffb7a8e7?jobSite=Indeed) |
 | Cargill | Director, SAP Security & Governance | Director | Atlanta, GA, USA | $175K–$215K | 2d | [Apply](https://careers.cargill.com/en/job/-/-/23251/104190636992) |
@@ -736,9 +738,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Centene | Director, Privacy & Security Culture | Director | Remote-MO |  | 27d | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Director--Privacy---Security-Culture_1675673-1) |
 | Virgin Galactic | Sr. Director, Security | Sr. Director | Las Cruces, NM, USA | $155K–$248K | 27d | [Apply](https://vgcareers.virgingalactic.com/global/en/job/2338) |
 | HPE | Director of Enterprise Cyber Security Architecture | Director | Spring, Texas, United States of America +3 |  | 27d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Director-of-Enterprise-Cyber-Security-Architecture_1209229) [alt](https://careers.hpe.com/us/en/job/HPE1US1209229EXTERNALENUS) |
-| MagicSchool AI | Director, Information Technology & Security (K12 Edtech) | Director | Denver · Remote | $200K–$280K | 27d | [Apply](https://jobs.ashbyhq.com/magicschool/aa289b71-927b-4aba-81e0-3d1e46a6f642) ⚡ |
 
-_180 older roles in this section are in data/roles.json on the `data` branch._
+_181 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -1903,7 +1904,6 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | Fiserv | VP,  Program Management | VP | Pierre, South Dakota, United States of Ame |  | 17d | [Apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10407654EXTERNALENUS) |
 | DEFCON AI | Technical Director, Government Program | Director | Mclean, VA |  | 17d | [Apply](https://job-boards.greenhouse.io/defcon/jobs/5304080007) ⚡ |
 | Red Cell Partners | Technical Director, Government Program | Director | Mclean, VA |  | 17d | [Apply](https://job-boards.greenhouse.io/redcellpartners/jobs/5304113007) ⚡ |
-| GE Vernova ⭐ | Program Director Services Digital Technology | Director | 2 Locations |  | 17d | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Schenectady/Program-Director-Services-Digital-Technology_R5058895) |
 | Insmed Incorporated | Senior Director, Program Management | Sr. Director | Research Development Lab - San Diego · Remote |  | 17d | [Apply](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/Research-Development-Lab---San-Diego/Senior-Director--Project-Program-Management--M-_R3777) |
 | USAA ⭐ | Director, Digital/Technical Product Management | Director | San Antonio Home Office I +6 | $143K–$274K | 17d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Digital-Technical-Product-Management_R0122385) |
 | The Cigna Group | Director, Enterprise SOX IT Controls Modernization | Director | Bloomfield, Connecticut, United States of  |  | 17d | [Apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26014257EXTERNALENUS) |
@@ -1960,8 +1960,9 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | Atos | Service Delivery Director | Director | Aurora, IL, USA | $250K–$300K | 19d | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&navBarLevel=JOB_SEARCH&career_job_req_id=552461) |
 | Mass General Brigham ⭐ | Sr. Director, Digital Pathology and Specialty Applications | Sr. Director | Somerville-MA |  | 19d | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Somerville-MA/Sr-Director--Digital-Pathology-and-Specialty-Applications_RQ4086359) |
 | WSP | Technical Director, Project Management - Power Delivery | Director | New York, NY, United States | $180K–$245K | 19d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99753) |
+| Capital One ⭐ | Director, Technical Program Management (Remote-Eligible) | Director | Richmond, VA +1 · Remote | $210K–$239K | 19d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Director--Technical-Program-Management--Remote-Eligible-_R1006104-1) |
 
-_479 older roles in this section are in data/roles.json on the `data` branch._
+_478 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2489,6 +2490,7 @@ _154 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| GE Vernova ⭐ | 🔒 Program Director Services Digital Technology | Director | 2 Locations |  | 17d | Closed |
 | Amazon ⭐ | 🔒 Sr. Principal/Director PMT, Secure Work Enablement | Director | Seattle, Washington, USA |  | 31d | Closed |
 | 10Pearls - United States | 🔒 Director of Software Engineering | Director | Tysons, VA, USA |  | 31d | Closed |
 | AdventHealth Corporate | 🔒 Executive Director of AI Platforms and Products | ED | Altamonte Springs, FL, USA | $170K–$316K | 31d | Closed |
@@ -2788,7 +2790,6 @@ _154 older roles in this section are in data/roles.json on the `data` branch._
 | American Express | 🔒 Vice President, Principal Engineer (AI SDLC & Engineering Transformation) | VP | New York, NY, United States |  | 13d | Closed |
 | Crux AI | 🔒 Head of Policy & Community Affairs | Head | Palo Alto · Remote |  | 42d | Closed |
 | ABM Industries Inc. | 🔒 Director, AI Security Enablement | Director | Dunwoody, GA, USA | $177K–$260K | 35d | Closed |
-| ABM Industries Inc. | 🔒 Director, AI Security Enablement | Director | New York, NY, USA | $177K–$260K | 35d | Closed |
 
 </details>
 

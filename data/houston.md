@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-191 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+192 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -20,6 +20,7 @@
 | Logic, Inc. | Engagement Director - Warehouse Management Systems (WMS) | Director | Houston, TX, USA | $151K–$434K | 2d | [Apply](https://www.accenture.com/us-en/careers/jobdetails?id=R00373292_en&title=Engagement+Director+-+Warehouse+Management+Systems+%28WMS%29) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Houston, TX, USA | $230K–$260K | 2d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | CBRE | D&T Director, CIS Solutions & Accounts | Director | Houston, TX, USA | $200K–$220K | 2d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305730&source=Indeed) |
+| alliantgroup | 🆕 Enterprise Director, AI & Strategic Accounts | Director | Houston, TX |  | 3d | [Apply](https://alliantgroup.wd1.myworkdayjobs.com/en-US/alliantgroup/job/Houston-TX/Enterprise-Director--AI---Strategic-Accounts_JR101944) |
 | WireCo WorldGroup | Director of Strategic Demand Planning and Sourcing | Director | Rosenberg, TX, us |  | 3d | [Apply](https://jobs.smartrecruiters.com/WireCoWorldGroup/744000165335485-director-of-strategic-demand-planning-and-sourcing-) ⚡ [alt](https://jobs.smartrecruiters.com/WireCoWorldGroup/744000165335499-director-of-strategic-demand-planning-and-sourcing-) |
 | Houston Dynamo FC | Sr. Director, Information Technology | Sr. Director | Houston, TX, USA |  | 3d | [Apply](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990?source=Indeed) [alt](https://www.teamworkonline.com/soccer-jobs/houston-dynamo-jobs/houston-dynamo-/sr-director-information-technology-2201990) |
 | KPMG US | Managing Director, Data Intelligence & Analytics | MD | Houston, Texas |  | 4d | [Apply](https://www.linkedin.com/jobs/view/managing-director-data-intelligence-analytics-at-kpmg-us-4496987155) |

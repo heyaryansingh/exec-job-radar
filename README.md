@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,016 open roles** at **2,192 companies** · **23 new in the last 24 hours** · 12,063 company career sites watched · updated hourly · last update Dec 07, 2026 01:02 AM ET
+**6,017 open roles** at **2,192 companies** · **25 new in the last 24 hours** · 12,063 company career sites watched · updated hourly · last update Dec 07, 2026 02:06 AM ET
 
-By level: Director 3240 · VP 994 · Sr. Director 821 · Head 408 · C-level 197 · EVP/SVP 156 · ED 132 · MD 66
+By level: Director 3241 · VP 994 · Sr. Director 821 · Head 408 · C-level 197 · EVP/SVP 156 · ED 132 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (23)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (25)](#new-in-the-last-24-hours)
 - [🤠 Houston area (183)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (431)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3240 · VP 994 · Sr. Director 821 · Head 408 · C-level 197
 - [☁️ Cloud & Infrastructure (544)](#cloud-infrastructure)
 - [🏛️ Architecture (180)](#architecture)
 - [🔄 Transformation & Delivery (732)](#transformation-delivery)
-- [🛠️ Engineering & Software (1620)](#engineering-software)
+- [🛠️ Engineering & Software (1621)](#engineering-software)
 - [📌 Other Senior Roles (404)](#other-senior-roles)
-- [🔒 Recently closed (1242)](#recently-closed)
+- [🔒 Recently closed (1243)](#recently-closed)
 - Daily digests: [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md) · [12-01](data/daily/2026-12-01.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3240 · VP 994 · Sr. Director 821 · Head 408 · C-level 197
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health (Phenom) ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 151 Farmington Avenue, Hartford, Connectic |  | 0d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1112607EXTERNALENUS) |
+| Nationwide ⭐ | 🆕 Technical Director, Management Liability Underwriting, E-Risk Small Markets | Director |  |  | 0d | [Apply](https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Technical-Director--Management-Liability-Underwriting--E-Risk-Small-Markets_101537) |
 | CVS Health ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Project-Program-Management---Strategic-Programs_R1112607-1) |
 | Baseten | 🆕 Head of Global Safety & Security | Head | San Francisco · Remote | $250K–$330K | 0d | [Apply](https://jobs.ashbyhq.com/baseten/0574212c-fbdf-49e5-a34c-164530c93170) ⚡ |
 | Healthcare Realty | 🆕 Director of Infrastructure & Service Delivery | Director | Nashville, TN |  | 1d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Infrastructure---Service-Delivery_JR101128) |
@@ -1713,6 +1715,7 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health (Phenom) ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 151 Farmington Avenue, Hartford, Connectic |  | 0d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1112607EXTERNALENUS) |
 | CVS Health ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Project-Program-Management---Strategic-Programs_R1112607-1) |
 | JPMorgan Chase ⭐ | 🆕 Vice President Lounge Program Management | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807968) |
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO, USA | $195K–$250K | 2d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
@@ -1914,7 +1917,6 @@ _294 older roles in this section are in data/roles.json on the `data` branch._
 | USAA ⭐ | Director, Digital/Technical Product Management | Director | San Antonio Home Office I +6 | $143K–$274K | 17d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Digital-Technical-Product-Management_R0122385) |
 | The Cigna Group | Director, Enterprise SOX IT Controls Modernization | Director | Bloomfield, Connecticut, United States of  |  | 17d | [Apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26014257EXTERNALENUS) |
 | Cigna ⭐ | Director, Enterprise SOX IT Controls Modernization | Director | 3 Locations |  | 17d | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Bloomfield-CT/Director--Enterprise-SOX-IT-Controls-Modernization_26014257) |
-| American Express | Director-Digital Product Ops | Director | New York, NY, United States |  | 17d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017021) |
 | 312 Western Union, LLC | Director, Digital Payments Product | Director | USA NY - New York - 80 Pine Street | $275K–$315K | 17d | [Apply](https://westernunion.wd5.myworkdayjobs.com/WesternUnionJobs/job/USA-NY---New-York---80-Pine-Street/Director--Product-Management---Digital_JR0132311) |
 | Vertex Pharmaceuticals | BSMO Business Transformation & Innovation Senior Director | Sr. Director | Boston, MA | $222K–$334K | 17d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/BSMO-Business-Transformation---Innovation-Senior-Director_REQ-30702) |
 | US DHS Headquarters | Executive Director, Mission Delivery Directorate (XD, MDD) | ED | Springfield, VA, USA | $152K–$228K | 17d | [Apply](https://www.usajobs.gov:443/job/893714100) |
@@ -1972,6 +1974,7 @@ _482 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Nationwide ⭐ | 🆕 Technical Director, Management Liability Underwriting, E-Risk Small Markets | Director |  |  | 0d | [Apply](https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Technical-Director--Management-Liability-Underwriting--E-Risk-Small-Markets_101537) |
 | Evolve Construction & Metalworks LLC | 🆕 Vice President of Technology & Innovation | VP | USA | $299K–$420K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7a2db31fa6c0b445) |
 | Macquarie Group | 🆕 SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 1d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | 🆕 Director, Sysco Technology | Director | Houston, Texas |  | 1d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
@@ -2221,9 +2224,8 @@ _482 older roles in this section are in data/roles.json on the `data` branch._
 | ASM | (Senior) Director, Key Account Technology | Director | US > Arizona > Phoenix |  | 7d | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5009212101) ⚡ |
 | Eeho | Senior Director, Application Software Engineering (req 351373) | Sr. Director | United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351373) |
 | Oracle | 🔁 Senior Director, Application Software Engineering (req 351373) | Sr. Director | United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351373) |
-| Forgepoint | Head of Deployed Engineering and CX | Head | New York City | $200K–$240K | 7d | [Apply](https://jobs.ashbyhq.com/forgepoint/e1978216-dcb1-49cf-bfb7-ecfda67fb38b) ⚡ |
 
-_1370 older roles in this section are in data/roles.json on the `data` branch._
+_1371 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2492,6 +2494,7 @@ _154 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| American Express | 🔒 Director-Digital Product Ops | Director | New York, NY, United States |  | 17d | Closed |
 | GE Vernova ⭐ | 🔒 Program Director Services Digital Technology | Director | 2 Locations |  | 17d | Closed |
 | Amazon ⭐ | 🔒 Sr. Principal/Director PMT, Secure Work Enablement | Director | Seattle, Washington, USA |  | 31d | Closed |
 | 10Pearls - United States | 🔒 Director of Software Engineering | Director | Tysons, VA, USA |  | 31d | Closed |
@@ -2791,7 +2794,6 @@ _154 older roles in this section are in data/roles.json on the `data` branch._
 | Inbeat Agency | 🔒 Head of Creative Operations, Internal Product & Systems | Head | Canada +3 · Remote |  | 18d | Closed |
 | American Express | 🔒 Vice President, Principal Engineer (AI SDLC & Engineering Transformation) | VP | New York, NY, United States |  | 13d | Closed |
 | Crux AI | 🔒 Head of Policy & Community Affairs | Head | Palo Alto · Remote |  | 42d | Closed |
-| ABM Industries Inc. | 🔒 Director, AI Security Enablement | Director | Dunwoody, GA, USA | $177K–$260K | 35d | Closed |
 
 </details>
 

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,035 open roles** at **2,200 companies** · **39 new in the last 24 hours** · 12,064 company career sites watched · updated hourly · last update Dec 07, 2026 05:54 AM ET
+**6,035 open roles** at **2,200 companies** · **38 new in the last 24 hours** · 12,064 company career sites watched · updated hourly · last update Dec 07, 2026 06:52 AM ET
 
 By level: Director 3250 · VP 998 · Sr. Director 822 · Head 409 · C-level 198 · EVP/SVP 158 · ED 132 · MD 66
 
@@ -36,7 +36,7 @@ By level: Director 3250 · VP 998 · Sr. Director 822 · Head 409 · C-level 198
 
 ## Contents
 
-- [🆕 New in the last 24 hours (39)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (38)](#new-in-the-last-24-hours)
 - [🤠 Houston area (191)](#houston-area)
 - [👑 Executive Technology Leadership (207)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (433)](#security-risk-technology)
@@ -94,7 +94,6 @@ By level: Director 3250 · VP 998 · Sr. Director 822 · Head 409 · C-level 198
 | Mitratech | 🆕 Senior Director, AI Platform | Sr. Director | Remote US | $210K–$230K | 3d | [Apply](https://job-boards.greenhouse.io/mitratech/jobs/8355891) ⚡ |
 | JJ | 🆕 Director, AI Strategy & Transformation | Director | New Brunswick, New Jersey, United States o +4 · Remote | $150K–$259K | 3d | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Director--AI-Strategy---Transformation_R-093873-1) |
 | Natera | 🆕 Sr Director, Software Engineering | Sr. Director | US Remote |  | 3d | [Apply](https://job-boards.greenhouse.io/natera/jobs/6279869004) ⚡ |
-| Trinity Partners | 🆕 Sr. Director, Information Technology | Sr. Director | Waltham, MA - Headquarters +1 · Remote | $192K–$264K | 3d | [Apply](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Sr-Director--Information-Technology_JR100920) |
 
 <a name="houston-area"></a>
 
@@ -2027,7 +2026,7 @@ _483 older roles in this section are in data/roles.json on the `data` branch._
 | NetApp | Senior Director, Partner Technical Solutions & Services | Sr. Director | San Jose, CA, USA | $369K–$477K | 2d | [Apply](https://careers.netapp.com/job/san-jose/senior-director-partner-technical-solutions-and-services/27600/104184028224) |
 | Arch | 🆕 VP, Software Engineering - Hybrid (Preferred, Raleigh or Jersey City) OR Remote | VP | Raleigh, NC United States of America +1 | $155K–$280K | 3d | [Apply](https://archgroup.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC-United-States-of-America/VP--Software-Engineering_R26_302) |
 | Natera | 🆕 Sr Director, Software Engineering | Sr. Director | US Remote |  | 3d | [Apply](https://job-boards.greenhouse.io/natera/jobs/6279869004) ⚡ |
-| Trinity Partners | 🆕 Sr. Director, Information Technology | Sr. Director | Waltham, MA - Headquarters +1 · Remote | $192K–$264K | 3d | [Apply](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Sr-Director--Information-Technology_JR100920) |
+| Trinity Partners | Sr. Director, Information Technology | Sr. Director | Waltham, MA - Headquarters +1 · Remote | $192K–$264K | 3d | [Apply](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Sr-Director--Information-Technology_JR100920) |
 | The High Companies | Director of Engineering | Director | Lancaster, PA, USA |  | 3d | [Apply](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS/Director-of-Engineering?utm_source=indeed&utm_medium=phenom-feeds) [alt](https://careers.high.net/us/en/job/HCUHCKUSDIREC007962EXTERNALENUS) |
 | Prestage | Director of Plant Engineering | Director | Eagle Grove, IA, USA |  | 3d | [Apply](https://apply.workable.com/j/8B39130521) |
 | Lightmatter | Senior Director of System Engineering | Sr. Director | Boston, MA +1 | $300K–$380K | 3d | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5498542008?gh_jid=5498542008) ⚡ |

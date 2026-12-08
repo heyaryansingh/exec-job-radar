@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,094 open roles** at **2,200 companies** · **193 new in the last 24 hours** · 12,090 company career sites watched · updated hourly · last update Dec 08, 2026 01:14 AM ET
+**6,094 open roles** at **2,200 companies** · **191 new in the last 24 hours** · 12,090 company career sites watched · updated hourly · last update Dec 08, 2026 02:16 AM ET
 
 By level: Director 3287 · VP 1005 · Sr. Director 833 · Head 413 · C-level 193 · EVP/SVP 161 · ED 133 · MD 68
 
@@ -36,7 +36,7 @@ By level: Director 3287 · VP 1005 · Sr. Director 833 · Head 413 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (193)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (191)](#new-in-the-last-24-hours)
 - [🤠 Houston area (191)](#houston-area)
 - [👑 Executive Technology Leadership (202)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (445)](#security-risk-technology)
@@ -56,6 +56,7 @@ By level: Director 3287 · VP 1005 · Sr. Director 833 · Head 413 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ICEYE US | 🆕 Director, Software Engineering | Director | Irvine |  | 0d | [Apply](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac) ⚡ [alt](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac?utm_source=g5A5edA48b) |
 | Allocor Tech | 🆕 VP / Director of Engineering | VP | Crozet, VA, USA | $170K–$275K | 0d | [Apply](https://allocortech.bamboohr.com/careers/62?source=indeed&src=indeed&postedDate=2026-12-07) |
 | Jacobs | 🆕 Senior Director, Public Sector Digital Programs | Sr. Director | Dallas, TX, USA | $200K–$240K | 0d | [Apply](https://careers.jacobs.com/en_US/careers/JobDetail/Senior-Director-Public-Sector-Digital-Programs/49383) |
 | MetroNational | 🆕 Operational Technology Systems, Director | Director | Houston, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716683/Metro-National-Corporation/Operational-Technology-Systems-Director?source=Indeed_Feed) |
@@ -63,7 +64,6 @@ By level: Director 3287 · VP 1005 · Sr. Director 833 · Head 413 · C-level 19
 | Jobgether | 🆕 Senior Director - Client Data Solutions | Sr. Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/1c085354-ae34-413d-8fb6-f063518f847e) ⚡ |
 | Jobgether | 🆕 Director, ERP Transformation | Director | US · Remote | $200K–$225K | 0d | [Apply](https://jobs.lever.co/jobgether/c49c42ee-e2eb-4f3d-8799-0c89bae823ae) ⚡ |
 | State Street ⭐ | 🆕 Senior Salesforce Platform Administrator, Vice President (Wealth Custody & Clearing) | VP | 4 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Senior-Salesforce-Platform-Administrator--Vice-President--Wealth-Custody---Clearing-_R-801992-2) |
-| ICEYE US | 🆕 Director, Software Engineering | Director | Irvine |  | 0d | [Apply](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac) ⚡ [alt](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac?utm_source=g5A5edA48b) |
 | Jobgether | 🆕 Director, Data Science | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/a870024f-58bc-4e5f-a473-8ceddbca55f7) ⚡ |
 | Leidos Holdings | 🆕 Vice President, Capture Excellence - Digital Sector | VP | Reston, VA |  | 0d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Vice-President--Capture-Excellence---Digital-Sector_R-00193104-1) |
 | Leidos Holdings | 🆕 Senior Director, Capture Management - Defense Technology | Sr. Director | Huntsville, AL |  | 0d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Senior-Capture-Director---Defense-Technology_R-00194704) |
@@ -247,8 +247,6 @@ By level: Director 3287 · VP 1005 · Sr. Director 833 · Head 413 · C-level 19
 | Walmart Global Tech ⭐ | 🆕 (IND) DIRECTOR, SOFTWARE ENGINEERING (req R-2637749) | Director | IN KA BANGALORE Home Office Building 11 |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--DIRECTOR--SOFTWARE-ENGINEERING_R-2637749-1) |
 | HARBOR HEALTH | 🆕 Director, Analytics AI Transformation | Director | Remote, USA |  | 1d | [Apply](https://secure7.saashr.com/ta/6218334.careers?ShowJob=654809885) |
 | Jobgether | 🆕 VP, Head of DevSecOps | VP | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/2b0aa2af-eb78-4177-91c9-ce654001bfe9) ⚡ |
-| CVS Health (Phenom) ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 151 Farmington Avenue, Hartford, Connectic |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1112607EXTERNALENUS) |
-| Nationwide ⭐ | 🆕 Technical Director, Management Liability Underwriting, E-Risk Small Markets | Director |  |  | 1d | [Apply](https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Technical-Director--Management-Liability-Underwriting--E-Risk-Small-Markets_101537) |
 
 <a name="houston-area"></a>
 
@@ -1915,7 +1913,7 @@ _296 older roles in this section are in data/roles.json on the `data` branch._
 | BNY ⭐ | 🆕 Director, Global Tokenization Lead, Digital Assets Compliance | Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83998) |
 | WSP | 🆕 Senior Vice President, Project & Program Management | EVP/SVP | Seattle, WA, United States |  | 1d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100714) |
 | DXC Technology | 🆕 Director - Software Delivery Leader - P&C Insurance (req 51596051) | Director | USA - SC - CHARLESTON |  | 1d | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/USA---SC---CHARLESTON/XMLNAME--Director---Software-Delivery-Leader---P-C-Insurance_51596051) |
-| CVS Health (Phenom) ⭐ | 🆕 Lead Director, Project Program Management - Strategic Programs | Director | 151 Farmington Avenue, Hartford, Connectic |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1112607EXTERNALENUS) |
+| CVS Health (Phenom) ⭐ | Lead Director, Project Program Management - Strategic Programs | Director | 151 Farmington Avenue, Hartford, Connectic |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1112607EXTERNALENUS) |
 | CVS Health ⭐ | Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 1d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Project-Program-Management---Strategic-Programs_R1112607-1) |
 | JPMorgan Chase ⭐ | Vice President Lounge Program Management | VP | New York, NY, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807968) |
 | Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO, USA | $195K–$250K | 3d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
@@ -2146,10 +2144,10 @@ _500 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ICEYE US | 🆕 Director, Software Engineering | Director | Irvine |  | 0d | [Apply](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac) ⚡ [alt](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac?utm_source=g5A5edA48b) |
 | Allocor Tech | 🆕 VP / Director of Engineering | VP | Crozet, VA, USA | $170K–$275K | 0d | [Apply](https://allocortech.bamboohr.com/careers/62?source=indeed&src=indeed&postedDate=2026-12-07) |
 | MetroNational | 🆕 Operational Technology Systems, Director | Director | Houston, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716683/Metro-National-Corporation/Operational-Technology-Systems-Director?source=Indeed_Feed) |
 | Tideworks Technology | 🆕 Director of Engineering | Director | Remote, USA | $200K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=dc4bc88852ecad32) |
-| ICEYE US | 🆕 Director, Software Engineering | Director | Irvine |  | 0d | [Apply](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac) ⚡ [alt](https://jobs.ashbyhq.com/iceye-us-jobs/03d41dfe-61dd-4c94-abca-8dabd188c1ac?utm_source=g5A5edA48b) |
 | Leidos Holdings | 🆕 Senior Director, Capture Management - Defense Technology | Sr. Director | Huntsville, AL |  | 0d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Senior-Capture-Director---Defense-Technology_R-00194704) |
 | WuXi AppTec | 🆕 Head of Information Technology - US and Europe | Head | Middletown, DE, USA |  | 0d | [Apply](https://careers-wuxiapptec.icims.com/jobs/14903/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | GUARANTEE TRUST LIFE INS | 🆕 VP of Engineering | VP | Glenview, IL, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1517039479C3CC9D72BB87CCA7387549/jobs/187073?source=Indeed) |
@@ -2185,7 +2183,7 @@ _500 older roles in this section are in data/roles.json on the `data` branch._
 | Confidential | 🆕 Vice President, Global Technology Services | VP | Seattle, Washington |  | 1d | [Apply](https://www.recruit.net/job/vice-president-global-technology-services-jobs/0D62665E27307B93) |
 | Corcentric | 🆕 SVP, Technology | EVP/SVP | US |  | 1d | [Apply](https://www.jobleads.com/us/job/svp-technology--united-states--e01692d51a0261f94e70305b017121541) |
 | Walmart Global Tech ⭐ | 🆕 (IND) DIRECTOR, SOFTWARE ENGINEERING (req R-2637749) | Director | IN KA BANGALORE Home Office Building 11 |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--DIRECTOR--SOFTWARE-ENGINEERING_R-2637749-1) |
-| Nationwide ⭐ | 🆕 Technical Director, Management Liability Underwriting, E-Risk Small Markets | Director |  |  | 1d | [Apply](https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Technical-Director--Management-Liability-Underwriting--E-Risk-Small-Markets_101537) |
+| Nationwide ⭐ | Technical Director, Management Liability Underwriting, E-Risk Small Markets | Director |  |  | 1d | [Apply](https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Technical-Director--Management-Liability-Underwriting--E-Risk-Small-Markets_101537) |
 | Evolve Construction & Metalworks LLC | Vice President of Technology & Innovation | VP | USA | $299K–$420K | 2d | [Apply](https://www.indeed.com/viewjob?jk=7a2db31fa6c0b445) |
 | Macquarie Group | SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 2d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | Director, Sysco Technology | Director | Houston, Texas |  | 2d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |

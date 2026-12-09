@@ -1,18 +1,23 @@
 # 🤠 Senior technology roles in the Houston area
 
-193 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+198 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | RIMEPRO INC | 🆕 Traveling Infrastructure Director | Director | Houston, TX, USA | $140K–$240K | 0d | [Apply](https://recruiterflow.com/db_44d4fa842d8c6b81a5be11112717397c/jobs/1899?source=indeed&utm_channel=recruiterflow-posting&location=321) |
 | Visual Comfort & Co | 🆕 Vice President Retail IT | VP | Houston, TX, USA | $220K–$250K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/circa/CANDIDATEPORTAL/jobs/12058) |
+| MetroNational | 🆕 Director of Smart Building Technology & Cybersecurity | Director | Houston, Texas |  | 1d | [Apply](https://www.jobleads.com/us/job/director-of-smart-building-technology-cybersecurity--houston--e0ccbb2a928625109a6329b63be18c049) |
+| EY | 🆕 NVIDIA Alliance Deal Architect - Director | Director | Houston, Texas | $328K–$722K | 1d | [Apply](https://www.linkedin.com/jobs/view/nvidia-alliance-deal-architect-director-at-ey-4497483659) |
+| Camp Construction Services | 🆕 VP of IT - Transform Field Ops & Growth | VP | Houston, Texas |  | 1d | [Apply](https://www.jobleads.com/us/job/vp-of-it-transform-field-ops-growth--houston--e199f0ab94b335065699e7c0e045813a6) |
+| University of Houston System | 🆕 Director of IT Support- College of Medicine | Director | Houston, Texas |  | 1d | [Apply](https://careers.uh.edu/jobs/director-of-it-support-college-of-medicine-houston-texas-united-states-48a97113-a77f-4287-8758-eb1d8ef950b2) |
+| Slalom | 🆕 Sr Director, Mainframe Modernization | Sr. Director | Houston, Texas | $275K–$310K | 1d | [Apply](https://www.linkedin.com/jobs/view/sr-director-mainframe-modernization-at-slalom-4489422406) |
 | University of Houston | 🆕 Director of IT Support- College of Medicine | Director | Houston, TX, USA |  | 1d | [Apply](https://careers.uh.edu/jobs/director-of-it-support-college-of-medicine-houston-texas-united-states-48a97113-a77f-4287-8758-eb1d8ef950b2) |
 | Cornerstone Capital Bank | 🆕 Senior Vice President, Head of Mortgage Origination Technology | EVP/SVP | Houston, TX, USA |  | 1d | [Apply](https://recruiting2.ultipro.com/COR1029CHLI/JobBoard/91ecc0f9-b3ab-48c5-85d8-67154b89ba17/OpportunityDetail?opportunityId=35becf42-d857-4178-aa17-67bddc335519&postingId=a9b250d5-0a27-43f3-a502-21bc72c2dc01) |
-| Robbins Recruiting | 🆕 Director, Technology Intelligence and Intellectual Property | Director | Houston, Texas |  | 1d | [Apply](https://www.jobleads.com/us/job/director-technology-intelligence-and-intellectual-property--houston--e08f567e0d5589286fefd13fbe17b7da1) |
+| Robbins Recruiting | Director, Technology Intelligence and Intellectual Property | Director | Houston, Texas |  | 1d | [Apply](https://www.jobleads.com/us/job/director-technology-intelligence-and-intellectual-property--houston--e08f567e0d5589286fefd13fbe17b7da1) |
 | MetroNational | Operational Technology Systems, Director | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716683/Metro-National-Corporation/Operational-Technology-Systems-Director?source=Indeed_Feed) |
 | EVERLINE COMPLIANCE LLC | Director, Power Operations | Director | Houston, TX, USA |  | 1d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/060B237F035199BD751F4D6E5EF7DB8B/jobs/1435?source=Indeed) |
-| HMG Healthcare | 🆕 Director of Information Technology | Director | The Woodlands, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-information-technology-at-hmg-healthcare-4498625074) |
-| Third Coast Bank | Chief Information Security Officer | C-level | Humble, TX, USA |  | 2d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5bdddc39-8e77-4136-b616-9be18ec82e52&ccId=9200436546530_2&jobId=621540&source=IN&lang=en_US) |
+| HMG Healthcare | Director of Information Technology | Director | The Woodlands, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-information-technology-at-hmg-healthcare-4498625074) |
+| Third Coast Bank | Chief Information Security Officer | C-level | Humble, TX, USA |  | 2d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5bdddc39-8e77-4136-b616-9be18ec82e52&ccId=9200436546530_2&jobId=621540&source=IN&lang=en_US) [alt](https://www.linkedin.com/jobs/view/chief-information-security-officer-at-third-coast-bank-4496480742) |
 | Emcm | Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 2d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356748) |
 | HJ Staffing | Interim Chief Information Security Officer (Healthcare) | C-level | Houston, TX, USA |  | 2d | [Apply](https://harris-jones-staffing-recruiting-llc.breezy.hr/p/2f345e3cf8ed-interim-chief-information-security-officer-healthcare?source=indeed) |
 | Emcm | Digital Planning Director | Director | Houston, TX, United States |  | 2d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356746) |
@@ -24,8 +29,8 @@
 | EY-Parthenon | EY-Parthenon - Strategy and Execution - Growth Platforms - Neuro-symbolic AI - Business -Sr Director | Sr. Director | Houston, Texas | $250K–$290K | 2d | [Apply](https://www.linkedin.com/jobs/view/ey-parthenon-strategy-and-execution-growth-platforms-neuro-symbolic-ai-business-sr-director-at-ey-parthenon-4452852413) |
 | M3usa | VP of Product & Engineering – AI-Native Healthtech | VP | Houston, Texas | $220K–$320K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/sales/5700347118/e/) |
 | The Edge Group | 🔁 Director of AI Search & Organic Acquisition | Director | Houston, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-search-organic-acquisition-at-the-edge-group-4498598247) |
-| AEG Vision | 🆕 Sr. Director, IT Cybersecurity & Compliance | Sr. Director | Houston, Texas |  | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5704476179/e/) |
-| Liquidity Services Inc. | 🆕 Director of IT Infrastructure & Operations | Director | Houston, Texas |  | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5707158710/e/) |
+| AEG Vision | Sr. Director, IT Cybersecurity & Compliance | Sr. Director | Houston, Texas |  | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5704476179/e/) |
+| Liquidity Services Inc. | Director of IT Infrastructure & Operations | Director | Houston, Texas |  | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5707158710/e/) |
 | Houston Independent School District | Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 3d | [Apply](https://www.ziprecruiter.com/c/houston-isd/Job/Deputy-Chief-Technology-Officer-Enterprise-Applications,-Data,-and-Modernization/-in-Houston,TX?jid=41e7eb937d623424) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | Director, Sysco Technology | Director | Houston, Texas |  | 3d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
 | Houston ISD | Deputy Chief Technology Officer - Enterprise Applications, Data, and Modernization | C-level | Houston, Texas |  | 4d | [Apply](https://www.dice.com/job-detail/10123ec0-c3c5-47e2-b377-649f96a07caa) |

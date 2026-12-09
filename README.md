@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,213 open roles** at **2,229 companies** · **184 new in the last 24 hours** · 12,101 company career sites watched · updated hourly · last update Dec 08, 2026 08:09 PM ET
+**6,212 open roles** at **2,229 companies** · **183 new in the last 24 hours** · 12,101 company career sites watched · updated hourly · last update Dec 08, 2026 08:53 PM ET
 
-By level: Director 3358 · VP 1021 · Sr. Director 848 · Head 421 · C-level 195 · EVP/SVP 166 · ED 135 · MD 68
+By level: Director 3357 · VP 1021 · Sr. Director 848 · Head 421 · C-level 195 · EVP/SVP 166 · ED 135 · MD 68
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (184)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (183)](#new-in-the-last-24-hours)
 - [🤠 Houston area (191)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (458)](#security-risk-technology)
@@ -44,10 +44,10 @@ By level: Director 3358 · VP 1021 · Sr. Director 848 · Head 421 · C-level 19
 - [🚦 Reliability & Operations (432)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (551)](#cloud-infrastructure)
 - [🏛️ Architecture (181)](#architecture)
-- [🔄 Transformation & Delivery (766)](#transformation-delivery)
+- [🔄 Transformation & Delivery (765)](#transformation-delivery)
 - [🛠️ Engineering & Software (1658)](#engineering-software)
 - [📌 Other Senior Roles (427)](#other-senior-roles)
-- [🔒 Recently closed (1337)](#recently-closed)
+- [🔒 Recently closed (1338)](#recently-closed)
 - Daily digests: [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md) · [12-02](data/daily/2026-12-02.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,8 +56,8 @@ By level: Director 3358 · VP 1021 · Sr. Director 848 · Head 421 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Centene | 🆕 Director, Application Development Engineering | Director | 48 Locations |  | 0d | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Director--Application-Development-Engineering_1679314) |
 | Benchling | 🆕 Head of Admin Platform | Head | San Francisco, CA · Remote | $226K–$306K | 0d | [Apply](https://jobs.ashbyhq.com/benchling/1d4fdb83-de22-49b2-b275-2401e450232f) ⚡ |
+| Centene | 🆕 Director, Application Development Engineering | Director | 48 Locations |  | 0d | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Director--Application-Development-Engineering_1679314) |
 | Western Digital | 🆕 Senior Director, AI Platforms (req 744000166082889) | Sr. Director | San Jose, CA, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000166082889-senior-director-ai-platforms) ⚡ |
 | Host Hotels & Resorts | 🆕 Director, Cybersecurity & AI Governance | Director | Bethesda |  | 0d | [Apply](https://hosthotels.wd5.myworkdayjobs.com/en-US/HostHotels/job/Bethesda/Director--Cybersecurity---AI-Governance_R142) |
 | Millennium Physician Group | 🆕 Director, Data Products | Director | US - Remote |  | 0d | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/en-US/MPG/job/US---Remote/Director--Data-Products_M105974) |
@@ -236,7 +236,6 @@ By level: Director 3358 · VP 1021 · Sr. Director 848 · Head 421 · C-level 19
 | Pacific Life | 🆕 Director, Security Engineering | Director | Newport Beach, California, United States o |  | 2d | [Apply](https://careers.pacificlife.com/us/en/job/PLBPLAUSR18297EXTERNALENUS) |
 | Allstate | 🆕 Vice President, Network, Storage & Database Platform Engineering | VP | US - Remote |  | 2d | [Apply](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Vice-President--Network--Storage---Database-Platform-Engineering_R37764) |
 | U.S. Bank | 🆕 Learning & Development Director - Technology, AI, Digital, and Corporate Functions | Director | Charlotte, NC +1 |  | 2d | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Learning---Development-Technology--AI--Digital--and-Corporate-Functions-Learning-Director_2026-0036523) |
-| Salesforce ⭐ | 🆕 Industry Director: AI Solutions, Defense and Enterprise | Director | Virginia - Mclean | $176K–$236K | 2d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Industry-Director--AI-Solutions--Defense-and-Enterprise_JR370637) |
 | AEG Vision | 🆕 Sr. Director, IT Cybersecurity & Compliance | Sr. Director | Houston, Texas |  | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5704476179/e/) |
 | Liquidity Services Inc. | 🆕 Director of IT Infrastructure & Operations | Director | Houston, Texas |  | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5707158710/e/) |
 | Slalom Consulting | 🆕 Director, Cloud Security (US) | Director |  |  | 3d | [Apply](https://jooble.org/jdp/2362203326927029216) |
@@ -963,7 +962,7 @@ _208 older roles in this section are in data/roles.json on the `data` branch._
 | Domino's | 🆕 Director, Data Platform Engineering (req 744000165890192) | Director | Ann Arbor, MI, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165890192-director-data-platform-engineering) ⚡ |
 | Sanofi ⭐ | 🆕 Director, US Market Access AI Platforms and Enablement | Director | Morristown, NJ +1 |  | 2d | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Morristown-NJ/Director--US-Market-Access-AI-Platforms-and-Enablement_R2881155-1) |
 | U.S. Bank | 🆕 Learning & Development Director - Technology, AI, Digital, and Corporate Functions | Director | Charlotte, NC +1 |  | 2d | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Learning---Development-Technology--AI--Digital--and-Corporate-Functions-Learning-Director_2026-0036523) |
-| Salesforce ⭐ | 🆕 Industry Director: AI Solutions, Defense and Enterprise | Director | Virginia - Mclean | $176K–$236K | 2d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Industry-Director--AI-Solutions--Defense-and-Enterprise_JR370637) |
+| Salesforce ⭐ | Industry Director: AI Solutions, Defense and Enterprise | Director | Virginia - Mclean | $176K–$236K | 2d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Industry-Director--AI-Solutions--Defense-and-Enterprise_JR370637) |
 | Octopus Energy | VP, Octopus as a Service & AI Strategy | VP | Remote (US) |  | 2d | [Apply](https://jobs.lever.co/octoenergy/da71c443-6faa-4de2-97d8-6e1910856f96) ⚡ [alt](https://jobs.lever.co/octoenergy/da71c443-6faa-4de2-97d8-6e1910856f96?lever-source=Indeed) |
 | JJ | Director, Observational Health Data Analytics | Director | 3 Locations |  | 2d | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Raritan-New-Jersey-United-States-of-America/Director--Observational-Health-Data-Analytics_R-112491-1) |
 | JLL ⭐ | Director, Global WPM Predictive Analytics & AI | Director | Chicago, IL · Remote |  | 2d | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Director--Global-WPM-Predictive-Analytics---AI_REQ546111) |
@@ -1168,7 +1167,7 @@ _208 older roles in this section are in data/roles.json on the `data` branch._
 | Gilead Sciences ⭐ | Associated Director, Dev Product Delivery Lead- Data and AI COE (req R0056792) | Director | United States - California - Foster City |  | 7d | [Apply](https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Associated-Director--Dev-Product-Delivery-Lead--Data-and-AI-COE_R0056792-2) |
 | Gilead Sciences ⭐ | Associated Director, Dev Product Delivery Lead- Data and AI COE (req R0056794) | Director | United States - California - Foster City |  | 7d | [Apply](https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Associated-Director--Dev-Product-Delivery-Lead--Data-and-AI-COE_R0056794-2) |
 
-_1288 older roles in this section are in data/roles.json on the `data` branch._
+_1286 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2133,7 +2132,7 @@ _301 older roles in this section are in data/roles.json on the `data` branch._
 | Cigna ⭐ | Director, Enterprise SOX IT Controls Modernization | Director | 3 Locations |  | 19d | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Bloomfield-CT/Director--Enterprise-SOX-IT-Controls-Modernization_26014257) |
 | 312 Western Union, LLC | Director, Digital Payments Product | Director | USA NY - New York - 80 Pine Street | $275K–$315K | 19d | [Apply](https://westernunion.wd5.myworkdayjobs.com/WesternUnionJobs/job/USA-NY---New-York---80-Pine-Street/Director--Product-Management---Digital_JR0132311) |
 
-_516 older roles in this section are in data/roles.json on the `data` branch._
+_515 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2661,6 +2660,7 @@ _177 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| WSP | 🔒 Senior Technical Director, Program Management | Director | Glastonbury, CT, United States | $190K–$350K | 23d | Closed |
 | Montauk Capital | 🔒 Head of Data Center Operations, Perimeter Compute | Head | New York City · Remote |  | 29d | Closed |
 | Attentive | 🔒 Director, AI Developer Experience | Director | New York, NY | $285K–$385K | 57d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Product Delivery Vice President - Data and Analytics | VP | Wilmington, DE, United States |  | 26d | Closed |
@@ -2960,7 +2960,6 @@ _177 older roles in this section are in data/roles.json on the `data` branch._
 | Faith Regional Health Services | 🔒 Director-Information Technology | Director | Norfolk, NE, USA |  | 34d | Closed |
 | Fortitude Mining, LLC | 🔒 Head of Power & Infrastructure Development | Head | Lincoln, NE, USA · Remote |  | 35d | Closed |
 | GE HealthCare | 🔒 Sr Director - Program Management | Sr. Director | Waukesha, WI, USA | $172K–$258K | 34d | Closed |
-| Gemological Institute of America | 🔒 Sr. Director, Enterprise Applications & Data Science (AI) | Sr. Director | Carlsbad, CA, USA | $210K–$260K | 34d | Closed |
 
 </details>
 

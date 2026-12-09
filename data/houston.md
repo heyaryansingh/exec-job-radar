@@ -1,14 +1,15 @@
 # 🤠 Senior technology roles in the Houston area
 
-191 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+192 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Visual Comfort & Co | 🆕 Vice President Retail IT | VP | Houston, TX, USA | $220K–$250K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/circa/CANDIDATEPORTAL/jobs/12058) |
 | University of Houston | 🆕 Director of IT Support- College of Medicine | Director | Houston, TX, USA |  | 1d | [Apply](https://careers.uh.edu/jobs/director-of-it-support-college-of-medicine-houston-texas-united-states-48a97113-a77f-4287-8758-eb1d8ef950b2) |
 | Cornerstone Capital Bank | 🆕 Senior Vice President, Head of Mortgage Origination Technology | EVP/SVP | Houston, TX, USA |  | 1d | [Apply](https://recruiting2.ultipro.com/COR1029CHLI/JobBoard/91ecc0f9-b3ab-48c5-85d8-67154b89ba17/OpportunityDetail?opportunityId=35becf42-d857-4178-aa17-67bddc335519&postingId=a9b250d5-0a27-43f3-a502-21bc72c2dc01) |
 | Robbins Recruiting | 🆕 Director, Technology Intelligence and Intellectual Property | Director | Houston, Texas |  | 1d | [Apply](https://www.jobleads.com/us/job/director-technology-intelligence-and-intellectual-property--houston--e08f567e0d5589286fefd13fbe17b7da1) |
 | MetroNational | 🆕 Operational Technology Systems, Director | Director | Houston, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716683/Metro-National-Corporation/Operational-Technology-Systems-Director?source=Indeed_Feed) |
-| EVERLINE COMPLIANCE LLC | 🆕 Director, Power Operations | Director | Houston, TX, USA |  | 1d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/060B237F035199BD751F4D6E5EF7DB8B/jobs/1435?source=Indeed) |
+| EVERLINE COMPLIANCE LLC | Director, Power Operations | Director | Houston, TX, USA |  | 1d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/060B237F035199BD751F4D6E5EF7DB8B/jobs/1435?source=Indeed) |
 | HMG Healthcare | 🆕 Director of Information Technology | Director | The Woodlands, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-information-technology-at-hmg-healthcare-4498625074) |
 | Third Coast Bank | Chief Information Security Officer | C-level | Humble, TX, USA |  | 2d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5bdddc39-8e77-4136-b616-9be18ec82e52&ccId=9200436546530_2&jobId=621540&source=IN&lang=en_US) |
 | Emcm | Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 2d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356748) |

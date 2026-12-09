@@ -95,8 +95,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 89 | 66 | Evolve Construction & Metalworks LLC | [Vice President of Technology & Innovation](https://www.indeed.com/viewjob?jk=7a2db31fa6c0b445) | USA | $420,000 | via job board |  |
 | 90 | 66 | Anduril | [Head of Operations, Software Platform](https://grnh.se/j8qp48l47us) | Costa Mesa, CA, USA | $292,000 | via job board |  |
 | 91 | 66 | Accordion Partners | [Senior Director, Data Platform](https://www.accordion.com/careers/openings/?job=8056272) | Atlanta, GA, USA | $280,000 | via job board |  |
-| 92 | 66 | The Hollister Group | [Vice President, Information Technology](https://www.dice.com/job-detail/57046b36-28fa-4240-a115-0c8e0f0e2d61) | Boston, Massachusetts | $210,000 | via job board |  |
-| 93 | 66 | New York Life | [Corporate Vice President - Mobile Application Lead/Architect](https://careers.newyorklife.com/careers/job/45755549) | New York, New York | $211,000 | via job board |  |
+| 92 | 66 | New York Life | [Corporate Vice President - Mobile Application Lead/Architect](https://careers.newyorklife.com/careers/job/45755549) | New York, New York | $211,000 | via job board |  |
+| 93 | 66 | The Hollister Group | [Vice President, Information Technology](https://www.dice.com/job-detail/57046b36-28fa-4240-a115-0c8e0f0e2d61) | Boston, Massachusetts | $210,000 | via job board |  |
 | 94 | 65 | Natera | [Sr Director, Software Engineering](https://job-boards.greenhouse.io/natera/jobs/6279869004) | US Remote |  | ⚡ quick form | 15 |
 | 95 | 65 | Western Digital | [Senior Director, AI Platforms](https://jobs.smartrecruiters.com/WesternDigital/744000165848217-senior-director-ai-platforms) | San Jose, CA, us |  | ⚡ quick form |  |
 | 96 | 65 | Fastly | [VP, Product Technology](https://www.fastly.com/about/jobs/apply?gh_jid=8463979) | Denver, CO; New York City, NY; San Franc | $411,000 | ⚡ quick form | 11 |
@@ -289,12 +289,12 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 283 | 55 | Protective Industrial Products | [Director, Enterprise Data and Technology Solutions](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001242099706&c=2216639&d=externalpipglobal&rb=INDEED&idUnique=5001242099706) | Charlotte, NC, USA |  | via job board |  |
 | 284 | 55 | Moody's | [Senior Director - Platform Product Management](https://career8.successfactors.com/career?company=MoodysProd&career_ns=job_listing&career_job_req_id=16246&lang=en_US&jobPipeline=Indeed) | New York, NY, USA | $301,950 | via job board |  |
 | 285 | 55 | Titomic | [Director of Information Technology](https://titomic.bamboohr.com/careers/24?source=indeed&src=indeed&postedDate=2026-12-08) | Madison, AL, USA |  | via job board |  |
-| 286 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=646460816531791880) | Cold Spring, Minnesota |  | via job board |  |
-| 287 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=648508241277163195) | Dassel, Minnesota |  | via job board |  |
-| 288 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=648508236512368315) | Greenwald, Minnesota |  | via job board |  |
-| 289 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=646777047086007668) | Rockville, Minnesota |  | via job board |  |
-| 290 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=648508216482666171) | New London, Minnesota |  | via job board |  |
-| 291 | 55 | Department of the Chief Information Officer | [Chief Information Security Officer](https://www.usajobs.gov/job/895594000) | Washington, District of Columbia |  | via job board |  |
+| 286 | 55 | Department of the Chief Information Officer | [Chief Information Security Officer](https://www.usajobs.gov/job/895594000) | Washington, District of Columbia |  | via job board |  |
+| 287 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=646777047086007668) | Rockville, Minnesota |  | via job board |  |
+| 288 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=648508216482666171) | New London, Minnesota |  | via job board |  |
+| 289 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=646460816531791880) | Cold Spring, Minnesota |  | via job board |  |
+| 290 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=648508241277163195) | Dassel, Minnesota |  | via job board |  |
+| 291 | 55 | PB consulting | [Program Director - Cloud Infrastructure & Security Services](https://www.talent.com/view?id=648508236512368315) | Greenwald, Minnesota |  | via job board |  |
 | 292 | 54 | Jobgether | [Director, Service Operations Repair Engineering](https://jobs.lever.co/jobgether/dd96fa78-a3ca-4567-a460-df5547e39fd2) | US | $229,500 | ⚡ quick form |  |
 | 293 | 54 | Jobgether | [Director - Applied AI](https://jobs.lever.co/jobgether/d463e846-305f-4d1d-9aa7-480eaa60d07e) | US |  | ⚡ quick form |  |
 | 294 | 54 | Lilt- Lega Italiana per la Lotta contro i Tumori | [Director of Delivery, Applied AI](https://jobs.ashbyhq.com/lilt-corporate/6b604904-a44a-4ff1-8670-212cac109f65) | London, UK; AMER / USA; Germany |  | ⚡ quick form |  |
@@ -303,7 +303,7 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 297 | 54 | Oracle | [Director, Data Center On-Site Power Delivery](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/345308) | NM, United States | $306,400 | account |  |
 | 298 | 54 | American Oncology Network | [VP/Head of Information Security](https://aoncology.wd12.myworkdayjobs.com/Aoncology_Careers/job/United-States/VP-Head-of-Information-Security_JR7874) | United States |  | account |  |
 | 299 | 54 | Western Alliance Bank | [IT Director I - Cyber](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/IT-Director-I---Cyber_R14272) | Phoenix, AZ |  | account |  |
-| 300 | 54 | Supply Technologies LLC | [Director of Infrastructure and Security](https://parkohio.rec.pro.ukg.net/PAR1048POII/JobBoard/bf75d22e-0799-448d-b549-f0200d2fb3d4/OpportunityDetail?opportunityId=c0187d9b-d0fd-435b-97bf-0c2bd6639adb&postingId=e6fbbb71-79fa-4e3e-97d9-31e5da2523b1) | Cleveland, OH, USA |  | via job board |  |
+| 300 | 54 | Roche | [Head of Advanced Analytics & AI, Pharma Commercial](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Head-of-Advanced-Analytics---AI--Pharma-Commercial_202612-131658) | Basel; Madrid; South San Francisco |  | account |  |
 
 ## Houston area (18)
 

@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,380 open roles** at **2,266 companies** · **207 new in the last 24 hours** · 12,116 company career sites watched · updated hourly · last update Dec 09, 2026 11:06 PM ET
+**6,380 open roles** at **2,266 companies** · **209 new in the last 24 hours** · 12,116 company career sites watched · updated hourly · last update Dec 09, 2026 11:35 PM ET
 
-By level: Director 3446 · VP 1050 · Sr. Director 871 · Head 440 · C-level 197 · EVP/SVP 169 · ED 138 · MD 68
+By level: Director 3446 · VP 1052 · Sr. Director 869 · Head 440 · C-level 197 · EVP/SVP 169 · ED 138 · MD 68
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (207)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (209)](#new-in-the-last-24-hours)
 - [🤠 Houston area (198)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (471)](#security-risk-technology)
-- [🧠 Data & AI (1572)](#data-ai)
+- [🧠 Data & AI (1573)](#data-ai)
 - [🚦 Reliability & Operations (442)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (575)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (573)](#cloud-infrastructure)
 - [🏛️ Architecture (187)](#architecture)
 - [🔄 Transformation & Delivery (784)](#transformation-delivery)
-- [🛠️ Engineering & Software (1699)](#engineering-software)
+- [🛠️ Engineering & Software (1700)](#engineering-software)
 - [📌 Other Senior Roles (444)](#other-senior-roles)
-- [🔒 Recently closed (1351)](#recently-closed)
+- [🔒 Recently closed (1353)](#recently-closed)
 - Daily digests: [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md) · [12-05](data/daily/2026-12-05.md) · [12-04](data/daily/2026-12-04.md) · [12-03](data/daily/2026-12-03.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3446 · VP 1050 · Sr. Director 871 · Head 440 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Humana ⭐ | 🆕 Associate VP, Technology Solutions | VP | Remote Kentucky |  | 0d | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Remote-Kentucky/Associate-VP--Technology-Solutions_R-438151) |
 | Gilead Sciences ⭐ | 🆕 Director, Small Molecule Technical Product Owner | Director | United States - California - Foster City |  | 0d | [Apply](https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Director--Small-Molecule-Technical-Product-Owner_R0056993-2) |
 | ARS Pharmaceuticals Operations, Inc. | 🆕 Senior Director / Executive Director, IT | ED | San Diego, CA, USA | $250K–$300K | 0d | [Apply](https://grnh.se/gnrq1qhe8us) |
 | ClearCaptions, LLC | 🆕 Director of Enterprise Architecture (100% Remote) | Director | Remote, USA | $164K–$210K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10494) |
@@ -67,6 +68,7 @@ By level: Director 3446 · VP 1050 · Sr. Director 871 · Head 440 · C-level 19
 | Crusoe | 🆕 Vice President of Product Management, Infrastructure as a Service (IaaS) | VP | Sunnyvale, CA - US +2 | $340K–$395K | 0d | [Apply](https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf) ⚡ |
 | Experian | 🆕 Director of Privileged Access Management (PAM) | Director | United States, UNITED STATES, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Experian/744000166326949-director-of-privileged-access-management-pam-) ⚡ |
 | Target ⭐ | 🆕 Director Asset Reliability (Hybrid) | Director | 1000 Nicollet Mall, Minneapolis,MN 55403-2 |  | 0d | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Director-Asset-Reliability--Hybrid-_R0000483316) |
+| HarbourVest | 🆕 Vice President, Data Engineering | VP | Boston |  | 1d | [Apply](https://harbourvest.wd5.myworkdayjobs.com/en-US/HVP/job/Boston/Vice-President--Data-Engineering_R2639) |
 | ASM | 🆕 Director of Event Operations & Production | Director | Florence, SC |  | 1d | [Apply](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Florence-SC/Director-of-Event-Operations---Production_R100126926) |
 | Avav | 🆕 SVP & Group GM, Precision Strike Defensive Systems | EVP/SVP | 2 Locations |  | 1d | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Huntsville-AL/SVP---Group-GM--Precision-Strike-Defensive-Systems_9554) |
 | Anduril | 🆕 Program Director, Missiles (Production) | Director | Costa Mesa, CA, USA | $241K–$319K | 1d | [Apply](https://grnh.se/36ebpnh27us) |
@@ -949,6 +951,7 @@ _221 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| HarbourVest | 🆕 Vice President, Data Engineering | VP | Boston |  | 1d | [Apply](https://harbourvest.wd5.myworkdayjobs.com/en-US/HVP/job/Boston/Vice-President--Data-Engineering_R2639) |
 | Fanatics | 🆕 VP, Engineering, Data & MarTech | VP | San Francisco, CA, USA | $300K–$375K | 1d | [Apply](https://grnh.se/tex35iai9us) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Lead Full Stack AI Engineer, Vice President | VP | Jacksonville, FL, US +1 |  | 1d | [Apply](https://jobs.citi.com/job/jacksonville/lead-full-stack-ai-engineer-vice-president/287/104403434512) |
 | Boomi | 🆕 Director of Enterprise AI | Director | Remote, USA | $223K–$279K | 1d | [Apply](https://grnh.se/rb9jbxim4us) |
@@ -1198,9 +1201,8 @@ _221 older roles in this section are in data/roles.json on the `data` branch._
 | Aviation Capital Group | Director, Data and Development -Newport Beach, CA | Director | Newport Beach, CA, USA | $180K–$215K | 7d | [Apply](https://www.aviationcapitalgroup.com/careers/) |
 | Blood Cancer United | Vice President AI and Advanced Analytics | VP | Remote, USA | $177K–$225K | 7d | [Apply](https://jobs.dayforcehcm.com/en-US/llsorg/CANDIDATEPORTAL/jobs/8219) |
 | Meta | Director, Data Engineering | Director | New York, NY, USA | $253K–$314K | 7d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005diHUAQ_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1788234746348915%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D68dc034c-ee6d-11f1-9f17-e3746c20238f%26rx_job%3Da1KiE0000005diHUAQ_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000404Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
-| BlackLine | Director, Data & AI | Director |  |  | 7d | [Apply](https://blackline.wd108.myworkdayjobs.com/en-US/BlackLineCareers/job/Director--Software-Engineering_001822) |
 
-_1322 older roles in this section are in data/roles.json on the `data` branch._
+_1323 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1718,7 +1720,7 @@ _192 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | Engineering Experience & Infrastructure CI/CD - Director | Director | Irving Texas United States |  | 22d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Engineering-Experience---Infrastructure-CI-CD---Director_261010714) |
 | MUFG | Atlassian Platform Engineer, Vice President | VP | Tampa, FL +3 | $146K–$205K | 22d | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Tampa-FL/Atlassian-Platform-Engineer--Vice-President_10079401-WD) |
 
-_325 older roles in this section are in data/roles.json on the `data` branch._
+_323 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -2179,6 +2181,7 @@ _534 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Humana ⭐ | 🆕 Associate VP, Technology Solutions | VP | Remote Kentucky |  | 0d | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Remote-Kentucky/Associate-VP--Technology-Solutions_R-438151) |
 | Gilead Sciences ⭐ | 🆕 Director, Small Molecule Technical Product Owner | Director | United States - California - Foster City |  | 0d | [Apply](https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Director--Small-Molecule-Technical-Product-Owner_R0056993-2) |
 | ARS Pharmaceuticals Operations, Inc. | 🆕 Senior Director / Executive Director, IT | ED | San Diego, CA, USA | $250K–$300K | 0d | [Apply](https://grnh.se/gnrq1qhe8us) |
 | TriVest | 🆕 Technology Director | Director | Coral Gables, FL, USA | $186K–$238K | 0d | [Apply](https://www.indeed.com/viewjob?jk=6afbe814203d1a69) |
@@ -2428,9 +2431,8 @@ _534 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | Prime Brokerage Technical Development Lead, Senior Vice President | EVP/SVP | Jersey City New Jersey United States +1 |  | 8d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Prime-Brokerage-Technical-Development-Lead--Senior-Vice-President_261012960) |
 | Aspen Group Inc | Senior Vice President of Technology | EVP/SVP | Phoenix, AZ, USA | $175K–$200K | 8d | [Apply](https://aspu.isolvedhire.com/jobs/1915800-80395.html) |
 | Crisis Prevention Institute | Vice President, Business Applications | VP | Milwaukee, WI, USA |  | 8d | [Apply](https://crisispreventioninstitute.applytojob.com/apply/zlYloNFoh4/Vice-President-Business-Applications?source=INDE&~) |
-| Sony Interactive Entertainment | Director, Technology Sourcing | Director | San Mateo, CA, USA · Remote | $195K–$292K | 8d | [Apply](https://grnh.se/afthb53u4us) |
 
-_1449 older roles in this section are in data/roles.json on the `data` branch._
+_1450 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2699,6 +2701,8 @@ _194 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Oracle | 🔒 Senior Director, Platform Software Engineering | Sr. Director | United States |  | 31d | Closed |
+| Eeho | 🔒 Senior Director, Platform Software Engineering | Sr. Director | United States | $141K–$414K | 31d | Closed |
 | Marriott International ⭐ | 🔒 Assistant Director of Security and Safety | Director | Orlando, FL, United States |  | 44d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Digital Asset Manager - Product Manager, Vice President | VP | Wilmington, DE, United States |  | 17d | Closed |
 | AdAction Interactive | 🔒 Director of Data Science & Engineering | Director | Denver, CO, USA · Remote | $160K–$200K | 31d | Closed |
@@ -2997,8 +3001,6 @@ _194 older roles in this section are in data/roles.json on the `data` branch._
 | DocuSign | 🔒 Director, Technical Program Management | Director | San Francisco, CA, USA | $212K–$343K | 34d | Closed |
 | Emory University | 🔒 Senior Director of Data Governance | Sr. Director | Atlanta, GA, USA |  | 34d | Closed |
 | Equifax | 🔒 VP, Mortgage Data Analytics | VP | St. Louis, MO, USA |  | 35d | Closed |
-| Etix | 🔒 Head of Information Security | Head | Morrisville, NC, USA |  | 34d | Closed |
-| Fortive | 🔒 Senior Director, Product & AI Security | Sr. Director | Remote, USA | $192K–$358K | 34d | Closed |
 
 </details>
 

@@ -1,9 +1,11 @@
 # 🤠 Senior technology roles in the Houston area
 
-203 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+205 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| UnitedHealth Group ⭐ | 🆕 Sr. Director of Product Management, AI & Product Office - Remote in Houston. TX | Sr. Director | Houston, Texas, United States +1 · Remote | $159K–$273K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/houston/sr-director-of-product-management-ai-and-product-office-remote-in-houston-tx/34088/104432635296) |
+| Tokio Marine HCC | 🆕 Director, Digital Transformation and Intelligent Automation | Director | Texas - Houston (Corporate Office) +8 |  | 0d | [Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/Director--Digital-Transformation-and-Intelligent-Automation_2026-608) |
 | Deloitte | 🆕 Infra and DevOps Cloud Architect - Associate Delivery Vice President, Infrastructure Engineering Technical Solutions | VP | Houston, TX, USA | $141K–$253K | 0d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377642) |
 | Deloitte | 🆕 Associate VP, Workplace Engineering | VP | Houston, TX, USA | $171K–$338K | 0d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
 | Deloitte | 🆕 Associate VP, AI Factory | VP | Houston, TX, USA | $180K–$355K | 0d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377613) |

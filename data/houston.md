@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-202 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+203 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -69,6 +69,7 @@
 | Memorial Hermann Health System | VP, Enterprise Experience Technology | VP | Houston, Texas, United States of America |  | 8d | [Apply](https://jobs.memorialhermann.org/us/en/job/MHHSUS100190178EXTERNALENUS) |
 | CCI Systems, Inc. | Director of Data Center Operations | Director | Houston, TX, USA |  | 8d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5386931e-8aec-4979-9b93-4b7f26ef0a13&ccId=19000101_000001&jobId=601442&source=IN&lang=en_US) |
 | C3 AI | Industry Solution Director - Asset Performance | Director | Houston, TX, USA |  | 8d | [Apply](https://grnh.se/esgq1l7q2us) |
+| Barrywehmiller | Director of Client Development – AEC Design-Build (Food & CPG) | Director | Fort Worth, TX +4 |  | 9d | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Fort-Worth-TX/Director-of-Client-Development---AEC-Design-Build--Food---CPG-_R023710) |
 | Confidential | Vice President, Digital Experience & AI Service Operations | VP | Houston, Texas |  | 9d | [Apply](https://jooble.org/jdp/-5098526640493580665) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Clear Lake, Minnesota |  | 9d | [Apply](https://www.talent.com/view?id=648508240228587195) |
 | Confidential | Head of Digital & Intelligent Solutions | Head | Houston, Texas |  | 9d | [Apply](https://www.recruit.net/job/head-digital-intelligent-solutions-jobs/2C9AC2F2A57F8BE8) |

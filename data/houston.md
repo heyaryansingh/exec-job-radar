@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-209 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+210 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Mizuho ⭐ | 🆕 Investment & Corporate Banking – Energy - Oil & Gas and Energy Infrastructure, Investment Banking Vice President (Houston, TX) | VP | Houston, TX |  | 0d | [Apply](https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/Houston-TX/Investment---Corporate-Banking---Energy---Oil---Gas-and-Energy-Infrastructure--Investment-Banking-Vice-President--Houston--TX-_R7598) |
 | Houstonisd Ibffqy | 🆕 Director 1 State Reporting & Data Quality | Director | Houston, TX, United States |  | 0d | [Apply](https://houstonisd-ibffqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4982) |
 | Phillips 66 | 🆕 Director, Data Architecture | Director | Houston, TX, USA | $220K–$270K | 0d | [Apply](https://careers.phillips66.com/job/Houston-Director%2C-Data-Architecture-TX-77042/1457945300/) |
 | Presbyterian School of Houston | 🆕 Director of Technology | Director | Houston, TX, USA |  | 0d | [Apply](https://www.pshouston.org/about-ps/careers/director-of-technology) |

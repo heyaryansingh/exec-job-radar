@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-206 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+207 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Presbyterian School of Houston | 🆕 Director of Technology | Director | Houston, TX, USA |  | 0d | [Apply](https://www.pshouston.org/about-ps/careers/director-of-technology) |
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Security | VP | Houston, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726671/Biourja-Trading-LLC/Vice-President-Enterprise-IT-Security?source=Indeed_Feed) |
 | Capgemini | 🆕 frog, Director - Customer Experience Transformation (Utilities & Telecom) | Director | Houston, Texas | $180K–$270K | 1d | [Apply](https://careers.capgemini.com/job/Houston%2C-TX-frog%2C-Director-Customer-Experience-Transformation-%28Utilities-&-Telecom%29-TX-77001/1456632733/) |
 | Confidential | 🆕 Executive Director, Security Architecture | ED | Houston, Texas |  | 1d | [Apply](https://bebee.com/us/jobs/executive-director-security-architecture-confidential-houston--appcast-12517_700baf9ebef90cf54a10bcad7025f1b65d542025851b15496cf7aa126a8ab7c7) |

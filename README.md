@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,487 open roles** at **2,293 companies** · **190 new in the last 24 hours** · 12,132 company career sites watched · updated hourly · last update Dec 11, 2026 05:02 AM ET
+**6,487 open roles** at **2,293 companies** · **190 new in the last 24 hours** · 12,131 company career sites watched · updated hourly · last update Dec 11, 2026 05:36 AM ET
 
 By level: Director 3495 · VP 1092 · Sr. Director 883 · Head 448 · C-level 197 · EVP/SVP 169 · ED 140 · MD 62
 
@@ -56,11 +56,11 @@ By level: Director 3495 · VP 1092 · Sr. Director 883 · Head 448 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Citi (jobs.citi.com) ⭐ | 🆕 Java API Developer- Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/java-api-developer-vice-president/287/104462241664) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Data Engineering Technical Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/data-engineering-technical-lead-vice-president/287/104462240128) |
-| Jobgether | 🆕 VP AI Transformation | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/ec2da2f6-c881-4cc9-abd2-d58552db31a2) ⚡ |
-| Sggovterp | 🆕 Assistant Director/Deputy Director / (Technology Policy & Governance) | Director | ESR BizPark @ Chai Chee |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/ESR-BizPark--Chai-Chee/Assistant-Director-Deputy-Director----Technology-Policy---Governance-_JR-10000058408) |
 | GovCIO | 🆕 Vice President, Technical Solutions & Delivery | VP | USA · Remote | $240K–$250K | 0d | [Apply](https://careers.govcio.com/careers-home/jobs/13262/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Jobgether | 🆕 VP AI Transformation | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/ec2da2f6-c881-4cc9-abd2-d58552db31a2) ⚡ |
+| Citi (jobs.citi.com) ⭐ | 🆕 Data Engineering Technical Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/data-engineering-technical-lead-vice-president/287/104462240128) |
+| Citi (jobs.citi.com) ⭐ | 🆕 Java API Developer- Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/java-api-developer-vice-president/287/104462241664) |
+| Sggovterp | 🆕 Assistant Director/Deputy Director / (Technology Policy & Governance) | Director | ESR BizPark @ Chai Chee |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/ESR-BizPark--Chai-Chee/Assistant-Director-Deputy-Director----Technology-Policy---Governance-_JR-10000058408) |
 | Jobgether | 🆕 Vice President, Data & Analytics Products | VP | US · Remote | $220K–$274K | 0d | [Apply](https://jobs.lever.co/jobgether/11ccc6f0-e115-45cf-8e93-22fe48727a5a) ⚡ |
 | Jobgether | 🆕 Director - Journey Transformation and Service Design | Director | US · Remote | $150K–$206K | 0d | [Apply](https://jobs.lever.co/jobgether/9d44c5e6-dfb2-4f56-adf9-9da7ee1cdaed) ⚡ |
 | RME LLC | 🆕 Head of Data Engineering, Analytics, ML & AI | Head | Tampa, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F482F84E2ACA68A0DF25E369B4F4E918/jobs/267305?source=Indeed) |
@@ -937,8 +937,8 @@ _230 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Citi (jobs.citi.com) ⭐ | 🆕 Data Engineering Technical Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/data-engineering-technical-lead-vice-president/287/104462240128) |
 | Jobgether | 🆕 VP AI Transformation | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/ec2da2f6-c881-4cc9-abd2-d58552db31a2) ⚡ |
+| Citi (jobs.citi.com) ⭐ | 🆕 Data Engineering Technical Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/data-engineering-technical-lead-vice-president/287/104462240128) |
 | Jobgether | 🆕 Vice President, Data & Analytics Products | VP | US · Remote | $220K–$274K | 0d | [Apply](https://jobs.lever.co/jobgether/11ccc6f0-e115-45cf-8e93-22fe48727a5a) ⚡ |
 | RME LLC | 🆕 Head of Data Engineering, Analytics, ML & AI | Head | Tampa, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F482F84E2ACA68A0DF25E369B4F4E918/jobs/267305?source=Indeed) |
 | Kingman Regional Medical Center | 🆕 Director-Data and Analytics-8120 | Director | Kingman, AZ, USA |  | 0d | [Apply](https://fa-ewqy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/3866) |

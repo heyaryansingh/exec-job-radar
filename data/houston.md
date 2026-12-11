@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-201 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+202 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| The Emery Weiner School | 🆕 Theatre Technical Director | Director | Houston, TX, USA |  | 1d | [Apply](https://www.emeryweiner.org/career-opportunities/join-the-team) |
 | Optum | 🆕 Sr. Director of Product Management, AI & Product Office - Remote in Houston. TX | Sr. Director | Houston, TX, USA · Remote | $159K–$273K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404957&lang=en) |
 | MMC | 🆕 Director of Information Technology | Director | White Plains - Hamilton +238 · Remote | $208K–$365K | 1d | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/White-Plains---Hamilton/Director-of-Information-Technology_R_375705) |
 | UnitedHealth Group ⭐ | 🆕 Sr. Director of Product Management, AI & Product Office - Remote in Houston. TX | Sr. Director | Houston, Texas, United States +1 · Remote | $159K–$273K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/houston/sr-director-of-product-management-ai-and-product-office-remote-in-houston-tx/34088/104432635296) |
@@ -11,7 +12,7 @@
 | Deloitte | 🆕 Infra and DevOps Cloud Architect - Associate Delivery Vice President, Infrastructure Engineering Technical Solutions | VP | Houston, TX, USA | $141K–$253K | 1d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377642) |
 | Deloitte | 🆕 Associate VP, Workplace Engineering | VP | Houston, TX, USA | $171K–$338K | 1d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
 | Deloitte | 🆕 Associate VP, AI Factory | VP | Houston, TX, USA | $180K–$355K | 1d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377613) |
-| Hanwha Energy USA | 🆕 Fluidstack JV Development Director – Portfolio & Partner Coordination | Director | Houston, TX, USA | $245K–$270K | 1d | [Apply](https://grnh.se/ivs62k859us) |
+| Hanwha Energy USA | Fluidstack JV Development Director – Portfolio & Partner Coordination | Director | Houston, TX, USA | $245K–$270K | 1d | [Apply](https://grnh.se/ivs62k859us) |
 | Harris Health | 🆕 Admin Director Enterprise Security & Protective Services | Director | Houston, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/admin-director-enterprise-security-protective-services-at-harris-health-4478737616) |
 | Ironclad Powered by Mersino | Digital Strategy Director | Director | Houston, TX, USA |  | 2d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/4406E63FCAB140F4154EDAA4978E29F4/jobs/100197?source=Indeed) |
 | Panelmatic Inc. | IT Director, Cyber and Risk | Director | Houston, TX, USA |  | 2d | [Apply](https://apply.workable.com/j/20E52B3D1A) |

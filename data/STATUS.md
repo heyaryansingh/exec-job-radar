@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-12T14:03:47+00:00 UTC, 1076s
-- Companies working: 461 of 692
-- New roles last run: 4; roles in feed: 1757
-- Universe (all other known career sites): 11448 boards, 7380 checked in the last hour, 318 errors; 0 employer names learned; 1 new employer sites found via job boards
-- Job boards and aggregators: {"board-indeed (raw)": 467, "senior titles from boards/aggregators": 240}
-- Companies with open roles: 2336
-- Skipped (backing off broken sites): 3887; ran out of time: 0
+- Last run: 2026-12-12T15:03:29+00:00 UTC, 1059s
+- Companies working: 464 of 692
+- New roles last run: 0; roles in feed: 1757
+- Universe (all other known career sites): 11449 boards, 7425 checked in the last hour, 264 errors; 1 employer names learned; 0 new employer sites found via job boards
+- Job boards and aggregators: {"senior titles from boards/aggregators": 0}
+- Companies with open roles: 2335
+- Skipped (backing off broken sites): 3901; ran out of time: 0
 
 ## Failing companies
 
@@ -22,9 +22,9 @@
 | xAI | 27 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
 | Abnormal Security | 20 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/job |
 | Cribl | 14 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs |
+| Headspace | 12 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/j |
 | Novartis | 12 | HTTP 429 for https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs |
 | Equinor | 11 | HTTP 429 for https://equinor.wd3.myworkdayjobs.com/wday/cxs/equinor/EQNR/jobs |
-| Headspace | 11 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/j |
 | First American Financial | 9 | HTTP 429 for https://firstam.wd1.myworkdayjobs.com/wday/cxs/firstam/firstamericancareers/jobs |
 | Ovintiv | 9 | HTTP 429 for https://ovintiv.wd3.myworkdayjobs.com/wday/cxs/ovintiv/ovintivcareers/jobs |
 | Sprinklr | 9 | HTTP 429 for https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs |

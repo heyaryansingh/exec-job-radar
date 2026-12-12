@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,573 open roles** at **2,316 companies** · **181 new in the last 24 hours** · 12,140 company career sites watched · updated hourly · last update Dec 12, 2026 01:14 AM ET
+**6,577 open roles** at **2,320 companies** · **185 new in the last 24 hours** · 12,140 company career sites watched · updated hourly · last update Dec 12, 2026 02:21 AM ET
 
-By level: Director 3540 · VP 1113 · Sr. Director 890 · Head 457 · C-level 195 · EVP/SVP 172 · ED 143 · MD 62
+By level: Director 3541 · VP 1114 · Sr. Director 891 · Head 457 · C-level 196 · EVP/SVP 172 · ED 143 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (181)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (185)](#new-in-the-last-24-hours)
 - [🤠 Houston area (208)](#houston-area)
-- [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (490)](#security-risk-technology)
-- [🧠 Data & AI (1605)](#data-ai)
+- [🧠 Data & AI (1606)](#data-ai)
 - [🚦 Reliability & Operations (469)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (597)](#cloud-infrastructure)
 - [🏛️ Architecture (187)](#architecture)
 - [🔄 Transformation & Delivery (803)](#transformation-delivery)
-- [🛠️ Engineering & Software (1772)](#engineering-software)
+- [🛠️ Engineering & Software (1774)](#engineering-software)
 - [📌 Other Senior Roles (447)](#other-senior-roles)
-- [🔒 Recently closed (1388)](#recently-closed)
+- [🔒 Recently closed (1386)](#recently-closed)
 - Daily digests: [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,10 @@ By level: Director 3540 · VP 1113 · Sr. Director 890 · Head 457 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Filevine | 🆕 VP, Engineering | VP | United States · Remote | $275K–$375K | 0d | [Apply](https://jobs.lever.co/filevine/b826eaa1-37b9-41e6-9a00-e1b89c9064f2) ⚡ |
+| Veterinary United | 🆕 Senior Director of AI and Technology | Sr. Director | Clinton Township, MI, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&ccId=19000101_000001&jobId=594209&source=IN&lang=en_US) |
+| CFP Board - Certified Financial Planner Board of Standards | 🆕 Chief Technology Officer | C-level | Washington, DC, USA | $300K–$350K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=20f84007-6557-4ca6-9705-903adc7ccfcc&ccId=19000101_000001&jobId=591308&source=IN&lang=en_US) |
+| CleanCapital LLC | 🆕 Director of IT | Director | New York, NY, USA | $170K–$230K | 0d | [Apply](https://cleancapital.applytojob.com/apply/1c4agOXvwh/Director-Of-IT?source=INDE&~) |
 | Integrity Marketing Group | 🆕 Director, Investment Platforms | Director | 2 Locations |  | 0d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |
 | Crossroads | 🆕 Senior Director Data Analytics - Remote East Coast | Sr. Director | Remote, USA |  | 0d | [Apply](https://crossroadstreatmentcenters.wd1.myworkdayjobs.com/Crossroads/job/Greenville-SC/Senior-Director-Data-Analytics---Remote-East-Coast_R-105232) |
 | Hewlett Packard Enterprise / HPE | 🆕 VP, Commercial Architecture, Operations & Intelligence | VP | Sunnyvale, CA, USA | $230K–$507K | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220016EXTERNALENUS/VP-Commercial-Architecture-Operations-Intelligence?utm_source=indeed&utm_medium=phenom-feeds) |
@@ -461,6 +465,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CFP Board - Certified Financial Planner Board of Standards | 🆕 Chief Technology Officer | C-level | Washington, DC, USA | $300K–$350K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=20f84007-6557-4ca6-9705-903adc7ccfcc&ccId=19000101_000001&jobId=591308&source=IN&lang=en_US) |
 | Boeing Intelligence & Analytics | 🆕 Chief Technology Officer (CTO) | C-level | Annapolis Junction, MD, USA | $275K–$325K | 0d | [Apply](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BIA&cws=38&rid=7698) |
 | Toll Brothers | 🆕 Chief Information Security Officer | C-level | Fort Washington, PA, USA |  | 1d | [Apply](https://www.tollcareercenter.com/jobs/chief-information-security-officer/26671/) |
 | Jobgether | 🆕 Chief Information Security Officer (CISO) | C-level | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/235dc331-8dd3-4093-997e-a13d08aac85b) ⚡ |
@@ -930,6 +935,7 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Veterinary United | 🆕 Senior Director of AI and Technology | Sr. Director | Clinton Township, MI, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&ccId=19000101_000001&jobId=594209&source=IN&lang=en_US) |
 | Crossroads | 🆕 Senior Director Data Analytics - Remote East Coast | Sr. Director | Remote, USA |  | 0d | [Apply](https://crossroadstreatmentcenters.wd1.myworkdayjobs.com/Crossroads/job/Greenville-SC/Senior-Director-Data-Analytics---Remote-East-Coast_R-105232) |
 | IDC Research Inc. | 🆕 Director, AI Operations | Director | Boston, MA, USA · Remote | $123K–$210K | 0d | [Apply](https://idccareers-idg.icims.com/jobs/7763/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Kahala Management LLC | 🆕 Vice President of Artificial Intelligence | VP | Scottsdale, AZ, USA | $200K–$250K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0a69015-2e2c-4693-9250-442f5365d3e1&ccId=19000101_000001&jobId=956883&source=IN&lang=en_US) |
@@ -1179,9 +1185,8 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 | Guidehouse | Technology/Data Director | Director | US - VA, Arlington |  | 8d | [Apply](https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/US---VA-Arlington/Technology-Data-Director_46999) |
 | State Street ⭐ | Strategic Client Transformation, Data Services, VP | VP | Quincy, Massachusetts |  | 8d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Strategic-Client-Transformation--Data-Services--VP_R-801912) |
 | Comcast (CC) of Willow Grove | 🔁 Executive Director, Data & AI Governance, Architecture and Products | ED | West Chester, PA, USA | $296K–$464K | 8d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Data---AI-Governance--Architecture-and-Products_R447890) |
-| Comcast (CC) of Willow Grove | 🔁 Executive Director, Data & AI Governance, Architecture and Products | ED | Philadelphia, PA, USA | $296K–$464K | 8d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Data---AI-Governance--Architecture-and-Products_R447890) |
 
-_1355 older roles in this section are in data/roles.json on the `data` branch._
+_1356 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2160,6 +2165,8 @@ _553 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Filevine | 🆕 VP, Engineering | VP | United States · Remote | $275K–$375K | 0d | [Apply](https://jobs.lever.co/filevine/b826eaa1-37b9-41e6-9a00-e1b89c9064f2) ⚡ |
+| CleanCapital LLC | 🆕 Director of IT | Director | New York, NY, USA | $170K–$230K | 0d | [Apply](https://cleancapital.applytojob.com/apply/1c4agOXvwh/Director-Of-IT?source=INDE&~) |
 | Tooele County School District | 🆕 Director of Information Technology | Director | Tooele, UT, USA |  | 0d | [Apply](https://www.applitrack.com/tooele/onlineapp/default.aspx?all=1&AppliTrackJobId=11219) |
 | HealthTech Partners | 🆕 Vice President of Technology | VP | Maplewood, NJ, USA · Remote | $175K–$210K | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a0a7898-17ba-43dc-b2d4-18785bcde6e3&ccId=19000101_000001&jobId=959109&source=IN&lang=en_US) |
 | Aptiv (WI) | 🆕 Engineering Director | Director | Garden Grove, CA, USA | $170K–$235K | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001242693000&c=2213539&d=AptivExternalSite&rb=INDEED&idUnique=5001242693000) |
@@ -2408,10 +2415,8 @@ _553 older roles in this section are in data/roles.json on the `data` branch._
 | Evolve Construction & Metalworks LLC | Vice President of Technology & Innovation | VP | USA | $299K–$420K | 6d | [Apply](https://www.indeed.com/viewjob?jk=7a2db31fa6c0b445) |
 | Macquarie Group | SVP, US Technology Co-Investment & Capital Formation | EVP/SVP |  |  | 6d | [Apply](https://www.jobleads.com/us/job/svp-us-technology-co-investment-capital-formation--houston--ef6ea4acb2cb2865eefc57974693baec0) |
 | US6469 Sysco Payroll, Division of Sysco Resources Services, LLC | Director, Sysco Technology | Director | Houston, Texas |  | 6d | [Apply](https://careers.sysco.com/en/job/houston/director-sysco-technology/1105/104150590080) |
-| lemon.markets | Director of Technology | Director | Remote, USA | $230K–$325K | 6d | [Apply](https://www.indeed.com/viewjob?jk=cf880e85cd29e0f9) |
-| Quantexa | Director of Information Technology | Director | Remote, USA | $230K–$280K | 6d | [Apply](https://www.indeed.com/viewjob?jk=0ea551835a170133) |
 
-_1522 older roles in this section are in data/roles.json on the `data` branch._
+_1524 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

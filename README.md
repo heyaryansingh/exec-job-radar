@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,626 open roles** at **2,345 companies** · **144 new in the last 24 hours** · 12,144 company career sites watched · updated hourly · last update Dec 12, 2026 02:54 PM ET
+**6,627 open roles** at **2,345 companies** · **144 new in the last 24 hours** · 12,144 company career sites watched · updated hourly · last update Dec 12, 2026 03:09 PM ET
 
-By level: Director 3561 · VP 1121 · Sr. Director 900 · Head 463 · C-level 200 · EVP/SVP 175 · ED 143 · MD 62
+By level: Director 3561 · VP 1121 · Sr. Director 900 · Head 463 · C-level 200 · EVP/SVP 175 · ED 144 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -42,7 +42,7 @@ By level: Director 3561 · VP 1121 · Sr. Director 900 · Head 463 · C-level 20
 - [🛡️ Security & Risk Technology (495)](#security-risk-technology)
 - [🧠 Data & AI (1619)](#data-ai)
 - [🚦 Reliability & Operations (474)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (600)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (601)](#cloud-infrastructure)
 - [🏛️ Architecture (187)](#architecture)
 - [🔄 Transformation & Delivery (808)](#transformation-delivery)
 - [🛠️ Engineering & Software (1786)](#engineering-software)
@@ -188,8 +188,8 @@ By level: Director 3561 · VP 1121 · Sr. Director 900 · Head 463 · C-level 20
 | Freeform | 🆕 Head of Turbomachinery Technology (opening #2) | Head | Los Angeles, CA | $200K–$300K | 2d | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8232251003) ⚡ |
 | MSD | 🆕 Director, Data Science in Quantitative Biosciences, Data Governance | Director | USA - Massachusetts - Boston (MA Parcel B  |  | 2d | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/Director--Data-Science-in-Quantitative-Biosciences--Data-Governance_R431511-1) |
 | Abbott ⭐ | 🆕 Director, Division Engineering – Materials & Packaging Engineering | Director | United States - Illinois - Lake Forest |  | 2d | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Lake-Forest/Director--Division-Engineering---Materials---Packaging-Engineering_31169235-1) |
-| Visa | 🆕 Director, FX and Cross-Border Product and Platform Architecture | Director | US - Foster City, CA |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--FX-and-Cross-Border-Product-and-Platform-Architecture_REF091538W) |
 | Visa | 🆕 Senior Director, AI Products — Strategy, Product & Execution | Sr. Director | US - Austin, TX |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Senior-Director--AI-Products---Strategy--Product---Execution_REF090275W) |
+| Visa | 🆕 Director, FX and Cross-Border Product and Platform Architecture | Director | US - Foster City, CA |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--FX-and-Cross-Border-Product-and-Platform-Architecture_REF091538W) |
 | Roche | 🆕 Head of E2E Data Capability | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-E2E-Data-Capability_202612-131424-1) |
 | Roche | 🆕 Head of Data Strategy & Governance | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-Data-Strategy---Governance_202612-131426-1) |
 | Roche | 🆕 Head of Applied AI | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-Applied-AI_202612-131766-1) |
@@ -1546,6 +1546,7 @@ _224 older roles in this section are in data/roles.json on the `data` branch._
 | Information Technology Senior Management Forum | Director, Technical Program Management - Global Payment Network | Director | Plano, TX, USA | $210K–$263K | 8d | [Apply](https://jobs.itsmfleaders.org/job/bcx5nq/director-technical-program-management-global-payment-network/plano/tx) |
 | Meta | Director, Network Engineering | Director | Menlo Park, CA, USA | $271K–$347K | 8d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005eEXUAY&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1481793627449467%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D62d5a5e0-ef36-11f1-9e20-a3797af7d777%26rx_job%3Da1KiE0000005eEXUAY%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T000405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Cushman & Wakefield | Managing Director, IFM Platform | MD | Charlotte, North Carolina, USA |  | 8d | [Apply](https://cw.wd1.myworkdayjobs.com/en-US/External/job/Charlotte-North-Carolina-USA/Managing-Director--IFM-Platform_R342826) |
+| Pciservices | Executive Director, IT Infrastructure & Network Engineering | ED | Rockford, IL, USA |  | 9d | [Apply](https://pciservices.wd1.myworkdayjobs.com/External/job/Rockford-IL-USA/Executive-Director--IT-Infrastructure---Network-Engineering_JR120743) |
 | Remitly | Director of Engineering, Money Platform | Director | Seattle, Washington United States | $240K–$300K | 9d | [Apply](https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Director-of-Engineering--Money-Platform_R_106553-1) |
 | Docker | Cloud Alliances Director | Director | United States · Remote | $188K–$269K | 9d | [Apply](https://jobs.ashbyhq.com/docker/0d8d2fda-b45f-4063-955e-d73ede4bfd0b) ⚡ |
 | Adac | Director Infrastructure & Systems | Director | Grand Rapids, MI, USA |  | 9d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=12cbb723-6e95-4b07-a4cb-4f7d1a7c7dfe&ccId=9201555188863_2&jobId=570347&source=IN&lang=en_US) |
@@ -1669,9 +1670,8 @@ _224 older roles in this section are in data/roles.json on the `data` branch._
 | Fair Isaac | Director, Product Management - Platform Governance and Compliance | Director | Work from Home, United States | $144K–$226K | 19d | [Apply](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Director--Product-Management---Platform-Governance-and-Compliance_32370) |
 | 24 Hour Home Care - Corporate Division | SVP, Enterprise Platform | EVP/SVP | El Segundo, CA |  | 19d | [Apply](https://job-boards.greenhouse.io/24hourhomecare/jobs/5471338008) ⚡ |
 | KBRA | Project Finance & Infrastructure - Director (NY) | Director | New York, New York, United States | $150K–$200K | 19d | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8952797002) ⚡ |
-| Lambda | Director - Network Software Services | Director | Bellevue Office +1 | $399K–$590K | 19d | [Apply](https://jobs.ashbyhq.com/Lambda/818551a6-385c-4462-b60b-faf5a06fd2be) ⚡ |
 
-_350 older roles in this section are in data/roles.json on the `data` branch._
+_351 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 

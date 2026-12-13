@@ -1,10 +1,11 @@
 # 🤠 Senior technology roles in the Houston area
 
-211 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+212 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| HPE ⭐ | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas, United States of America |  | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS) |
+| HPE | 🆕 Senior Director, Zerto Product Management | Sr. Director | Andover, Massachusetts, United States of A +5 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) |
+| HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas, United States of America +2 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Head-of-Cybersecurity-Transformation-Management-Office_1219751) [alt](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS) |
 | TransMontaigne | 🆕 District Engineering Director | Director | Spring, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73fdc3ad-9b65-4e86-b1d5-ec0ec7cec1c0&ccId=19000101_000001&jobId=586754&source=IN&lang=en_US) |
 | Mizuho Bank | 🆕 Investment & Corporate Banking – Energy - Oil & Gas and Energy Infrastructure, Investment Banking Vice President (Houston, TX) | VP | Houston, TX, USA |  | 2d | [Apply](https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Houston-TX/Investment---Corporate-Banking---Energy---Oil---Gas-and-Energy-Infrastructure--Investment-Banking-Vice-President--Houston--TX-_R7598) |
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 2d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |

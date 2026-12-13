@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,557 open roles** at **2,320 companies** · **78 new in the last 24 hours** · 12,145 company career sites watched · updated hourly · last update Dec 12, 2026 07:46 PM ET
+**6,557 open roles** at **2,320 companies** · **75 new in the last 24 hours** · 12,145 company career sites watched · updated hourly · last update Dec 12, 2026 08:31 PM ET
 
 By level: Director 3531 · VP 1108 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
 
@@ -36,7 +36,7 @@ By level: Director 3531 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (78)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (75)](#new-in-the-last-24-hours)
 - [🤠 Houston area (207)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (493)](#security-risk-technology)
@@ -116,9 +116,6 @@ By level: Director 3531 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 | MSD | 🆕 Director, Technical Operations (Small Molecule Drug Substance) | Director | USA - Virginia - Elkton |  | 2d | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Virginia---Elkton/Director--Technical-Operations--Small-Molecule-Drug-Substance-_R431220-1) |
 | Orion Advisor Solutions | 🆕 Senior Director, Operations Transformation & Business Performance | Sr. Director | Greater Omaha Area +1 |  | 2d | [Apply](https://orionadvisor.wd1.myworkdayjobs.com/Orion_Careers/job/Greater-Omaha-Area/Senior-Program-Manager--Business-Operations_R2889) |
 | Walmart Global Tech ⭐ | 🆕 (USA) Group Director, Data Science | Director | Bentonville, AR |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/XMLNAME--USA--Group-Director--Data-Science_R-2682402-1) |
-| Genentech | 🆕 Sr. Director - Pharma Commercial AI/ML Engineering & Operations | Sr. Director | South San Francisco, California, United St |  | 2d | [Apply](https://careers.gene.com/us/en/job/GENEUS202612130849EXTERNALENUS) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Lead Applications Development Engineer - Investment Engineering Platform, Vice President | VP | Jersey City, NJ, US |  | 2d | [Apply](https://jobs.citi.com/job/jersey-city/lead-applications-development-engineer-investment-engineering-platform-vice-president/287/104493470000) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Lead AI Engineer, Vice President | VP | Irving, TX, US +1 |  | 2d | [Apply](https://jobs.citi.com/job/irving/lead-ai-engineer-vice-president/287/104493485424) |
 | Millennium Physician Group | 🆕 Claims Data & Business Intelligence Director | Director | US - Remote |  | 3d | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/External/job/US---Remote/Claims-Data---Business-Intelligence-Director_M105938-2) |
 | Visa | 🆕 Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
 | Roche | 🆕 Head of Finance Digital AI & Innovation – Group Finance | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-Finance-Digital-AI---Innovation---Group-Finance_202612-131811-1) |
@@ -835,8 +832,8 @@ _243 older roles in this section are in data/roles.json on the `data` branch._
 | Optum Insight Engineering | 🆕 Vice President of AI/ML Engineering | VP | Eden Prairie, Minnesota | $200K–$344K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/vice-president-of-ai-ml-engineering/34088/104473613408) |
 | Paleovalley & Wild Pastures | 🆕 VP of Technology – E-Commerce & AI Strategy Role | VP |  | $220K–$300K | 2d | [Apply](https://www.mediabistro.com/jobs/3544013872-vp-of-technology-e-commerce-ai-strategy-role) |
 | Walmart Global Tech ⭐ | 🆕 (USA) Group Director, Data Science | Director | Bentonville, AR |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/XMLNAME--USA--Group-Director--Data-Science_R-2682402-1) |
-| Genentech | 🆕 Sr. Director - Pharma Commercial AI/ML Engineering & Operations | Sr. Director | South San Francisco, California, United St |  | 2d | [Apply](https://careers.gene.com/us/en/job/GENEUS202612130849EXTERNALENUS) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Lead AI Engineer, Vice President | VP | Irving, TX, US +1 |  | 2d | [Apply](https://jobs.citi.com/job/irving/lead-ai-engineer-vice-president/287/104493485424) |
+| Genentech | Sr. Director - Pharma Commercial AI/ML Engineering & Operations | Sr. Director | South San Francisco, California, United St |  | 2d | [Apply](https://careers.gene.com/us/en/job/GENEUS202612130849EXTERNALENUS) |
+| Citi (jobs.citi.com) ⭐ | Lead AI Engineer, Vice President | VP | Irving, TX, US +1 |  | 2d | [Apply](https://jobs.citi.com/job/irving/lead-ai-engineer-vice-president/287/104493485424) |
 | Crunchyroll, LLC | VP, AI Enablement | VP | Los Angeles, California, United States | $244K–$305K | 2d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8477934?gh_jid=8477934) ⚡ |
 | Pacific Life | SVP, AI Center of Excellence | EVP/SVP | Newport Beach, California, United States o |  | 2d | [Apply](https://careers.pacificlife.com/us/en/job/PLBPLAUSR18353EXTERNALENUS) |
 | Equus Workforce Solutions | Director, Data Integrity  - Rochester Office | Director | Rochester, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/Equus/744000166749679-director-data-integrity-rochester-office) ⚡ |
@@ -1345,7 +1342,7 @@ _221 older roles in this section are in data/roles.json on the `data` branch._
 | Aldridge Pite, LLP | 🆕 Director of Infrastructure | Director | Remote, USA | $135K–$245K | 1d | [Apply](https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=875e6b6f-5c24-492e-abf0-607551eea54a&ccId=355109023_3&jobId=99041&jwId=355109023_1&source=IN&lang=en_US) |
 | Celestica | 🆕 Senior Director, IT Infrastructure, Services and HelpDesk 1 | Sr. Director | Toronto, IN, USA |  | 1d | [Apply](https://careers.celestica.com/job/Toronto-Senior-Director%2C-IT-Infrastructure%2C-Services-and-HelpDesk-1-TN/1465658233/) |
 | Integrity Marketing Group | 🆕 Director, Investment Platforms | Director | Dallas, TX, USA |  | 2d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Lead Applications Development Engineer - Investment Engineering Platform, Vice President | VP | Jersey City, NJ, US |  | 2d | [Apply](https://jobs.citi.com/job/jersey-city/lead-applications-development-engineer-investment-engineering-platform-vice-president/287/104493470000) |
+| Citi (jobs.citi.com) ⭐ | Lead Applications Development Engineer - Investment Engineering Platform, Vice President | VP | Jersey City, NJ, US |  | 2d | [Apply](https://jobs.citi.com/job/jersey-city/lead-applications-development-engineer-investment-engineering-platform-vice-president/287/104493470000) |
 | Comcast (CC) of Willow Grove | Executive Director, Platform Engineering | ED | Washington, DC, USA | $218K–$342K | 2d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Platform-Engineering_R447892-1) |
 | Comcast (CC) of Willow Grove | Executive Director, Platform Engineering | ED | West Chester, PA, USA | $218K–$342K | 2d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Platform-Engineering_R447892-1) |
 | Comcast (CC) of Willow Grove | Executive Director, Platform Engineering | ED | Philadelphia, PA, USA | $218K–$342K | 2d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Executive-Director--Platform-Engineering_R447892-1) |

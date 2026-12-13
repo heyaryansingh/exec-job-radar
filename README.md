@@ -28,23 +28,23 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,583 open roles** at **2,331 companies** · **27 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 02:20 PM ET
+**6,585 open roles** at **2,333 companies** · **28 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 03:19 PM ET
 
-By level: Director 3542 · VP 1116 · Sr. Director 895 · Head 462 · C-level 191 · EVP/SVP 173 · ED 141 · MD 62
+By level: Director 3543 · VP 1117 · Sr. Director 895 · Head 462 · C-level 191 · EVP/SVP 173 · ED 141 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (27)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
 - [🤠 Houston area (211)](#houston-area)
 - [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (497)](#security-risk-technology)
-- [🧠 Data & AI (1611)](#data-ai)
+- [🧠 Data & AI (1612)](#data-ai)
 - [🚦 Reliability & Operations (472)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (596)](#cloud-infrastructure)
 - [🏛️ Architecture (186)](#architecture)
-- [🔄 Transformation & Delivery (803)](#transformation-delivery)
+- [🔄 Transformation & Delivery (804)](#transformation-delivery)
 - [🛠️ Engineering & Software (1771)](#engineering-software)
 - [📌 Other Senior Roles (447)](#other-senior-roles)
 - [🔒 Recently closed (1399)](#recently-closed)
@@ -56,6 +56,8 @@ By level: Director 3542 · VP 1116 · Sr. Director 895 · Head 462 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| EPIC Ventures | 🆕 Vice President of Digital Transformation | VP | Remote, USA | $209K–$312K | 0d | [Apply](https://www.indeed.com/viewjob?jk=760ce262ab178988) |
+| Synergy Business Consulting, Inc | 🆕 Director of Data & Analytics | Director | Miami, FL, USA | $168K–$229K | 0d | [Apply](https://www.indeed.com/viewjob?jk=37321ba5bbf47c92) |
 | Johnson Controls | 🆕 Director Job Architecture | Director | Milwaukee-Wisconsin-United States of Ameri |  | 0d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Director-Job-Architecture_WD30286916) |
 | Amicus Financial Advisors | 🆕 Vice President of Digital Operations Management | VP | Algona, WA, USA | $150K–$204K | 0d | [Apply](https://www.indeed.com/viewjob?jk=7f430575045b1c97) |
 | HPE ⭐ | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas, United States of America |  | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS) |
@@ -82,7 +84,6 @@ By level: Director 3542 · VP 1116 · Sr. Director 895 · Head 462 · C-level 19
 | Seic | 🆕 Chief Technology Operations Officer | C-level | USA - PA - Oaks |  | 3d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Chief-Technology-Operations-Officer_R0039391) |
 | ABB | 🆕 Director of Advanced Technology - MONM | Director | 3 Locations |  | 3d | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-NC-Raleigh/Director-of-Advanced-Technology---MONM_JR00054342-1) |
 | Millennium Physician Group | 🆕 Claims Data & Business Intelligence Director | Director | US - Remote |  | 3d | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/External/job/US---Remote/Claims-Data---Business-Intelligence-Director_M105938-2) |
-| Visa | 🆕 Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
 
 <a name="houston-area"></a>
 
@@ -531,7 +532,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | SAAB | Head of Personnel security | Head | Linköping - Bröderna Ugglas Gata |  | 2d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Personnel-security_REQ_48071) |
 | Biourja Advisors LLC | Vice President, Enterprise IT & Security | VP | Houston, TX, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726671/Biourja-Trading-LLC/Vice-President-Enterprise-IT-Security?source=Indeed_Feed) [alt](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
 | Wiz Soluções | Global Director, Security Outcome Architects (SOA) | Director | New York, NY, USA | $277K–$354K | 2d | [Apply](https://www.wiz.io/careers/job/4735492006/global-director-security-outcome-architects-soa?gh_jid=4735492006) |
-| Visa | 🆕 Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
+| Visa | Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
 | Aarista Technologies | Director of IT: Security, Compliance & Operations | Director | Houston, Texas |  | 3d | [Apply](https://www.jobleads.com/us/job/director-of-it-security-compliance-operations--houston--eb8f7e44fdc9eda6ef4ebefc16b57e524) |
 | Slalom Consulting | Director, Cloud Security (US) | Director | Denver, Colorado |  | 3d | [Apply](https://jooble.org/jdp/702614330777125647) |
 | Slalom | Director Cloud Security US | Director | Philadelphia, Pennsylvania |  | 3d | [Apply](https://us.experteer.com/career/view-jobs/director-cloud-security-us-philadelphia-pa-usa-60958920) |
@@ -776,6 +777,7 @@ _247 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Synergy Business Consulting, Inc | 🆕 Director of Data & Analytics | Director | Miami, FL, USA | $168K–$229K | 0d | [Apply](https://www.indeed.com/viewjob?jk=37321ba5bbf47c92) |
 | S&P Global ⭐ | 🆕 Head of Applied AI Solutions | Head | New York, NY |  | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Head-of-Applied-AI-Solutions_333311-1) |
 | Nymbus | 🆕 Remote VP, Digital Experience & AI Service Operations | VP |  |  | 1d | [Apply](https://www.linkedin.com/jobs/view/remote-vp-digital-experience-ai-service-operations-at-nymbus-4499542492) |
 | Clera | Director of Artificial Intelligence | Director | Pittsburgh · Remote | $225K–$300K | 1d | [Apply](https://jobs.ashbyhq.com/Clera/2c3f4ffb-7082-454e-94ed-1b33f008e094) ⚡ |
@@ -1025,9 +1027,8 @@ _247 older roles in this section are in data/roles.json on the `data` branch._
 | Health Center Partners of Southern California | HCP - SVP of Data Platforms and Services | EVP/SVP | Remote, USA | $200K–$265K | 8d | [Apply](https://secure7.saashr.com/ta/6214511.careers?ShowJob=654809498) |
 | City of New York | Director of Data Governance | Director | New York City, NY, us |  | 9d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241276-director-of-data-governance) ⚡ |
 | alliantgroup | Enterprise Director, AI & Strategic Accounts | Director | Houston, TX |  | 9d | [Apply](https://alliantgroup.wd1.myworkdayjobs.com/en-US/alliantgroup/job/Houston-TX/Enterprise-Director--AI---Strategic-Accounts_JR101944) |
-| Homedepot | Director, Technology - AI Enablement | Director | STORE SUPPORT CENTER, ATLANTA - 9090 · Remote |  | 9d | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Director--Technology---AI-Enablement_Req200691) |
 
-_1361 older roles in this section are in data/roles.json on the `data` branch._
+_1362 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1746,6 +1747,7 @@ _346 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| EPIC Ventures | 🆕 Vice President of Digital Transformation | VP | Remote, USA | $209K–$312K | 0d | [Apply](https://www.indeed.com/viewjob?jk=760ce262ab178988) |
 | HPE ⭐ | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas, United States of America |  | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS) |
 | NBA NBA | Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, New Jersey | $245K–$280K | 1d | [Apply](https://careers.nba.com/job/JR001191/Vice-President-Enterprise-Technology-Portfolio-Partnerships) |
 | Information Technology Senior Management Forum | Director- Technical Program Manager | Director | McLean, VA, USA | $230K–$263K | 1d | [Apply](https://jobs.itsmfleaders.org/job/sm2bwv/director-technical-program-manager/mclean/va) [alt](https://jobs.itsmfleaders.org/job/xjbzsk/director-technical-program-manager/mclean/va) |
@@ -1995,9 +1997,8 @@ _346 older roles in this section are in data/roles.json on the `data` branch._
 | Chubb ⭐ | VP, Transformation Management Office | VP | Philadelphia, PA, United States | $176K–$256K | 18d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38632) |
 | Home Depot ⭐ | Director, Program Management- Finance | Director | Atlanta, GA, US |  | 18d | [Apply](https://careers.homedepot.com/job/24253866/director-program-management-finance-atlanta-ga/) |
 | Mastercard (Phenom) ⭐ | Director PMO Market Transformation | Director | Caracas, Venezuela |  | 18d | [Apply](https://careers.mastercard.com/us/en/job/MASRUSR295969EXTERNALENUS) |
-| RTX ⭐ | Directeur, PMO et excellence opérationnelle / Director, PMO & Operational Excellence | Director | CA-QC-LONGUEUIL-J01 ~ 1000 Blvd Marie-Vict |  | 18d | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Directeur--PMO-et-excellence-oprationnelle---Director--PMO---Operational-Excellence_01891571) |
 
-_553 older roles in this section are in data/roles.json on the `data` branch._
+_554 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

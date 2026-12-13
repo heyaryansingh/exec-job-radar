@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,560 open roles** at **2,323 companies** · **58 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 12, 2026 11:33 PM ET
+**6,560 open roles** at **2,323 companies** · **57 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 12:35 AM ET
 
 By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
 
@@ -36,7 +36,7 @@ By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (58)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (57)](#new-in-the-last-24-hours)
 - [🤠 Houston area (207)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (494)](#security-risk-technology)
@@ -47,8 +47,8 @@ By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 - [🔄 Transformation & Delivery (800)](#transformation-delivery)
 - [🛠️ Engineering & Software (1764)](#engineering-software)
 - [📌 Other Senior Roles (447)](#other-senior-roles)
-- [🔒 Recently closed (1403)](#recently-closed)
-- Daily digests: [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md) · [12-06](data/daily/2026-12-06.md)
+- [🔒 Recently closed (1402)](#recently-closed)
+- Daily digests: [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -82,7 +82,6 @@ By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 | CleanCapital LLC | 🆕 Director of IT | Director | New York, NY, USA | $170K–$230K | 1d | [Apply](https://cleancapital.applytojob.com/apply/1c4agOXvwh/Director-Of-IT?source=INDE&~) |
 | Veterinary United | 🆕 Senior Director of AI and Technology | Sr. Director | Clinton Township, MI, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&ccId=19000101_000001&jobId=594209&source=IN&lang=en_US) |
 | Filevine | 🆕 VP, Engineering | VP | United States · Remote | $275K–$375K | 1d | [Apply](https://jobs.lever.co/filevine/b826eaa1-37b9-41e6-9a00-e1b89c9064f2) ⚡ |
-| Integrity Marketing Group | 🆕 Director, Investment Platforms | Director | 2 Locations |  | 1d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |
 | George P. Johnson Experience Marketing | 🆕 Director, Production Art | Director | Nashville, TN, USA |  | 2d | [Apply](https://grnh.se/7sqedoav1us) |
 | Vincennes University | 🆕 Technical Director, Artificial Intelligence & Machine Learning (Project TRAIL) | Director | Vincennes, IN, USA |  | 2d | [Apply](https://secure7.saashr.com/ta/6051788.careers?ShowJob=654812869) |
 | Pciservices | 🆕 Director, Quality Technical Operations | Director | Philadelphia, PA, USA |  | 2d | [Apply](https://pciservices.wd1.myworkdayjobs.com/External/job/Philadelphia-PA-USA/Director--Quality-Technical-Operations_JR120834-1) |
@@ -1321,7 +1320,7 @@ _221 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Edible brands | 🆕 Vice President, Corporate IT & Infrastructure | VP | Atlanta, GA, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&ccId=9203671254918_2&jobId=603152&source=IN&lang=en_US) |
-| Integrity Marketing Group | 🆕 Director, Investment Platforms | Director | 2 Locations |  | 1d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |
+| Integrity Marketing Group | Director, Investment Platforms | Director | 2 Locations |  | 1d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |
 | Aldridge Pite, LLP | Director of Infrastructure | Director | Remote, USA | $135K–$245K | 1d | [Apply](https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=875e6b6f-5c24-492e-abf0-607551eea54a&ccId=355109023_3&jobId=99041&jwId=355109023_1&source=IN&lang=en_US) |
 | Celestica | Senior Director, IT Infrastructure, Services and HelpDesk 1 | Sr. Director | Toronto, IN, USA |  | 1d | [Apply](https://careers.celestica.com/job/Toronto-Senior-Director%2C-IT-Infrastructure%2C-Services-and-HelpDesk-1-TN/1465658233/) |
 | Integrity Marketing Group | Director, Investment Platforms | Director | Dallas, TX, USA |  | 2d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |

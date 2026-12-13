@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-13T11:15:20+00:00 UTC, 1096s
-- Companies working: 495 of 692
-- New roles last run: 5; roles in feed: 1601
-- Universe (all other known career sites): 11454 boards, 7279 checked in the last hour, 356 errors; 0 employer names learned; 0 new employer sites found via job boards
-- Job boards and aggregators: {"jsearch": 27, "senior titles from boards/aggregators": 27}
+- Last run: 2026-12-13T12:13:48+00:00 UTC, 1005s
+- Companies working: 514 of 692
+- New roles last run: 0; roles in feed: 1601
+- Universe (all other known career sites): 11454 boards, 7488 checked in the last hour, 169 errors; 0 employer names learned; 0 new employer sites found via job boards
+- Job boards and aggregators: {"board-indeed (raw)": 256, "senior titles from boards/aggregators": 89}
 - Companies with open roles: 2327
-- Skipped (backing off broken sites): 3911; ran out of time: 0
+- Skipped (backing off broken sites): 3902; ran out of time: 0
 
 ## Failing companies
 
@@ -108,9 +108,9 @@
 | Oaktree Capital | 6 | HTTP 429 for https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs |
 | Old Dominion Freight Line | 6 | HTTP 429 for https://odfl.wd1.myworkdayjobs.com/wday/cxs/odfl/ODFL_Careers/jobs |
 | Pfizer | 6 | HTTP 429 for https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs |
+| Pitney Bowes | 6 | HTTP 429 for https://pitneybowes.wd1.myworkdayjobs.com/wday/cxs/pitneybowes/pbcareers/jobs |
 | Prudential | 6 | HTTP 429 for https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs |
 | SailPoint | 6 | HTTP 429 for https://sailpoint.wd1.myworkdayjobs.com/wday/cxs/sailpoint/SailPoint/jobs |
 | Sprinklr | 6 | HTTP 429 for https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs |
-| Synchrony | 6 | HTTP 429 for https://synchronyfinancial.wd5.myworkdayjobs.com/wday/cxs/synchronyfinancial/university |
 
 Fix an entry with tools/add_company.py, or add `disabled: true` to it in config/companies.yaml.

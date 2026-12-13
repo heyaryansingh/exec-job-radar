@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,568 open roles** at **2,327 companies** · **41 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 06:15 AM ET
+**6,568 open roles** at **2,327 companies** · **34 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 07:13 AM ET
 
 By level: Director 3537 · VP 1113 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
 
@@ -36,7 +36,7 @@ By level: Director 3537 · VP 1113 · Sr. Director 894 · Head 458 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (41)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (34)](#new-in-the-last-24-hours)
 - [🤠 Houston area (209)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (497)](#security-risk-technology)
@@ -60,8 +60,8 @@ By level: Director 3537 · VP 1113 · Sr. Director 894 · Head 458 · C-level 19
 | TransMontaigne | 🆕 District Engineering Director | Director | Spring, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73fdc3ad-9b65-4e86-b1d5-ec0ec7cec1c0&ccId=19000101_000001&jobId=586754&source=IN&lang=en_US) |
 | Hitachi Energy | 🆕 Director of IT Security & Compliance | Director | Holland, MI, USA |  | 0d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
 | Uplinq | 🆕 Director of Information Technology | Director | Remote, USA | $190K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=7ba13b4ce3194254) |
-| Nymbus | 🆕 Remote VP, Digital Experience & AI Service Operations | VP |  |  | 1d | [Apply](https://www.linkedin.com/jobs/view/remote-vp-digital-experience-ai-service-operations-at-nymbus-4499542492) |
 | LogicMonitor | 🆕 Vice President, Technical Architecture | VP |  | $350K–$380K | 1d | [Apply](https://builtin.com/job/vice-president-technical-architecture/13205760) |
+| Nymbus | 🆕 Remote VP, Digital Experience & AI Service Operations | VP |  |  | 1d | [Apply](https://www.linkedin.com/jobs/view/remote-vp-digital-experience-ai-service-operations-at-nymbus-4499542492) |
 | Composition Brands | 🆕 DIRECTOR OF PRODUCT DEVELOPMENT & ENGINEERING EXECUTION | Director | Greenville, MI, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730045/Composition-Brands/DIRECTOR-OF-PRODUCT-DEVELOPMENT-ENGINEERING-EXECUTION?source=Indeed_Feed) |
 | Foot Locker | 🆕 Director, Test Engineering | Director | USA | $180K–$220K | 1d | [Apply](https://careers.footlocker.com/jobs/74445/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | BNY ⭐ | 🆕 Director, Full-Stack Engineer | Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83172) |
@@ -74,15 +74,9 @@ By level: Director 3537 · VP 1113 · Sr. Director 894 · Head 458 · C-level 19
 | Solidarity Capital | 🆕 Executive Vice President of Product Management | EVP/SVP | Remote, USA | $150K–$230K | 1d | [Apply](https://www.indeed.com/viewjob?jk=00c119e22762bc65) |
 | NetApp | 🆕 Sr Director, Product Mgmt | Sr. Director | San Jose, CA, USA | $345K–$370K | 1d | [Apply](https://careers.netapp.com/job/san-jose/sr-director-product-mgmt/27600/104504761488) |
 | NBCUniversal | 🆕 Senior Director, Engineering- Critical MEPS Systems | Sr. Director | New York, NEW YORK, us | $160K–$200K | 1d | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000166788509-senior-director-engineering-critical-meps-systems) ⚡ |
-| Allegacy Financial | 🆕 SVP, Enterprise Technology | EVP/SVP | Winston-Salem, NC, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722865/Allegacy-Financial/SVP-Enterprise-Technology?source=Indeed_Feed) |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413336) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413336-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413346) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413346-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413356) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413356-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413366) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413366-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Director of Operations and Network Services | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413561-director-of-operations-and-network-services) ⚡ |
+| Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 2d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
 | Patmos | 🆕 Vice President, Information Technology | VP | New York, New York |  | 2d | [Apply](https://www.talent.com/view?id=649939145623472642) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Albany, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=646777057949189492) |
-| Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 2d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
 | Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
 | George P. Johnson Experience Marketing | 🆕 Director, Production Art | Director | Nashville, TN, USA |  | 2d | [Apply](https://grnh.se/7sqedoav1us) |
 | Vincennes University | 🆕 Technical Director, Artificial Intelligence & Machine Learning (Project TRAIL) | Director | Vincennes, IN, USA |  | 2d | [Apply](https://secure7.saashr.com/ta/6051788.careers?ShowJob=654812869) |
@@ -91,7 +85,6 @@ By level: Director 3537 · VP 1113 · Sr. Director 894 · Head 458 · C-level 19
 | Visa | 🆕 Vice President, NA, VCA – Merchant, Fintech & Digital Partners | VP | US - San Francisco, CA +4 · Remote |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Vice-President--NA--VCA---Merchant--Fintech---Digital-Partners_REF091498W) |
 | Equifax | 🆕 Senior Director, Client Implementation & Data Onboarding | Sr. Director | USA - Missouri - St. Louis - Rider Trail |  | 2d | [Apply](https://equifax.wd5.myworkdayjobs.com/en-US/external/job/USA---Missouri---St-Louis---Rider-Trail/Senior-Director--Client-Implementation---Data-Onboarding_J00180817) |
 | TPG - Corporate | 🆕 Corporate Director of Finance, Transitions and Integration | Director | McKinney, TX, USA |  | 2d | [Apply](https://tpghr.rec.pro.ukg.net/TPG1000TPGHR/JobBoard/23059efa-1523-4098-810f-709ab7eb367a/OpportunityDetail?opportunityId=bdace8ba-215b-494b-b28b-25db6254c6d3&postingId=4e18b809-ea02-41dc-99b4-860148b60440) |
-| Sandvik | 🆕 Head of Production Technology & Industrialization | Head | 3 Locations |  | 2d | [Apply](https://sandvik.wd3.myworkdayjobs.com/en-US/sandvik-jobs/job/Sweden-Gimo/Head-of-Production-Technology---Industrialization_R0100428-1) |
 | Millennium Physician Group | 🆕 Claims Data & Business Intelligence Director | Director | US - Remote |  | 3d | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/External/job/US---Remote/Claims-Data---Business-Intelligence-Director_M105938-2) |
 | Visa | 🆕 Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
 | Roche | 🆕 Head of Finance Digital AI & Innovation – Group Finance | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-Finance-Digital-AI---Innovation---Group-Finance_202612-131811-1) |
@@ -529,8 +522,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Hitachi Energy | 🆕 Director of IT Security & Compliance | Director | Holland, MI, USA |  | 0d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
-| PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Albany, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=646777057949189492) |
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 2d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
+| PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Albany, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=646777057949189492) |
 | Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Elrosa, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=648547960708142779) |
 | Hitachi Vantara | Director of IT Security & Compliance | Director | Holland, Michigan, United States |  | 2d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
@@ -1046,13 +1039,13 @@ _1358 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| City of New York | 🆕 Director of Operations and Network Services | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413561-director-of-operations-and-network-services) ⚡ |
+| City of New York | Director of Operations and Network Services | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413561-director-of-operations-and-network-services) ⚡ |
 | Hewlett Packard Enterprise / HPE | VP, Commercial Architecture, Operations & Intelligence | VP | Sunnyvale, CA, USA | $230K–$507K | 1d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220016EXTERNALENUS/VP-Commercial-Architecture-Operations-Intelligence?utm_source=indeed&utm_medium=phenom-feeds) |
 | Information Technology Senior Management Forum | Staff Full-Stack Engineer (Director, IC) - Operational Excellence (SRE) | Director | Richmond, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/94mqm9/staff-full-stack-engineer-(director-ic)%c2%a0-operational-excellence-(sre)/richmond/va) |
 | Wake County Public School System | Senior Director-Infrastructure and Operations | Sr. Director | Cary, NC, USA |  | 1d | [Apply](https://careers-wcpss.icims.com/jobs/25400/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | George P. Johnson Experience Marketing | 🆕 Director, Production Art | Director | Nashville, TN, USA |  | 2d | [Apply](https://grnh.se/7sqedoav1us) |
 | Pciservices | 🆕 Director, Quality Technical Operations | Director | Philadelphia, PA, USA |  | 2d | [Apply](https://pciservices.wd1.myworkdayjobs.com/External/job/Philadelphia-PA-USA/Director--Quality-Technical-Operations_JR120834-1) |
-| Sandvik | 🆕 Head of Production Technology & Industrialization | Head | 3 Locations |  | 2d | [Apply](https://sandvik.wd3.myworkdayjobs.com/en-US/sandvik-jobs/job/Sweden-Gimo/Head-of-Production-Technology---Industrialization_R0100428-1) |
+| Sandvik | Head of Production Technology & Industrialization | Head | 3 Locations |  | 2d | [Apply](https://sandvik.wd3.myworkdayjobs.com/en-US/sandvik-jobs/job/Sweden-Gimo/Head-of-Production-Technology---Industrialization_R0100428-1) |
 | MSD | Director, Technical Operations (Small Molecule Drug Substance) | Director | USA - Virginia - Elkton |  | 2d | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Virginia---Elkton/Director--Technical-Operations--Small-Molecule-Drug-Substance-_R431220-1) |
 | Orion Advisor Solutions | Senior Director, Operations Transformation & Business Performance | Sr. Director | Greater Omaha Area +1 |  | 2d | [Apply](https://orionadvisor.wd1.myworkdayjobs.com/Orion_Careers/job/Greater-Omaha-Area/Senior-Program-Manager--Business-Operations_R2889) |
 | Citi (jobs.citi.com) ⭐ | Senior Observability & Network Latency Engineer, VP | VP | Irving, TX, US +2 |  | 2d | [Apply](https://jobs.citi.com/job/irving/senior-observability-and-network-latency-engineer-vp/287/104487424112) |
@@ -2023,11 +2016,11 @@ _550 older roles in this section are in data/roles.json on the `data` branch._
 | AtkinsRéalis | 🆕 Sr Director - Business Services, Power, Industrial and Engineering | Sr. Director | Oak Ridge, TN, USA | $190K–$250K | 1d | [Apply](https://careers.atkinsrealis.com/en/jobs/sr-director-business-services-power-industrial-and-engineering-r-173613?utm_source=indeed_feed) |
 | Nationwide Mutual Insurance Company | 🆕 Director, Software Engineering Product Manager | Director | Columbus, OH, USA |  | 1d | [Apply](https://careers.nationwide.com/director-software-engineering-product-manager/job/1C5A7811761631DC8E9222CB663AF780) |
 | NBCUniversal | 🆕 Senior Director, Engineering- Critical MEPS Systems | Sr. Director | New York, NEW YORK, us | $160K–$200K | 1d | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000166788509-senior-director-engineering-critical-meps-systems) ⚡ |
-| Allegacy Financial | 🆕 SVP, Enterprise Technology | EVP/SVP | Winston-Salem, NC, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722865/Allegacy-Financial/SVP-Enterprise-Technology?source=Indeed_Feed) |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413336) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413336-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413346) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413346-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413356) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413356-deputy-director-technical-) ⚡ |
-| City of New York | 🆕 Deputy Director (Technical) (req 3743990017413366) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413366-deputy-director-technical-) ⚡ |
+| Allegacy Financial | SVP, Enterprise Technology | EVP/SVP | Winston-Salem, NC, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722865/Allegacy-Financial/SVP-Enterprise-Technology?source=Indeed_Feed) |
+| City of New York | Deputy Director (Technical) (req 3743990017413336) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413336-deputy-director-technical-) ⚡ |
+| City of New York | Deputy Director (Technical) (req 3743990017413346) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413346-deputy-director-technical-) ⚡ |
+| City of New York | Deputy Director (Technical) (req 3743990017413356) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413356-deputy-director-technical-) ⚡ |
+| City of New York | Deputy Director (Technical) (req 3743990017413366) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413366-deputy-director-technical-) ⚡ |
 | CleanCapital LLC | Director of IT | Director | New York, NY, USA | $170K–$230K | 1d | [Apply](https://cleancapital.applytojob.com/apply/1c4agOXvwh/Director-Of-IT?source=INDE&~) |
 | Filevine | VP, Engineering | VP | United States · Remote | $275K–$375K | 1d | [Apply](https://jobs.lever.co/filevine/b826eaa1-37b9-41e6-9a00-e1b89c9064f2) ⚡ |
 | Tooele County School District | Director of Information Technology | Director | Tooele, UT, USA |  | 1d | [Apply](https://www.applitrack.com/tooele/onlineapp/default.aspx?all=1&AppliTrackJobId=11219) |

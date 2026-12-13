@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,586 open roles** at **2,333 companies** · **26 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 05:09 PM ET
+**6,588 open roles** at **2,334 companies** · **28 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 05:43 PM ET
 
-By level: Director 3543 · VP 1117 · Sr. Director 896 · Head 462 · C-level 191 · EVP/SVP 173 · ED 141 · MD 62
+By level: Director 3544 · VP 1117 · Sr. Director 896 · Head 463 · C-level 191 · EVP/SVP 173 · ED 141 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (26)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
 - [🤠 Houston area (212)](#houston-area)
 - [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (497)](#security-risk-technology)
@@ -44,10 +44,10 @@ By level: Director 3543 · VP 1117 · Sr. Director 896 · Head 462 · C-level 19
 - [🚦 Reliability & Operations (472)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (596)](#cloud-infrastructure)
 - [🏛️ Architecture (186)](#architecture)
-- [🔄 Transformation & Delivery (804)](#transformation-delivery)
+- [🔄 Transformation & Delivery (806)](#transformation-delivery)
 - [🛠️ Engineering & Software (1771)](#engineering-software)
 - [📌 Other Senior Roles (448)](#other-senior-roles)
-- [🔒 Recently closed (1399)](#recently-closed)
+- [🔒 Recently closed (1400)](#recently-closed)
 - Daily digests: [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,9 @@ By level: Director 3543 · VP 1117 · Sr. Director 896 · Head 462 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Crunchyroll, LLC | 🆕 Director, Process Transformation | Director | Los Angeles, California, United States | $163K–$204K | 0d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217) ⚡ |
+| Hewlett Packard Enterprise / HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Reston, VA, USA | $213K–$491K | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS/Head-of-Cybersecurity-Transformation-Management-Office?utm_source=indeed&utm_medium=phenom-feeds) |
+| ONE Trading | 🆕 Director of Information Technology | Director | USAR Center, NC, USA · Remote | $200K–$260K | 0d | [Apply](https://www.indeed.com/viewjob?jk=a269892a6bbd4db7) |
 | HPE | 🆕 Senior Director, Zerto Product Management | Sr. Director | Andover, Massachusetts, United States of A +5 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) |
 | EPIC Ventures | 🆕 Vice President of Digital Transformation | VP | Remote, USA | $209K–$312K | 0d | [Apply](https://www.indeed.com/viewjob?jk=760ce262ab178988) |
 | Synergy Business Consulting, Inc | 🆕 Director of Data & Analytics | Director | Miami, FL, USA | $168K–$229K | 0d | [Apply](https://www.indeed.com/viewjob?jk=37321ba5bbf47c92) |
@@ -71,7 +74,6 @@ By level: Director 3543 · VP 1117 · Sr. Director 896 · Head 462 · C-level 19
 | Nymbus | 🆕 Remote VP, Digital Experience & AI Service Operations | VP |  |  | 1d | [Apply](https://www.linkedin.com/jobs/view/remote-vp-digital-experience-ai-service-operations-at-nymbus-4499542492) |
 | Composition Brands | 🆕 DIRECTOR OF PRODUCT DEVELOPMENT & ENGINEERING EXECUTION | Director | Greenville, MI, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730045/Composition-Brands/DIRECTOR-OF-PRODUCT-DEVELOPMENT-ENGINEERING-EXECUTION?source=Indeed_Feed) |
 | Foot Locker | 🆕 Director, Test Engineering | Director | USA | $180K–$220K | 1d | [Apply](https://careers.footlocker.com/jobs/74445/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| BNY ⭐ | 🆕 Director, Full-Stack Engineer | Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83172) |
 | Sedgwick | 🆕 VP DATA ANALYTICS AND ENGINEERING | VP | 28 Locations |  | 2d | [Apply](https://sedgwick.wd1.myworkdayjobs.com/en-US/Sedgwick/job/Telecommuter-TX/VP-DATA-ANALYTICS-AND-ENGINEERING_R81414) |
 | JLL ⭐ | 🆕 SVP, Variable Technical Projects– Data Centers | EVP/SVP | New York, NY +1 · Remote |  | 2d | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/SVP--Variable-Technical-Projects--Data-Centers_REQ542279) |
 | Mizuho Bank | 🆕 Investment & Corporate Banking – Energy - Oil & Gas and Energy Infrastructure, Investment Banking Vice President (Houston, TX) | VP | Houston, TX, USA |  | 2d | [Apply](https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Houston-TX/Investment---Corporate-Banking---Energy---Oil---Gas-and-Energy-Infrastructure--Investment-Banking-Vice-President--Houston--TX-_R7598) |
@@ -1746,6 +1748,8 @@ _346 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Crunchyroll, LLC | 🆕 Director, Process Transformation | Director | Los Angeles, California, United States | $163K–$204K | 0d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217) ⚡ |
+| Hewlett Packard Enterprise / HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Reston, VA, USA | $213K–$491K | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS/Head-of-Cybersecurity-Transformation-Management-Office?utm_source=indeed&utm_medium=phenom-feeds) |
 | EPIC Ventures | 🆕 Vice President of Digital Transformation | VP | Remote, USA | $209K–$312K | 0d | [Apply](https://www.indeed.com/viewjob?jk=760ce262ab178988) |
 | HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas, United States of America +2 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Head-of-Cybersecurity-Transformation-Management-Office_1219751) [alt](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS) |
 | NBA NBA | Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, New Jersey | $245K–$280K | 1d | [Apply](https://careers.nba.com/job/JR001191/Vice-President-Enterprise-Technology-Portfolio-Partnerships) |
@@ -1994,10 +1998,8 @@ _346 older roles in this section are in data/roles.json on the `data` branch._
 | Caesars Entertainment | Sr. Manager/Director of Product Transformation | Director | Las Vegas, NV, United States |  | 18d | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1&/job/92188) |
 | Fidelity ⭐ | Director, IT Product Management - Digital Assets | Director | Boston, MA |  | 18d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--IT-Product-Management---Digital-Assets_2138502) |
 | Chubb ⭐ | VP, Transformation Management Office | VP | Philadelphia, PA, United States | $176K–$256K | 18d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38632) |
-| Home Depot ⭐ | Director, Program Management- Finance | Director | Atlanta, GA, US |  | 18d | [Apply](https://careers.homedepot.com/job/24253866/director-program-management-finance-atlanta-ga/) |
-| Mastercard (Phenom) ⭐ | Director PMO Market Transformation | Director | Caracas, Venezuela |  | 18d | [Apply](https://careers.mastercard.com/us/en/job/MASRUSR295969EXTERNALENUS) |
 
-_554 older roles in this section are in data/roles.json on the `data` branch._
+_556 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2005,6 +2007,7 @@ _554 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ONE Trading | 🆕 Director of Information Technology | Director | USAR Center, NC, USA · Remote | $200K–$260K | 0d | [Apply](https://www.indeed.com/viewjob?jk=a269892a6bbd4db7) |
 | Precision CastParts | 🆕 Director, Automation Technology | Director | Jenkintown, PA, USA |  | 0d | [Apply](https://pcctalentacquisitionportal.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/3/opp/25567-Director-Automation-Technology/en-GB) |
 | TransMontaigne | 🆕 District Engineering Director | Director | Spring, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73fdc3ad-9b65-4e86-b1d5-ec0ec7cec1c0&ccId=19000101_000001&jobId=586754&source=IN&lang=en_US) |
 | Uplinq | 🆕 Director of Information Technology | Director | Remote, USA | $190K–$280K | 0d | [Apply](https://www.indeed.com/viewjob?jk=7ba13b4ce3194254) |
@@ -2092,7 +2095,6 @@ _554 older roles in this section are in data/roles.json on the `data` branch._
 | Marsh Agency | Director of Information Technology | Director | White Plains, NY, USA · Remote | $208K–$365K | 3d | [Apply](https://careers.marsh.com/global/en/job/R_375705/directorofinformationtechnology) |
 | Vibracoustic | Director, IT Hub Americas | Director | South Haven, MI, USA |  | 3d | [Apply](https://jobs.freudenberg.com/freudenberg/job/de/details/4115028/) |
 | Axiom | Mid-Market/SMB Director (Technology Vertical) | Director | Chicago, Illinois, United States |  | 3d | [Apply](https://www.axiomlaw.com/careers/headquarters/available-positions?job=8846029002&gh_jid=8846029002) ⚡ |
-| Florida Blue | 🔁 Sr IT Director II | Director | United States · Remote | $180K–$292K | 3d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42490) |
 | Abbott | Director, Division Engineering – Materials & Packaging Engineering | Director | Lake Forest, Illinois, United States |  | 3d | [Apply](https://www.jobs.abbott/us/en/job/ABLAUS31169235ENUSEXTERNAL) |
 | AbbVie ⭐ | Executive Director, Engineering - AA | ED | Irvine, CA, us · Remote |  | 3d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017380466-executive-director-engineering-aa) ⚡ |
 | CVS Health ⭐ | Lead Director - IBM Software Asset Management and Licensing Governance | Director | OH - Work from hom +15 · Remote |  | 3d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Lead-Director---IBM-Software-Asset-Management-and-Licensing-Governance_R1096927) |
@@ -2265,7 +2267,7 @@ _1521 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | HPE | 🆕 Senior Director, Zerto Product Management | Sr. Director | Andover, Massachusetts, United States of A +5 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) |
-| BNY ⭐ | 🆕 Director, Full-Stack Engineer | Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83172) |
+| BNY ⭐ | Director, Full-Stack Engineer | Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83172) |
 | Monteris Medical | VP of Product | VP | Philadelphia, MS, USA | $195K–$240K | 1d | [Apply](https://www.indeed.com/viewjob?jk=58b7ee2cf0c89b30) |
 | NetApp | Sr Director, Product Mgmt | Sr. Director | San Jose, CA, USA | $345K–$370K | 1d | [Apply](https://careers.netapp.com/job/san-jose/sr-director-product-mgmt/27600/104504761488) |
 | TPG - Corporate | Corporate Director of Finance, Transitions and Integration | Director | McKinney, TX, USA |  | 2d | [Apply](https://tpghr.rec.pro.ukg.net/TPG1000TPGHR/JobBoard/23059efa-1523-4098-810f-709ab7eb367a/OpportunityDetail?opportunityId=bdace8ba-215b-494b-b28b-25db6254c6d3&postingId=4e18b809-ea02-41dc-99b4-860148b60440) |
@@ -2525,6 +2527,7 @@ _198 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Florida Blue | 🔁 🔒 Sr IT Director II | Director | United States · Remote | $180K–$292K | 3d | Closed |
 | AHIMA | 🔒 Chief Technology Officer - Remote | C-level | USA · Remote |  | 31d | Closed |
 | Alera Group | 🔒 Senior Vice President of Technology - Data Analytics and Population Health Consulting | EVP/SVP | USA | $225K–$250K | 31d | Closed |
 | Anduril | 🔒 Director, Industrial Engineering | Director | Costa Mesa, CA, USA | $190K–$252K | 31d | Closed |
@@ -2824,7 +2827,6 @@ _198 older roles in this section are in data/roles.json on the `data` branch._
 | Gong.io | 🔒 VP, Global Revenue Architecture | VP | Austin / Chicago / New York City / Salt La |  | 48d | Closed |
 | Geaerospace | 🔒 Director, Architecture and Data | Director | 2 Locations |  | 19d | Closed |
 | Oracle | 🔒 Senior Director, Platform Software Engineering | Sr. Director | United States |  | 34d | Closed |
-| Eeho | 🔒 Senior Director, Platform Software Engineering | Sr. Director | United States | $141K–$414K | 34d | Closed |
 
 </details>
 

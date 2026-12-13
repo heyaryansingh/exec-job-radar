@@ -28,18 +28,18 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,562 open roles** at **2,325 companies** · **54 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 03:26 AM ET
+**6,563 open roles** at **2,325 companies** · **55 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 03:54 AM ET
 
-By level: Director 3536 · VP 1108 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
+By level: Director 3536 · VP 1109 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (54)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (55)](#new-in-the-last-24-hours)
 - [🤠 Houston area (208)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (494)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (495)](#security-risk-technology)
 - [🧠 Data & AI (1607)](#data-ai)
 - [🚦 Reliability & Operations (471)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (594)](#cloud-infrastructure)
@@ -80,6 +80,7 @@ By level: Director 3536 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 | City of New York | 🆕 Director of Operations and Network Services | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413561-director-of-operations-and-network-services) ⚡ |
 | NBA NBA | 🆕 Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, New Jersey | $245K–$280K | 1d | [Apply](https://careers.nba.com/job/JR001191/Vice-President-Enterprise-Technology-Portfolio-Partnerships) |
 | Mercury Insurance Company | 🆕 Senior Director, Technical Product Management - Applied AI | Sr. Director | Remote, USA | $145K–$421K | 1d | [Apply](https://careers-mercuryinsurance.icims.com/jobs/9135/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
 | George P. Johnson Experience Marketing | 🆕 Director, Production Art | Director | Nashville, TN, USA |  | 2d | [Apply](https://grnh.se/7sqedoav1us) |
 | Vincennes University | 🆕 Technical Director, Artificial Intelligence & Machine Learning (Project TRAIL) | Director | Vincennes, IN, USA |  | 2d | [Apply](https://secure7.saashr.com/ta/6051788.careers?ShowJob=654812869) |
 | Pciservices | 🆕 Director, Quality Technical Operations | Director | Philadelphia, PA, USA |  | 2d | [Apply](https://pciservices.wd1.myworkdayjobs.com/External/job/Philadelphia-PA-USA/Director--Quality-Technical-Operations_JR120834-1) |
@@ -541,6 +542,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Hitachi Energy | 🆕 Director of IT Security & Compliance | Director | Holland, MI, USA |  | 0d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
+| Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Elrosa, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=648547960708142779) |
 | Hitachi Vantara | Director of IT Security & Compliance | Director | Holland, Michigan, United States |  | 2d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
 | Burris Logistics | Director, Cyber Security | Director | Milford, DE, USA |  | 2d | [Apply](https://grnh.se/zc8mbbgz2us) |
@@ -789,9 +791,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Compass | Director, Security Engineering | Director | New York, NY, USA | $232K–$258K | 23d | [Apply](https://grnh.se/e4qkdnox1us) |
 | Compass | Director, Security Engineering | Director | Madison, NJ, USA | $232K–$258K | 23d | [Apply](https://grnh.se/e4qkdnox1us) |
 | Fiserv ⭐ | VP Cyber Customer Authentication | VP | Berkeley Heights, New Jersey |  | 23d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/VP-Cyber-Customer-Authentication_R-10407532) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10407532EXTERNALENUS) |
-| Fiserv ⭐ | VP Cyber Privileged Access Mgmt | VP | Berkeley Heights, New Jersey |  | 23d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/VP-Cyber-Privileged-Access-Mgmt_R-10407533) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10407533EXTERNALENUS) |
 
-_244 older roles in this section are in data/roles.json on the `data` branch._
+_245 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 

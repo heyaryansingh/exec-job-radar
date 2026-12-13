@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,560 open roles** at **2,323 companies** · **67 new in the last 24 hours** · 12,145 company career sites watched · updated hourly · last update Dec 12, 2026 09:34 PM ET
+**6,560 open roles** at **2,323 companies** · **65 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 12, 2026 10:35 PM ET
 
 By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
 
@@ -36,7 +36,7 @@ By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (67)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (65)](#new-in-the-last-24-hours)
 - [🤠 Houston area (207)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (494)](#security-risk-technology)
@@ -106,8 +106,6 @@ By level: Director 3534 · VP 1108 · Sr. Director 894 · Head 458 · C-level 19
 | SouthEast Alaska Regional Health Consortium | 🆕 System Director of Surgical Technology | Director | AK - Sitka |  | 2d | [Apply](https://searhc.wd5.myworkdayjobs.com/SEARHC/job/AK---Sitka/System-Director-of-Surgical-Technology_JR103067-5) |
 | Fifth Third Bank | 🆕 Investment Banking Managing Director / Head of Technical Resources | MD | Houston, TX |  | 2d | [Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Houston-TX/Investment-Banking-Managing-Director---Head-of-Technical-Resources_R75997) |
 | Integrity Marketing Group | 🆕 Director, Investment Platforms | Director | Dallas, TX, USA |  | 2d | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/Dallas-TX/Director--Investment-Platforms_JR4922) |
-| Baptist Health South Florida | 🆕 Technical Director Technology - Epic Revenue Cycle, Technology and Digital, FT,08A-4:30P | Director | Coral Gables, Florida, USA |  | 2d | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS164829ENUS) |
-| UnitedHealth Group ⭐ | 🆕 Senior Director of Strategic Transformation - Remote (MN Preferred) | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-of-strategic-transformation-remote-mn-preferred/34088/104494810064) |
 | Millennium Physician Group | 🆕 Claims Data & Business Intelligence Director | Director | US - Remote |  | 3d | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/External/job/US---Remote/Claims-Data---Business-Intelligence-Director_M105938-2) |
 | Visa | 🆕 Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
 | Roche | 🆕 Head of Finance Digital AI & Innovation – Group Finance | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-Finance-Digital-AI---Innovation---Group-Finance_202612-131811-1) |
@@ -1784,8 +1782,8 @@ _344 older roles in this section are in data/roles.json on the `data` branch._
 | Optum | Senior Director of Strategic Transformation - Remote (MN Preferred) | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404450&lang=en) |
 | Visa | 🆕 Vice President, NA, VCA – Merchant, Fintech & Digital Partners | VP | US - San Francisco, CA +4 · Remote |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Vice-President--NA--VCA---Merchant--Fintech---Digital-Partners_REF091498W) |
 | Condé Nast | 🆕 Digital Art Director (All genders welcome!) | Director | Oskar-von-Miller-Ring 20, München, DE |  | 2d | [Apply](https://condenast.wd115.myworkdayjobs.com/en-US/CondeCareers/job/Oskar-von-Miller-Ring-20-Mnchen-DE/Digital-Art-Director--All-genders-welcome--_R-25506-1) |
-| Baptist Health South Florida | 🆕 Technical Director Technology - Epic Revenue Cycle, Technology and Digital, FT,08A-4:30P | Director | Coral Gables, Florida, USA |  | 2d | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS164829ENUS) |
-| UnitedHealth Group ⭐ | 🆕 Senior Director of Strategic Transformation - Remote (MN Preferred) | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-of-strategic-transformation-remote-mn-preferred/34088/104494810064) |
+| Baptist Health South Florida | Technical Director Technology - Epic Revenue Cycle, Technology and Digital, FT,08A-4:30P | Director | Coral Gables, Florida, USA |  | 2d | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS164829ENUS) |
+| UnitedHealth Group ⭐ | Senior Director of Strategic Transformation - Remote (MN Preferred) | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-of-strategic-transformation-remote-mn-preferred/34088/104494810064) |
 | Baptist Health South Florida | Technical Director Technology - Epic Revenue Cycle, Technology and Digital | Director | Coral Gables, FL, USA | $240K–$313K | 2d | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS164829ENUS/Technical-Director-Technology-Epic-Revenue-Cycle-Technology-and-Digital-FT-08A-4-30P?utm_source=indeed&utm_medium=phenom-feeds) |
 | Merck | Director, Digital Transformation & Delivery Excellence | Director | Rahway, New Jersey, United States of Ameri |  | 2d | [Apply](https://jobs.merck.com/us/en/job/MERCUSR431495ENUS) |
 | MSD | Director, Digital Transformation & Delivery Excellence | Director | USA - New Jersey - Rahway |  | 2d | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Director--Digital-Transformation---Delivery-Excellence_R431495-1) |

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,563 open roles** at **2,325 companies** · **54 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 04:22 AM ET
+**6,563 open roles** at **2,325 companies** · **52 new in the last 24 hours** · 12,147 company career sites watched · updated hourly · last update Dec 13, 2026 05:25 AM ET
 
 By level: Director 3536 · VP 1109 · Sr. Director 894 · Head 458 · C-level 190 · EVP/SVP 172 · ED 141 · MD 62
 
@@ -36,7 +36,7 @@ By level: Director 3536 · VP 1109 · Sr. Director 894 · Head 458 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (54)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (52)](#new-in-the-last-24-hours)
 - [🤠 Houston area (208)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (495)](#security-risk-technology)
@@ -95,7 +95,6 @@ By level: Director 3536 · VP 1109 · Sr. Director 894 · Head 458 · C-level 19
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Elrosa, Minnesota |  | 2d | [Apply](https://www.talent.com/view?id=648547960708142779) |
 | Petroplan | 🆕 Senior Vice President of Technology Project Management | EVP/SVP | US |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-vice-president-of-technology-project-management-at-petroplan-4501503059) |
 | Condé Nast | 🆕 Digital Art Director (All genders welcome!) | Director | Oskar-von-Miller-Ring 20, München, DE |  | 2d | [Apply](https://condenast.wd115.myworkdayjobs.com/en-US/CondeCareers/job/Oskar-von-Miller-Ring-20-Mnchen-DE/Digital-Art-Director--All-genders-welcome--_R-25506-1) |
-| SouthEast Alaska Regional Health Consortium | 🆕 System Director of Surgical Technology | Director | AK - Sitka |  | 2d | [Apply](https://searhc.wd5.myworkdayjobs.com/SEARHC/job/AK---Sitka/System-Director-of-Surgical-Technology_JR103067-5) |
 | Millennium Physician Group | 🆕 Claims Data & Business Intelligence Director | Director | US - Remote |  | 3d | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/External/job/US---Remote/Claims-Data---Business-Intelligence-Director_M105938-2) |
 | Visa | 🆕 Sr. Director, Risk & Security, Client Delivery | Sr. Director | CO - Bogota, Colombia |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/CO---Bogota-Colombia/Sr-Director--Risk---Security--Client-Delivery_REF091118W) |
 | Roche | 🆕 Head of Finance Digital AI & Innovation – Group Finance | Head | 3 Locations |  | 3d | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Head-of-Finance-Digital-AI---Innovation---Group-Finance_202612-131811-1) |
@@ -109,7 +108,6 @@ By level: Director 3536 · VP 1109 · Sr. Director 894 · Head 458 · C-level 19
 | Somewhere | 🆕 SU - Chief Technology Officer (CTO) | C-level | US |  | 3d | [Apply](https://www.recruit.net/job/su-chief-technology-officer-cto-jobs/26F7F1B148CBAE3A) |
 | Vision Technologies | 🆕 Vice President, Technology Delivery | VP | Washington, District of Columbia |  | 3d | [Apply](https://www.jobleads.com/us/job/vice-president-technology-delivery--washington--e85bb216384ec03cb80faf07abda3b190) |
 | Blue Origin | 🆕 Technical Program Director | Director | Denver, CO |  | 3d | [Apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Technical-Program-Director_R77118) |
-| Evolent | 🆕 Director, Software Engineering | Director | Work at Home |  | 3d | [Apply](https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Director--Software-Engineering_JR-917097) |
 
 <a name="houston-area"></a>
 
@@ -2046,7 +2044,7 @@ _550 older roles in this section are in data/roles.json on the `data` branch._
 | Aptiv (WI) | Engineering Director | Director | Garden Grove, CA, USA | $170K–$235K | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001242693000&c=2213539&d=AptivExternalSite&rb=INDEED&idUnique=5001242693000) |
 | KGTX 7 News | 🆕 Technical Director | Director | League City, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/technical-director-at-kgtx-7-news-4500127621) |
 | Petroplan | 🆕 Senior Vice President of Technology Project Management | EVP/SVP | US |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-vice-president-of-technology-project-management-at-petroplan-4501503059) |
-| SouthEast Alaska Regional Health Consortium | 🆕 System Director of Surgical Technology | Director | AK - Sitka |  | 2d | [Apply](https://searhc.wd5.myworkdayjobs.com/SEARHC/job/AK---Sitka/System-Director-of-Surgical-Technology_JR103067-5) |
+| SouthEast Alaska Regional Health Consortium | System Director of Surgical Technology | Director | AK - Sitka |  | 2d | [Apply](https://searhc.wd5.myworkdayjobs.com/SEARHC/job/AK---Sitka/System-Director-of-Surgical-Technology_JR103067-5) |
 | Fifth Third Bank | Investment Banking Managing Director / Head of Technical Resources | MD | Houston, TX |  | 2d | [Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Houston-TX/Investment-Banking-Managing-Director---Head-of-Technical-Resources_R75997) |
 | Alliant Energy | Director Technology | Director | Cedar Rapids, IA, USA |  | 2d | [Apply](https://alliantenergy.wd1.myworkdayjobs.com/alliant/job/Madison-WI/Director-Technology_JR-10213-1) |
 | Citi (jobs.citi.com) ⭐ | Technology Lead, Financing and Securitization, Senior Vice President | EVP/SVP | New York, NY, US |  | 2d | [Apply](https://jobs.citi.com/job/new-york/technology-lead-financing-and-securitization-senior-vice-president/287/104487424080) [alt](https://jobs.citi.com/job/new-york/technology-lead-financing-and-securitization-senior-vice-president/287/104487423968) |
@@ -2090,7 +2088,7 @@ _550 older roles in this section are in data/roles.json on the `data` branch._
 | Avature | Director, Technical Solution Manager | Director | New York, NY, USA · Remote | $162K–$349K | 2d | [Apply](https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=13095&source=Indeed) |
 | CompuGroup Medical | Area Vice President Enterprise Engineering (m/f/d) | VP | 2 Locations |  | 2d | [Apply](https://cgm.wd3.myworkdayjobs.com/en-US/cgm/job/Koblenz/Area-Vice-President-Enterprise-Development--m-f-d-_JR108956) |
 | Oregon Tool | Director Global Technology, Business Solutions | Director | Portland, OR, USA | $210K–$240K | 2d | [Apply](https://career4.successfactors.com/career?company=Blount&career_ns=job_listing&career_job_req_id=29309&lang=en_US&jobPipeline=Indeed) |
-| Evolent | 🆕 Director, Software Engineering | Director | Work at Home |  | 3d | [Apply](https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Director--Software-Engineering_JR-917097) |
+| Evolent | Director, Software Engineering | Director | Work at Home |  | 3d | [Apply](https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Director--Software-Engineering_JR-917097) |
 | Freeform | Head of Turbomachinery Technology (opening #2) | Head | Los Angeles, CA | $200K–$300K | 3d | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8232251003) ⚡ |
 | Abbott ⭐ | Director, Division Engineering – Materials & Packaging Engineering | Director | United States - Illinois - Lake Forest |  | 3d | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Lake-Forest/Director--Division-Engineering---Materials---Packaging-Engineering_31169235-1) |
 | Success Recruitments | Head of Information Technology | Head |  |  | 3d | [Apply](https://www.linkedin.com/jobs/view/head-of-information-technology-at-success-recruitments-4498729680) |

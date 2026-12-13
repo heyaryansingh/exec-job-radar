@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-207 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+208 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| TransMontaigne | 🆕 District Engineering Director | Director | Spring, TX, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73fdc3ad-9b65-4e86-b1d5-ec0ec7cec1c0&ccId=19000101_000001&jobId=586754&source=IN&lang=en_US) |
 | KGTX 7 News | 🆕 Technical Director | Director | League City, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/technical-director-at-kgtx-7-news-4500127621) |
 | Oculusit | 🆕 Higher Education CIO / Strategic Technology Leader | C-level | Houston, Texas |  | 2d | [Apply](https://www.jobleads.com/us/job/higher-education-cio-strategic-technology-leader--houston--e7e44b2bf16f568928eb5cbba6721c93e) |
 | Fifth Third Bank | Investment Banking Managing Director / Head of Technical Resources | MD | Houston, TX |  | 2d | [Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Houston-TX/Investment-Banking-Managing-Director---Head-of-Technical-Resources_R75997) |

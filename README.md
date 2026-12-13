@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,588 open roles** at **2,334 companies** · **28 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 05:43 PM ET
+**6,588 open roles** at **2,334 companies** · **28 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 06:06 PM ET
 
 By level: Director 3544 · VP 1117 · Sr. Director 896 · Head 463 · C-level 191 · EVP/SVP 173 · ED 141 · MD 62
 
@@ -56,9 +56,9 @@ By level: Director 3544 · VP 1117 · Sr. Director 896 · Head 463 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Crunchyroll, LLC | 🆕 Director, Process Transformation | Director | Los Angeles, California, United States | $163K–$204K | 0d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217) ⚡ |
 | Hewlett Packard Enterprise / HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Reston, VA, USA | $213K–$491K | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS/Head-of-Cybersecurity-Transformation-Management-Office?utm_source=indeed&utm_medium=phenom-feeds) |
 | ONE Trading | 🆕 Director of Information Technology | Director | USAR Center, NC, USA · Remote | $200K–$260K | 0d | [Apply](https://www.indeed.com/viewjob?jk=a269892a6bbd4db7) |
+| Crunchyroll, LLC | 🆕 Director, Process Transformation | Director | Los Angeles, California, United States | $163K–$204K | 0d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217) ⚡ |
 | HPE | 🆕 Senior Director, Zerto Product Management | Sr. Director | Andover, Massachusetts, United States of A +5 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) |
 | EPIC Ventures | 🆕 Vice President of Digital Transformation | VP | Remote, USA | $209K–$312K | 0d | [Apply](https://www.indeed.com/viewjob?jk=760ce262ab178988) |
 | Synergy Business Consulting, Inc | 🆕 Director of Data & Analytics | Director | Miami, FL, USA | $168K–$229K | 0d | [Apply](https://www.indeed.com/viewjob?jk=37321ba5bbf47c92) |
@@ -1748,8 +1748,8 @@ _346 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Crunchyroll, LLC | 🆕 Director, Process Transformation | Director | Los Angeles, California, United States | $163K–$204K | 0d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217) ⚡ |
 | Hewlett Packard Enterprise / HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Reston, VA, USA | $213K–$491K | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS/Head-of-Cybersecurity-Transformation-Management-Office?utm_source=indeed&utm_medium=phenom-feeds) |
+| Crunchyroll, LLC | 🆕 Director, Process Transformation | Director | Los Angeles, California, United States | $163K–$204K | 0d | [Apply](https://boards.greenhouse.io/crunchyroll/jobs/8473217?gh_jid=8473217) ⚡ |
 | EPIC Ventures | 🆕 Vice President of Digital Transformation | VP | Remote, USA | $209K–$312K | 0d | [Apply](https://www.indeed.com/viewjob?jk=760ce262ab178988) |
 | HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas, United States of America +2 |  | 0d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Head-of-Cybersecurity-Transformation-Management-Office_1219751) [alt](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS) |
 | NBA NBA | Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, New Jersey | $245K–$280K | 1d | [Apply](https://careers.nba.com/job/JR001191/Vice-President-Enterprise-Technology-Portfolio-Partnerships) |

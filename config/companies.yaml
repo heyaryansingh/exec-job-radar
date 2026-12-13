@@ -727,3 +727,5 @@
 - {name: "Trane Technologies", ats: "workday", host: "tranetechnologies.wd12.myworkdayjobs.com", site: "Trane_Technologies_Careers", tier: 2, sector: "industrial"}
 - {name: "AutoNation", ats: "workday", host: "autonation.wd5.myworkdayjobs.com", site: "Careers", tier: 3, sector: "automotive"}
 - {name: "CF Industries", ats: "workday", host: "cfindustries.wd1.myworkdayjobs.com", site: "careers", tier: 3, sector: "chemicals"}
+- {name: "Postman", ats: "workday", host: "postman.wd108.myworkdayjobs.com", site: "careers", tier: 2, sector: "tech"}
+- {name: "KBR", ats: "workday", host: "kbr.wd5.myworkdayjobs.com", site: "KBR_Careers", tier: 2, sector: "energy"}

@@ -518,7 +518,13 @@
    "host": "thehartford.wd5.myworkdayjobs.com",
    "site": "Careers_External"
   },
-  "Liberty Mutual": null,
+  "Liberty Mutual": {
+   "review": {
+    "ats": "workday",
+    "host": "libertyglobal.wd3.myworkdayjobs.com",
+    "site": "Liberty_Global_Careers"
+   }
+  },
   "Northwestern Mutual": {
    "ats": "smartrecruiters",
    "slug": "NorthwesternMutual"
@@ -1335,7 +1341,11 @@
   },
   "Ivanti": null,
   "MuleSoft": null,
-  "Postman": null,
+  "Postman": {
+   "ats": "workday",
+   "host": "postman.wd108.myworkdayjobs.com",
+   "site": "careers"
+  },
   "Honeycomb": {
    "ats": "greenhouse",
    "slug": "honeycomb"
@@ -2798,7 +2808,11 @@
   "Halliburton": null,
   "TotalEnergies": null,
   "TechnipFMC": null,
-  "KBR": null,
+  "KBR": {
+   "ats": "workday",
+   "host": "kbr.wd5.myworkdayjobs.com",
+   "site": "KBR_Careers"
+  },
   "Fluor": null,
   "Expand Energy": null,
   "SLB": null,

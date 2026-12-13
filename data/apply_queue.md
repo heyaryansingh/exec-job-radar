@@ -299,11 +299,11 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 293 | 54 | Insight Global (United States) | [Account CTO - Utilities/Energy](https://www.jobleads.com/us/job/account-cto-utilities-energy--atlanta--e3cd7739ea56fef8550d18029839aa7c1) | Atlanta, Georgia |  | via job board |  |
 | 294 | 54 | Nationwide Mutual Insurance Company | [Director, Software Engineering Product Manager](https://careers.nationwide.com/director-software-engineering-product-manager/job/1C5A7811761631DC8E9222CB663AF780) | Columbus, OH, USA |  | via job board |  |
 | 295 | 53 | Pure Storage | [Director, Security Operations](https://job-boards.greenhouse.io/purestorage/jobs/8416252) | Lehi, Utah | $242,000 | ⚡ quick form | 10 |
-| 296 | 53 | Avav | [SVP & Group GM, Precision Strike Defensive Systems](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Huntsville-AL/SVP---Group-GM--Precision-Strike-Defensive-Systems_9554) | 2 Locations |  | account |  |
-| 297 | 53 | Hcyc | [Sr. Director, RA/QA Strategy & Business Integration](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/103762) | Boston, MA, United States | $288,500 | account |  |
-| 298 | 53 | HPE | [VP, Commercial Architecture, Operations & Intelligence](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/VP--Commercial-Architecture--Operations---Intelligence_1220016-2) | Sunnyvale, California, United States of  |  | account |  |
-| 299 | 53 | Pacific Life | [SVP, AI Center of Excellence](https://careers.pacificlife.com/us/en/job/PLBPLAUSR18353EXTERNALENUS) | Newport Beach, California, United States |  | account |  |
-| 300 | 53 | NetApp | [Sr Director, Product Mgmt](https://careers.netapp.com/job/san-jose/sr-director-product-mgmt/27600/104504761488) | San Jose, CA, USA | $370,000 | via job board |  |
+| 296 | 53 | Hcyc | [Sr. Director, RA/QA Strategy & Business Integration](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/103762) | Boston, MA, United States | $288,500 | account |  |
+| 297 | 53 | HPE | [VP, Commercial Architecture, Operations & Intelligence](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/VP--Commercial-Architecture--Operations---Intelligence_1220016-2) | Sunnyvale, California, United States of  |  | account |  |
+| 298 | 53 | Pacific Life | [SVP, AI Center of Excellence](https://careers.pacificlife.com/us/en/job/PLBPLAUSR18353EXTERNALENUS) | Newport Beach, California, United States |  | account |  |
+| 299 | 53 | NetApp | [Sr Director, Product Mgmt](https://careers.netapp.com/job/san-jose/sr-director-product-mgmt/27600/104504761488) | San Jose, CA, USA | $370,000 | via job board |  |
+| 300 | 53 | AtkinsRéalis | [Sr Director - Business Services, Power, Industrial and Engineering](https://careers.atkinsrealis.com/en/jobs/sr-director-business-services-power-industrial-and-engineering-r-173613?utm_source=indeed_feed) | Oak Ridge, TN, USA | $249,900 | via job board |  |
 
 ## Houston area (17)
 

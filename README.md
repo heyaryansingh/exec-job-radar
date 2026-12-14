@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,512 open roles** at **2,311 companies** · **34 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 14, 2026 12:57 AM ET
+**6,513 open roles** at **2,311 companies** · **37 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 14, 2026 01:48 AM ET
 
-By level: Director 3506 · VP 1104 · Sr. Director 888 · Head 457 · C-level 186 · EVP/SVP 168 · ED 140 · MD 62
+By level: Director 3507 · VP 1104 · Sr. Director 888 · Head 457 · C-level 186 · EVP/SVP 168 · ED 140 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (34)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (37)](#new-in-the-last-24-hours)
 - [🤠 Houston area (201)](#houston-area)
 - [👑 Executive Technology Leadership (194)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (491)](#security-risk-technology)
-- [🧠 Data & AI (1597)](#data-ai)
+- [🛡️ Security & Risk Technology (492)](#security-risk-technology)
+- [🧠 Data & AI (1598)](#data-ai)
 - [🚦 Reliability & Operations (466)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (589)](#cloud-infrastructure)
 - [🏛️ Architecture (184)](#architecture)
-- [🔄 Transformation & Delivery (798)](#transformation-delivery)
-- [🛠️ Engineering & Software (1754)](#engineering-software)
+- [🔄 Transformation & Delivery (796)](#transformation-delivery)
+- [🛠️ Engineering & Software (1755)](#engineering-software)
 - [📌 Other Senior Roles (439)](#other-senior-roles)
-- [🔒 Recently closed (1415)](#recently-closed)
+- [🔒 Recently closed (1417)](#recently-closed)
 - Daily digests: [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,9 @@ By level: Director 3506 · VP 1104 · Sr. Director 888 · Head 457 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| S&P Global ⭐ | 🆕 Director, Technology & Emerging Risk | Director | New York, NY | $149K–$260K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Director--Technology---Emerging-Risk_333261-1) |
+| S&P Global ⭐ | 🆕 Director, Technology & Cyber Risk | Director | New York, NY | $149K–$260K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Director--Technology---Cyber-Risk_333262-2) |
+| Jobgether | 🆕 Director, AI Operations | Director | US · Remote | $123K–$210K | 0d | [Apply](https://jobs.lever.co/jobgether/8f21434b-89cb-472a-a3a7-43830e45ad73) ⚡ |
 | Worth AI | 🆕 Director of IT Compliance | Director | Tampa, FL, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/BC5B50065F) |
 | JPMorgan Chase ⭐ | 🆕 Security Operations Vice President- Regional Lead | VP | Seattle, WA, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813166) |
 | FirmPilot | 🆕 Chief Technology Officer | C-level | Miami, FL, USA | $227K–$298K | 0d | [Apply](https://www.indeed.com/viewjob?jk=1b03284c058f0b39) |
@@ -508,6 +511,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| S&P Global ⭐ | 🆕 Director, Technology & Cyber Risk | Director | New York, NY | $149K–$260K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Director--Technology---Cyber-Risk_333262-2) |
 | JPMorgan Chase ⭐ | 🆕 Security Operations Vice President- Regional Lead | VP | Seattle, WA, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813166) |
 | Hcxs | 🆕 Managing Director, Cyber Risk | MD | New York, NY, United States |  | 0d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21015563) |
 | Hitachi Energy | Director of IT Security & Compliance | Director | Holland, MI, USA |  | 1d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
@@ -757,9 +761,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | CWI | Director Identity, Access Management & Data Protection | Director | West Allis, WI |  | 24d | [Apply](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/West-Allis-WI/Director-Identity--Access-Management---Data-Protection_R17055-1) |
 | Compass | Director, Security Engineering | Director | Boston, MA, USA | $232K–$258K | 24d | [Apply](https://grnh.se/e4qkdnox1us) |
 | Genentech | Director, Safety, Security, Health, and Environment | Director | Holly Springs, North Carolina, United Stat |  | 24d | [Apply](https://careers.gene.com/us/en/job/GENEUS202609122725EXTERNALENUS) |
-| AHOLD Delhaize | Director of Application Security Operations | Director | Salisbury, NC, USA | $160K–$240K | 24d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-of-application-security-operations/Salisbury-NC/aholddelhaizeapplyrms/567483_external_USA-NC-Salisbury) |
 
-_241 older roles in this section are in data/roles.json on the `data` branch._
+_242 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -767,6 +770,7 @@ _241 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Director, AI Operations | Director | US · Remote | $123K–$210K | 0d | [Apply](https://jobs.lever.co/jobgether/8f21434b-89cb-472a-a3a7-43830e45ad73) ⚡ |
 | Synergy Business Consulting, Inc | 🆕 Director of Data & Analytics | Director | Miami, FL, USA | $168K–$229K | 1d | [Apply](https://www.indeed.com/viewjob?jk=37321ba5bbf47c92) |
 | S&P Global ⭐ | 🆕 Head of Applied AI Solutions | Head | New York, NY |  | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Head-of-Applied-AI-Solutions_333311-1) |
 | Transamerica | 🆕 Director, Investment Data & Intelligence | Director | 3 Locations |  | 2d | [Apply](https://transamerica.wd5.myworkdayjobs.com/en-US/US/job/Philadelphia-Pennsylvania/Director--Investment-Data---Intelligence_R20062348) |
@@ -1016,9 +1020,8 @@ _241 older roles in this section are in data/roles.json on the `data` branch._
 | Outset AI | Director of AI Cloud Operations | Director | San Francisco, CA, USA | $188K–$232K | 9d | [Apply](https://www.indeed.com/viewjob?jk=017b362b48f7f484) |
 | Jobot | VP - Data Center Operations - Twin Cities Metro | VP | Houston, Texas | $225K–$400K | 9d | [Apply](https://www.linkedin.com/jobs/view/vp-data-center-operations-twin-cities-metro-at-jobot-4495195831) |
 | Health Center Partners of Southern California | HCP - SVP of Data Platforms and Services | EVP/SVP | Remote, USA | $200K–$265K | 9d | [Apply](https://secure7.saashr.com/ta/6214511.careers?ShowJob=654809498) |
-| City of New York | Director of Data Governance | Director | New York City, NY, us |  | 10d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241276-director-of-data-governance) ⚡ |
 
-_1347 older roles in this section are in data/roles.json on the `data` branch._
+_1348 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1956,8 +1959,6 @@ _339 older roles in this section are in data/roles.json on the `data` branch._
 | Fresenius Medical Care | Vice President, ITS Strategic Programs & EHR Transformation | VP | Waltham, MA, USA · Remote |  | 14d | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Waltham-MA-USA/Vice-President--ITS-Strategic-Programs---EHR-Transformation_R0278611) |
 | CVS Health (Phenom) ⭐ | Lead Director, Program Management Medicaid Implementation | Director | 151 Farmington Avenue, Hartford, Connectic |  | 14d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1111029EXTERNALENUS) |
 | Maxar | Director, Business Transformation & Program Delivery | Director | Westminster, CO |  | 14d | [Apply](https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Westminster-CO/Director--Business-Transformation---Program-Delivery_R24916) |
-| American Express | Director - Digital Product Management (req 26016558) | Director | New York, NY, United States |  | 14d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016558) |
-| American Express | Director - Digital Product Management (req 26017174) | Director | New York, NY, United States |  | 14d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017174) |
 | Mastercard ⭐ | Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York |  | 14d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) |
 | Sggovterp | Technical Delivery/ Project Deputy Director (Contract) | Director | MAS: MAS Building |  | 14d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Program-Director--Technology---Contract-_JR-10000045861) |
 | Mastercard (Phenom) ⭐ | Senior Vice President, Finance Transformation | EVP/SVP | Purchase, New York, United States of Ameri |  | 15d | [Apply](https://careers.mastercard.com/us/en/job/MASRUSR295808EXTERNALENUS) |
@@ -1985,8 +1986,10 @@ _339 older roles in this section are in data/roles.json on the `data` branch._
 | Caesars Entertainment | Sr. Manager/Director of Product Transformation | Director | Las Vegas, NV, United States |  | 19d | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1&/job/92188) |
 | Fidelity ⭐ | Director, IT Product Management - Digital Assets | Director | Boston, MA |  | 19d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--IT-Product-Management---Digital-Assets_2138502) |
 | Chubb ⭐ | VP, Transformation Management Office | VP | Philadelphia, PA, United States | $176K–$256K | 19d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38632) |
+| Home Depot ⭐ | Director, Program Management- Finance | Director | Atlanta, GA, US |  | 19d | [Apply](https://careers.homedepot.com/job/24253866/director-program-management-finance-atlanta-ga/) |
+| Mastercard (Phenom) ⭐ | Director PMO Market Transformation | Director | Caracas, Venezuela |  | 19d | [Apply](https://careers.mastercard.com/us/en/job/MASRUSR295969EXTERNALENUS) |
 
-_548 older roles in this section are in data/roles.json on the `data` branch._
+_546 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -1994,6 +1997,7 @@ _548 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| S&P Global ⭐ | 🆕 Director, Technology & Emerging Risk | Director | New York, NY | $149K–$260K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Director--Technology---Emerging-Risk_333261-1) |
 | Worth AI | 🆕 Director of IT Compliance | Director | Tampa, FL, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/BC5B50065F) |
 | 1st & Main Growth Partners | 🆕 Director of Technology Investments | Director | Chicago, IL, USA | $191K–$230K | 0d | [Apply](https://www.indeed.com/viewjob?jk=4c756abc80c2ad45) |
 | Rocky Talkie | 🆕 Director or Hardware Engineering | Director | San Francisco, CA, USA | $220K–$260K | 0d | [Apply](https://apply.workable.com/j/6F3E51C79A) |
@@ -2243,9 +2247,8 @@ _548 older roles in this section are in data/roles.json on the `data` branch._
 | People First Federal Credit Union | Vice President of Information Technology | VP | Schnecksville, Pennsylvania |  | 7d | [Apply](https://jooble.org/jdp/5856140448996979555) |
 | GUARANTEE TRUST LIFE INS | VP of Engineering | VP | Glenview, IL, USA |  | 7d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1517039479C3CC9D72BB87CCA7387549/jobs/187073?source=Indeed) |
 | TSI | Director of Software Engineering | Director | Shoreview, MN, USA | $210K–$230K | 7d | [Apply](https://careers.tsi.com/job/Shoreview-Director-of-Software-Engineering-MN-55126/1456607600/) |
-| Wing | Director of Product, Aircraft Hardware and Software | Director | Palo Alto, California | $352K–$374K | 7d | [Apply](https://wing.com/careers/8935911002?gh_jid=8935911002) ⚡ |
 
-_1504 older roles in this section are in data/roles.json on the `data` branch._
+_1505 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2514,6 +2517,8 @@ _189 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| American Express | 🔒 Director - Digital Product Management | Director | New York, NY, United States |  | 14d | Closed |
+| American Express | 🔒 Director - Digital Product Management (opening #2) | Director | New York, NY, United States |  | 14d | Closed |
 | American Express | 🔒 Remediation and Transformation Assurance - Audit Director | Director | New York, NY, United States |  | 14d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Managing Director, Card Collections and Contact Management | MD | Tampa, FL, United States |  | 7d | Closed |
 | Computershare | 🔒 Head of Quality Engineering | Head | Saint Paul, MN, United States |  | 21d | Closed |
@@ -2812,8 +2817,6 @@ _189 older roles in this section are in data/roles.json on the `data` branch._
 | Fidelity Investments | 🔒 Director, Product Management, Wealth AI | Director | Covington, KY, USA |  | 34d | Closed |
 | Guardian Service | 🔒 Vice President of Digital Products | VP | Raleigh, NC, USA |  | 34d | Closed |
 | Hope College | 🔒 CIT - Director of Computing and Information Technology | Director | Holland, MI, USA |  | 34d | Closed |
-| HOPE MEDIA GROUP | 🔒 Director, Data Science & Analytics | Director | New Caney, TX, USA |  | 34d | Closed |
-| IDEXX Laboratories | 🔒 Senior Director IT – PMO and Governance | Sr. Director | Westbrook, ME, USA |  | 34d | Closed [alt](https://careers.idexx.com/us/en/job/IDEXUSJ055749ENUS) |
 
 </details>
 

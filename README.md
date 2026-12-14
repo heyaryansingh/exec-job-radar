@@ -28,18 +28,18 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,511 open roles** at **2,310 companies** · **32 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 10:57 PM ET
+**6,512 open roles** at **2,310 companies** · **33 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 11:56 PM ET
 
-By level: Director 3506 · VP 1103 · Sr. Director 888 · Head 457 · C-level 186 · EVP/SVP 168 · ED 140 · MD 62
+By level: Director 3506 · VP 1104 · Sr. Director 888 · Head 457 · C-level 186 · EVP/SVP 168 · ED 140 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (32)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (33)](#new-in-the-last-24-hours)
 - [🤠 Houston area (201)](#houston-area)
 - [👑 Executive Technology Leadership (194)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (490)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (491)](#security-risk-technology)
 - [🧠 Data & AI (1597)](#data-ai)
 - [🚦 Reliability & Operations (466)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (589)](#cloud-infrastructure)
@@ -47,7 +47,7 @@ By level: Director 3506 · VP 1103 · Sr. Director 888 · Head 457 · C-level 18
 - [🔄 Transformation & Delivery (799)](#transformation-delivery)
 - [🛠️ Engineering & Software (1753)](#engineering-software)
 - [📌 Other Senior Roles (439)](#other-senior-roles)
-- [🔒 Recently closed (1415)](#recently-closed)
+- [🔒 Recently closed (1414)](#recently-closed)
 - Daily digests: [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3506 · VP 1103 · Sr. Director 888 · Head 457 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🆕 Security Operations Vice President- Regional Lead | VP | Seattle, WA, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813166) |
 | FirmPilot | 🆕 Chief Technology Officer | C-level | Miami, FL, USA | $227K–$298K | 0d | [Apply](https://www.indeed.com/viewjob?jk=1b03284c058f0b39) |
 | Hcxs | 🆕 Managing Director, Cyber Risk | MD | New York, NY, United States |  | 0d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21015563) |
 | 1st & Main Growth Partners | 🆕 Director of Technology Investments | Director | Chicago, IL, USA | $191K–$230K | 0d | [Apply](https://www.indeed.com/viewjob?jk=4c756abc80c2ad45) |
@@ -506,6 +507,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🆕 Security Operations Vice President- Regional Lead | VP | Seattle, WA, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813166) |
 | Hcxs | 🆕 Managing Director, Cyber Risk | MD | New York, NY, United States |  | 0d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21015563) |
 | Hitachi Energy | Director of IT Security & Compliance | Director | Holland, MI, USA |  | 1d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 3d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
@@ -755,9 +757,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Compass | Director, Security Engineering | Director | Boston, MA, USA | $232K–$258K | 24d | [Apply](https://grnh.se/e4qkdnox1us) |
 | Genentech | Director, Safety, Security, Health, and Environment | Director | Holly Springs, North Carolina, United Stat |  | 24d | [Apply](https://careers.gene.com/us/en/job/GENEUS202609122725EXTERNALENUS) |
 | AHOLD Delhaize | Director of Application Security Operations | Director | Salisbury, NC, USA | $160K–$240K | 24d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-of-application-security-operations/Salisbury-NC/aholddelhaizeapplyrms/567483_external_USA-NC-Salisbury) |
-| Compass | Director, Security Engineering | Director | Boca Raton, FL, USA | $232K–$258K | 24d | [Apply](https://grnh.se/e4qkdnox1us) |
 
-_240 older roles in this section are in data/roles.json on the `data` branch._
+_241 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 

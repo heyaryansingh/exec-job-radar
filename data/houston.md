@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-207 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+208 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Riveron | 🆕 Technology and Innovation - OneStream Director | Director | Chicago, IL +10 · Remote | $184K–$278K | 0d | [Apply](https://jobs.ashbyhq.com/riveron/d42f7fc7-64f0-4354-ba85-4af0bd8d36e2) ⚡ |
 | American-owned mining and manufacturing company | 🆕 Technical Director of Refinery Engineering & Development | Director | Houston, TX, USA | $150K–$200K | 0d | [Apply](https://www.indeed.com/viewjob?jk=0c7a0c9529958de4) |
 | Hewlett Packard Enterprise | 🆕 Head of Cybersecurity Transformation Management Office | Head | Spring, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/head-of-cybersecurity-transformation-management-office-at-hewlett-packard-enterprise-4501915009) |
 | HPE | Senior Director, Zerto Product Management | Sr. Director | Andover, Massachusetts, United States of A +5 |  | 1d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) |

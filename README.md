@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,523 open roles** at **2,312 companies** · **45 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 14, 2026 03:47 AM ET
+**6,524 open roles** at **2,312 companies** · **45 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 14, 2026 04:47 AM ET
 
-By level: Director 3513 · VP 1104 · Sr. Director 892 · Head 457 · C-level 186 · EVP/SVP 168 · ED 140 · MD 62
+By level: Director 3514 · VP 1104 · Sr. Director 892 · Head 457 · C-level 186 · EVP/SVP 168 · ED 140 · MD 62
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,7 +44,7 @@ By level: Director 3513 · VP 1104 · Sr. Director 892 · Head 457 · C-level 18
 - [🚦 Reliability & Operations (469)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (589)](#cloud-infrastructure)
 - [🏛️ Architecture (184)](#architecture)
-- [🔄 Transformation & Delivery (797)](#transformation-delivery)
+- [🔄 Transformation & Delivery (798)](#transformation-delivery)
 - [🛠️ Engineering & Software (1759)](#engineering-software)
 - [📌 Other Senior Roles (439)](#other-senior-roles)
 - [🔒 Recently closed (1416)](#recently-closed)
@@ -56,14 +56,14 @@ By level: Director 3513 · VP 1104 · Sr. Director 892 · Head 457 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Worth AI | 🆕 Director of IT Compliance | Director | Atlanta, GA, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/E7FBBF3254) |
+| Axiom Solutions International, Inc. | 🆕 Director of Product Engineering (Fluid Systems and Thermal Management) | Director | Littleton, MA, USA | $177K–$244K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-MA-Littleton/Director-of-Product-Engineering--Fluid-Systems-and-Thermal-Management-_WD235713) |
+| Axiom Solutions International, Inc. | 🆕 Global Director, Technical and Customer Support | Director | VA, USA | $157K–$216K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-VA-Henrico/Global-Director--Technical-and-Customer-Support_WD228047-3) |
+| Axiom Solutions International, Inc. | 🆕 Director, Engineering Labs & Validation Operations | Director | Austin, TX, USA |  | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Director--Engineering-Labs---Validation-Operations_WD228493-2) |
+| Axiom Solutions International, Inc. | 🆕 Sr Director, Operations Engineering | Sr. Director | Remote, USA | $207K–$285K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-Remote/Sr-Director--Operations-Engineering_WD236370) |
 | Axiom Solutions International, Inc. | 🆕 Director, Technical Program Management | Director | Milpitas, CA, USA | $177K–$243K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-CA-Milpitas/Director--Technical-Program-Management_WD234158) |
 | Axiom Solutions International, Inc. | 🆕 Senior Director Enterprise Applications | Sr. Director | Austin, TX, USA |  | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Senior-Director-Enterprise-Applications_WD234449) |
-| Axiom Solutions International, Inc. | 🆕 Global Director, Technical and Customer Support | Director | VA, USA | $157K–$216K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-VA-Henrico/Global-Director--Technical-and-Customer-Support_WD228047-3) |
-| Axiom Solutions International, Inc. | 🆕 Director of Product Engineering (Fluid Systems and Thermal Management) | Director | Littleton, MA, USA | $177K–$244K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-MA-Littleton/Director-of-Product-Engineering--Fluid-Systems-and-Thermal-Management-_WD235713) |
+| Worth AI | 🆕 Director of IT Compliance | Director | Atlanta, GA, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/E7FBBF3254) |
 | Worth AI | 🆕 Director of IT Compliance | Director | Orlando, FL, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/34C4F2E652) |
-| Axiom Solutions International, Inc. | 🆕 Sr Director, Operations Engineering | Sr. Director | Remote, USA | $207K–$285K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-Remote/Sr-Director--Operations-Engineering_WD236370) |
-| Axiom Solutions International, Inc. | 🆕 Director, Engineering Labs & Validation Operations | Director | Austin, TX, USA |  | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Director--Engineering-Labs---Validation-Operations_WD228493-2) |
 | Jobgether | 🆕 Sr. Director, Data Sciences | Sr. Director | US · Remote | $194K–$245K | 0d | [Apply](https://jobs.lever.co/jobgether/564676b2-537b-43eb-91fc-3d7dac7d87b7) ⚡ |
 | Jobgether | 🆕 Sr. Director, Data Management - Evidence Development Operations | Sr. Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/f46e704f-ab10-4584-99be-b1be17014d99) ⚡ |
 | Jobgether | 🆕 Director, AI Operations | Director | US · Remote | $123K–$210K | 0d | [Apply](https://jobs.lever.co/jobgether/8f21434b-89cb-472a-a3a7-43830e45ad73) ⚡ |
@@ -91,6 +91,7 @@ By level: Director 3513 · VP 1104 · Sr. Director 892 · Head 457 · C-level 18
 | Transamerica | 🆕 Director, Investment Data & Intelligence | Director | 3 Locations |  | 2d | [Apply](https://transamerica.wd5.myworkdayjobs.com/en-US/US/job/Philadelphia-Pennsylvania/Director--Investment-Data---Intelligence_R20062348) |
 | LogicMonitor | 🆕 Vice President, Technical Architecture | VP |  | $350K–$380K | 2d | [Apply](https://builtin.com/job/vice-president-technical-architecture/13205760) |
 | Nymbus | 🆕 Remote VP, Digital Experience & AI Service Operations | VP |  |  | 2d | [Apply](https://www.linkedin.com/jobs/view/remote-vp-digital-experience-ai-service-operations-at-nymbus-4499542492) |
+| Regeneron | 🆕 Director, Development Program Management | Director | TARRYTOWN +2 |  | 3d | [Apply](https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/Director--Development-Program-Management_R51863) |
 | Bank of America ⭐ | 🆕 Vice President; Feature Lead - Technology | VP | Pennington |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Vice-President--Feature-Lead---Technology_26045507) |
 | Bank of America ⭐ | 🆕 Vice President; Technology Services Lead | VP | Plano |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Plano/Vice-President--Technology-Services-Lead_26045584-1) |
 | Sedgwick | 🆕 VP DATA ANALYTICS AND ENGINEERING | VP | 28 Locations |  | 3d | [Apply](https://sedgwick.wd1.myworkdayjobs.com/en-US/Sedgwick/job/Telecommuter-TX/VP-DATA-ANALYTICS-AND-ENGINEERING_R81414) |
@@ -100,7 +101,6 @@ By level: Director 3513 · VP 1104 · Sr. Director 892 · Head 457 · C-level 18
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 3d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
 | Patmos | 🆕 Vice President, Information Technology | VP | New York, New York |  | 3d | [Apply](https://www.talent.com/view?id=649939145623472642) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Albany, Minnesota |  | 3d | [Apply](https://www.talent.com/view?id=646777057949189492) |
-| Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 3d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
 
 <a name="houston-area"></a>
 
@@ -525,7 +525,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Hitachi Energy | Director of IT Security & Compliance | Director | Holland, MI, USA |  | 1d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 3d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Albany, Minnesota |  | 3d | [Apply](https://www.talent.com/view?id=646777057949189492) |
-| Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 3d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
+| Leidos Holdings | Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 3d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Elrosa, Minnesota |  | 3d | [Apply](https://www.talent.com/view?id=648547960708142779) |
 | Hitachi Vantara | Director of IT Security & Compliance | Director | Holland, Michigan, United States |  | 3d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
 | Burris Logistics | Director, Cyber Security | Director | Milford, DE, USA |  | 3d | [Apply](https://grnh.se/zc8mbbgz2us) |
@@ -1038,8 +1038,8 @@ _1350 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Axiom Solutions International, Inc. | 🆕 Global Director, Technical and Customer Support | Director | VA, USA | $157K–$216K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-VA-Henrico/Global-Director--Technical-and-Customer-Support_WD228047-3) |
-| Axiom Solutions International, Inc. | 🆕 Sr Director, Operations Engineering | Sr. Director | Remote, USA | $207K–$285K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-Remote/Sr-Director--Operations-Engineering_WD236370) |
 | Axiom Solutions International, Inc. | 🆕 Director, Engineering Labs & Validation Operations | Director | Austin, TX, USA |  | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Director--Engineering-Labs---Validation-Operations_WD228493-2) |
+| Axiom Solutions International, Inc. | 🆕 Sr Director, Operations Engineering | Sr. Director | Remote, USA | $207K–$285K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-Remote/Sr-Director--Operations-Engineering_WD236370) |
 | Amicus Financial Advisors | 🆕 Vice President of Digital Operations Management | VP | Algona, WA, USA | $150K–$204K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7f430575045b1c97) |
 | City of New York | Director of Operations and Network Services | Director | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413561-director-of-operations-and-network-services) ⚡ |
 | Hewlett Packard Enterprise / HPE | VP, Commercial Architecture, Operations & Intelligence | VP | Sunnyvale, CA, USA | $230K–$507K | 2d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220016EXTERNALENUS/VP-Commercial-Architecture-Operations-Intelligence?utm_source=indeed&utm_medium=phenom-feeds) |
@@ -1754,6 +1754,7 @@ _339 older roles in this section are in data/roles.json on the `data` branch._
 | NBA NBA | Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, New Jersey | $245K–$280K | 2d | [Apply](https://careers.nba.com/job/JR001191/Vice-President-Enterprise-Technology-Portfolio-Partnerships) |
 | Information Technology Senior Management Forum | Director- Technical Program Manager | Director | McLean, VA, USA | $230K–$263K | 2d | [Apply](https://jobs.itsmfleaders.org/job/sm2bwv/director-technical-program-manager/mclean/va) [alt](https://jobs.itsmfleaders.org/job/xjbzsk/director-technical-program-manager/mclean/va) |
 | Optum | Senior Director of Strategic Transformation - Remote (MN Preferred) | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 2d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404450&lang=en) |
+| Regeneron | 🆕 Director, Development Program Management | Director | TARRYTOWN +2 |  | 3d | [Apply](https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/Director--Development-Program-Management_R51863) |
 | Visa | Vice President, NA, VCA – Merchant, Fintech & Digital Partners | VP | US - San Francisco, CA +4 · Remote |  | 3d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Vice-President--NA--VCA---Merchant--Fintech---Digital-Partners_REF091498W) |
 | Condé Nast | Digital Art Director (All genders welcome!) | Director | Oskar-von-Miller-Ring 20, München, DE |  | 3d | [Apply](https://condenast.wd115.myworkdayjobs.com/en-US/CondeCareers/job/Oskar-von-Miller-Ring-20-Mnchen-DE/Digital-Art-Director--All-genders-welcome--_R-25506-1) |
 | Baptist Health South Florida | Technical Director Technology - Epic Revenue Cycle, Technology and Digital, FT,08A-4:30P | Director | Coral Gables, Florida, USA |  | 3d | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS164829ENUS) |
@@ -1995,9 +1996,8 @@ _339 older roles in this section are in data/roles.json on the `data` branch._
 | Caesars Entertainment | Sr. Manager/Director of Product Transformation | Director | Las Vegas, NV, United States |  | 19d | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1&/job/92188) |
 | Fidelity ⭐ | Director, IT Product Management - Digital Assets | Director | Boston, MA |  | 19d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--IT-Product-Management---Digital-Assets_2138502) |
 | Chubb ⭐ | VP, Transformation Management Office | VP | Philadelphia, PA, United States | $176K–$256K | 19d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38632) |
-| Home Depot ⭐ | Director, Program Management- Finance | Director | Atlanta, GA, US |  | 19d | [Apply](https://careers.homedepot.com/job/24253866/director-program-management-finance-atlanta-ga/) |
 
-_547 older roles in this section are in data/roles.json on the `data` branch._
+_548 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2005,9 +2005,9 @@ _547 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Worth AI | 🆕 Director of IT Compliance | Director | Atlanta, GA, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/E7FBBF3254) |
-| Axiom Solutions International, Inc. | 🆕 Senior Director Enterprise Applications | Sr. Director | Austin, TX, USA |  | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Senior-Director-Enterprise-Applications_WD234449) |
 | Axiom Solutions International, Inc. | 🆕 Director of Product Engineering (Fluid Systems and Thermal Management) | Director | Littleton, MA, USA | $177K–$244K | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-MA-Littleton/Director-of-Product-Engineering--Fluid-Systems-and-Thermal-Management-_WD235713) |
+| Axiom Solutions International, Inc. | 🆕 Senior Director Enterprise Applications | Sr. Director | Austin, TX, USA |  | 0d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Senior-Director-Enterprise-Applications_WD234449) |
+| Worth AI | 🆕 Director of IT Compliance | Director | Atlanta, GA, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/E7FBBF3254) |
 | Worth AI | 🆕 Director of IT Compliance | Director | Orlando, FL, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/34C4F2E652) |
 | S&P Global ⭐ | 🆕 Director, Technology & Emerging Risk | Director | New York, NY | $149K–$260K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Director--Technology---Emerging-Risk_333261-1) |
 | Worth AI | 🆕 Director of IT Compliance | Director | Tampa, FL, USA · Remote |  | 0d | [Apply](https://apply.workable.com/j/BC5B50065F) |

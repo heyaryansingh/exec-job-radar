@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,506 open roles** at **2,308 companies** · **30 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 08:58 PM ET
+**6,509 open roles** at **2,309 companies** · **30 new in the last 24 hours** · 12,148 company career sites watched · updated hourly · last update Dec 13, 2026 09:59 PM ET
 
-By level: Director 3503 · VP 1103 · Sr. Director 887 · Head 457 · C-level 185 · EVP/SVP 168 · ED 140 · MD 62
+By level: Director 3505 · VP 1103 · Sr. Director 887 · Head 457 · C-level 185 · EVP/SVP 168 · ED 140 · MD 63
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -39,13 +39,13 @@ By level: Director 3503 · VP 1103 · Sr. Director 887 · Head 457 · C-level 18
 - [🆕 New in the last 24 hours (30)](#new-in-the-last-24-hours)
 - [🤠 Houston area (201)](#houston-area)
 - [👑 Executive Technology Leadership (193)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (489)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (490)](#security-risk-technology)
 - [🧠 Data & AI (1596)](#data-ai)
 - [🚦 Reliability & Operations (466)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (589)](#cloud-infrastructure)
 - [🏛️ Architecture (184)](#architecture)
 - [🔄 Transformation & Delivery (799)](#transformation-delivery)
-- [🛠️ Engineering & Software (1750)](#engineering-software)
+- [🛠️ Engineering & Software (1752)](#engineering-software)
 - [📌 Other Senior Roles (440)](#other-senior-roles)
 - [🔒 Recently closed (1414)](#recently-closed)
 - Daily digests: [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md) · [12-08](data/daily/2026-12-08.md) · [12-07](data/daily/2026-12-07.md)
@@ -56,8 +56,11 @@ By level: Director 3503 · VP 1103 · Sr. Director 887 · Head 457 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hcxs | 🆕 Managing Director, Cyber Risk | MD | New York, NY, United States |  | 0d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21015563) |
 | 1st & Main Growth Partners | 🆕 Director of Technology Investments | Director | Chicago, IL, USA | $191K–$230K | 0d | [Apply](https://www.indeed.com/viewjob?jk=4c756abc80c2ad45) |
 | Rocky Talkie | 🆕 Director or Hardware Engineering | Director | San Francisco, CA, USA | $220K–$260K | 0d | [Apply](https://apply.workable.com/j/6F3E51C79A) |
+| Chime | 🆕 Director, Operational & Technology Risk | Director | Chicago, IL, USA +2 | $207K–$286K | 1d | [Apply](https://boards.greenhouse.io/chime/jobs/8975326002?gh_jid=8975326002) ⚡ |
+| Databricks ⭐ | 🆕 Director, Field Engineering – CustomerLake (AMER) | Director | United States | $218K–$300K | 1d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002) ⚡ |
 | Calyxo | 🆕 Director, Software Engineering - Pleasanton, CA | Director | Pleasanton, CA | $280K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/calyxo/jobs/5324585007?gh_jid=5324585007) ⚡ |
 | Hewlett Packard Enterprise / HPE | 🆕 Head of Cybersecurity Transformation Management Office | Head | Reston, VA, USA | $213K–$491K | 1d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219751EXTERNALENUS/Head-of-Cybersecurity-Transformation-Management-Office?utm_source=indeed&utm_medium=phenom-feeds) |
 | ONE Trading | 🆕 Director of Information Technology | Director | USAR Center, NC, USA · Remote | $200K–$260K | 1d | [Apply](https://www.indeed.com/viewjob?jk=a269892a6bbd4db7) |
@@ -71,11 +74,8 @@ By level: Director 3503 · VP 1103 · Sr. Director 887 · Head 457 · C-level 18
 | S&P Global ⭐ | 🆕 Head of Applied AI Solutions | Head | New York, NY |  | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Head-of-Applied-AI-Solutions_333311-1) |
 | Precision CastParts | 🆕 Director, Automation Technology | Director | Jenkintown, PA, USA |  | 1d | [Apply](https://pcctalentacquisitionportal.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/3/opp/25567-Director-Automation-Technology/en-GB) |
 | TransMontaigne | 🆕 District Engineering Director | Director | Spring, TX, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73fdc3ad-9b65-4e86-b1d5-ec0ec7cec1c0&ccId=19000101_000001&jobId=586754&source=IN&lang=en_US) |
-| Hitachi Energy | 🆕 Director of IT Security & Compliance | Director | Holland, MI, USA |  | 1d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
-| Uplinq | 🆕 Director of Information Technology | Director | Remote, USA | $190K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7ba13b4ce3194254) |
 | LogicMonitor | 🆕 Vice President, Technical Architecture | VP |  | $350K–$380K | 2d | [Apply](https://builtin.com/job/vice-president-technical-architecture/13205760) |
 | Nymbus | 🆕 Remote VP, Digital Experience & AI Service Operations | VP |  |  | 2d | [Apply](https://www.linkedin.com/jobs/view/remote-vp-digital-experience-ai-service-operations-at-nymbus-4499542492) |
-| Composition Brands | 🆕 DIRECTOR OF PRODUCT DEVELOPMENT & ENGINEERING EXECUTION | Director | Greenville, MI, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730045/Composition-Brands/DIRECTOR-OF-PRODUCT-DEVELOPMENT-ENGINEERING-EXECUTION?source=Indeed_Feed) |
 | Bank of America ⭐ | 🆕 Vice President; Feature Lead - Technology | VP | Pennington |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Vice-President--Feature-Lead---Technology_26045507) |
 | Bank of America ⭐ | 🆕 Vice President; Technology Services Lead | VP | Plano |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Plano/Vice-President--Technology-Services-Lead_26045584-1) |
 | Sedgwick | 🆕 VP DATA ANALYTICS AND ENGINEERING | VP | 28 Locations |  | 3d | [Apply](https://sedgwick.wd1.myworkdayjobs.com/en-US/Sedgwick/job/Telecommuter-TX/VP-DATA-ANALYTICS-AND-ENGINEERING_R81414) |
@@ -503,7 +503,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Hitachi Energy | 🆕 Director of IT Security & Compliance | Director | Holland, MI, USA |  | 1d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
+| Hcxs | 🆕 Managing Director, Cyber Risk | MD | New York, NY, United States |  | 0d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21015563) |
+| Hitachi Energy | Director of IT Security & Compliance | Director | Holland, MI, USA |  | 1d | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Holland-Michigan-United-States/Director-of-IT-Security---Compliance_R0154941) |
 | Biourja Advisors LLC | 🆕 Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 3d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |
 | PB consulting | 🆕 Program Director - Cloud Infrastructure & Security Services | Director | Albany, Minnesota |  | 3d | [Apply](https://www.talent.com/view?id=646777057949189492) |
 | Leidos Holdings | 🆕 Vice President, Division Manager - Homeland Security | VP | Reston, VA |  | 3d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Vice-President--Division-Manager---Homeland-Security_R-00198312) |
@@ -752,9 +753,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Genentech | Director, Safety, Security, Health, and Environment | Director | Holly Springs, North Carolina, United Stat |  | 24d | [Apply](https://careers.gene.com/us/en/job/GENEUS202609122725EXTERNALENUS) |
 | AHOLD Delhaize | Director of Application Security Operations | Director | Salisbury, NC, USA | $160K–$240K | 24d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-of-application-security-operations/Salisbury-NC/aholddelhaizeapplyrms/567483_external_USA-NC-Salisbury) |
 | Compass | Director, Security Engineering | Director | Boca Raton, FL, USA | $232K–$258K | 24d | [Apply](https://grnh.se/e4qkdnox1us) |
-| Compass | Director, Security Engineering | Director | New York, NY, USA | $232K–$258K | 24d | [Apply](https://grnh.se/e4qkdnox1us) |
 
-_239 older roles in this section are in data/roles.json on the `data` branch._
+_240 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -1991,12 +1991,14 @@ _549 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | 1st & Main Growth Partners | 🆕 Director of Technology Investments | Director | Chicago, IL, USA | $191K–$230K | 0d | [Apply](https://www.indeed.com/viewjob?jk=4c756abc80c2ad45) |
 | Rocky Talkie | 🆕 Director or Hardware Engineering | Director | San Francisco, CA, USA | $220K–$260K | 0d | [Apply](https://apply.workable.com/j/6F3E51C79A) |
+| Chime | 🆕 Director, Operational & Technology Risk | Director | Chicago, IL, USA +2 | $207K–$286K | 1d | [Apply](https://boards.greenhouse.io/chime/jobs/8975326002?gh_jid=8975326002) ⚡ |
+| Databricks ⭐ | 🆕 Director, Field Engineering – CustomerLake (AMER) | Director | United States | $218K–$300K | 1d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002) ⚡ |
 | Calyxo | 🆕 Director, Software Engineering - Pleasanton, CA | Director | Pleasanton, CA | $280K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/calyxo/jobs/5324585007?gh_jid=5324585007) ⚡ |
 | ONE Trading | 🆕 Director of Information Technology | Director | USAR Center, NC, USA · Remote | $200K–$260K | 1d | [Apply](https://www.indeed.com/viewjob?jk=a269892a6bbd4db7) |
 | Precision CastParts | 🆕 Director, Automation Technology | Director | Jenkintown, PA, USA |  | 1d | [Apply](https://pcctalentacquisitionportal.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/3/opp/25567-Director-Automation-Technology/en-GB) |
 | TransMontaigne | 🆕 District Engineering Director | Director | Spring, TX, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=73fdc3ad-9b65-4e86-b1d5-ec0ec7cec1c0&ccId=19000101_000001&jobId=586754&source=IN&lang=en_US) |
-| Uplinq | 🆕 Director of Information Technology | Director | Remote, USA | $190K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7ba13b4ce3194254) |
-| Composition Brands | 🆕 DIRECTOR OF PRODUCT DEVELOPMENT & ENGINEERING EXECUTION | Director | Greenville, MI, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730045/Composition-Brands/DIRECTOR-OF-PRODUCT-DEVELOPMENT-ENGINEERING-EXECUTION?source=Indeed_Feed) |
+| Uplinq | Director of Information Technology | Director | Remote, USA | $190K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7ba13b4ce3194254) |
+| Composition Brands | DIRECTOR OF PRODUCT DEVELOPMENT & ENGINEERING EXECUTION | Director | Greenville, MI, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730045/Composition-Brands/DIRECTOR-OF-PRODUCT-DEVELOPMENT-ENGINEERING-EXECUTION?source=Indeed_Feed) |
 | Foot Locker | Director, Test Engineering | Director | USA | $180K–$220K | 2d | [Apply](https://careers.footlocker.com/jobs/74445/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | AtkinsRéalis | Sr Director - Business Services, Power, Industrial and Engineering | Sr. Director | Oak Ridge, TN, USA | $190K–$250K | 2d | [Apply](https://careers.atkinsrealis.com/en/jobs/sr-director-business-services-power-industrial-and-engineering-r-173613?utm_source=indeed_feed) |
 | Nationwide Mutual Insurance Company | Director, Software Engineering Product Manager | Director | Columbus, OH, USA |  | 2d | [Apply](https://careers.nationwide.com/director-software-engineering-product-manager/job/1C5A7811761631DC8E9222CB663AF780) |
@@ -2237,10 +2239,8 @@ _549 older roles in this section are in data/roles.json on the `data` branch._
 | Wing | Director of Product, Aircraft Hardware and Software | Director | Palo Alto, California | $352K–$374K | 7d | [Apply](https://wing.com/careers/8935911002?gh_jid=8935911002) ⚡ |
 | NYC Health + Hospitals | Sr. Director, Information Technology and Health Informatics - CHS | Sr. Director | New York, NY, USA | $210K–$230K | 7d | [Apply](https://careers.nychhc.org/psc/hrtam/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=142631&PostingSeq=1) |
 | Evac | Executive Director Software Engineering - Redmond, WA (on-site) | ED | Renton, WA, United States |  | 7d | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/463079) |
-| Citi (jobs.citi.com) ⭐ | Lead Java Software Engineer - Prime Finance Risk & Business Intelligence - Vice President | VP | New York, NY, US |  | 7d | [Apply](https://jobs.citi.com/job/new-york/lead-java-software-engineer-prime-finance-risk-and-business-intelligence-vice-president/287/104306422592) |
-| UnitedHealth Group ⭐ | Sr Director, Technical Product Management - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 7d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-technical-product-management-remote/34088/104312709184) |
 
-_1500 older roles in this section are in data/roles.json on the `data` branch._
+_1502 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

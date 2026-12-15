@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-202 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+203 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -13,6 +13,7 @@
 | Grid United LLC. | 🆕 Director, Tech Strategy & AI-Driven Systems | Director | Houston, Texas |  | 3d | [Apply](https://www.jobleads.com/us/job/director-tech-strategy-ai-driven-systems--houston--ee4eca2e41c350aa9a500714b71d9614b) |
 | Lexitas | 🆕 Chief Technology Officer | C-level | Houston, Texas | $250K–$450K | 3d | [Apply](https://www.ziprecruiter.com/c/lexitas/Job/Chief-Technology-Officer/-in-Houston,TX?jid=bc87f310904c9ae5) |
 | NAVA Software Solutions | 🆕 🔁 Chief Technology Officer - Solar Energy | C-level | Houston, Texas |  | 3d | [Apply](https://www.ziprecruiter.com/c/Nava-Software-Solutions/Job/Chief-Technology-Officer-Solar-Energy/-in-Houston,TX?jid=3ec816adbc38afd2) |
+| X-Energy | Director, Nuclear Systems Field Installation | Director | Houston, TX | $224K–$255K | 4d | [Apply](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Houston-TX/Director--Nuclear-Systems-Field-Installation_R101507) |
 | American-owned mining and manufacturing company | Technical Director of Mining & Geological Development | Director | Houston, TX, USA | $150K–$200K | 4d | [Apply](https://www.indeed.com/viewjob?jk=d14eaccdd7d0b97e) |
 | Mizuho Bank | Investment & Corporate Banking – Energy - Oil & Gas and Energy Infrastructure, Investment Banking Vice President (Houston, TX) | VP | Houston, TX, USA |  | 4d | [Apply](https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Houston-TX/Investment---Corporate-Banking---Energy---Oil---Gas-and-Energy-Infrastructure--Investment-Banking-Vice-President--Houston--TX-_R7598) |
 | Biourja Advisors LLC | Vice President, Enterprise IT & Digital Security | VP | Houston, Texas |  | 4d | [Apply](https://www.indeed.com/viewjob?jk=8e74f91810d3752e) |

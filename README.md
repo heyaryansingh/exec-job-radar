@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,667 open roles** at **2,356 companies** · **185 new in the last 24 hours** · 12,161 company career sites watched · updated hourly · last update Dec 15, 2026 07:51 AM ET
+**6,666 open roles** at **2,356 companies** · **185 new in the last 24 hours** · 12,161 company career sites watched · updated hourly · last update Dec 15, 2026 08:12 AM ET
 
-By level: Director 3595 · VP 1127 · Sr. Director 910 · Head 466 · C-level 189 · EVP/SVP 170 · ED 146 · MD 63
+By level: Director 3595 · VP 1127 · Sr. Director 910 · Head 465 · C-level 189 · EVP/SVP 170 · ED 146 · MD 63
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,9 +45,9 @@ By level: Director 3595 · VP 1127 · Sr. Director 910 · Head 466 · C-level 18
 - [☁️ Cloud & Infrastructure (604)](#cloud-infrastructure)
 - [🏛️ Architecture (191)](#architecture)
 - [🔄 Transformation & Delivery (804)](#transformation-delivery)
-- [🛠️ Engineering & Software (1801)](#engineering-software)
+- [🛠️ Engineering & Software (1800)](#engineering-software)
 - [📌 Other Senior Roles (445)](#other-senior-roles)
-- [🔒 Recently closed (1380)](#recently-closed)
+- [🔒 Recently closed (1381)](#recently-closed)
 - Daily digests: [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -2409,7 +2409,7 @@ _554 older roles in this section are in data/roles.json on the `data` branch._
 | Visual Comfort & Co | Vice President Retail IT | VP | Houston, TX, USA | $220K–$250K | 6d | [Apply](https://jobs.dayforcehcm.com/en-US/circa/CANDIDATEPORTAL/jobs/12058) |
 | Centene | Director, Application Development Engineering | Director | 48 Locations |  | 6d | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Director--Application-Development-Engineering_1679314) |
 
-_1551 older roles in this section are in data/roles.json on the `data` branch._
+_1550 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2678,6 +2678,7 @@ _195 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Octopus Energy | 🔒 Head of Software | Head | Sheffield (GB) |  | 27d | Closed |
 | Honeywell ⭐ | 🔒 Director of Cyber Operational Excellence | Director | Atlanta, GA, United States |  | 40d | Closed |
 | Cast AI | 🔒 VP Channel / USA | VP | United States |  | 18d | Closed |
 | American Express | 🔒 Director-Control Management AI & Reporting Enablement | Director | New York, NY, United States |  | 15d | Closed |
@@ -2977,7 +2978,6 @@ _195 older roles in this section are in data/roles.json on the `data` branch._
 | NTT DATA | 🔒 Managing Director, Life Sciences Industry Leader | MD | Chicago, IL, USA |  | 35d | Closed |
 | Paymentus | 🔒 Senior Director of Engineering | Sr. Director | Remote, USA | $188K–$280K | 34d | Closed |
 | Penn Medicine | 🔒 Senior Director Technology Business Office | Sr. Director | Philadelphia, PA, USA · Remote |  | 34d | Closed |
-| PRC-SALTILLO | 🔒 Senior Director of Software | Sr. Director | Wooster, OH, USA | $164K–$203K | 34d | Closed |
 
 </details>
 

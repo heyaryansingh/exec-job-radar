@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,666 open roles** at **2,355 companies** · **184 new in the last 24 hours** · 12,161 company career sites watched · updated hourly · last update Dec 15, 2026 06:55 AM ET
+**6,667 open roles** at **2,356 companies** · **185 new in the last 24 hours** · 12,161 company career sites watched · updated hourly · last update Dec 15, 2026 07:51 AM ET
 
-By level: Director 3595 · VP 1127 · Sr. Director 909 · Head 466 · C-level 189 · EVP/SVP 170 · ED 146 · MD 63
+By level: Director 3595 · VP 1127 · Sr. Director 910 · Head 466 · C-level 189 · EVP/SVP 170 · ED 146 · MD 63
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (184)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (185)](#new-in-the-last-24-hours)
 - [🤠 Houston area (204)](#houston-area)
 - [👑 Executive Technology Leadership (197)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (503)](#security-risk-technology)
-- [🧠 Data & AI (1641)](#data-ai)
+- [🛡️ Security & Risk Technology (502)](#security-risk-technology)
+- [🧠 Data & AI (1642)](#data-ai)
 - [🚦 Reliability & Operations (481)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (604)](#cloud-infrastructure)
 - [🏛️ Architecture (191)](#architecture)
-- [🔄 Transformation & Delivery (803)](#transformation-delivery)
+- [🔄 Transformation & Delivery (804)](#transformation-delivery)
 - [🛠️ Engineering & Software (1801)](#engineering-software)
 - [📌 Other Senior Roles (445)](#other-senior-roles)
-- [🔒 Recently closed (1379)](#recently-closed)
+- [🔒 Recently closed (1380)](#recently-closed)
 - Daily digests: [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md) · [12-09](data/daily/2026-12-09.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,11 +56,12 @@ By level: Director 3595 · VP 1127 · Sr. Director 909 · Head 466 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Citi (jobs.citi.com) ⭐ | 🆕 Vice President, Digital Acquisition | VP | Kowloon, KKC, HK |  | 0d | [Apply](https://jobs.citi.com/job/kowloon/vice-president-digital-acquisition/287/104628180448) |
-| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Enablement Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814775) |
-| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Portfolio Execution & Value Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814750) |
-| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Strategy & Portfolio Prioritization Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814782) |
+| Cielo Talent | 🆕 🔁 Senior Director - Client Data Solutions | Sr. Director | Wauwatosa, WI, us · Remote |  | 0d | [Apply](https://jobs.smartrecruiters.com/Cielo2/744000167202508-senior-director-client-data-solutions-) ⚡ |
 | Jobgether | 🆕 Director, Data & Analytics | Director | US · Remote | $185K–$220K | 0d | [Apply](https://jobs.lever.co/jobgether/e2316d72-e704-4e23-a153-90c68cb52c68) ⚡ |
+| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Portfolio Execution & Value Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814750) |
+| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Enablement Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814775) |
+| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Strategy & Portfolio Prioritization Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814782) |
+| Citi (jobs.citi.com) ⭐ | 🆕 Vice President, Digital Acquisition | VP | Kowloon, KKC, HK |  | 0d | [Apply](https://jobs.citi.com/job/kowloon/vice-president-digital-acquisition/287/104628180448) |
 | Area Cooperative Computerized Educational Service System (ACCESS) | 🆕 Director of Technology | Director | Boardman, OH, USA |  | 0d | [Apply](https://www.SchoolSpring.com/jobdetail?jobId=6021545) |
 | General Dynamics Ordnance and Tactical Systems | 🆕 Director, Engineering | Director | Red Lion, PA, USA |  | 0d | [Apply](https://careers-gd-ots.icims.com/jobs/37867/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Jacobs | 🆕 Director of Cybersecurity Architecture | Director | Dallas, TX, USA · Remote | $200K–$220K | 0d | [Apply](https://careers.jacobs.com/en_US/careers/JobDetail/Director-of-Cybersecurity-Architecture/49682) |
@@ -99,9 +100,10 @@ By level: Director 3595 · VP 1127 · Sr. Director 909 · Head 466 · C-level 18
 | CVS Health ⭐ | 🆕 Lead Director Digital Product for Aetna | Director | FL - Jacksonville |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Jacksonville/Lead-Director-Digital-Product-for-Aetna_R1117369) |
 | Cigna ⭐ | 🆕 AI Decision Intelligence Product Director | Director | United States Work at Home |  | 0d | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/United-States-Work-at-Home/AI-Decision-Intelligence-Product-Director_26014865) |
 | Novartis ⭐ | 🆕 Director, AI and Machine Learning for Biology | Director | LaJolla/SD |  | 0d | [Apply](https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/LaJollaSD/Director--AI-and-Machine-Learning-for-Biology_REQ-10089084-1) |
+| Illumina | 🆕 Director, Program Management, ILS | Director | US - California - San Diego |  | 1d | [Apply](https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---California---San-Diego/Director--Program-Management--ILS_43933-JOB) |
+| NASA - National Aeronautics and Space Administration | 🆕 Director, Space Transportation/Infrastructure Advance Technology Office | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-space-transportation-infrastructure-advance-technology-office-at-nasa-national-aeronautics-and-space-administration-4499945424) |
 | North Wind | 🆕 Vice President of IT | VP | St Paul, Minnesota |  | 1d | [Apply](https://www.ziprecruiter.com/c/north-wind-group/Job/Vice-President-of-IT/-in-Saint-Paul,MN?jid=fc0e62eda96dca04) |
 | PacBio | 🆕 Senior Vice President, Research & Development | EVP/SVP | Menlo Park, California |  | 1d | [Apply](https://www.linkedin.com/jobs/view/senior-vice-president-research-development-at-pacbio-4501281564) |
-| NASA - National Aeronautics and Space Administration | 🆕 Director, Space Transportation/Infrastructure Advance Technology Office | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-space-transportation-infrastructure-advance-technology-office-at-nasa-national-aeronautics-and-space-administration-4499945424) |
 | Golden Five | 🆕 Director, Systems and Programming | Director | Tallahassee, FL, USA |  | 1d | [Apply](https://www.goldenfiveconsulting.com/careers) |
 | Four Seasons | 🆕 Director of Engineering | Director | Denver, Colorado, United States of America |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10401382EXTERNALENUS) |
 | UnitedHealth Group ⭐ | 🆕 Senior Director, UX Product Design - AI & Product Office - Remote | Sr. Director | Boston, Massachusetts, United States +1 · Remote | $159K–$273K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/boston/senior-director-ux-product-design-ai-and-product-office-remote/34088/104617377792) |
@@ -236,10 +238,9 @@ By level: Director 3595 · VP 1127 · Sr. Director 909 · Head 466 · C-level 18
 | NetApp | 🆕 VP, Engineering (Cloud Storage) | VP | San Jose, CA, USA |  | 1d | [Apply](https://careers.netapp.com/job/san-jose/vp-engineering-cloud-storage/27600/104591881792) |
 | Jobgether | 🆕 Sr. Director, Business Operations - Patient AI-Enabled Solutions | Sr. Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/cd92a029-f6a1-48c2-8cc4-9504bed2ac36) ⚡ |
 | Citi (jobs.citi.com) ⭐ | 🆕 Technology Product Owner- Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/technology-product-owner-vice-president/287/104590719232) |
-| Jobgether | 🆕 Director, Compliance | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/d6b53bfb-b8cf-45b2-99f6-fcea3790e343) ⚡ |
-| Global Executive Talent | 🆕 Vice President, Digital, Data & AI (US) | VP | Massachusetts | $275K–$348K | 2d | [Apply](https://www.talent.com/view?id=649941870434258153) |
 | Burtch Works | 🆕 Senior Vice President of AI, Data, and Analytics | EVP/SVP | Dallas, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-vice-president-of-ai-data-and-analytics-at-burtch-works-4485381696) |
 | Game Devs of Color | 🆕 Director, Cloud Governance | Director | Irvine, California | $175K–$210K | 2d | [Apply](https://www.learn4good.com/jobs/irvine/california/info_technology/5722653074/e/) |
+| Global Executive Talent | 🆕 Vice President, Digital, Data & AI (US) | VP | Massachusetts | $275K–$348K | 2d | [Apply](https://www.talent.com/view?id=649941870434258153) |
 
 <a name="houston-area"></a>
 
@@ -915,7 +916,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Citi (jobs.citi.com) ⭐ | Senior Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Senior Vice President | EVP/SVP | Mississauga, ON, CA |  | 22d | [Apply](https://jobs.citi.com/job/mississauga/senior-audit-manager-ai-technology-cyber-data-and-genai-engineering-senior-vice-president/287/103700905392) |
 | Citi (jobs.citi.com) ⭐ | Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Vice President | VP | Mississauga, ON, CA |  | 22d | [Apply](https://jobs.citi.com/job/mississauga/audit-manager-ai-technology-cyber-data-and-genai-engineering-vice-president/287/103700905504) |
 
-_253 older roles in this section are in data/roles.json on the `data` branch._
+_252 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -923,10 +924,11 @@ _253 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Enablement Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814775) |
-| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Portfolio Execution & Value Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814750) |
-| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Strategy & Portfolio Prioritization Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814782) |
+| Cielo Talent | 🆕 🔁 Senior Director - Client Data Solutions | Sr. Director | Wauwatosa, WI, us · Remote |  | 0d | [Apply](https://jobs.smartrecruiters.com/Cielo2/744000167202508-senior-director-client-data-solutions-) ⚡ |
 | Jobgether | 🆕 Director, Data & Analytics | Director | US · Remote | $185K–$220K | 0d | [Apply](https://jobs.lever.co/jobgether/e2316d72-e704-4e23-a153-90c68cb52c68) ⚡ |
+| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Portfolio Execution & Value Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814750) |
+| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Enablement Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814775) |
+| JPMorgan Chase ⭐ | 🆕 J.P. Morgan Wealth Management - Vice President, Program Manager, AI Strategy & Portfolio Prioritization Lead | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814782) |
 | Jobgether | 🆕 Vice President, Enterprise Data and Financial Operations | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/122cf444-dd85-4e56-81b3-712c20404ff2) ⚡ |
 | Jobgether | 🆕 Director, Data & AI Product Management | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/b8fbdf81-9c53-4a85-ba30-c185674e1ef9) ⚡ |
 | Jobgether | 🆕 Head of Data & AI | Head | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/cd83c93b-b33c-438a-a8c8-321eeb058d11) ⚡ |
@@ -976,8 +978,8 @@ _253 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | Sr. Director, Data Sciences | Sr. Director | US · Remote | $194K–$245K | 1d | [Apply](https://jobs.lever.co/jobgether/564676b2-537b-43eb-91fc-3d7dac7d87b7) ⚡ |
 | Jobgether | Sr. Director, Data Management - Evidence Development Operations | Sr. Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/f46e704f-ab10-4584-99be-b1be17014d99) ⚡ |
 | Jobgether | Director, AI Operations | Director | US · Remote | $123K–$210K | 1d | [Apply](https://jobs.lever.co/jobgether/8f21434b-89cb-472a-a3a7-43830e45ad73) ⚡ |
-| Global Executive Talent | 🆕 Vice President, Digital, Data & AI (US) | VP | Massachusetts | $275K–$348K | 2d | [Apply](https://www.talent.com/view?id=649941870434258153) |
 | Burtch Works | 🆕 Senior Vice President of AI, Data, and Analytics | EVP/SVP | Dallas, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-vice-president-of-ai-data-and-analytics-at-burtch-works-4485381696) |
+| Global Executive Talent | 🆕 Vice President, Digital, Data & AI (US) | VP | Massachusetts | $275K–$348K | 2d | [Apply](https://www.talent.com/view?id=649941870434258153) |
 | Synergy Business Consulting, Inc | Director of Data & Analytics | Director | Miami, FL, USA | $168K–$229K | 2d | [Apply](https://www.indeed.com/viewjob?jk=37321ba5bbf47c92) |
 | S&P Global ⭐ | Head of Applied AI Solutions | Head | New York, NY |  | 2d | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Head-of-Applied-AI-Solutions_333311-1) |
 | Grid United LLC. | Director, Tech Strategy & AI-Driven Systems | Director | Houston, Texas |  | 3d | [Apply](https://www.jobleads.com/us/job/director-tech-strategy-ai-driven-systems--houston--ee4eca2e41c350aa9a500714b71d9614b) |
@@ -1172,9 +1174,8 @@ _253 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | Senior Director - Client Data Solutions | Sr. Director | US · Remote |  | 7d | [Apply](https://jobs.lever.co/jobgether/1c085354-ae34-413d-8fb6-f063518f847e) ⚡ |
 | Jobgether | Director, Data Science | Director | US · Remote |  | 7d | [Apply](https://jobs.lever.co/jobgether/a870024f-58bc-4e5f-a473-8ceddbca55f7) ⚡ |
 | Domino's | Director, Data Platform Engineering (req 744000165890192) | Director | Ann Arbor, MI, us |  | 7d | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165890192-director-data-platform-engineering) ⚡ |
-| BNY ⭐ | Senior Vice President, AI Validation | EVP/SVP | New York, NY, United States |  | 8d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/80069) |
 
-_1391 older roles in this section are in data/roles.json on the `data` branch._
+_1392 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1902,6 +1903,7 @@ _354 older roles in this section are in data/roles.json on the `data` branch._
 | Wipro | 🆕 PROGRAM DIRECTOR L1 | Director | Northville, MI, USA | $125K–$277K | 0d | [Apply](https://careers.wipro.com/job/PROGRAM-DIRECTOR-L1/227207-en_US) |
 | RTX ⭐ | 🆕 Technology Director Specter and Defensive Systems Portfolio | Director | US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLD |  | 0d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Technology-Director-Specter-and-Defensive-Systems-Portfolio_01894737-1) |
 | CVS Health ⭐ | 🆕 Lead Director Digital Product for Aetna | Director | FL - Jacksonville |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Jacksonville/Lead-Director-Digital-Product-for-Aetna_R1117369) |
+| Illumina | 🆕 Director, Program Management, ILS | Director | US - California - San Diego |  | 1d | [Apply](https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---California---San-Diego/Director--Program-Management--ILS_43933-JOB) |
 | Valvoline Global Operations | 🆕 Sr Director Customer Experience & Digital Solutions | Sr. Director | Cincinnati, OH, USA |  | 1d | [Apply](https://career41.sapsf.com/career?company=vgpholding&career_ns=job_listing&career_job_req_id=2849&lang=en_US&jobPipeline=Indeed) |
 | AbbVie ⭐ | 🆕 Director, Discovery Research Program Management | Director | Cambridge, MA, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017441206-director-discovery-research-program-management-) ⚡ |
 | CVS Health (Phenom) ⭐ | 🆕 Lead Director Digital Product for Aetna | Director | Work at Home, Florida, United States |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1117369EXTERNALENUS) |
@@ -2147,9 +2149,8 @@ _354 older roles in this section are in data/roles.json on the `data` branch._
 | Evotec | Head of Business Process Excellence & Transformation | Head | 3 Locations |  | 19d | [Apply](https://evotecgroup.wd3.myworkdayjobs.com/en-US/Evotec_Career_Site/job/Abingdon/Head-of-Business-Process-Excellence---Transformation_JOBID-15309) |
 | Company 1 - The Manufacturers Life Insurance | Head of Technology Transformation | Head | Makati City |  | 19d | [Apply](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Makati-City/Head-of-Technology-Transformation_JR26100327-1) |
 | Company 1 - The Manufacturers Life Insurance | Director, Guaranteed Wealth Solutions Transformation | Director | 4 Locations |  | 19d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/CAN-Ontario-Waterloo-500-King-Street-North/Director--Guaranteed-Wealth-Solutions-Transformation_JR26110146-1) |
-| Eczy | Client Solutions Director, Digital Commerce | Director | Minneapolis, MN, United States |  | 19d | [Apply](https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/43375) |
 
-_553 older roles in this section are in data/roles.json on the `data` branch._
+_554 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2428,7 +2429,7 @@ _1551 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🆕 Director Product Management, GPU and Clusters | Director | US · Remote | $168K–$302K | 1d | [Apply](https://jobs.lever.co/jobgether/826a9370-1d9b-4aa7-bac6-e051be99beb2) ⚡ |
 | Defense Unicorns | 🆕 Director of Congressional Engagements | Director | Washington D.C. | $185K–$215K | 1d | [Apply](https://job-boards.greenhouse.io/defenseunicorns/jobs/5326054007) ⚡ |
 | BlackRock ⭐ | 🆕 Product Strategist, Vice President - XFT Client Systems | VP | New York, NY +2 |  | 1d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Product-Strategist--Vice-President---XFT-Client-Systems_R267432) |
-| Jobgether | 🆕 Director, Compliance | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/d6b53bfb-b8cf-45b2-99f6-fcea3790e343) ⚡ |
+| Jobgether | Director, Compliance | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/d6b53bfb-b8cf-45b2-99f6-fcea3790e343) ⚡ |
 | HPE | Senior Director, Zerto Product Management | Sr. Director | Andover, Massachusetts, United States of A +5 |  | 2d | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) |
 | BNY ⭐ | Director, Full-Stack Engineer | Director | New York, NY, United States |  | 3d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83172) |
 | Monteris Medical | VP of Product | VP | Philadelphia, MS, USA | $195K–$240K | 3d | [Apply](https://www.indeed.com/viewjob?jk=58b7ee2cf0c89b30) |
@@ -2677,6 +2678,7 @@ _195 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Honeywell ⭐ | 🔒 Director of Cyber Operational Excellence | Director | Atlanta, GA, United States |  | 40d | Closed |
 | Cast AI | 🔒 VP Channel / USA | VP | United States |  | 18d | Closed |
 | American Express | 🔒 Director-Control Management AI & Reporting Enablement | Director | New York, NY, United States |  | 15d | Closed |
 | Embedding VC | 🔒 Director of Product | Director | San Francisco Bay Area |  | 63d | Closed |
@@ -2976,7 +2978,6 @@ _195 older roles in this section are in data/roles.json on the `data` branch._
 | Paymentus | 🔒 Senior Director of Engineering | Sr. Director | Remote, USA | $188K–$280K | 34d | Closed |
 | Penn Medicine | 🔒 Senior Director Technology Business Office | Sr. Director | Philadelphia, PA, USA · Remote |  | 34d | Closed |
 | PRC-SALTILLO | 🔒 Senior Director of Software | Sr. Director | Wooster, OH, USA | $164K–$203K | 34d | Closed |
-| Prime Data Centers | 🔒 Director of Data | Director | Remote, USA | $202K–$270K | 34d | Closed |
 
 </details>
 

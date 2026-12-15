@@ -291,6 +291,7 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 285 | 37 | Regeneron | [Director, Development Program Management](https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/Director--Development-Program-Management_R51863) | TARRYTOWN; Warren; Cambridge |  | account |  |
 | 286 | 36 | FIL | [Director - Cyber Effectiveness and Insight](https://fil.wd3.myworkdayjobs.com/001/job/Kingswood-Fields-Office/Director---Cyber-Effectiveness-and-Insight_J70518-1) | Kingswood Fields Office |  | account |  |
 | 287 | 34 | Worldvision | [Technical Director, Strategic Research & Evidence](https://worldvision.wd1.myworkdayjobs.com/en-US/WorldVisionInternational/job/Home-Working-United-Kingdom/Technical-Director--Strategic-Research---Evidence_JR51999) | 7 Locations |  | account |  |
+| 288 | 34 | The University of Chicago | [Assistant Director, Digital Engagement](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Assistant-Director--Digital-Engagement_JR36090) | Chicago, IL |  | account |  |
 
 ## Houston area (14)
 

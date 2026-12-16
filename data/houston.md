@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-206 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+207 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| DXP Enterprises | 🆕 Director - Enterprise Business Platforms | Director | Houston, TX, USA |  | 0d | [Apply](https://gen-h8e9up6aereglu3x-prd.inforcloudsuite.com/hcm/xmlhttp/shorturl.do?key=1PY) |
 | Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 0d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
 | advansappz | 🆕 Director of AI Transformation | Director | Houston, Texas |  | 0d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-transformation-at-advansappz-4501122599) |
 | KPMG US | 🆕 Director, Governed Cyber Threat Exposure Management Lead | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-governed-cyber-threat-exposure-management-lead-at-kpmg-us-4501843588) |

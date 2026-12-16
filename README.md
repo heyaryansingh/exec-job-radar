@@ -28,22 +28,22 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,775 open roles** at **2,386 companies** · **180 new in the last 24 hours** · 12,175 company career sites watched · updated hourly · last update Dec 16, 2026 01:23 AM ET
+**6,780 open roles** at **2,387 companies** · **184 new in the last 24 hours** · 12,174 company career sites watched · updated hourly · last update Dec 16, 2026 01:58 AM ET
 
-By level: Director 3664 · VP 1150 · Sr. Director 926 · Head 467 · C-level 190 · EVP/SVP 167 · ED 146 · MD 64
+By level: Director 3667 · VP 1151 · Sr. Director 926 · Head 467 · C-level 191 · EVP/SVP 167 · ED 146 · MD 64
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (180)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (184)](#new-in-the-last-24-hours)
 - [🤠 Houston area (201)](#houston-area)
-- [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (515)](#security-risk-technology)
-- [🧠 Data & AI (1660)](#data-ai)
+- [🧠 Data & AI (1662)](#data-ai)
 - [🚦 Reliability & Operations (487)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (612)](#cloud-infrastructure)
-- [🏛️ Architecture (194)](#architecture)
+- [🏛️ Architecture (196)](#architecture)
 - [🔄 Transformation & Delivery (824)](#transformation-delivery)
 - [🛠️ Engineering & Software (1828)](#engineering-software)
 - [📌 Other Senior Roles (457)](#other-senior-roles)
@@ -56,9 +56,13 @@ By level: Director 3664 · VP 1150 · Sr. Director 926 · Head 467 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi ⭐ | 🆕 Senior Product Engineer (JAVA BACK- END) (AI-first, Forward-Deployed) - Vice President | VP | Irving Texas United States |  | 0d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Senior-Product-Engineer--JAVA-BACK--END---AI-first--Forward-Deployed----Vice-President_261015998) |
+| Fidelity ⭐ | 🆕 Director, Architecture (req 2139615) | Director | Westlake, TX |  | 0d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Westlake-TX/Director--Architecture_2139615-1) |
+| Fidelity ⭐ | 🆕 Director, Architecture | Director | Durham, NC |  | 0d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Durham-NC/Director--Architecture_2139727) |
+| Jobgether | 🆕 Chief Information Officer (CIO) | C-level | US · Remote | $225K–$325K | 0d | [Apply](https://jobs.lever.co/jobgether/47c141f8-f41e-4c9a-bbde-d9b5f0f23edc) ⚡ |
+| AHOLD Delhaize | 🆕 Director, Quality Engineering | Director | Chicago, IL, USA | $160K–$240K | 0d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-quality-engineering/Chicago-Illinois/aholddelhaizeapplyrms/571650_external_USA-IL-Chicago) |
 | Deloitte | 🆕 Director, Salesforce Delivery & Architecture | Director | Tampa, FL, USA | $151K–$311K | 0d | [Apply](https://ars2.equest.com/?response_id=14b78a974265fa54d88e34f3d948e27f) |
 | Rev.io | 🆕 Director of Engineering | Director | Remote, USA |  | 0d | [Apply](https://revio.applytojob.com/apply/PsrZTgAMAT/Director-Of-Engineering?source=INDE&~) |
-| AHOLD Delhaize | 🆕 Director, Quality Engineering | Director | Chicago, IL, USA | $160K–$240K | 0d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-quality-engineering/Chicago-Illinois/aholddelhaizeapplyrms/571650_external_USA-IL-Chicago) |
 | Actio Biosciences | 🆕 Strategic Technology Director | Director | Los Angeles, CA, USA | $179K–$268K | 0d | [Apply](https://www.indeed.com/viewjob?jk=e454e38e429e6d0e) |
 | IHOP | 🆕 IT - VP | VP | Phoenix, AZ, USA |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/romulusgroup/CANDIDATEPORTAL/jobs/3032) |
 | KPMG | 🆕 Director, Cyber Threat Exposure Management (CTEM) | Director | Atlanta, GA, USA | $169K–$371K | 0d | [Apply](https://www.kpmguscareers.com/jobdetail/?jobId=140686) |
@@ -453,6 +457,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Chief Information Officer (CIO) | C-level | US · Remote | $225K–$325K | 0d | [Apply](https://jobs.lever.co/jobgether/47c141f8-f41e-4c9a-bbde-d9b5f0f23edc) ⚡ |
 | Halff | 🆕 Chief Technology Officer | C-level | Richardson, TX, USA |  | 1d | [Apply](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=9a602d75-2755-472c-acd2-d98c59c555c1&postingId=e01ef359-bec5-4501-a865-02d42bde2b0d) |
 | PNC | 🆕 Independent Tech Risk Advisor Senior-Software Development Life Cycle, CIO app portfolio, and CIO Engineering | C-level | PA - Pittsburgh (15222) +1 |  | 1d | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Independent-Tech-Risk-Advisor-Senior-Software-Development-Life-Cycle--CIO-app-portfolio--and-CIO-Engineering_R242500-2) |
 | Pennant Solutions Group | 🆕 Chief Information Security Officer (CISO) | C-level | Dallas, TX, USA | $225K–$275K | 1d | [Apply](https://recruiterflow.com/pennantsolutionsgroup/jobs/215?source=indeed&utm_channel=recruiterflow-posting&location=89) |
@@ -917,6 +922,7 @@ _265 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi ⭐ | 🆕 Senior Product Engineer (JAVA BACK- END) (AI-first, Forward-Deployed) - Vice President | VP | Irving Texas United States |  | 0d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Senior-Product-Engineer--JAVA-BACK--END---AI-first--Forward-Deployed----Vice-President_261015998) |
 | Slalom Consulting | 🆕 Director - Data Architecture and Engineering | Director | Washington, DC, USA | $207K–$259K | 0d | [Apply](https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=2872) |
 | Genmab | 🆕 Director, AI GxP, Digital Quality | Director | Princeton, NJ, USA | $192K–$288K | 1d | [Apply](https://careers.genmab.com/global/en/job/R18955/Director-AI-GxP-Digital-Quality) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Product Engineer (JAVA BACK- END) (AI-first, Forward-Deployed) - Vice President | VP | Irving, TX, US |  | 1d | [Apply](https://jobs.citi.com/job/irving/senior-product-engineer-java-back-end-ai-first-forward-deployed-vice-president/287/104658142128) |
@@ -1166,9 +1172,8 @@ _265 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | Senior Product Engineer (AI-first, Forward-Deployed) - Vice President | VP | Irving Texas United States |  | 8d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Senior-Cloud---Risk-Platform-Engineer---Vice-President_261002853) |
 | Citi (jobs.citi.com) ⭐ | AI Product Strategy & Agentic Solutions, Liquidity Management - Director | Director | New York, NY, US |  | 8d | [Apply](https://jobs.citi.com/job/new-york/ai-product-strategy-and-agentic-solutions-liquidity-management-director/287/104355787104) |
 | Blue Cross Blue Shield of Arizona | VP, Data & AI Delivery - Hybrid | VP | AZ Blue Phoenix, AZ 85021 |  | 8d | [Apply](https://bcbsaz.wd1.myworkdayjobs.com/BCBSAZCareers/job/AZ-Blue-Phoenix-AZ-85021/VP--Data---AI-Delivery---Hybrid_R6374) |
-| Blue Cross Blue Shield of Arizona | VP, Data & AI Delivery - Hybrid | VP | Phoenix, AZ, USA |  | 8d | [Apply](https://bcbsaz.wd1.myworkdayjobs.com/en-US/BCBSAZCareers/job/AZ-Blue-Phoenix-AZ-85021/VP--Data---AI-Delivery---Hybrid_R6374) |
 
-_1410 older roles in this section are in data/roles.json on the `data` branch._
+_1412 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1694,6 +1699,8 @@ _362 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fidelity ⭐ | 🆕 Director, Architecture (req 2139615) | Director | Westlake, TX |  | 0d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Westlake-TX/Director--Architecture_2139615-1) |
+| Fidelity ⭐ | 🆕 Director, Architecture | Director | Durham, NC |  | 0d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Durham-NC/Director--Architecture_2139727) |
 | Deloitte | 🆕 Director, Salesforce Delivery & Architecture | Director | Tampa, FL, USA | $151K–$311K | 0d | [Apply](https://ars2.equest.com/?response_id=14b78a974265fa54d88e34f3d948e27f) |
 | Deloitte | 🆕 Director, Salesforce Delivery & Architecture | Director | San Francisco, CA, USA | $151K–$311K | 0d | [Apply](https://ars2.equest.com/?response_id=f450c60361b8d07720af5d03ee37968e) |
 | HHS HUMAN CAPITAL INC | 🆕 Director of Enterprise Architecture & Application Engineering | Director | Plano, TX, USA |  | 1d | [Apply](https://recruiting.ultipro.com/HIG1007/JobBoard/f95ef15e-6a86-2c2d-b18d-2075afc74394/OpportunityDetail?opportunityId=9abb028d-f81c-4628-81d3-2939019018fd&postingId=8467c27e-4b7f-404f-9d27-4ee157a01708) |
@@ -1879,7 +1886,7 @@ _362 older roles in this section are in data/roles.json on the `data` branch._
 | Fidelity National Financial | Director, Architecture | Director | Westlake, TX |  | 65d | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Westlake-TX/Director--Architecture_2135664) |
 | Tapestry | Director, Architecture | Director | New York, New York, USA (Corporate Headqua |  | 65d | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Director--Architecture_JR17859) |
 | IQVIA ⭐ | Director Architecture (Hybrid) | Director | Wayne, PA, United States of America |  | 65d | [Apply](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Wayne-PA-United-States-of-America/Director-Architecture_R1541282) |
-| Fidelity ⭐ | Director, Architecture | Director | Westlake, TX |  | 65d | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Westlake-TX/Director--Architecture_2135664) |
+| Fidelity ⭐ | Director, Architecture (req 2135664) | Director | Westlake, TX |  | 65d | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Westlake-TX/Director--Architecture_2135664) |
 | Brown & Brown | VP, IT Strategy and Architecture | VP | Plano, TX, USA |  | 67d | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Plano-TX-USA/VP--IT-Strategy-and-Architecture_R26_0000002301) |
 | BlackRock ⭐ | Active ETF Portfolio Management Solutions Architect, Vice President | VP | New York, NY +1 |  | 68d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Active-ETF-Portfolio-Management-Solutions-Architect--Vice-President_R266741) |
 | Equinix ⭐ | Director, Product Software Architecture and Eng | Director | Redwood City +8 |  | 69d | [Apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Director--Product-Software-Architecture-and-Eng_JR-163430-1) |
@@ -2154,8 +2161,8 @@ _574 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Rev.io | 🆕 Director of Engineering | Director | Remote, USA |  | 0d | [Apply](https://revio.applytojob.com/apply/PsrZTgAMAT/Director-Of-Engineering?source=INDE&~) |
 | AHOLD Delhaize | 🆕 Director, Quality Engineering | Director | Chicago, IL, USA | $160K–$240K | 0d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-quality-engineering/Chicago-Illinois/aholddelhaizeapplyrms/571650_external_USA-IL-Chicago) |
+| Rev.io | 🆕 Director of Engineering | Director | Remote, USA |  | 0d | [Apply](https://revio.applytojob.com/apply/PsrZTgAMAT/Director-Of-Engineering?source=INDE&~) |
 | Actio Biosciences | 🆕 Strategic Technology Director | Director | Los Angeles, CA, USA | $179K–$268K | 0d | [Apply](https://www.indeed.com/viewjob?jk=e454e38e429e6d0e) |
 | IHOP | 🆕 IT - VP | VP | Phoenix, AZ, USA |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/romulusgroup/CANDIDATEPORTAL/jobs/3032) |
 | The Hanover Insurance Group | 🆕 VP, Technology Planning and Value Enablement | VP | Worcester, MA, USA | $194K–$245K | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49585) |

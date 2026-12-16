@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,780 open roles** at **2,387 companies** · **184 new in the last 24 hours** · 12,174 company career sites watched · updated hourly · last update Dec 16, 2026 01:58 AM ET
+**6,779 open roles** at **2,387 companies** · **184 new in the last 24 hours** · 12,174 company career sites watched · updated hourly · last update Dec 16, 2026 02:17 AM ET
 
-By level: Director 3667 · VP 1151 · Sr. Director 926 · Head 467 · C-level 191 · EVP/SVP 167 · ED 146 · MD 64
+By level: Director 3667 · VP 1151 · Sr. Director 925 · Head 467 · C-level 191 · EVP/SVP 167 · ED 146 · MD 64
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,10 +44,10 @@ By level: Director 3667 · VP 1151 · Sr. Director 926 · Head 467 · C-level 19
 - [🚦 Reliability & Operations (487)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (612)](#cloud-infrastructure)
 - [🏛️ Architecture (196)](#architecture)
-- [🔄 Transformation & Delivery (824)](#transformation-delivery)
+- [🔄 Transformation & Delivery (823)](#transformation-delivery)
 - [🛠️ Engineering & Software (1828)](#engineering-software)
 - [📌 Other Senior Roles (457)](#other-senior-roles)
-- [🔒 Recently closed (1375)](#recently-closed)
+- [🔒 Recently closed (1376)](#recently-closed)
 - Daily digests: [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,10 +56,10 @@ By level: Director 3667 · VP 1151 · Sr. Director 926 · Head 467 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Chief Information Officer (CIO) | C-level | US · Remote | $225K–$325K | 0d | [Apply](https://jobs.lever.co/jobgether/47c141f8-f41e-4c9a-bbde-d9b5f0f23edc) ⚡ |
 | Citi ⭐ | 🆕 Senior Product Engineer (JAVA BACK- END) (AI-first, Forward-Deployed) - Vice President | VP | Irving Texas United States |  | 0d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Senior-Product-Engineer--JAVA-BACK--END---AI-first--Forward-Deployed----Vice-President_261015998) |
 | Fidelity ⭐ | 🆕 Director, Architecture (req 2139615) | Director | Westlake, TX |  | 0d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Westlake-TX/Director--Architecture_2139615-1) |
 | Fidelity ⭐ | 🆕 Director, Architecture | Director | Durham, NC |  | 0d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Durham-NC/Director--Architecture_2139727) |
-| Jobgether | 🆕 Chief Information Officer (CIO) | C-level | US · Remote | $225K–$325K | 0d | [Apply](https://jobs.lever.co/jobgether/47c141f8-f41e-4c9a-bbde-d9b5f0f23edc) ⚡ |
 | AHOLD Delhaize | 🆕 Director, Quality Engineering | Director | Chicago, IL, USA | $160K–$240K | 0d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-quality-engineering/Chicago-Illinois/aholddelhaizeapplyrms/571650_external_USA-IL-Chicago) |
 | Deloitte | 🆕 Director, Salesforce Delivery & Architecture | Director | Tampa, FL, USA | $151K–$311K | 0d | [Apply](https://ars2.equest.com/?response_id=14b78a974265fa54d88e34f3d948e27f) |
 | Rev.io | 🆕 Director of Engineering | Director | Remote, USA |  | 0d | [Apply](https://revio.applytojob.com/apply/PsrZTgAMAT/Director-Of-Engineering?source=INDE&~) |
@@ -2153,7 +2153,7 @@ _362 older roles in this section are in data/roles.json on the `data` branch._
 | Esri | Art Director, Team Lead - Digital/Web | Director | Redlands, CA | $133K–$216K | 16d | [Apply](https://www.esri.com/careers/5298436007?gh_jid=5298436007) ⚡ |
 | Broadridge | VP Advisor, Investor Digital Engagement | VP | 2 Locations |  | 16d | [Apply](https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ/VP-Advisor--Investor-Digital-Engagement_JR1087633) |
 
-_574 older roles in this section are in data/roles.json on the `data` branch._
+_573 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2681,6 +2681,7 @@ _207 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Elanco | 🔒 Senior Director, Site Integration & Transformation Execution | Sr. Director | Fort Dodge, IA |  | 72d | Closed |
 | GSK ⭐ | 🔒 Principal (Senior Director), Commercial Enterprise AI Product Mgmt., Field Force Effectiveness | Sr. Director | USA - Pennsylvania - Philadelphia +3 · Remote | $196K–$326K | 12d | Closed |
 | GSK ⭐ | 🔒 Principal (Senior Director), Commercial Enterprise AI Product Mgmt. - Knowledge Foundation and Insights Acceleration | Sr. Director | USA - Pennsylvania - Philadelphia +3 · Remote | $196K–$326K | 12d | Closed |
 | BNY ⭐ | 🔒 Vice President, Production Services Infrastructure Support | VP | Lake Mary, FL, United States |  | 64d | Closed |
@@ -2980,7 +2981,6 @@ _207 older roles in this section are in data/roles.json on the `data` branch._
 | Confidential | 🔒 Chief Information Officer (CIO) | C-level |  |  | 34d | Closed |
 | Confidential | 🔒 Chief Information & Data Officer (CIDO) | C-level |  |  | 34d | Closed |
 | Fuze Health | 🔒 Chief Technology Officer - FuzeRx | C-level | Virginia | $375K–$400K | 36d | Closed |
-| KPMG US | 🔒 Director, Cloud and Platform Security | Director | Harrisburg, Pennsylvania |  | 35d | Closed |
 
 </details>
 

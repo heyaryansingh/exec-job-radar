@@ -220,8 +220,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 214 | 58 | Baillie Lumber | [Director of Information Technology](https://jobs.dayforcehcm.com/en-US/baillielumberco/Baillie/jobs/2977) | Hamburg, NY, USA | $250,000 | via job board |  |
 | 215 | 58 | The Baillie Group | [Director of Information Technology](https://jobs.dayforcehcm.com/en-US/baillielumberco/TBG/jobs/2978) | Hamburg, NY, USA | $250,000 | via job board |  |
 | 216 | 58 | North Wind | [Vice President of IT](https://www.ziprecruiter.com/c/north-wind-group/Job/Vice-President-of-IT/-in-Saint-Paul,MN?jid=fc0e62eda96dca04) | St Paul, Minnesota |  | via job board |  |
-| 217 | 58 | The Hanover Insurance Group | [VP, Technology Planning and Value Enablement](https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49585) | Worcester, MA, USA | $245,000 | via job board |  |
-| 218 | 58 | Actio Biosciences | [Strategic Technology Director](https://www.indeed.com/viewjob?jk=e454e38e429e6d0e) | Los Angeles, CA, USA | $268,000 | via job board |  |
+| 217 | 58 | Actio Biosciences | [Strategic Technology Director](https://www.indeed.com/viewjob?jk=e454e38e429e6d0e) | Los Angeles, CA, USA | $268,000 | via job board |  |
+| 218 | 58 | The Hanover Insurance Group | [VP, Technology Planning and Value Enablement](https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49585) | Worcester, MA, USA | $245,000 | via job board |  |
 | 219 | 57 | Marriott International | [Senior Director, Global Technology Programs](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137603) | Bethesda, MD, United States |  | account |  |
 | 220 | 57 | Eeho | [Senior Director, Systems Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353764) | Nashville, TN, United States |  | account |  |
 | 221 | 57 | Oracle | [Senior Director, Systems Engineering](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353764) | Nashville, TN, United States |  | account |  |

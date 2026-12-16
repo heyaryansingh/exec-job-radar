@@ -49,8 +49,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 43 | 73 | Everpure | [Director, AI Field Solutions Architecture (North America)](https://grnh.se/1h9cwrrc1us) | New York, NY, USA | $404,000 | via job board |  |
 | 44 | 73 | Starfruit Express | [Chief Technology Officer](https://www.indeed.com/viewjob?jk=0517f6fbb779ea14) | Remote, USA | $220,000 | via job board |  |
 | 45 | 73 | Halff | [Chief Technology Officer](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=9a602d75-2755-472c-acd2-d98c59c555c1&postingId=e01ef359-bec5-4501-a865-02d42bde2b0d) | Richardson, TX, USA |  | via job board |  |
-| 46 | 73 | Sony Pictures Entertainment | [Vice President, Information Security Architecture](https://www.sonypicturesjobs.com/job/culver-city/vice-president-information-security-architecture/22978/104659051856) | Culver City, CA, USA | $321,000 | via job board |  |
-| 47 | 73 | Alvarez & Marsal | [Head of AI Architecture & Engineering](https://careers.alvarezandmarsal.com/en/jobs/18582669-lead-of-ai-architecture-and-engineering?tm_job=202605770&tm_event=view&tm_company=47710) | Atlanta, GA, USA | $350,000 | via job board |  |
+| 46 | 73 | Alvarez & Marsal | [Head of AI Architecture & Engineering](https://careers.alvarezandmarsal.com/en/jobs/18582669-lead-of-ai-architecture-and-engineering?tm_job=202605770&tm_event=view&tm_company=47710) | Atlanta, GA, USA | $350,000 | via job board |  |
+| 47 | 73 | Sony Pictures Entertainment | [Vice President, Information Security Architecture](https://www.sonypicturesjobs.com/job/culver-city/vice-president-information-security-architecture/22978/104659051856) | Culver City, CA, USA | $321,000 | via job board |  |
 | 48 | 72 | Snowflake | [Regional Vice President, Enterprise Acquisition – East](https://jobs.ashbyhq.com/snowflake/10a57318-ad40-4920-b4da-0b061646d07a) | US-NY-New York | $301,875 | ⚡ quick form |  |
 | 49 | 72 | Citi (jobs.citi.com) | [Application Development Lead - Vice President](https://jobs.citi.com/job/chennai/application-development-lead-vice-president/287/104586895632) | Chennai, TN, IN |  | employer site |  |
 | 50 | 72 | Citi (jobs.citi.com) | [QA Automation Platform and Tooling Lead - Vice President](https://jobs.citi.com/job/pune/qa-automation-platform-and-tooling-lead-vice-president/287/104596829712) | Pune, MH, IN |  | employer site |  |
@@ -301,9 +301,9 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 295 | 52 | AbbVie | [Director, Discovery Research Program Management](https://jobs.smartrecruiters.com/AbbVie/3743990017441206-director-discovery-research-program-management-) | Cambridge, MA, us |  | ⚡ quick form |  |
 | 296 | 52 | Westgate Resorts | [Vice President, Creative Services and Production](https://jobs.smartrecruiters.com/WestgateResorts/744000167050679-vice-president-creative-services-and-production) | Ocoee, FL, us |  | ⚡ quick form |  |
 | 297 | 52 | OpenLoop Health | [Director, IT Service Management](https://jobs.ashbyhq.com/openloophealth/69eec9c2-73f7-4ea1-ae9b-9e481951e1e5) | United States - Remote |  | ⚡ quick form |  |
-| 298 | 52 | HPE | [Senior Director, Zerto Product Management](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) | Andover, Massachusetts, United States of |  | account |  |
-| 299 | 52 | BJ's Wholesale | [Director IT Service Operations](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/BJs-Club-Support-Center-Marlborough-MA-5997/Director-IT-Service-Operations_R264880-1) | BJ's Club Support Center Marlborough, MA |  | account |  |
-| 300 | 52 | Netflix | [Director, Technology Audit](https://explore.jobs.netflix.net/careers/job/790320067575) | Los Gatos,California,United States of Am |  | account |  |
+| 298 | 52 | Jobgether | [Director, IT Service Management](https://jobs.lever.co/jobgether/100d7273-1acc-46bc-acc5-4aecce7c09bc) | US |  | ⚡ quick form |  |
+| 299 | 52 | HPE | [Senior Director, Zerto Product Management](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Andover-Massachusetts-United-States-of-America/Senior-Director--Zerto-Product-Management_1214904-2) | Andover, Massachusetts, United States of |  | account |  |
+| 300 | 52 | BJ's Wholesale | [Director IT Service Operations](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/BJs-Club-Support-Center-Marlborough-MA-5997/Director-IT-Service-Operations_R264880-1) | BJ's Club Support Center Marlborough, MA |  | account |  |
 
 ## Houston area (12)
 

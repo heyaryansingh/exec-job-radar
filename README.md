@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,929 open roles** at **2,437 companies** · **198 new in the last 24 hours** · 12,184 company career sites watched · updated hourly · last update Dec 17, 2026 07:15 AM ET
+**6,928 open roles** at **2,436 companies** · **198 new in the last 24 hours** · 12,184 company career sites watched · updated hourly · last update Dec 17, 2026 08:14 AM ET
 
-By level: Director 3747 · VP 1175 · Sr. Director 946 · Head 477 · C-level 195 · EVP/SVP 173 · ED 149 · MD 66
+By level: Director 3746 · VP 1175 · Sr. Director 946 · Head 477 · C-level 195 · EVP/SVP 173 · ED 149 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,9 +45,9 @@ By level: Director 3747 · VP 1175 · Sr. Director 946 · Head 477 · C-level 19
 - [☁️ Cloud & Infrastructure (624)](#cloud-infrastructure)
 - [🏛️ Architecture (198)](#architecture)
 - [🔄 Transformation & Delivery (859)](#transformation-delivery)
-- [🛠️ Engineering & Software (1864)](#engineering-software)
+- [🛠️ Engineering & Software (1863)](#engineering-software)
 - [📌 Other Senior Roles (465)](#other-senior-roles)
-- [🔒 Recently closed (1346)](#recently-closed)
+- [🔒 Recently closed (1347)](#recently-closed)
 - Daily digests: [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,11 +56,11 @@ By level: Director 3747 · VP 1175 · Sr. Director 946 · Head 477 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Jobgether | 🆕 Managing Director, Enterprise Transformation Office - Retail and Hospitality | MD | US · Remote | $240K–$290K | 0d | [Apply](https://jobs.lever.co/jobgether/983d5024-35d5-42cb-957f-4bf72fdda40d) ⚡ |
-| City of New York | 🆕 Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017504926) | Director | East Elmhurst, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504926-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
-| City of New York | 🆕 Director, IT Infrastructure (req 3743990017504726) | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504726-director-it-infrastructure) ⚡ |
 | Elpixel | 🆕 Chief Technology Officer (CTO) – Artificial Intelligence (USA) | C-level | Remote | $275K–$350K | 0d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-cto-artificial-intelligence-usa--san-francisco--e3b5444244213b9369c7d2775d12763e8) |
 | Elpixel | 🆕 Remote AI Chief Technology Officer / Shape Product Strategy | C-level | Remote | $275K–$350K | 0d | [Apply](https://www.jobleads.com/us/job/remote-ai-chief-technology-officer-shape-product-strategy--san-francisco--e26a2ec634948f1fd687561d618b5baf8) |
+| Jobgether | 🆕 Managing Director, Enterprise Transformation Office - Retail and Hospitality | MD | US · Remote | $240K–$290K | 0d | [Apply](https://jobs.lever.co/jobgether/983d5024-35d5-42cb-957f-4bf72fdda40d) ⚡ |
+| City of New York | 🆕 Director, IT Infrastructure (req 3743990017504726) | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504726-director-it-infrastructure) ⚡ |
+| City of New York | 🆕 Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017504926) | Director | East Elmhurst, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504926-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
 | Barclays | 🆕 Senior Blockchain Engineer VP – Digital Assets | VP | Whippany, NJ, USA | $170K–$230K | 0d | [Apply](https://search.jobs.barclays/job/whippany/senior-blockchain-engineer-vp-digital-assets/13015/99689890224) |
 | Henpen Corporation | 🆕 Director Of Defense Engineering | Director | Burlington, VT, USA | $225K | 0d | [Apply](https://lawshenpen.catsone.com/careers/103307-General/jobs/16882221-Director-Of-Defense-Engineering/?ref=Indeed) |
 | Jobgether | 🆕 Head of Technical Program Management | Head | US · Remote | $256K–$384K | 0d | [Apply](https://jobs.lever.co/jobgether/1eb8db34-48a4-4991-90f3-da2d475edf9a) ⚡ |
@@ -106,12 +106,12 @@ By level: Director 3747 · VP 1175 · Sr. Director 946 · Head 477 · C-level 19
 | Marriott International ⭐ | 🆕 Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
 | Oracle | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
-| ProAmpac Holdings, Inc. | 🆕 Vice President - Information Security | VP | US |  | 1d | [Apply](https://careers.proampac.com/virtual-usa/vice-president-information-security/365C3C27C8B540BEAF3A81D787FEBDD5/job/) |
-| Warmo | 🆕 Co-Founder & Chief Technology Officer (CTO) | C-level | Remote |  | 1d | [Apply](https://wellfound.com/jobs/5333571-co-founder-chief-technology-officer-cto) |
-| Strive Solutions | 🆕 Director, Commercial IT | Director | Arlington, Virginia |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-commercial-it-at-strive-solutions-4501177654) |
+| EY | 🆕 Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 1d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
 | HCA Houston Healthcare | 🆕 Division Director Simulation and Technology | Director | Houston, Texas |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=8f30d87ab72370dc) |
 | KPMG US | 🆕 Director, Cyber SecOps & Agentic Lead | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-secops-agentic-lead-at-kpmg-us-4501887128) |
-| EY | 🆕 Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 1d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
+| ProAmpac Holdings, Inc. | 🆕 Vice President - Information Security | VP | US |  | 1d | [Apply](https://careers.proampac.com/virtual-usa/vice-president-information-security/365C3C27C8B540BEAF3A81D787FEBDD5/job/) |
+| Strive Solutions | 🆕 Director, Commercial IT | Director | Arlington, Virginia |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-commercial-it-at-strive-solutions-4501177654) |
+| Warmo | 🆕 Co-Founder & Chief Technology Officer (CTO) | C-level | Remote |  | 1d | [Apply](https://wellfound.com/jobs/5333571-co-founder-chief-technology-officer-cto) |
 | Fanatics | 🆕 Director, Product Management, Content & Digital Experience Platforms | Director | Redwood City, CA, USA |  | 1d | [Apply](https://grnh.se/7zpbwmew9us) |
 | Travelers | 🆕 Sr Director Intelligent Enterprise Solutions, Data Products, and Geospatial | Sr. Director | GA - Atlanta +3 |  | 1d | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Sr-Director-Intelligent-Enterprise-Solutions--Data-Products--and-Geospatial_R-53934) |
 | Two Six Technologies | 🆕 Associate Research Director – Artificial Intelligence & Machine Learning | Director | Arlington, Virginia | $170K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) ⚡ |
@@ -228,10 +228,10 @@ By level: Director 3747 · VP 1175 · Sr. Director 946 · Head 477 · C-level 19
 | Jobgether | 🆕 🔁 Senior Director - Client Data Solutions | Sr. Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/31dba32f-18ae-43c7-9151-1c3bcdd4571c) ⚡ |
 | Grant Thornton | 🆕 Cyber Risk Director | Director | Chicago, IL, United States | $236K–$246K | 1d | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116534) |
 | WK Kellogg Co | 🆕 Director, AI Martech | Director | Battle Creek, Michigan, USA |  | 1d | [Apply](https://jobs.wkkellogg.com/us/en/job/WKNWKIUS18580EXTERNALENUS) |
+| Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
 | Cvent | 🆕 🔁 Senior Director / Vice President, Customer Services Strategy & Transformation | VP | Tysons, Virginia |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-vice-president-customer-services-strategy-transformation-at-cvent-4472332117) |
 | Henderson Scott US | 🆕 Head of IT | Head | Boston, Massachusetts | $210K–$250K | 2d | [Apply](https://www.linkedin.com/jobs/view/head-of-it-at-henderson-scott-us-4501830142) |
 | MLB - Houston Astros | 🆕 Director, Applications | Director | Houston, Texas |  | 2d | [Apply](https://us.trabajo.org/job-28646-d7f487b119c5e66d8391cc4685fc695f) |
-| Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
 | Northrop Grumman ⭐ | 🆕 Engineering Program Manager Director 1 | Director | United States-California-Woodland Hills |  | 2d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Woodland-Hills/Engineering-Program-Manager-Director-1_R10264241) |
 | Tulip Interfaces | 🆕 Head of IT and Central Systems | Head | Somerville, MA |  | 2d | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8234867003) ⚡ |
 | WSP | 🆕 Technical Director, Transmission Engineer | Director | San Diego, CA, United States | $145K–$203K | 2d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25505) |
@@ -267,14 +267,14 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Eohh | 🆕 Director of Security Services I- Community | Director | Houston, TX, United States |  | 0d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429516) |
 | Texas Children's Hospital | 🆕 Director of Security Services I- Community | Director | Houston, TX, United States |  | 0d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/429516) |
 | ENFRA | 🆕 VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 0d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) [alt](https://careers-enfra.icims.com/jobs/14124/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| EY | 🆕 Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 1d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
 | HCA Houston Healthcare | 🆕 Division Director Simulation and Technology | Director | Houston, Texas |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=8f30d87ab72370dc) |
 | KPMG US | 🆕 Director, Cyber SecOps & Agentic Lead | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-secops-agentic-lead-at-kpmg-us-4501887128) |
-| EY | 🆕 Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 1d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
 | DXP Enterprises | 🆕 Director - Enterprise Business Platforms | Director | Houston, TX, USA |  | 1d | [Apply](https://gen-h8e9up6aereglu3x-prd.inforcloudsuite.com/hcm/xmlhttp/shorturl.do?key=1PY) |
 | Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
 | advansappz | Director of AI Transformation | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-transformation-at-advansappz-4501122599) |
-| MLB - Houston Astros | 🆕 Director, Applications | Director | Houston, Texas |  | 2d | [Apply](https://us.trabajo.org/job-28646-d7f487b119c5e66d8391cc4685fc695f) |
 | Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
+| MLB - Houston Astros | 🆕 Director, Applications | Director | Houston, Texas |  | 2d | [Apply](https://us.trabajo.org/job-28646-d7f487b119c5e66d8391cc4685fc695f) |
 | KPMG US | Director, Governed Cyber Threat Exposure Management Lead | Director | Houston, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-governed-cyber-threat-exposure-management-lead-at-kpmg-us-4501843588) |
 | KPMG US | Director, Cyber Threat Exposure Management (CTEM) | Director | Houston, Texas |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-threat-exposure-management-ctem-at-kpmg-us-4501852366) |
 | Houston Astros | Director, Applications & Integration | Director | Houston, TX, USA |  | 2d | [Apply](https://recruiting2.ultipro.com/HOU1000/JobBoard/846f45ae-8050-4a78-92b6-1b5e0142d073/OpportunityDetail?opportunityId=5db3bbe8-9752-4034-8914-9feb8b8a200a&postingId=5079a1a8-a88a-4b41-8ee8-d29a1a433229) [alt](https://www.indeed.com/viewjob?jk=5dcc1c239e2a8ca8) |
@@ -694,8 +694,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Eohh | 🆕 Director of Security Services I- Community | Director | Houston, TX, United States |  | 0d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429516) |
 | Texas Children's Hospital | 🆕 Director of Security Services I- Community | Director | Houston, TX, United States |  | 0d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/429516) |
 | ENFRA | 🆕 VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 0d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) [alt](https://careers-enfra.icims.com/jobs/14124/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| ProAmpac Holdings, Inc. | 🆕 Vice President - Information Security | VP | US |  | 1d | [Apply](https://careers.proampac.com/virtual-usa/vice-president-information-security/365C3C27C8B540BEAF3A81D787FEBDD5/job/) |
 | KPMG US | 🆕 Director, Cyber SecOps & Agentic Lead | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-secops-agentic-lead-at-kpmg-us-4501887128) |
+| ProAmpac Holdings, Inc. | 🆕 Vice President - Information Security | VP | US |  | 1d | [Apply](https://careers.proampac.com/virtual-usa/vice-president-information-security/365C3C27C8B540BEAF3A81D787FEBDD5/job/) |
 | Amazon.com | 🆕 Head of Security & Privacy, Fauna | Head | New York, NY, USA | $229K–$310K | 1d | [Apply](https://www.amazon.jobs/jobs/10630331/head-of-security--privacy-fauna?cmpid=DA_INAD200785B) |
 | DTCC ⭐ | 🆕 Director, Cyber Defensive Operations | Director | Tampa, FL, United States |  | 1d | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215415) |
 | Cencora | 🆕 Director, Information Security — Network Security Perimeter Defense | Director | Carrollton, Texas, United States of Americ |  | 1d | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2621114EXTERNALENUS) |
@@ -1965,8 +1965,8 @@ _374 older roles in this section are in data/roles.json on the `data` branch._
 | WorkWave™ | Sr Director, Digital Experience & Performance | Sr. Director | Holmdel, NJ | $175K–$200K | 1d | [Apply](https://jobs.lever.co/workwave/23a0c50d-81fd-4392-9045-def27c27918d) ⚡ |
 | WorkWave™ | Vice President of Engineering, Innovation Portfolio | VP | Dallas, TX · Remote | $255K–$300K | 1d | [Apply](https://jobs.lever.co/workwave/566ccba0-4a48-4446-82bb-d9f7ecce63f4) ⚡ |
 | Information Technology Senior Management Forum | Sr. Director, Technical Program Management - Card Tech | Sr. Director | McLean, VA, USA | $245K–$280K | 1d | [Apply](https://jobs.itsmfleaders.org/job/ysne2h/sr-director-technical-program-management-card-tech/mclean/va) |
-| Cvent | 🆕 🔁 Senior Director / Vice President, Customer Services Strategy & Transformation | VP | Tysons, Virginia |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-vice-president-customer-services-strategy-transformation-at-cvent-4472332117) |
 | Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
+| Cvent | 🆕 🔁 Senior Director / Vice President, Customer Services Strategy & Transformation | VP | Tysons, Virginia |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-vice-president-customer-services-strategy-transformation-at-cvent-4472332117) |
 | Northrop Grumman ⭐ | 🆕 Engineering Program Manager Director 1 | Director | United States-California-Woodland Hills |  | 2d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Woodland-Hills/Engineering-Program-Manager-Director-1_R10264241) |
 | Danaher ⭐ | 🆕 Sr Director, eCommerce and Digital Experience | Sr. Director | San Diego, California, United States +7 | $230K–$280K | 2d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/San-Diego-California-United-States/Sr-Director--eCommerce-and-Digital-Experience_R1323745) |
 | Sevita | 🆕 Program Management Program Director | Director | Evansville, IN, US |  | 2d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS809002EXTERNALENUS) |
@@ -2206,8 +2206,8 @@ _609 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | 🆕 Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
 | Oracle | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
-| Strive Solutions | 🆕 Director, Commercial IT | Director | Arlington, Virginia |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-commercial-it-at-strive-solutions-4501177654) |
 | HCA Houston Healthcare | 🆕 Division Director Simulation and Technology | Director | Houston, Texas |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=8f30d87ab72370dc) |
+| Strive Solutions | 🆕 Director, Commercial IT | Director | Arlington, Virginia |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-commercial-it-at-strive-solutions-4501177654) |
 | AtkinsRéalis | 🆕 Oklahoma Roads & Highways Engineering Director | Director | Oklahoma City, OK, USA | $170K–$200K | 1d | [Apply](https://careers.atkinsrealis.com/fr-fr/jobs/oklahoma-roads-highways-engineering-director-r-172524) |
 | TrueScripts Management Services | 🆕 Director of Application Engineering | Director | Washington, IN, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738623/TrueScripts-Management-Services/Director-of-Application-Engineering?source=Indeed_Feed) |
 | SecureBio | 🆕 Head of Lab Automation and Engineering | Head | Cambridge | $230K–$376K | 1d | [Apply](https://jobs.ashbyhq.com/securebio/06f3c460-45fb-42cf-9de3-99fc87793357) ⚡ [alt](https://jobs.ashbyhq.com/securebio/06f3c460-45fb-42cf-9de3-99fc87793357?utm_source=njJQGOg2Y5) |
@@ -2442,7 +2442,7 @@ _609 older roles in this section are in data/roles.json on the `data` branch._
 | Deloitte | Associate VP, Workplace Engineering | VP | Miami, FL, USA | $171K–$338K | 7d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
 | Deloitte | Associate VP, Workplace Engineering | VP | Atlanta, GA, USA | $171K–$338K | 7d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
 
-_1614 older roles in this section are in data/roles.json on the `data` branch._
+_1613 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2711,6 +2711,7 @@ _215 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Evax Saasfaprod1 | 🔒 Director of Engineering - Six Senses Kaplankaya | Director | Türkiye |  | 33d | Closed |
 | Marvell ⭐ | 🔒 Senior Director - Platform Engineering | Sr. Director | Santa Clara, CA |  | 62d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 10d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director - IT Renewals Operations and Governance | Director | FL - Work from home · Remote |  | 7d | Closed |
@@ -3010,7 +3011,6 @@ _215 older roles in this section are in data/roles.json on the `data` branch._
 | Alera Group | 🔒 Senior Vice President of Technology | EVP/SVP | Remote, Oregon |  | 36d | Closed |
 | Blue Shield of CA | 🔒 VP, Product Security | VP | Houston, Texas | $250K–$360K | 36d | Closed |
 | Capgemini Invent | 🔒 frog, Director | Director | Houston, Texas | $180K–$270K | 35d | Closed |
-| Confidential | 🔒 Vice President, Technology & Digital Product Delivery | VP | Portland, Oregon |  | 35d | Closed |
 
 </details>
 

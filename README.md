@@ -28,27 +28,27 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,876 open roles** at **2,417 companies** · **182 new in the last 24 hours** · 12,182 company career sites watched · updated hourly · last update Dec 16, 2026 11:35 PM ET
+**6,878 open roles** at **2,417 companies** · **184 new in the last 24 hours** · 12,182 company career sites watched · updated hourly · last update Dec 17, 2026 12:33 AM ET
 
-By level: Director 3722 · VP 1165 · Sr. Director 941 · Head 471 · C-level 192 · EVP/SVP 170 · ED 149 · MD 65
+By level: Director 3723 · VP 1166 · Sr. Director 941 · Head 471 · C-level 192 · EVP/SVP 170 · ED 149 · MD 65
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (182)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (184)](#new-in-the-last-24-hours)
 - [🤠 Houston area (202)](#houston-area)
 - [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (525)](#security-risk-technology)
-- [🧠 Data & AI (1680)](#data-ai)
+- [🧠 Data & AI (1682)](#data-ai)
 - [🚦 Reliability & Operations (492)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (623)](#cloud-infrastructure)
 - [🏛️ Architecture (197)](#architecture)
 - [🔄 Transformation & Delivery (848)](#transformation-delivery)
 - [🛠️ Engineering & Software (1847)](#engineering-software)
 - [📌 Other Senior Roles (464)](#other-senior-roles)
-- [🔒 Recently closed (1346)](#recently-closed)
-- Daily digests: [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md)
+- [🔒 Recently closed (1345)](#recently-closed)
+- Daily digests: [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -56,9 +56,11 @@ By level: Director 3722 · VP 1165 · Sr. Director 941 · Head 471 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| UnitedHealth Group ⭐ | 🆕 Vice President, Data Engineering | VP | Minnetonka, Minnesota, United States | $200K–$344K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/vice-president-data-engineering/34088/104704555760) |
+| UnitedHealth Group ⭐ | 🆕 Advisory Services Director - Databricks & Agentic AI Solution Architect - Remote | Director | Eden Prairie, Minnesota, United States +1 · Remote | $135K–$231K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/advisory-services-director-databricks-and-agentic-ai-solution-architect-remote/34088/104704555472) |
+| Iron Forge Development | 🆕 Chief Technology Officer | C-level | Palm Beach Gardens, FL, USA | $263K–$360K | 0d | [Apply](https://www.indeed.com/viewjob?jk=7ef2f54ff5e33bc2) |
 | Optum | 🆕 Vice President, Data Engineering | VP | Minnetonka, MN, USA | $200K–$344K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2405015&lang=en) |
 | Optum | 🆕 Advisory Services Director - Databricks & Agentic AI Solution Architect - Remote | Director | Eden Prairie, MN, USA | $135K–$231K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401320&lang=en) |
-| Iron Forge Development | 🆕 Chief Technology Officer | C-level | Palm Beach Gardens, FL, USA | $263K–$360K | 0d | [Apply](https://www.indeed.com/viewjob?jk=7ef2f54ff5e33bc2) |
 | EMD Serono | 🆕 Global Head of Innovation & Laboratory Technology | Head | Rockville, Maryland, United States |  | 0d | [Apply](https://careers.emdgroup.com/us/en/job/MQAEGZUS307268EXTERNALENUS) |
 | ENFRA | 🆕 VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 0d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Epicor Software | 🆕 Director of IT / Cloud Hosting | Director | Herndon, VA, USA | $163K–$277K | 0d | [Apply](https://epicorsoftware.wd5.myworkdayjobs.com/en-US/epicorjobs/job/US-Herndon/Director-of-IT---Cloud-Hosting_JR105880) |
@@ -71,8 +73,8 @@ By level: Director 3722 · VP 1165 · Sr. Director 941 · Head 471 · C-level 19
 | Marriott International ⭐ | 🆕 Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
 | Oracle | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
-| TrueScripts Management Services | 🆕 Director of Application Engineering | Director | Washington, IN, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738623/TrueScripts-Management-Services/Director-of-Application-Engineering?source=Indeed_Feed) |
 | AtkinsRéalis | 🆕 Oklahoma Roads & Highways Engineering Director | Director | Oklahoma City, OK, USA | $170K–$200K | 1d | [Apply](https://careers.atkinsrealis.com/fr-fr/jobs/oklahoma-roads-highways-engineering-director-r-172524) |
+| TrueScripts Management Services | 🆕 Director of Application Engineering | Director | Washington, IN, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738623/TrueScripts-Management-Services/Director-of-Application-Engineering?source=Indeed_Feed) |
 | Revolut | 🆕 Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
 | Fluor Corp. | 🆕 Director I, Architecture | Director | Greenville, SC, USA | $166K–$310K | 1d | [Apply](https://careers.fluor.com/careers/job/1099557707938) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Procure to Pay Systems Lead Senior Vice President | EVP/SVP | Heredia, 04, CR |  | 1d | [Apply](https://jobs.citi.com/job/heredia/procure-to-pay-systems-lead-senior-vice-president/287/104700283680) |
@@ -205,8 +207,8 @@ By level: Director 3722 · VP 1165 · Sr. Director 941 · Head 471 · C-level 19
 | AHOLD Delhaize | 🆕 Director, Quality Engineering | Director | Chicago, IL, USA | $160K–$240K | 1d | [Apply](https://aholddelhaizeusa.careerswithus.com/job/669037b7dc60a8004b1930c7/director-quality-engineering/Chicago-Illinois/aholddelhaizeapplyrms/571650_external_USA-IL-Chicago) |
 | Deloitte | 🆕 Director, Salesforce Delivery & Architecture | Director | Tampa, FL, USA | $151K–$311K | 1d | [Apply](https://ars2.equest.com/?response_id=14b78a974265fa54d88e34f3d948e27f) |
 | Rev.io | 🆕 Director of Engineering | Director | Remote, USA |  | 1d | [Apply](https://revio.applytojob.com/apply/PsrZTgAMAT/Director-Of-Engineering?source=INDE&~) |
-| Danaher ⭐ | 🆕 Sr Director, eCommerce and Digital Experience | Sr. Director | San Diego, California, United States +7 | $230K–$280K | 2d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/San-Diego-California-United-States/Sr-Director--eCommerce-and-Digital-Experience_R1323745) |
 | Ally Financial | 🆕 Director - Software Engineering | Director | Detroit, MI +1 |  | 2d | [Apply](https://ally.wd1.myworkdayjobs.com/Ally/job/Detroit-MI/Director---Software-Engineering_R2600959) |
+| Danaher ⭐ | 🆕 Sr Director, eCommerce and Digital Experience | Sr. Director | San Diego, California, United States +7 | $230K–$280K | 2d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/San-Diego-California-United-States/Sr-Director--eCommerce-and-Digital-Experience_R1323745) |
 | Sevita | 🆕 Program Management Program Director | Director | Evansville, IN, US |  | 2d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS809002EXTERNALENUS) |
 | Amherst | 🆕 Head of Security and Safety | Head | Folger Campus |  | 2d | [Apply](https://amherst.wd5.myworkdayjobs.com/en-US/FSL_Employment_Opportunities/job/Folger-Campus/Head-of-Security-and-Safety_JR7496) |
 | Morgan Stanley ⭐ | 🆕 Executive Director - Production Support | ED | 2 Locations |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Executive-Director---Production-Support_PT-JR047401) |
@@ -922,6 +924,8 @@ _275 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| UnitedHealth Group ⭐ | 🆕 Vice President, Data Engineering | VP | Minnetonka, Minnesota, United States | $200K–$344K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/vice-president-data-engineering/34088/104704555760) |
+| UnitedHealth Group ⭐ | 🆕 Advisory Services Director - Databricks & Agentic AI Solution Architect - Remote | Director | Eden Prairie, Minnesota, United States +1 · Remote | $135K–$231K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/advisory-services-director-databricks-and-agentic-ai-solution-architect-remote/34088/104704555472) |
 | Optum | 🆕 Vice President, Data Engineering | VP | Minnetonka, MN, USA | $200K–$344K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2405015&lang=en) |
 | Optum | 🆕 Advisory Services Director - Databricks & Agentic AI Solution Architect - Remote | Director | Eden Prairie, MN, USA | $135K–$231K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401320&lang=en) |
 | Fitch Group | 🆕 Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 0d | [Apply](https://careers.fitch.group/job/Chicago-Director%2C-AI-Native-Engineering-IL-60290/1467010533/) |
@@ -1170,10 +1174,8 @@ _275 older roles in this section are in data/roles.json on the `data` branch._
 | University of Notre Dame | Assistant Director, Events & Operations / Faith and AI Coordination Program (req 3743990017351467) | Director | Notre Dame, IN, us |  | 8d | [Apply](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017351467-assistant-director-events-operations-faith-and-ai-coordination-program) ⚡ |
 | State Street ⭐ | CDAIO AI Strategy & Product Management - Vice President | VP | 4 Locations |  | 8d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/CDAIO-AI-Strategy---Product-Management---Assistant-Vice-President_R-801292-1) |
 | Experian | Director, Agentic AI Credit Risk Analytics (req 744000166302290) | Director | United States, UNITED STATES, us |  | 8d | [Apply](https://jobs.smartrecruiters.com/Experian/744000166302290-director-agentic-ai-credit-risk-analytics) ⚡ |
-| AmSurg | Senior Director, Enterprise Data Platforms & AI | Sr. Director | Remote, USA |  | 8d | [Apply](https://recruiting.ultipro.com/AMS1004AMSRG/JobBoard/94a3d750-7693-4943-8b5d-0a9b17bb4e4f/OpportunityDetail?opportunityId=8765127c-bced-431b-83d8-7baf09a4fc31&postingId=9beff750-fa5d-4406-ae49-19130cf8c53f) |
-| NewsBreak | Founding Product Director, NDot AI | Director | Mountain View, California, United States | $235K–$345K | 8d | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735188006) ⚡ |
 
-_1430 older roles in this section are in data/roles.json on the `data` branch._
+_1432 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2167,8 +2169,8 @@ _598 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | 🆕 Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
 | Oracle | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
-| TrueScripts Management Services | 🆕 Director of Application Engineering | Director | Washington, IN, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738623/TrueScripts-Management-Services/Director-of-Application-Engineering?source=Indeed_Feed) |
 | AtkinsRéalis | 🆕 Oklahoma Roads & Highways Engineering Director | Director | Oklahoma City, OK, USA | $170K–$200K | 1d | [Apply](https://careers.atkinsrealis.com/fr-fr/jobs/oklahoma-roads-highways-engineering-director-r-172524) |
+| TrueScripts Management Services | 🆕 Director of Application Engineering | Director | Washington, IN, USA · Remote |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738623/TrueScripts-Management-Services/Director-of-Application-Engineering?source=Indeed_Feed) |
 | SecureBio | 🆕 Head of Lab Automation and Engineering | Head | Cambridge | $230K–$376K | 1d | [Apply](https://jobs.ashbyhq.com/securebio/06f3c460-45fb-42cf-9de3-99fc87793357) ⚡ [alt](https://jobs.ashbyhq.com/securebio/06f3c460-45fb-42cf-9de3-99fc87793357?utm_source=njJQGOg2Y5) |
 | Brown & Brown Insurance | 🆕 Senior Director, Engineering | Sr. Director | Plano, TX, USA |  | 1d | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/Careers/job/Plano-TX-USA/Senior-Director--Engineering_R26_0000004386) |
 | Diversified | 🆕 Director - ESS Project Engineering | Director | Remote, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/diversified/CANDIDATEPORTAL/jobs/21887) |

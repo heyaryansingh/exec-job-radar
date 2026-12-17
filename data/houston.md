@@ -1,12 +1,13 @@
 # 🤠 Senior technology roles in the Houston area
 
-204 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+205 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| STP | 🆕 IT Director | Director | Houston, TX, USA | $160K–$200K | 0d | [Apply](https://www.indeed.com/viewjob?jk=28925845814b69aa) |
 | Eohh | 🆕 Director of Security Services I- Community | Director | Houston, TX, United States |  | 0d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429516) |
 | Texas Children's Hospital | 🆕 Director of Security Services I- Community | Director | Houston, TX, United States |  | 0d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/429516) |
-| ENFRA | 🆕 VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 0d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| ENFRA | 🆕 VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 0d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) [alt](https://careers-enfra.icims.com/jobs/14124/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | DXP Enterprises | 🆕 Director - Enterprise Business Platforms | Director | Houston, TX, USA |  | 1d | [Apply](https://gen-h8e9up6aereglu3x-prd.inforcloudsuite.com/hcm/xmlhttp/shorturl.do?key=1PY) |
 | Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
 | advansappz | 🆕 Director of AI Transformation | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-transformation-at-advansappz-4501122599) |

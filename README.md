@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,868 open roles** at **2,414 companies** · **184 new in the last 24 hours** · 12,179 company career sites watched · updated hourly · last update Dec 16, 2026 08:47 PM ET
+**6,868 open roles** at **2,414 companies** · **182 new in the last 24 hours** · 12,182 company career sites watched · updated hourly · last update Dec 16, 2026 09:36 PM ET
 
-By level: Director 3719 · VP 1162 · Sr. Director 942 · Head 469 · C-level 191 · EVP/SVP 170 · ED 149 · MD 65
+By level: Director 3719 · VP 1163 · Sr. Director 940 · Head 470 · C-level 191 · EVP/SVP 170 · ED 149 · MD 65
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (184)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (182)](#new-in-the-last-24-hours)
 - [🤠 Houston area (202)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (525)](#security-risk-technology)
-- [🧠 Data & AI (1676)](#data-ai)
+- [🧠 Data & AI (1677)](#data-ai)
 - [🚦 Reliability & Operations (492)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (623)](#cloud-infrastructure)
 - [🏛️ Architecture (197)](#architecture)
-- [🔄 Transformation & Delivery (849)](#transformation-delivery)
-- [🛠️ Engineering & Software (1843)](#engineering-software)
+- [🔄 Transformation & Delivery (847)](#transformation-delivery)
+- [🛠️ Engineering & Software (1844)](#engineering-software)
 - [📌 Other Senior Roles (464)](#other-senior-roles)
-- [🔒 Recently closed (1343)](#recently-closed)
+- [🔒 Recently closed (1345)](#recently-closed)
 - Daily digests: [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md) · [12-10](data/daily/2026-12-10.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,19 +56,21 @@ By level: Director 3719 · VP 1162 · Sr. Director 942 · Head 469 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| United Site Services | 🆕 VP Enterprise Strategy & Transformation | VP | Meridian, ID, USA · Remote | $219K–$361K | 0d | [Apply](https://careers.unitedsiteservices.com/jobs/25045/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| EMD Serono | 🆕 Global Head of Innovation & Laboratory Technology | Head | Rockville, Maryland, United States |  | 0d | [Apply](https://careers.emdgroup.com/us/en/job/MQAEGZUS307268EXTERNALENUS) |
 | ENFRA | 🆕 VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 0d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| Southern Sports Medicine Partners | 🆕 VP of Technology & Business Transformation | VP | Tampa, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/87383D1CD86E8359C61A03B6ADF6CC3B/jobs/210612?source=Indeed) |
-| Viasat | 🆕 Senior Technical Director, Mission Connections & Cybersecurity | Director | Carlsbad, CA, USA | $226K–$420K | 0d | [Apply](https://careers.viasat.com/jobs/12326?lang=en-us) |
-| Information Technology Senior Management Forum | 🆕 Director, Full-Stack Engineer | Director | McLean, VA, USA | $245K–$307K | 0d | [Apply](https://jobs.itsmfleaders.org/job/e4j5d7/director-full-stack-engineer/mclean/va) |
 | Epicor Software | 🆕 Director of IT / Cloud Hosting | Director | Herndon, VA, USA | $163K–$277K | 0d | [Apply](https://epicorsoftware.wd5.myworkdayjobs.com/en-US/epicorjobs/job/US-Herndon/Director-of-IT---Cloud-Hosting_JR105880) |
 | Fitch Group | 🆕 Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 0d | [Apply](https://careers.fitch.group/job/Chicago-Director%2C-AI-Native-Engineering-IL-60290/1467010533/) |
 | FitchGroup | 🆕 Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 0d | [Apply](https://careers.hearst.com/jobs/director-ai-native-engineering-chicago-il-51097-jobs--information-technology--) |
+| Information Technology Senior Management Forum | 🆕 Director, Full-Stack Engineer | Director | McLean, VA, USA | $245K–$307K | 0d | [Apply](https://jobs.itsmfleaders.org/job/e4j5d7/director-full-stack-engineer/mclean/va) |
+| Southern Sports Medicine Partners | 🆕 VP of Technology & Business Transformation | VP | Tampa, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/87383D1CD86E8359C61A03B6ADF6CC3B/jobs/210612?source=Indeed) |
+| United Site Services | 🆕 VP Enterprise Strategy & Transformation | VP | Meridian, ID, USA · Remote | $219K–$361K | 0d | [Apply](https://careers.unitedsiteservices.com/jobs/25045/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Viasat | 🆕 Senior Technical Director, Mission Connections & Cybersecurity | Director | Carlsbad, CA, USA | $226K–$420K | 0d | [Apply](https://careers.viasat.com/jobs/12326?lang=en-us) |
 | Marriott International ⭐ | 🆕 Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
 | Oracle | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Procure to Pay Systems Lead Senior Vice President | EVP/SVP | Heredia, 04, CR |  | 1d | [Apply](https://jobs.citi.com/job/heredia/procure-to-pay-systems-lead-senior-vice-president/287/104700283680) |
+| Revolut | 🆕 Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
 | Fluor Corp. | 🆕 Director I, Architecture | Director | Greenville, SC, USA | $166K–$310K | 1d | [Apply](https://careers.fluor.com/careers/job/1099557707938) |
+| Citi (jobs.citi.com) ⭐ | 🆕 Procure to Pay Systems Lead Senior Vice President | EVP/SVP | Heredia, 04, CR |  | 1d | [Apply](https://jobs.citi.com/job/heredia/procure-to-pay-systems-lead-senior-vice-president/287/104700283680) |
 | Salesforce ⭐ | 🆕 Head of Technical Program Management - Slack | Head | California - San Francisco +3 | $229K–$349K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Head-of-Technical-Program-Management---Slack_JR371863-1) |
 | State Street ⭐ | 🆕 AI Orchestration Engineer, Vice President | VP | 8 Locations |  | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/AI-Orchestration-Engineer_R-794424) |
 | Sevita | 🆕 Director of Enterprise Architecture | Director | Remote, Remote, Remote |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS810455EXTERNALENUS) |
@@ -204,8 +206,6 @@ By level: Director 3719 · VP 1162 · Sr. Director 942 · Head 469 · C-level 19
 | The Hanover Insurance Group | 🆕 VP, Platform Engineering and Operations (HYBRID TO WORCESTER MA) | VP | Worcester, MA, USA | $194K–$245K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49591) |
 | The Hanover Insurance Group | 🆕 VP, Technology Planning and Value Enablement | VP | Worcester, MA, USA | $194K–$245K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49585) |
 | Throne Labs | 🆕 Director of Hardware Engineering | Director | Washington, DC, USA | $180K–$240K | 1d | [Apply](https://thronelabs.breezy.hr/p/56c9c4fe108c-director-of-hardware-engineering?source=indeed) |
-| WorkWave™ | 🆕 Sr Director, Digital Experience & Performance | Sr. Director | Holmdel, NJ | $175K–$200K | 1d | [Apply](https://jobs.lever.co/workwave/23a0c50d-81fd-4392-9045-def27c27918d) ⚡ |
-| WorkWave™ | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Dallas, TX · Remote | $255K–$300K | 1d | [Apply](https://jobs.lever.co/workwave/566ccba0-4a48-4446-82bb-d9f7ecce63f4) ⚡ |
 | Sevita | 🆕 Program Management Program Director | Director | Evansville, IN, US |  | 2d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS809002EXTERNALENUS) |
 | Amherst | 🆕 Head of Security and Safety | Head | Folger Campus |  | 2d | [Apply](https://amherst.wd5.myworkdayjobs.com/en-US/FSL_Employment_Opportunities/job/Folger-Campus/Head-of-Security-and-Safety_JR7496) |
 | Morgan Stanley ⭐ | 🆕 Executive Director - Production Support | ED | 2 Locations |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Executive-Director---Production-Support_PT-JR047401) |
@@ -229,8 +229,6 @@ By level: Director 3719 · VP 1162 · Sr. Director 942 · Head 469 · C-level 19
 | Genmab | 🆕 Director, AI GxP, Digital Quality | Director | Princeton, NJ, USA | $192K–$288K | 2d | [Apply](https://careers.genmab.com/global/en/job/R18955/Director-AI-GxP-Digital-Quality) |
 | Meta | 🆕 Partnerships Director, Systems Integrators | Director | Los Angeles, CA, USA | $242K–$296K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006WWfUAM&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1726856978909197%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D6e16be0f-f8a5-11f1-a6cb-c1ad2dcc3695%26rx_job%3Da1KiE0000006WWfUAM%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261216T040405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Jade Global | 🆕 Engagement Director – Transformation Programs | Director | San Jose, CA |  | 2d | [Apply](https://jadeglobal.wd5.myworkdayjobs.com/Jade_Careers/job/San-Jose-CA/Engagement-Director---Transformation-Programs_R-106867) |
-| Silvaco | 🆕 Senior Director, Technical Program Lead, Photonic Design Kits | Sr. Director | Remote - USA, CA, us | $200K–$300K | 2d | [Apply](https://jobs.smartrecruiters.com/Silvaco1/744000167321049-senior-director-technical-program-lead-photonic-design-kits-) ⚡ |
-| Edwards Lifesciences | 🆕 Senior Director Strategy, Advanced Innovation and Technology | Sr. Director | USA - California – Irvine | $209K–$296K | 2d | [Apply](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Director-Strategy--Advanced-Innovation-and-Technology_Req-53118) |
 | Universal Music Group | 🆕 Head of West Coast Label Services, Digital Creative | Head | Santa Monica, California |  | 3d | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Head-of-West-Coast-Label-Services--Digital-Creative_UMG-28423) |
 | Amazon ⭐ | 🆕 Director, Software Development, Core Software Platforms, ASBX | Director | Seattle, Washington, USA |  | 3d | [Apply](https://www.amazon.jobs/en/jobs/10617236/director-software-development-core-software-platforms-asbx) |
 | Butcher Power Products | 🆕 Information Technology Director 77365 | Director | Porter, Texas |  | 3d | [Apply](https://www.jobilize.com/job/us-tx-porter-information-technology-director-77365-butcher-power-products) |
@@ -925,6 +923,7 @@ _275 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Fitch Group | 🆕 Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 0d | [Apply](https://careers.fitch.group/job/Chicago-Director%2C-AI-Native-Engineering-IL-60290/1467010533/) |
 | FitchGroup | 🆕 Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 0d | [Apply](https://careers.hearst.com/jobs/director-ai-native-engineering-chicago-il-51097-jobs--information-technology--) |
+| Revolut | 🆕 Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
 | State Street ⭐ | 🆕 AI Orchestration Engineer, Vice President | VP | 8 Locations |  | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/AI-Orchestration-Engineer_R-794424) |
 | UnitedHealth Group ⭐ | 🆕 Director, Medicaid Data (T-MSIS) and Payment Model Implementation - Remote | Director | Reston, Virginia, United States +1 · Remote | $135K–$231K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/reston/director-medicaid-data-t-msis-and-payment-model-implementation-remote/34088/104698071920) |
 | UnitedHealth Group ⭐ | 🆕 Director AI or ML Engineering - Remote | Director | Minnetonka, Minnesota, United States +1 · Remote | $177K–$303K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/director-ai-or-ml-engineering-remote/34088/104698072288) |
@@ -1172,9 +1171,8 @@ _275 older roles in this section are in data/roles.json on the `data` branch._
 | Fidelity ⭐ | Vice President, Digital Assets Data Lead | VP | Boston, MA |  | 8d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Digital-Asset-Data-Lead_2132814-1) |
 | Protiviti | People & Change AI Workforce Enablement Director | Director | 3 Locations |  | 8d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/ProtivitiNA/job/NEW-YORK-CITY/People---Change-AI-Workforce-Enablement-Director_JR-262487) |
 | Horizon3 | Senior Director, Data Platform & Analytics | Sr. Director | US, Remote | $315K–$355K | 8d | [Apply](https://jobs.ashbyhq.com/horizon3ai/a09ac706-9482-48f3-adda-adacbf3a4a5c) ⚡ |
-| Capital One ⭐ | Director, Data Analysis (req R1007228) | Director | McLean, VA +1 | $230K–$263K | 8d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Data-Analysis_R1007228-1) |
 
-_1426 older roles in this section are in data/roles.json on the `data` branch._
+_1427 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1904,8 +1902,8 @@ _373 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| United Site Services | 🆕 VP Enterprise Strategy & Transformation | VP | Meridian, ID, USA · Remote | $219K–$361K | 0d | [Apply](https://careers.unitedsiteservices.com/jobs/25045/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Southern Sports Medicine Partners | 🆕 VP of Technology & Business Transformation | VP | Tampa, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/87383D1CD86E8359C61A03B6ADF6CC3B/jobs/210612?source=Indeed) |
+| United Site Services | 🆕 VP Enterprise Strategy & Transformation | VP | Meridian, ID, USA · Remote | $219K–$361K | 0d | [Apply](https://careers.unitedsiteservices.com/jobs/25045/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Salesforce ⭐ | 🆕 Head of Technical Program Management - Slack | Head | California - San Francisco +3 | $229K–$349K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Head-of-Technical-Program-Management---Slack_JR371863-1) |
 | Zip | 🆕 Managing Director, Enterprise Transformation Office - Retail and Hospitality | MD | Remote - US | $240K–$290K | 1d | [Apply](https://jobs.ashbyhq.com/zip/44cccf2b-42b1-43bd-bd96-f9a23d7da6b0) ⚡ |
 | Via Transportation Inc | 🆕 VP Transformation | VP | New York, NY, USA | $240K–$300K | 1d | [Apply](https://grnh.se/377kebe02us) |
@@ -1925,14 +1923,14 @@ _373 older roles in this section are in data/roles.json on the `data` branch._
 | Via | 🆕 VP Transformation | VP | New York City | $300K–$499K | 1d | [Apply](https://job-boards.greenhouse.io/via/jobs/8809522002) ⚡ |
 | DTCC ⭐ | 🆕 Asset Services Transformation Director | Director | Tampa, FL, United States |  | 1d | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215433) |
 | City and County of San Francisco | 🆕 CIS Program Director (1070) – SF Municipal Transportation Agency – (169423) | Director | San Francisco, CA, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017484376-cis-program-director-1070-sf-municipal-transportation-agency-169423-) ⚡ |
-| WorkWave™ | 🆕 Sr Director, Digital Experience & Performance | Sr. Director | Holmdel, NJ | $175K–$200K | 1d | [Apply](https://jobs.lever.co/workwave/23a0c50d-81fd-4392-9045-def27c27918d) ⚡ |
-| WorkWave™ | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Dallas, TX · Remote | $255K–$300K | 1d | [Apply](https://jobs.lever.co/workwave/566ccba0-4a48-4446-82bb-d9f7ecce63f4) ⚡ |
+| WorkWave™ | Sr Director, Digital Experience & Performance | Sr. Director | Holmdel, NJ | $175K–$200K | 1d | [Apply](https://jobs.lever.co/workwave/23a0c50d-81fd-4392-9045-def27c27918d) ⚡ |
+| WorkWave™ | Vice President of Engineering, Innovation Portfolio | VP | Dallas, TX · Remote | $255K–$300K | 1d | [Apply](https://jobs.lever.co/workwave/566ccba0-4a48-4446-82bb-d9f7ecce63f4) ⚡ |
 | Information Technology Senior Management Forum | Sr. Director, Technical Program Management - Card Tech | Sr. Director | McLean, VA, USA | $245K–$280K | 1d | [Apply](https://jobs.itsmfleaders.org/job/ysne2h/sr-director-technical-program-management-card-tech/mclean/va) |
 | Sevita | 🆕 Program Management Program Director | Director | Evansville, IN, US |  | 2d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS809002EXTERNALENUS) |
 | Draper | 🆕 Program Director 1 - Air Force and Missile Defense Strategic Systems | Director | 2 Locations |  | 2d | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Program-Director-1---Air-Force-and-Missile-Defense-Strategic-Systems_JR003226) |
 | Jade Global | 🆕 Engagement Director – Transformation Programs | Director | San Jose, CA |  | 2d | [Apply](https://jadeglobal.wd5.myworkdayjobs.com/Jade_Careers/job/San-Jose-CA/Engagement-Director---Transformation-Programs_R-106867) |
-| Silvaco | 🆕 Senior Director, Technical Program Lead, Photonic Design Kits | Sr. Director | Remote - USA, CA, us | $200K–$300K | 2d | [Apply](https://jobs.smartrecruiters.com/Silvaco1/744000167321049-senior-director-technical-program-lead-photonic-design-kits-) ⚡ |
-| Edwards Lifesciences | 🆕 Senior Director Strategy, Advanced Innovation and Technology | Sr. Director | USA - California – Irvine | $209K–$296K | 2d | [Apply](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Director-Strategy--Advanced-Innovation-and-Technology_Req-53118) |
+| Silvaco | Senior Director, Technical Program Lead, Photonic Design Kits | Sr. Director | Remote - USA, CA, us | $200K–$300K | 2d | [Apply](https://jobs.smartrecruiters.com/Silvaco1/744000167321049-senior-director-technical-program-lead-photonic-design-kits-) ⚡ |
+| Edwards Lifesciences | Senior Director Strategy, Advanced Innovation and Technology | Sr. Director | USA - California – Irvine | $209K–$296K | 2d | [Apply](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Director-Strategy--Advanced-Innovation-and-Technology_Req-53118) |
 | Silvaco | Senior Director, Technical Program Lead, Photonic Design Kits | Sr. Director | San Diego, CA, USA · Remote | $200K–$300K | 2d | [Apply](https://jobs.smartrecruiters.com/Silvaco1/744000167321088-senior-director-technical-program-lead-photonic-design-kits-) |
 | Freshworks | Director, Digital Experience (req 744000167316959) | Director | San Mateo, CA, us | $210K–$265K | 2d | [Apply](https://jobs.smartrecruiters.com/Freshworks/744000167316959-director-digital-experience) ⚡ |
 | Ciena | Director, M&A Integration and Transformation | Director | 3 Locations |  | 2d | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Remote-US/Director--M-A-Integration-and-Transformation_R032292) |
@@ -2089,7 +2087,7 @@ _373 older roles in this section are in data/roles.json on the `data` branch._
 | Gdit | Technical Service Delivery Director | Director | USA VA Falls Church |  | 12d | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/Technical-Service-Delivery-Director_RQ232526-1) |
 | Eeho | Director, Program Management | Director | United States | $146K–$306K | 12d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353081) |
 | Oracle | Director, Program Management | Director | United States | $146K–$306K | 12d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353081) |
-| Eeho | Senior Director, Technical Program Management (req 353082) | Sr. Director | Santa Clara, CA, United States | $170K–$355K | 12d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353082) |
+| Eeho | Senior Director, Technical Program Management (opening #2) | Sr. Director | Santa Clara, CA, United States | $170K–$355K | 12d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353082) |
 | Oracle | Senior Director, Technical Program Management (req 353082) | Sr. Director | Santa Clara, CA, United States | $170K–$355K | 12d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353082) |
 | City of New York | Director - Capital Program Engineering (req 3743990017267196) | Director | New York City, NY, us |  | 12d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267196-director-capital-program-engineering) ⚡ |
 | City of New York | Director - Capital Program Engineering (req 3743990017267216) | Director | New York City, NY, us |  | 12d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267216-director-capital-program-engineering) ⚡ |
@@ -2155,7 +2153,7 @@ _373 older roles in this section are in data/roles.json on the `data` branch._
 | Tulane University | Director - Digital Health | Director | New Orleans, LA, United States |  | 15d | [Apply](https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1818) |
 | SS&C Technologies | Sr. Director of Digital Assets/Tokenization - US PA27Q1DIGSALJH122 | Sr. Director | New York, NY +10 · Remote |  | 15d | [Apply](https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies/job/New-York-NY/Sr-Director-of-Digital-Assets-Tokenization---US-PA27Q1DIGSALJH122_R47489) |
 
-_599 older roles in this section are in data/roles.json on the `data` branch._
+_597 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2163,6 +2161,7 @@ _599 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| EMD Serono | 🆕 Global Head of Innovation & Laboratory Technology | Head | Rockville, Maryland, United States |  | 0d | [Apply](https://careers.emdgroup.com/us/en/job/MQAEGZUS307268EXTERNALENUS) |
 | Viasat | 🆕 Senior Technical Director, Mission Connections & Cybersecurity | Director | Carlsbad, CA, USA | $226K–$420K | 0d | [Apply](https://careers.viasat.com/jobs/12326?lang=en-us) |
 | Marriott International ⭐ | 🆕 Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | 🆕 Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
@@ -2412,9 +2411,8 @@ _599 older roles in this section are in data/roles.json on the `data` branch._
 | Northrop Grumman ⭐ | Engineering Director 1 | Director | United States-California-San Diego |  | 7d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Engineering-Director-1_R10263656) |
 | Ascending | Technology Director | Director | Raleigh, NC, USA |  | 7d | [Apply](https://ascendingdc.applytojob.com/apply/2Jm0Q102Zp/Technology-Director?source=INDE&~) |
 | Deloitte | Associate VP, Workplace Engineering | VP | Morristown, NJ, USA | $171K–$338K | 7d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
-| CVS Health (Phenom) ⭐ | Lead Director - IBM Software Asset Management and Licensing Governance | Director | Work at Home, Ohio, United States |  | 7d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1096927EXTERNALENUS) |
 
-_1593 older roles in this section are in data/roles.json on the `data` branch._
+_1594 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2683,6 +2681,8 @@ _214 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Oracle | 🔒 Senior Director, Technical Program Management (opening #2) | Sr. Director | Santa Clara, CA, United States | $170K–$355K | 31d | Closed |
+| Eeho | 🔒 Senior Director, Technical Program Management | Sr. Director | Santa Clara, CA, United States | $170K–$355K | 31d | Closed |
 | Red Cell Partners | 🔒 Director, Production and Infrastructure Engineering | Director | Seattle, WA (Preferred) or Remote (USA) |  | 52d | Closed |
 | Crusoe | 🔒 Director, Engineering | Director | San Francisco, CA - US +1 | $325K–$370K | 59d | Closed |
 | Amazon ⭐ | 🔒 Head of Series Photo Production, Photo Production | Head | Culver City, California, USA |  | 31d | Closed |
@@ -2981,8 +2981,6 @@ _214 older roles in this section are in data/roles.json on the `data` branch._
 | Confidential | 🔒 Executive Vice President, Strategic AI Services | EVP/SVP | Houston, Texas |  | 35d | Closed |
 | Confidential | 🔒 Chief Information Security Officer (CISO) | C-level | Gaithersburg, Maryland |  | 35d | Closed |
 | Confidential | 🔒 Vice President of Information Technology | VP | Sioux Falls, South Dakota |  | 35d | Closed |
-| Confidential | 🔒 Chief Technology Officer (CTO) | C-level | Halifax, North Carolina |  | 35d | Closed |
-| Confidential | 🔒 Vice President, Technology & Digital Product Delivery | VP | Denver, Colorado |  | 35d | Closed |
 
 </details>
 

@@ -12,7 +12,7 @@
 | HCA Houston Healthcare | 🆕 Division Director Simulation and Technology | Director | Houston, Texas |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=8f30d87ab72370dc) |
 | KPMG US | 🆕 Director, Cyber SecOps & Agentic Lead | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-secops-agentic-lead-at-kpmg-us-4501887128) |
 | DXP Enterprises | 🆕 Director - Enterprise Business Platforms | Director | Houston, TX, USA |  | 1d | [Apply](https://gen-h8e9up6aereglu3x-prd.inforcloudsuite.com/hcm/xmlhttp/shorturl.do?key=1PY) |
-| Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
+| Ampeers | Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
 | advansappz | Director of AI Transformation | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-transformation-at-advansappz-4501122599) |
 | Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
 | MLB - Houston Astros | 🆕 Director, Applications | Director | Houston, Texas |  | 2d | [Apply](https://us.trabajo.org/job-28646-d7f487b119c5e66d8391cc4685fc695f) |

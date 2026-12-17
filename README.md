@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,951 open roles** at **2,441 companies** · **202 new in the last 24 hours** · 12,184 company career sites watched · updated hourly · last update Dec 17, 2026 11:13 AM ET
+**6,950 open roles** at **2,441 companies** · **199 new in the last 24 hours** · 12,185 company career sites watched · updated hourly · last update Dec 17, 2026 12:03 PM ET
 
-By level: Director 3752 · VP 1180 · Sr. Director 952 · Head 481 · C-level 195 · EVP/SVP 174 · ED 150 · MD 66
+By level: Director 3753 · VP 1179 · Sr. Director 952 · Head 480 · C-level 195 · EVP/SVP 174 · ED 150 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (202)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (199)](#new-in-the-last-24-hours)
 - [🤠 Houston area (211)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (531)](#security-risk-technology)
-- [🧠 Data & AI (1701)](#data-ai)
+- [🧠 Data & AI (1700)](#data-ai)
 - [🚦 Reliability & Operations (495)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (630)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (629)](#cloud-infrastructure)
 - [🏛️ Architecture (199)](#architecture)
-- [🔄 Transformation & Delivery (858)](#transformation-delivery)
-- [🛠️ Engineering & Software (1870)](#engineering-software)
-- [📌 Other Senior Roles (464)](#other-senior-roles)
-- [🔒 Recently closed (1345)](#recently-closed)
+- [🔄 Transformation & Delivery (857)](#transformation-delivery)
+- [🛠️ Engineering & Software (1871)](#engineering-software)
+- [📌 Other Senior Roles (465)](#other-senior-roles)
+- [🔒 Recently closed (1350)](#recently-closed)
 - Daily digests: [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,19 +56,23 @@ By level: Director 3752 · VP 1180 · Sr. Director 952 · Head 481 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Citi (jobs.citi.com) ⭐ | 🆕 Developer Experience and DevOps Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/developer-experience-and-devops-lead-vice-president/287/104722408272) |
-| State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799082) | VP | Quincy, Massachusetts +3 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799082-2) |
-| State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799081) | VP | Quincy, Massachusetts +2 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799081-1) |
-| State Street ⭐ | 🆕 Cryptographic Platform Engineer, Vice President | VP | Quincy, Massachusetts +7 | $120K–$202K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer_R-795011-1) |
-| State Street ⭐ | 🆕 Cryptographic Platform Engineer, Vice President | VP | 9 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer--VP_R-795105-1) |
-| State Street ⭐ | 🆕 CDAIO AI Governance, Vice President | VP | 3 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/CDAIO-AI-Governance--Vice-President_R-801999-1) |
-| Cruxclimate | 🆕 VP, Industry Coverage & Advisory (Platform Transactions) (req ff437f8a-b653-440a-b126-) | VP | Remote (US) |  | 0d | [Apply](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) ⚡ |
+| Marvell ⭐ | 🆕 Application Engineering Director | Director | Santa Clara, CA |  | 0d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Application-Engineering-Director_2605768) |
+| Obsidian Therapeutics | 🆕 Director, Computer Systems Assurance | Director | Bedford, MA (HYBRID) | $200K–$250K | 0d | [Apply](https://job-boards.greenhouse.io/obsidiantherapeutics/jobs/6296323004) ⚡ |
+| Ejov | 🆕 Technical Director (Water / Wastewater) | Director | HARRISBURG, PA, United States |  | 0d | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29837) |
+| Hdpc | 🆕 GBM - Public Dept-Salt Lake City-Vice President-Software Engineering | VP | Salt Lake City, UT, United States |  | 0d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) |
+| Cruxclimate | 🆕 VP, Industry Coverage & Advisory (Platform Transactions) (opening #2) | VP | Remote (US) |  | 0d | [Apply](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) ⚡ |
+| Anduril | 🆕 Head of Operations, Software Platform | Head | Seattle, WA, USA | $220K–$292K | 0d | [Apply](https://grnh.se/953sc5927us) |
+| Blue Cross and Blue Shield of North Carolina | 🆕 VP, Business Operations & Technology CuraCor Group | VP | Durham, NC, USA |  | 0d | [Apply](https://bcbsnc.wd5.myworkdayjobs.com/en-US/BCBSNC/job/Hybrid-Flex---Durham/VP--Business-Operations---Technology-CuraCor-Group_RQ0019963) |
+| HLP Integration | 🆕 Head of Technology and Engineering | Head | Washington, DC, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=df70256c20922f14) |
 | Cyclic Materials Inc. | 🆕 Director Metallization Technology | Director | South Carolina |  | 0d | [Apply](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4517618009) ⚡ |
 | phData | 🆕 Director, Cyber Security | Director | US - Remote |  | 0d | [Apply](https://www.phdata.io/jobs?gh_jid=8498144) ⚡ |
 | WSP | 🆕 Senior Roadway Engineer/Technical Director | Director | El Paso, TX, United States |  | 0d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101446) |
-| Anduril | 🆕 Head of Operations, Software Platform | Head | Seattle, WA, USA | $220K–$292K | 0d | [Apply](https://grnh.se/953sc5927us) |
-| HLP Integration | 🆕 Head of Technology and Engineering | Head | Washington, DC, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=df70256c20922f14) |
-| Blue Cross and Blue Shield of North Carolina | 🆕 VP, Business Operations & Technology CuraCor Group | VP | Durham, NC, USA |  | 0d | [Apply](https://bcbsnc.wd5.myworkdayjobs.com/en-US/BCBSNC/job/Hybrid-Flex---Durham/VP--Business-Operations---Technology-CuraCor-Group_RQ0019963) |
+| Citi (jobs.citi.com) ⭐ | 🆕 Developer Experience and DevOps Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/developer-experience-and-devops-lead-vice-president/287/104722408272) |
+| State Street ⭐ | 🆕 Cryptographic Platform Engineer, Vice President | VP | Quincy, Massachusetts +7 | $120K–$202K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer_R-795011-1) |
+| State Street ⭐ | 🆕 Cryptographic Platform Engineer, Vice President | VP | 9 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer--VP_R-795105-1) |
+| State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799081) | VP | Quincy, Massachusetts +2 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799081-1) |
+| State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799082) | VP | Quincy, Massachusetts +3 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799082-2) |
+| State Street ⭐ | 🆕 CDAIO AI Governance, Vice President | VP | 3 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/CDAIO-AI-Governance--Vice-President_R-801999-1) |
 | Artefact | 🆕 Director, AI Applied Engineer | Director | Stationsplein 32, 3511 ED Utrecht |  | 0d | [Apply](https://job-boards.greenhouse.io/artefact/jobs/8990401002) ⚡ |
 | Cloudflare ⭐ | 🆕 Senior Director, Alliances, Cloud & Platform Partnerships | Sr. Director | Hybrid | $386K–$531K | 0d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8487897?gh_jid=8487897) ⚡ |
 | Cyclic Materials Inc. | 🆕 Director Spoke Technology | Director | Columbia, South Caroline | $180K–$200K | 0d | [Apply](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4534758009) ⚡ |
@@ -234,11 +238,6 @@ By level: Director 3752 · VP 1180 · Sr. Director 952 · Head 481 · C-level 19
 | PDI Technologies | 🆕 Senior Director of Engineering, Security Solutions (AI-First) | Sr. Director | Remote US |  | 1d | [Apply](https://jobs.lever.co/pditechnologies/bd15e7ac-b110-4f8d-b4bd-5152b031f504) ⚡ |
 | Capital One ⭐ | 🆕 Director, Demand Generation- Capital One Software (Remote) | Director | Richmond, VA +1 · Remote | $187K–$214K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Director--Demand-Generation--Capital-One-Software--Remote-_R999798-1) |
 | Leidos Holdings | 🆕 Chief Architect | C-level | Gaithersburg, MD +5 |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Gaithersburg-MD/Chief-Architect_R-00199337) |
-| Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
-| Anduril Industries | 🆕 Director of Production, Optics (opening #2) | Director | Waltham, Massachusetts, United States | $220K–$292K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5328567007?gh_jid=5328567007) ⚡ |
-| Kailera Therapeutics, Inc. | 🆕 Director, Real World Evidence (RWE) Data Science (opening #2) | Director | US-Remote | $204K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/kailera/jobs/5512609008) ⚡ |
-| American Express | 🆕 Director, Digital Product Mgmt - API Gateways, Managed File Transfer & Agentic Platforms - Enterprise Architecture | Director | Phoenix, AZ, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017974) |
-| BNY ⭐ | 🆕 Senior Vice President, POM Technical Product Management (req 84903) | EVP/SVP | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84903) |
 | Bristolmyerssquibb | 🆕 Executive Director, Head of AI & Data Strategy | ED | San Diego - CA - US +1 | $290K–$351K | 2d | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/San-Diego---CA---US/Executive-Director--Head-of-AI---Data-Strategy_R1609567-1) |
 | Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
 | Cvent | 🆕 🔁 Senior Director / Vice President, Customer Services Strategy & Transformation | VP | Tysons, Virginia |  | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-vice-president-customer-services-strategy-transformation-at-cvent-4472332117) |
@@ -253,11 +252,9 @@ By level: Director 3752 · VP 1180 · Sr. Director 952 · Head 481 · C-level 19
 | Amherst | 🆕 Head of Security and Safety | Head | Folger Campus |  | 2d | [Apply](https://amherst.wd5.myworkdayjobs.com/en-US/FSL_Employment_Opportunities/job/Folger-Campus/Head-of-Security-and-Safety_JR7496) |
 | Morgan Stanley ⭐ | 🆕 Executive Director - Production Support | ED | 2 Locations |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Executive-Director---Production-Support_PT-JR047401) |
 | Draper | 🆕 Program Director 1 - Air Force and Missile Defense Strategic Systems | Director | 2 Locations |  | 2d | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Program-Director-1---Air-Force-and-Missile-Defense-Strategic-Systems_JR003226) |
-| Morgan Stanley ⭐ | 🆕 Senior Software Engineer – Network Observability - Vice President | VP | New York, New York, United States of Ameri |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Senior-Software-Engineer---Network-Observability---Vice-President_PT-JR047657) |
 | Butcher Power Products | 🆕 Information Technology Director 77587 | Director | South Houston, Texas |  | 3d | [Apply](https://www.jobilize.com/job/us-tx-south-houston-information-technology-director-77587-butcher) |
 | Elite Technology | 🆕 Vice President, Enterprise Data and Financial Operations | VP | US - Remote |  | 3d | [Apply](https://job-boards.greenhouse.io/elitetechnology/jobs/5510307008) ⚡ |
 | Universal Music Group | 🆕 Head of West Coast Label Services, Digital Creative | Head | Santa Monica, California |  | 3d | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Head-of-West-Coast-Label-Services--Digital-Creative_UMG-28423) |
-| Amazon ⭐ | 🆕 Director, Software Development, Core Software Platforms, ASBX | Director | Seattle, Washington, USA |  | 3d | [Apply](https://www.amazon.jobs/en/jobs/10617236/director-software-development-core-software-platforms-asbx) |
 
 <a name="houston-area"></a>
 
@@ -275,7 +272,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | HCA Houston Healthcare | 🆕 Division Director Simulation and Technology | Director | Houston, Texas |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=8f30d87ab72370dc) |
 | KPMG US | 🆕 Director, Cyber SecOps & Agentic Lead | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-secops-agentic-lead-at-kpmg-us-4501887128) |
 | DXP Enterprises | 🆕 Director - Enterprise Business Platforms | Director | Houston, TX, USA |  | 1d | [Apply](https://gen-h8e9up6aereglu3x-prd.inforcloudsuite.com/hcm/xmlhttp/shorturl.do?key=1PY) |
-| Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
+| Ampeers | Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
 | advansappz | Director of AI Transformation | Director | Houston, Texas |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-of-ai-transformation-at-advansappz-4501122599) |
 | Confidential | 🆕 Vice President of Engineering, Innovation Portfolio | VP | Houston, Texas |  | 2d | [Apply](https://www.recruit.net/job/vice-president-engineering-innovation-portfolio-jobs/119DD9407DACD73E) |
 | MLB - Houston Astros | 🆕 Director, Applications | Director | Houston, Texas |  | 2d | [Apply](https://us.trabajo.org/job-28646-d7f487b119c5e66d8391cc4685fc695f) |
@@ -954,8 +951,8 @@ _281 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799082) | VP | Quincy, Massachusetts +3 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799082-2) |
 | State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799081) | VP | Quincy, Massachusetts +2 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799081-1) |
+| State Street ⭐ | 🆕 Agentic AI Engineer, Vice President (req R-799082) | VP | Quincy, Massachusetts +3 | $120K–$218K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799082-2) |
 | State Street ⭐ | 🆕 CDAIO AI Governance, Vice President | VP | 3 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/CDAIO-AI-Governance--Vice-President_R-801999-1) |
 | Artefact | 🆕 Director, AI Applied Engineer | Director | Stationsplein 32, 3511 ED Utrecht |  | 0d | [Apply](https://job-boards.greenhouse.io/artefact/jobs/8990401002) ⚡ |
 | U.S. Bank | 🆕 Senior Director, Gateway Consolidation & AI/Automation Delivery | Sr. Director | 2 Locations |  | 0d | [Apply](https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Atlanta-GA/Senior-Director--Gateway-Consolidation---AI-Automation-Delivery_2026-0038703-1) |
@@ -995,7 +992,7 @@ _281 older roles in this section are in data/roles.json on the `data` branch._
 | Sciens Building Solutions | 🆕 Director of Data & Analytics | Director | TX - State-wide Remote |  | 1d | [Apply](https://sciensbuildingsolutions.wd108.myworkdayjobs.com/sciens_external_careers/job/TX---State-wide-Remote/Director-of-Data---Analytics_R-101410) |
 | Infor | 🆕 Sr. Director, Product Management - AI | Sr. Director | Atlanta, GA, USA |  | 1d | [Apply](https://careers.infor.com/postings/ab18a277-7f48-435c-b8a7-f6039894866d?utm_medium=job_board&utm_source=indeed) |
 | Infor | 🆕 Sr. Director, Product Management -Data Platform & Agentic Data Intelligence | Sr. Director | Atlanta, GA, USA |  | 1d | [Apply](https://careers.infor.com/postings/9dc57d05-23dc-412e-ae0a-324b0940fe35?utm_medium=job_board&utm_source=indeed) |
-| Kailera Therapeutics, Inc. | 🆕 Director, Real World Evidence (RWE) Data Science (opening #2) | Director | US-Remote | $204K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/kailera/jobs/5512609008) ⚡ |
+| Kailera Therapeutics, Inc. | Director, Real World Evidence (RWE) Data Science (opening #2) | Director | US-Remote | $204K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/kailera/jobs/5512609008) ⚡ |
 | Alvarez & Marsal | Head of AI Architecture & Engineering | Head | Tampa, FL, USA | $275K–$350K | 1d | [Apply](https://careers.alvarezandmarsal.com/en/jobs/18582670-lead-of-ai-architecture-and-engineering?tm_job=202605770-OTHLOC-CF2bYfwA&tm_event=view&tm_company=47710) |
 | BD | Director, Commercial Data & AI Enablement | Director | Vernon Hills, IL, USA | $167K–$267K | 1d | [Apply](https://jobs.bd.com/en/job/vernon-hills/director-commercial-data-and-ai-enablement/159/104665572480) |
 | Walmart Global Tech ⭐ | Director, Data Science | Director | IN KA BANGALORE Home Office Building 10 |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Director--Data-Science_R-2728016-1) |
@@ -1205,7 +1202,7 @@ _281 older roles in this section are in data/roles.json on the `data` branch._
 | Exelixis | Director, Engineering - AI and Agentic (Drug Development) | Director | Alameda, CA |  | 8d | [Apply](https://exelixis.wd1.myworkdayjobs.com/en-US/Exel/job/Alameda-CA/Director--Engineering---AI-and-Agentic--Drug-Development-_JR7266) |
 | Wolters Kluwer | Director, Product Strategy & Transformation (IC/Hands-On Product & AI Leader) - Remote R0061853 | Director | USA-CA-Remote |  | 8d | [Apply](https://wk.wd3.myworkdayjobs.com/External/job/USA-CA-Remote/Director--Product-Strategy---Transformation--IC-Hands-On-Product---AI-Leader----Remote-R0061853_R0061853) |
 
-_1451 older roles in this section are in data/roles.json on the `data` branch._
+_1450 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1225,12 +1222,12 @@ _1451 older roles in this section are in data/roles.json on the `data` branch._
 | Merck | 🆕 Director, FLEx Sterile Production Lead | Director | Rahway, New Jersey, United States of Ameri |  | 1d | [Apply](https://jobs.merck.com/us/en/job/MERCUSR432338ENUS) |
 | Slate Auto | 🆕 Sr Director of IT Operations | Sr. Director | Remote AZ |  | 1d | [Apply](https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-AZ/Sr-Director-of-IT-Operations_JR101788-1) |
 | Anduril Industries | 🆕 Head of Production, EW (opening #2) | Head | Irvine, California, United States | $260K–$345K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5328873007?gh_jid=5328873007) ⚡ |
-| Anduril Industries | 🆕 Director of Production, Optics (opening #2) | Director | Waltham, Massachusetts, United States | $220K–$292K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5328567007?gh_jid=5328567007) ⚡ |
+| Anduril Industries | Director of Production, Optics (opening #2) | Director | Waltham, Massachusetts, United States | $220K–$292K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5328567007?gh_jid=5328567007) ⚡ |
 | Confidential | Vice President, Technology Infrastructure & Operations | VP | Palm Beach Gardens, Florida |  | 1d | [Apply](https://www.recruit.net/job/vice-president-technology-infrastructure-operations-jobs/91E66BCFA92D316F) |
 | The Hanover Insurance Group | VP, Platform Engineering and Operations (HYBRID TO WORCESTER MA) | VP | Worcester, MA, USA | $194K–$245K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49591) |
 | Chugach Government Solutions | Infrastructure & Operations (I&O) Director | Director | Huntsville, AL, USA |  | 1d | [Apply](https://careers.chugachgov.com/jobs/13400/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Morgan Stanley ⭐ | 🆕 Executive Director - Production Support | ED | 2 Locations |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Executive-Director---Production-Support_PT-JR047401) |
-| Morgan Stanley ⭐ | 🆕 Senior Software Engineer – Network Observability - Vice President | VP | New York, New York, United States of Ameri |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Senior-Software-Engineer---Network-Observability---Vice-President_PT-JR047657) |
+| Morgan Stanley ⭐ | Senior Software Engineer – Network Observability - Vice President | VP | New York, New York, United States of Ameri |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Senior-Software-Engineer---Network-Observability---Vice-President_PT-JR047657) |
 | Western Governors University | Vice President, Business Transformation and Corporate Operations | VP | Salt Lake City, UT |  | 2d | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Vice-President--Business-Transformation-and-Corporate-Operations_JR-026902) |
 | CVS Health (Phenom) ⭐ | Lead Director- Software Development Engineering- Governance & Operations | Director | Work at Home, Connecticut, United States |  | 2d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1128573EXTERNALENUS) |
 | CVS Health ⭐ | Lead Director- Software Development Engineering- Governance & Operations | Director | CT - Work from home |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director--Software-Development-Engineering--Governance---Operations_R1128573) |
@@ -1472,10 +1469,10 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Cruxclimate | 🆕 VP, Industry Coverage & Advisory (Platform Transactions) (opening #2) | VP | Remote (US) |  | 0d | [Apply](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) ⚡ |
 | Citi (jobs.citi.com) ⭐ | 🆕 Developer Experience and DevOps Lead - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/developer-experience-and-devops-lead-vice-president/287/104722408272) |
 | State Street ⭐ | 🆕 Cryptographic Platform Engineer, Vice President | VP | Quincy, Massachusetts +7 | $120K–$202K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer_R-795011-1) |
 | State Street ⭐ | 🆕 Cryptographic Platform Engineer, Vice President | VP | 9 Locations |  | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer--VP_R-795105-1) |
-| Cruxclimate | 🆕 VP, Industry Coverage & Advisory (Platform Transactions) (req ff437f8a-b653-440a-b126-) | VP | Remote (US) |  | 0d | [Apply](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) ⚡ |
 | Cloudflare ⭐ | 🆕 Senior Director, Alliances, Cloud & Platform Partnerships | Sr. Director | Hybrid | $386K–$531K | 0d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8487897?gh_jid=8487897) ⚡ |
 | City of New York | 🆕 Director, IT Infrastructure (req 3743990017504726) | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504726-director-it-infrastructure) ⚡ |
 | Epicor Software | 🆕 Director of IT / Cloud Hosting | Director | Herndon, VA, USA | $163K–$277K | 0d | [Apply](https://epicorsoftware.wd5.myworkdayjobs.com/en-US/epicorjobs/job/US-Herndon/Director-of-IT---Cloud-Hosting_JR105880) |
@@ -1488,7 +1485,7 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 | Triangle Decon Services Inc | 🆕 Project Director - Rail & Transit Infrastructure | Director | Los Angeles, CA, USA | $200K–$260K | 1d | [Apply](https://triangle-decon-services-inc.careerplug.com/j/038h8jb) |
 | Tory Burch | 🆕 Director, Network Technologies | Director | Jersey City, NJ |  | 1d | [Apply](https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/Jersey-City-NJ/Director--Network-Technologies_R0030317) [alt](https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/Jersey-City-NJ/Director--Network-Technologies_R0030317) |
 | Braintrust | 🆕 Director of Engineering, Infrastructure | Director | San Francisco +2 |  | 1d | [Apply](https://jobs.ashbyhq.com/Braintrust/37f450b5-5327-4bb1-9ace-fe29d4dda77c) ⚡ |
-| American Express | 🆕 Director, Digital Product Mgmt - API Gateways, Managed File Transfer & Agentic Platforms - Enterprise Architecture | Director | Phoenix, AZ, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017974) |
+| American Express | Director, Digital Product Mgmt - API Gateways, Managed File Transfer & Agentic Platforms - Enterprise Architecture | Director | Phoenix, AZ, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017974) |
 | Citi (jobs.citi.com) ⭐ | Senior IAM Infrastructure Engineer - Vice President | VP | Chennai, TN, IN |  | 1d | [Apply](https://jobs.citi.com/job/chennai/senior-iam-infrastructure-engineer-vice-president/287/104681036928) |
 | City of New York | Director, IT Infrastructure (req 3743990017477006) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477006-director-it-infrastructure) ⚡ |
 | Municipal Credit Union | Vice President, IT Infrastructure & Tech. | VP | New York, NY, USA | $158K–$251K | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e42f39d-de20-4d17-962a-020eabf942fe&ccId=19000101_000001&jobId=569256&source=IN&lang=en_US) |
@@ -1510,7 +1507,7 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Senior Director, Core Infrastructure Engineering, VCN Dataplane | Sr. Director | Seattle, WA, United States | $194K–$414K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354076) |
 | IFB Solutions | Director of IT Infrastructure & Accessibility | Director | Winston-Salem, NC, USA |  | 2d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/8B43E6E34C5D5C9AA3D07BB04DBEB909/jobs/258177?source=Indeed) |
 | FA Euqk Saasfaprod1 | Head of Infrastructure Estate Management | Head | United Arab Emirates |  | 2d | [Apply](https://fa-euqk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260001005) |
-| Amazon ⭐ | 🆕 Director, Software Development, Core Software Platforms, ASBX | Director | Seattle, Washington, USA |  | 3d | [Apply](https://www.amazon.jobs/en/jobs/10617236/director-software-development-core-software-platforms-asbx) |
+| Amazon ⭐ | Director, Software Development, Core Software Platforms, ASBX | Director | Seattle, Washington, USA |  | 3d | [Apply](https://www.amazon.jobs/en/jobs/10617236/director-software-development-core-software-platforms-asbx) |
 | Cisco | Director, Product Management (Cisco Cloud Control) | Director | 2 Locations |  | 3d | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Director--Product-Management--Cisco-Cloud-Control-_2033071-1) |
 | Cisco | Senior Director, Product Management (Cisco Cloud Control) | Sr. Director | San Jose, California, US |  | 3d | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Senior-Director--Product-Management--Cisco-Cloud-Control-_2033072) |
 | NASA - National Aeronautics and Space Administration | Director, Space Transportation/Infrastructure Advance Technology Office | Director | Houston, Texas |  | 3d | [Apply](https://www.linkedin.com/jobs/view/director-space-transportation-infrastructure-advance-technology-office-at-nasa-national-aeronautics-and-space-administration-4499945424) |
@@ -1552,7 +1549,6 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 | Mizuho ⭐ | Investment & Corporate Banking – Energy - Oil & Gas and Energy Infrastructure, Investment Banking Vice President (Houston, TX) | VP | Houston, TX |  | 6d | [Apply](https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/Houston-TX/Investment---Corporate-Banking---Energy---Oil---Gas-and-Energy-Infrastructure--Investment-Banking-Vice-President--Houston--TX-_R7598) |
 | NVIDIA ⭐ | Director, DevOps Engineering | Director | 3 Locations |  | 6d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--DevOps-Engineering_JR2031459-1) |
 | Cencora | Director, Network Engineering M&A | Director | Conshohocken, Pennsylvania, United States  |  | 6d | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2614637EXTERNALENUS) |
-| Cruxclimate | VP, Industry Coverage & Advisory (Platform Transactions) (req fda98d79-1565-417c-9393-) | VP | Remote (US) |  | 6d | [Apply](https://jobs.ashbyhq.com/cruxclimate/fda98d79-1565-417c-9393-14c93593f14a) ⚡ |
 | DTCC ⭐ | Platform Engineering Director | Director | Dallas, TX, United States |  | 6d | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215373) |
 | Jobgether | Director, Platform Systems | Director | US · Remote |  | 6d | [Apply](https://jobs.lever.co/jobgether/90ddc68a-ced1-4b62-9c09-90e02b9061c6) ⚡ |
 | Ziply Fiber | Director, Platforms | Director | Remote, USA | $178K–$235K | 6d | [Apply](https://recruit.zoho.com/recruit/ViewJob.na?digest=v99BPG@eYIVjsJpctoJLYliY7B8wg4vDSLDe2JV@mYo-&embedsource=Indeed) |
@@ -1722,8 +1718,9 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 | Barclays | Platform Engineer - VP | VP | Hanover, New Jersey |  | 17d | [Apply](https://search.jobs.barclays/job/whippany/platform-engineer-vp/13015/104013322032) |
 | Optiv | Practice Director - Infrastructure & SOC - Optiv Consulting / Remote, USA | Director | 2 Locations |  | 17d | [Apply](https://optiv.wd5.myworkdayjobs.com/en-US/Optiv_Careers/job/Wilmington-Delaware/Practice-Director---Infrastructure---SOC---Optiv-Consulting---Remote--USA_2026-14209) |
 | Southwest Water | Director, IT Infrastructure and Operational Technology | Director | Houston, Texas |  | 17d | [Apply](https://davidcareers.com/jobs/7ebde42e875512993bfed040) |
+| University of Miami | Executive Director, Network & Telecommunications | ED | Miami, FL |  | 17d | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Executive-Director--Network---Telecommunications_R100095359) |
 
-_380 older roles in this section are in data/roles.json on the `data` branch._
+_379 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -2188,7 +2185,7 @@ _380 older roles in this section are in data/roles.json on the `data` branch._
 | Gregory Poole Equipment Company | Vice President of IT and Digital Services | VP | Raleigh, NC, USA |  | 14d | [Apply](https://jobs.dayforcehcm.com/en-US/gpec/CANDIDATEPORTAL/jobs/15901) |
 | Sevita | Program Management Program Director _2754 | Director | Columbus, IN, US |  | 15d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS801248EXTERNALENUS) |
 
-_608 older roles in this section are in data/roles.json on the `data` branch._
+_607 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2196,9 +2193,12 @@ _608 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marvell ⭐ | 🆕 Application Engineering Director | Director | Santa Clara, CA |  | 0d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Application-Engineering-Director_2605768) |
+| Ejov | 🆕 Technical Director (Water / Wastewater) | Director | HARRISBURG, PA, United States |  | 0d | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29837) |
+| Hdpc | 🆕 GBM - Public Dept-Salt Lake City-Vice President-Software Engineering | VP | Salt Lake City, UT, United States |  | 0d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) |
+| HLP Integration | 🆕 Head of Technology and Engineering | Head | Washington, DC, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=df70256c20922f14) |
 | Cyclic Materials Inc. | 🆕 Director Metallization Technology | Director | South Carolina |  | 0d | [Apply](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4517618009) ⚡ |
 | WSP | 🆕 Senior Roadway Engineer/Technical Director | Director | El Paso, TX, United States |  | 0d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101446) |
-| HLP Integration | 🆕 Head of Technology and Engineering | Head | Washington, DC, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=df70256c20922f14) |
 | Cyclic Materials Inc. | 🆕 Director Spoke Technology | Director | Columbia, South Caroline | $180K–$200K | 0d | [Apply](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4534758009) ⚡ |
 | OneStream | 🆕 Senior Director, Technology Alliances | Sr. Director | United States | $199K–$259K | 0d | [Apply](https://job-boards.greenhouse.io/onestream/jobs/4555002009) ⚡ |
 | Citi (jobs.citi.com) ⭐ | 🆕 Application Developer Senior Lead - Senior Vice President | EVP/SVP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/application-developer-senior-lead-senior-vice-president/287/104716272656) |
@@ -2245,8 +2245,8 @@ _608 older roles in this section are in data/roles.json on the `data` branch._
 | WORTHINGTON STEEL | 🆕 Director of Engineering | Director | Chicago, IL, USA | $194K–$247K | 1d | [Apply](https://cbdt.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/43329) |
 | Cloudflare ⭐ | 🆕 Engineering Director, Deploy at Scale | Director | Hybrid | $286K–$393K | 1d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8474725?gh_jid=8474725) ⚡ |
 | Capital One ⭐ | 🆕 Director, Demand Generation- Capital One Software (Remote) | Director | Richmond, VA +1 · Remote | $187K–$214K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Director--Demand-Generation--Capital-One-Software--Remote-_R999798-1) |
-| Ampeers | 🆕 Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
-| BNY ⭐ | 🆕 Senior Vice President, POM Technical Product Management (req 84903) | EVP/SVP | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84903) |
+| Ampeers | Director of Equipment Engineering | Director | Houston |  | 1d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
+| BNY ⭐ | Senior Vice President, POM Technical Product Management (req 84903) | EVP/SVP | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84903) |
 | Cbdt | Director of Engineering | Director | Chicago, IL, United States | $194K–$247K | 1d | [Apply](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WorthingtonSteelCareers/job/43329) |
 | JPMorgan Chase ⭐ | Executive Director - Technology Risk & Controls (IAM) | ED | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790386) |
 | Butterflymx | Director of IT | Director | US Remote | $190K–$210K | 1d | [Apply](https://jobs.ashbyhq.com/butterflymx/1e462e63-b600-483d-a868-84cceba39647) ⚡ |
@@ -2443,11 +2443,8 @@ _608 older roles in this section are in data/roles.json on the `data` branch._
 | Avature | Director, Technical Solution Manager | Director | New York, NY, USA · Remote | $162K–$349K | 6d | [Apply](https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=13095&source=Indeed) |
 | CompuGroup Medical | Area Vice President Enterprise Engineering (m/f/d) | VP | 2 Locations |  | 6d | [Apply](https://cgm.wd3.myworkdayjobs.com/en-US/cgm/job/Koblenz/Area-Vice-President-Enterprise-Development--m-f-d-_JR108956) |
 | Oregon Tool | Director Global Technology, Business Solutions | Director | Portland, OR, USA | $210K–$240K | 6d | [Apply](https://career4.successfactors.com/career?company=Blount&career_ns=job_listing&career_job_req_id=29309&lang=en_US&jobPipeline=Indeed) |
-| Haleon | Global Head of Packaging Design & Engineering | Head | 2 Locations |  | 7d | [Apply](https://gsknch.wd3.myworkdayjobs.com/en-US/GSKCareers/job/Berkeley-Heights-New-Jersey/Global-Head-of-Packaging-Design---Engineering_549302-1) |
-| Transamerica | Senior Director, IT Business Management | Sr. Director | New York, New York +3 |  | 7d | [Apply](https://transamerica.wd5.myworkdayjobs.com/US/job/New-York-New-York/Senior-Director--IT-Business-Management_R20063384) |
-| ABB | Director of Advanced Technology - MONM | Director | 3 Locations |  | 7d | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/External_Career_Page/job/USA-NC-Raleigh/Director-of-Advanced-Technology---MONM_JR00054342-1) |
 
-_1620 older roles in this section are in data/roles.json on the `data` branch._
+_1621 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2455,6 +2452,7 @@ _1620 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Obsidian Therapeutics | 🆕 Director, Computer Systems Assurance | Director | Bedford, MA (HYBRID) | $200K–$250K | 0d | [Apply](https://job-boards.greenhouse.io/obsidiantherapeutics/jobs/6296323004) ⚡ |
 | Structure Health | 🆕 VP Developer Experience | VP | Remote, USA | $240K–$280K | 0d | [Apply](https://careers-cotiviti.icims.com/jobs/27353/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Information Technology Senior Management Forum | 🆕 Director, Full-Stack Engineer | Director | McLean, VA, USA | $245K–$307K | 0d | [Apply](https://jobs.itsmfleaders.org/job/e4j5d7/director-full-stack-engineer/mclean/va) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Procure to Pay Systems Lead Senior Vice President | EVP/SVP | Heredia, 04, CR |  | 1d | [Apply](https://jobs.citi.com/job/heredia/procure-to-pay-systems-lead-senior-vice-president/287/104700283680) |
@@ -2704,9 +2702,8 @@ _1620 older roles in this section are in data/roles.json on the `data` branch._
 | Cencora | Managing Director, CGT Health Systems Market Solutions | MD | Remote, Pennsylvania, United States of Ame |  | 30d | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2613263EXTERNALENUS) |
 | Capital One ⭐ | Staff Full-Stack Engineer (Director, IC) | Director | Riverwoods, IL +1 | $269K–$307K | 30d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Staff-Full-Stack-Engineer--Director--IC-_R1005954-1) |
 | JPMorgan Chase ⭐ | Assessments & Exercises Vice President | VP | Plano, TX, United States |  | 30d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805810) |
-| Capital One ⭐ | Director, Project Management - Brex Integration, Small Business Bank | Director | McLean, VA +1 | $206K–$235K | 30d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Project-Management---Brex-Integration--Small-Business-Bank_R1005955-1) |
 
-_214 older roles in this section are in data/roles.json on the `data` branch._
+_215 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2716,6 +2713,11 @@ _214 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| BNY ⭐ | 🔒 Vice President, Market Transformation & Innovation Hub – Digital Assets Partnerships | VP | New York, NY, United States |  | 72d | Closed |
+| AbbVie ⭐ | 🔒 Director, Engineering, Technical Expert Sterile Fill | Director | Durham, NC, us |  | 48d | Closed |
+| Ibpcjb | 🔒 Director of Labor Management Engineering | Director | United States · Remote |  | 31d | Closed |
+| Xplor Technologies | 🔒 Head of AI and ML | Head | Remote, OR, us |  | 42d | Closed |
+| Cruxclimate | 🔒 VP, Industry Coverage & Advisory (Platform Transactions) | VP | Remote (US) |  | 6d | Closed |
 | Marriott International ⭐ | 🔒 Assistant Director of Engineering | Director | Nashville, TN, United States |  | 2d | Closed |
 | Turnitin, Llc | 🔒 Vice President, Global People Operations & Transformation - Eastern or Central Timezone (USA Remote) | VP | Atlanta, GA, us · Remote |  | 2d | Closed |
 | Turnitin, Llc | 🔒 Vice President, Global People Operations & Transformation - Eastern or Central Timezone (USA Remote) | VP | Washington, DC, us · Remote |  | 2d | Closed |
@@ -3011,11 +3013,6 @@ _214 older roles in this section are in data/roles.json on the `data` branch._
 | PwC | 🔒 IT Audit Controls/SOX - Director | Director | Houston, TX, USA | $155K–$410K | 34d | Closed |
 | PwC | 🔒 Deal Data Technology & Analytics, Director | Director | Silicon Valley, CA, USA | $155K–$410K | 34d | Closed |
 | REACHX | 🔒 Associate / Vice President, Technology & Telecom M&A and Corporate Finance | VP | Remote, USA |  | 35d | Closed |
-| Shutterfly | 🔒 Senior Director, Enterprise Business Systems | Sr. Director | Fort Mill, SC, USA · Remote | $222K–$314K | 34d | Closed |
-| Shutterfly | 🔒 Senior Director, Enterprise Business Systems | Sr. Director | Plano, TX, USA · Remote | $222K–$314K | 34d | Closed |
-| Shutterfly | 🔒 Senior Director, Enterprise Business Systems | Sr. Director | Eden Prairie, MN, USA · Remote | $222K–$314K | 34d | Closed |
-| Shutterfly | 🔒 Senior Director, Enterprise Business Systems | Sr. Director | San Jose, CA, USA · Remote | $222K–$314K | 34d | Closed |
-| SouthPoint Financial Credit Union | 🔒 Vice President of Technology | VP | North Mankato, MN, USA | $110K–$207K | 34d | Closed [alt](https://us.trabajo.org/job-2283-b0cfb1ff6c3dfc4b524fd23a96e2449c) |
 
 </details>
 

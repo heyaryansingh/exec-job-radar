@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,928 open roles** at **2,436 companies** · **198 new in the last 24 hours** · 12,184 company career sites watched · updated hourly · last update Dec 17, 2026 08:14 AM ET
+**6,930 open roles** at **2,437 companies** · **201 new in the last 24 hours** · 12,184 company career sites watched · updated hourly · last update Dec 17, 2026 08:35 AM ET
 
-By level: Director 3746 · VP 1175 · Sr. Director 946 · Head 477 · C-level 195 · EVP/SVP 173 · ED 149 · MD 66
+By level: Director 3747 · VP 1174 · Sr. Director 948 · Head 477 · C-level 195 · EVP/SVP 173 · ED 149 · MD 66
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (198)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (201)](#new-in-the-last-24-hours)
 - [🤠 Houston area (211)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (530)](#security-risk-technology)
 - [🧠 Data & AI (1693)](#data-ai)
-- [🚦 Reliability & Operations (493)](#reliability-operations)
+- [🚦 Reliability & Operations (494)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (624)](#cloud-infrastructure)
-- [🏛️ Architecture (198)](#architecture)
+- [🏛️ Architecture (199)](#architecture)
 - [🔄 Transformation & Delivery (859)](#transformation-delivery)
-- [🛠️ Engineering & Software (1863)](#engineering-software)
-- [📌 Other Senior Roles (465)](#other-senior-roles)
-- [🔒 Recently closed (1347)](#recently-closed)
+- [🛠️ Engineering & Software (1864)](#engineering-software)
+- [📌 Other Senior Roles (464)](#other-senior-roles)
+- [🔒 Recently closed (1348)](#recently-closed)
 - Daily digests: [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,9 @@ By level: Director 3746 · VP 1175 · Sr. Director 946 · Head 477 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Walmart Global Tech ⭐ | 🆕 Senior Director, Software Engineering | Sr. Director | IN KA BANGALORE Home Office PTPP1 |  | 0d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior-Director--Software-Engineering_R-2732520-1) |
+| GSK | 🆕 Enterprise Architecture - Sr. Director, Solution Architect | Sr. Director | Philadelphia, Pennsylvania, United States  |  | 0d | [Apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB449209EXTERNALENGB) |
+| CNA National Warranty Corporation | 🆕 IT Infrastructure and Operations Director | Director | Scottsdale, AZ, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b9ef6cee-613c-4868-83cb-d375f74facaf&ccId=19000101_000001&jobId=586948&source=IN&lang=en_US) |
 | Elpixel | 🆕 Chief Technology Officer (CTO) – Artificial Intelligence (USA) | C-level | Remote | $275K–$350K | 0d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-cto-artificial-intelligence-usa--san-francisco--e3b5444244213b9369c7d2775d12763e8) |
 | Elpixel | 🆕 Remote AI Chief Technology Officer / Shape Product Strategy | C-level | Remote | $275K–$350K | 0d | [Apply](https://www.jobleads.com/us/job/remote-ai-chief-technology-officer-shape-product-strategy--san-francisco--e26a2ec634948f1fd687561d618b5baf8) |
 | Jobgether | 🆕 Managing Director, Enterprise Transformation Office - Retail and Hospitality | MD | US · Remote | $240K–$290K | 0d | [Apply](https://jobs.lever.co/jobgether/983d5024-35d5-42cb-957f-4bf72fdda40d) ⚡ |
@@ -1209,6 +1212,7 @@ _1443 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CNA National Warranty Corporation | 🆕 IT Infrastructure and Operations Director | Director | Scottsdale, AZ, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b9ef6cee-613c-4868-83cb-d375f74facaf&ccId=19000101_000001&jobId=586948&source=IN&lang=en_US) |
 | Riverbed Technology | 🆕 Senior Director, Global Technical Support | Sr. Director | Durham, NC, USA |  | 0d | [Apply](https://careers.riverbed.com/jobs/8607/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | BD | 🆕 Director, Quality Technical Operations | Director | Sandy, UT, USA |  | 1d | [Apply](https://jobs.bd.com/en/job/sandy/director-quality-technical-operations/159/104694496752) |
 | Brown & Brown Insurance | 🆕 Senior Director, IT Operations | Sr. Director | Plano, TX, USA |  | 1d | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/Careers/job/Plano-TX-USA/Senior-Director--IT-Operations_R26_0000004389) |
@@ -1458,9 +1462,8 @@ _1443 older roles in this section are in data/roles.json on the `data` branch._
 | AEG Worldwide | Director, Production Finances - Global Touring | Director | New York, NY |  | 27d | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8957159002) ⚡ |
 | Nshe | Director, Operations and Infrastructure in Stead, NV | Director | University of Nevada, Reno - Main Campus |  | 27d | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Director--Operations-and-Infrastructure-in-Stead--NV_R0154337) |
 | Insulet Corporation | Sr. Director, Engineering Operations | Sr. Director | Acton, Massachusetts |  | 27d | [Apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Sr-Director--Engineering-Operations_REQ-2026-19215) |
-| Optro | Director, Global People Transformation & Operations (Canada) | Director | Canada +1 · Remote | $164K–$226K | 27d | [Apply](https://jobs.ashbyhq.com/optro/d2d89d00-f580-4421-a409-f5a7b989ab2a) ⚡ |
 
-_243 older roles in this section are in data/roles.json on the `data` branch._
+_244 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -1727,6 +1730,7 @@ _374 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| GSK | 🆕 Enterprise Architecture - Sr. Director, Solution Architect | Sr. Director | Philadelphia, Pennsylvania, United States  |  | 0d | [Apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB449209EXTERNALENGB) |
 | EY | 🆕 Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 1d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
 | Fluor Corp. | 🆕 Director I, Architecture | Director | Greenville, SC, USA | $166K–$310K | 1d | [Apply](https://careers.fluor.com/careers/job/1099557707938) |
 | Sevita | 🆕 Director of Enterprise Architecture | Director | Remote, Remote, Remote |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS810455EXTERNALENUS) |
@@ -2191,6 +2195,7 @@ _609 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Walmart Global Tech ⭐ | 🆕 Senior Director, Software Engineering | Sr. Director | IN KA BANGALORE Home Office PTPP1 |  | 0d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior-Director--Software-Engineering_R-2732520-1) |
 | Henpen Corporation | 🆕 Director Of Defense Engineering | Director | Burlington, VT, USA | $225K | 0d | [Apply](https://lawshenpen.catsone.com/careers/103307-General/jobs/16882221-Director-Of-Defense-Engineering/?ref=Indeed) |
 | Hilton ⭐ | 🆕 Director of Engineering - Conrad Maldives Rangali Island | Director | Maldives |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235153) |
 | Boston Consulting Group | 🆕 IT Service Management Office Senior Director | Sr. Director | Boston, MA, USA | $186K–$217K | 0d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3493&rx_jobId=72554_1001&rx_url=https%3A%2F%2Fcareers.bcg.com%2Fglobal%2Fen%2Fjob%2FBCG1US72554EXTERNALENGLOBAL%2FIT-Service-Management-Office-Senior-Director%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D129838%26rx_id%3Dfe050cce-f9b2-11f1-8ef0-e7164532b62b%26rx_job%3D72554_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T080430Z%26rx_vp%3Dcpc%26utm_campaign%3Dglobal_other-jobs%26utm_medium%3Dglobal_organic%26utm_source%3Djobboard_indeed) |
@@ -2440,7 +2445,6 @@ _609 older roles in this section are in data/roles.json on the `data` branch._
 | Success Recruitments | Head of Information Technology | Head |  |  | 7d | [Apply](https://www.linkedin.com/jobs/view/head-of-information-technology-at-success-recruitments-4498729680) |
 | Fidelity ⭐ | Director, IT Project Management - Workplace Investing | Director | Durham, NC +1 |  | 7d | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Durham-NC/Director--IT-Project-Management---Workplace-Investing_2138498) |
 | Deloitte | Associate VP, Workplace Engineering | VP | Miami, FL, USA | $171K–$338K | 7d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
-| Deloitte | Associate VP, Workplace Engineering | VP | Atlanta, GA, USA | $171K–$338K | 7d | [Apply](https://deloitteus.avature.net/careers/InviteToApply?jobId=377721) |
 
 _1613 older roles in this section are in data/roles.json on the `data` branch._
 
@@ -2701,7 +2705,7 @@ _1613 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | Assessments & Exercises Vice President | VP | Plano, TX, United States |  | 30d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805810) |
 | Capital One ⭐ | Director, Project Management - Brex Integration, Small Business Bank | Director | McLean, VA +1 | $206K–$235K | 30d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Project-Management---Brex-Integration--Small-Business-Bank_R1005955-1) |
 
-_215 older roles in this section are in data/roles.json on the `data` branch._
+_214 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2711,6 +2715,7 @@ _215 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ClickHouse | 🔒 Regional VP, AMER Southeast | VP | Atlanta +1 | $350K–$400K | 59d | Closed |
 | FA Evax Saasfaprod1 | 🔒 Director of Engineering - Six Senses Kaplankaya | Director | Türkiye |  | 33d | Closed |
 | Marvell ⭐ | 🔒 Senior Director - Platform Engineering | Sr. Director | Santa Clara, CA |  | 62d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director, Project Program Management - Strategic Programs | Director | 7 Locations |  | 10d | Closed |
@@ -3010,7 +3015,6 @@ _215 older roles in this section are in data/roles.json on the `data` branch._
 | Wiley | 🔒 Director, Enterprise Cloud Infrastructure & Engineering | Director | Hoboken, NJ, USA | $145K–$213K | 35d | Closed |
 | Alera Group | 🔒 Senior Vice President of Technology | EVP/SVP | Remote, Oregon |  | 36d | Closed |
 | Blue Shield of CA | 🔒 VP, Product Security | VP | Houston, Texas | $250K–$360K | 36d | Closed |
-| Capgemini Invent | 🔒 frog, Director | Director | Houston, Texas | $180K–$270K | 35d | Closed |
 
 </details>
 

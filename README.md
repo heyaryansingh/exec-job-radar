@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,035 open roles** at **2,459 companies** · **198 new in the last 24 hours** · 12,197 company career sites watched · updated hourly · last update Dec 18, 2026 01:13 PM ET
+**7,045 open roles** at **2,466 companies** · **192 new in the last 24 hours** · 12,197 company career sites watched · updated hourly · last update Dec 18, 2026 02:13 PM ET
 
-By level: Director 3805 · VP 1204 · Sr. Director 954 · Head 486 · C-level 198 · EVP/SVP 172 · ED 148 · MD 67
+By level: Director 3812 · VP 1204 · Sr. Director 955 · Head 488 · C-level 198 · EVP/SVP 172 · ED 148 · MD 67
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (198)](#new-in-the-last-24-hours)
-- [🤠 Houston area (214)](#houston-area)
+- [🆕 New in the last 24 hours (192)](#new-in-the-last-24-hours)
+- [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (545)](#security-risk-technology)
-- [🧠 Data & AI (1722)](#data-ai)
+- [🛡️ Security & Risk Technology (543)](#security-risk-technology)
+- [🧠 Data & AI (1727)](#data-ai)
 - [🚦 Reliability & Operations (501)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (636)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (637)](#cloud-infrastructure)
 - [🏛️ Architecture (209)](#architecture)
-- [🔄 Transformation & Delivery (868)](#transformation-delivery)
-- [🛠️ Engineering & Software (1879)](#engineering-software)
-- [📌 Other Senior Roles (471)](#other-senior-roles)
-- [🔒 Recently closed (1354)](#recently-closed)
+- [🔄 Transformation & Delivery (870)](#transformation-delivery)
+- [🛠️ Engineering & Software (1881)](#engineering-software)
+- [📌 Other Senior Roles (473)](#other-senior-roles)
+- [🔒 Recently closed (1357)](#recently-closed)
 - Daily digests: [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,11 +56,23 @@ By level: Director 3805 · VP 1204 · Sr. Director 954 · Head 486 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Salesforce ⭐ | 🆕 Director of Product Management, Salesforce Core CRM Platform | Director | California - San Francisco | $238K–$345K | 0d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497) |
-| Eeho | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/343500) |
-| Oracle | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343500) |
+| Home Depot ⭐ | 🆕 Administrative Assistant - Sr Director, AI Enablement | Sr. Director | Atlanta, GA, US |  | 0d | [Apply](https://careers.homedepot.com/job/24331116/administrative-assistant-sr-director-ai-enablement-atlanta-ga/) |
+| AbbVie ⭐ | 🆕 🔁 Senior Director, People Strategy & Transformation | Sr. Director | North Chicago, IL, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017541946-senior-director-people-strategy-transformation) ⚡ |
+| Cummins | 🆕 Global Employee Insights, Measurement & AI Director | Director | Indianapolis, IN, United States |  | 0d | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444452) |
+| Zillow | 🆕 Director, Engineering – Monetization (Agent & Broker) | Director | Remote-USA |  | 0d | [Apply](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Engineering---Monetization--Agent---Broker-_P752295-1) |
+| Ebct | 🆕 Director, Finance - Samuel Engineered Systems Group | Director | Marinette, WI, United States |  | 0d | [Apply](https://ebct.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/225895) |
+| FA Evxo Saasfaprod1 | 🆕 Director, Information Systems | Director | Lufkin, TX, United States |  | 0d | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/173785) |
+| ICF | 🆕 Director, Digital Growth | Director | Reston, Virginia, United States of America |  | 0d | [Apply](https://careers.icf.com/us/en/job/IIIIIIUSR2603080EXTERNALENUS) |
+| Eli Lilly | 🆕 Head of Lilly Data Factory (LDF) | Head | US: South San Francisco Haskins | $267K–$392K | 0d | [Apply](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-South-San-Francisco-Haskins/Head-of-Lilly-Data-Factory--LDF-_R-117288) |
+| Alpha Origin | 🆕 Head of Infrastructure | Head | DC HQ · Remote | $275K–$340K | 0d | [Apply](https://jobs.ashbyhq.com/alphaorigin/547b241c-65d4-4a56-9f64-86305995e349) ⚡ |
+| Sony Music Global Job Board | 🆕 Senior Director of Engineering, Abacus - PDEGO | Sr. Director | New York, NY, USA | $245K–$270K | 0d | [Apply](https://grnh.se/nhnj7y952us) |
+| Texas Health Resources | 🆕 Director Analytics Engineering | Director | Arlington, TX, USA |  | 0d | [Apply](https://TexasHealthResources.contacthr.com/154570343) |
+| DPR Construction | 🆕 Director - AI Enablement | Director | Tomball, TX, USA |  | 0d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
 | Speak | 🆕 Head of Enterprise Engineering | Head | San Francisco · Remote | $230K–$320K | 0d | [Apply](https://jobs.ashbyhq.com/speak/00c76b50-dd23-45cb-9efe-79794c6b2a86) ⚡ |
 | TENEX.AI | 🆕 Director of Incident Response | Director | Kansas City, MO SOC +2 · Remote |  | 0d | [Apply](https://jobs.ashbyhq.com/tenex/b3c52e53-447a-41d2-a12a-a9e52066caf2) ⚡ |
+| Eeho | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/343500) |
+| Oracle | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343500) |
+| Salesforce ⭐ | 🆕 Director of Product Management, Salesforce Core CRM Platform | Director | California - San Francisco | $238K–$345K | 0d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497) |
 | Hdpc | 🆕 Vice President - Site Reliability Engineering (SRE) – The Core Engineering | VP | Dallas, TX, United States | $130K–$250K | 0d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182983) |
 | Hdpc | 🆕 The Core Engineering, Site Reliability Engineering, Dallas, Vice President | VP | Dallas, TX, United States |  | 0d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191279) |
 | Four Seasons | 🆕 Director of Security & Safety | Director | Samaná, Samaná, Dominican Republic |  | 0d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10385358EXTERNALENUS) |
@@ -162,7 +174,6 @@ By level: Director 3805 · VP 1204 · Sr. Director 954 · Head 486 · C-level 19
 | Esri | 🆕 Director, Security Operations & Engineering | Director | Redlands, CA | $146K–$246K | 1d | [Apply](https://www.esri.com/careers/5294087007?gh_jid=5294087007) ⚡ |
 | Samsara | 🆕 Head of Machine Learning - Perception and Detections | Head | Remote - SF Bay Area | $200K–$358K | 1d | [Apply](https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945) ⚡ |
 | Hdpc | 🆕 GBM - Public Dept-New York-Vice President-Software Engineering | VP | New York, NY, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191542) |
-| GC AI | 🆕 Senior Director of Strategic Technology Partnerships | Sr. Director | San Mateo, California | $300K–$330K | 1d | [Apply](https://jobs.ashbyhq.com/gc-ai/433a2055-3047-4981-a53d-ea2a0dc30c68) ⚡ |
 | Woolpert | 🆕 Ohio Transportation Engineering Sale Director | Director | Cincinnati, OH +3 | $165K–$247K | 1d | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4519168009) ⚡ |
 | Accenture ⭐ | 🆕 Head of Google Cloud Delivery - Mid-market | Head |  |  | 1d | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Head-of-Google-Cloud-Delivery---Mid-market_15010142) |
 | OTIS | 🆕 Vice President, Cyber Defense Operations & Intelligence | VP | OT999: 1CP - Farmington, CT One Carrier Pl | $255K–$330K | 1d | [Apply](https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway/job/OT999-1CP---Farmington-CT-One-Carrier-Place-Farmington-CT-06032-USA/Vice-President--Cyber-Defense-Operations---Intelligence_20174042) |
@@ -218,23 +229,6 @@ By level: Director 3805 · VP 1204 · Sr. Director 954 · Head 486 · C-level 19
 | Capital One ⭐ | 🆕 Staff Full Stack Engineer (Director - IC) (req R1007561) | Director | New York, NY +2 | $294K–$335K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Staff-Full-Stack-Engineer--Director---IC-_R1007561) |
 | Cardinal Health ⭐ | 🆕 Director, Enterprise Architecture | Director | OH-Ohio-FIELD |  | 1d | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Ohio-FIELD/Director--Enterprise-Architecture_20191378-1) |
 | VALERIS | 🆕 VP, Distinguished AI Architect | VP | Remote, North Carolina |  | 1d | [Apply](https://valeris.wd108.myworkdayjobs.com/Valeris/job/Remote-North-Carolina/VP--Distinguished-AI-Architect_JR1275) |
-| Ejta | 🆕 Chief Information Security Officer (CISO) | C-level | Remote, United States |  | 1d | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11612) |
-| Vertiv | 🆕 Director, Solution Architect-Hyperscale Thermal (req 20293085) | Director | Westerville, OH, United States | $253K–$337K | 1d | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293085) |
-| EVERSANA | 🆕 VP, Product Design – AI Agency | VP | Chicago, IL, us · Remote |  | 1d | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000167741029-vp-product-design-ai-agency) ⚡ |
-| Crocs | 🆕 VP, Global Infrastructure & Operations | VP | Broomfield, CO, USA | $258K–$412K | 1d | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job-invite/19155/?utm_source=Indeed&locale=en_US) |
-| Crocs | 🆕 VP, Global Infrastructure & Operations | VP | Westwood, MA, USA | $258K–$412K | 1d | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job-invite/19155/?utm_source=Indeed&locale=en_US) |
-| Optum | 🆕 Sr. Director of Product Management, AI & Product Office - Remote in Southern California | Sr. Director | Los Angeles, CA, USA · Remote | $159K–$273K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408254&lang=en) |
-| Plymouth Rock Assurance | 🆕 Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
-| Rich Products | 🆕 Vice President, IT Business Partner, USC & Enterprise Digital Products | VP | Buffalo, NY, USA | $196K–$363K | 1d | [Apply](https://careers.rich.com/job/Buffalo-Vice-President%2C-IT-Business-Partner%2C-USC-&-Enterprise-Digital-Products-NY-14213/1459631500/) |
-| Slalom Consulting | 🆕 Director, Databricks Center of Excellence | Director | Atlanta, GA, USA | $190K–$311K | 1d | [Apply](https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4426) |
-| Thatch | 🆕 Head of Data | Head | Austin, Texas, United States +3 · Remote | $230K–$290K | 1d | [Apply](https://thatch.com/jobs/5505549008?gh_jid=5505549008) ⚡ |
-| Hdpc | 🆕 The Core Engineering, Vice President, Cloud Solution Architect / Software Engineering | VP | Dallas, TX, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182496) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Customer Master Data Management Dev Lead - VP | VP | Irving, TX, US |  | 1d | [Apply](https://jobs.citi.com/job/irving/customer-master-data-management-dev-lead-vp/287/104728368592) |
-| Bank of America ⭐ | 🆕 Vice President; Software Engineer | VP | Charlotte |  | 1d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
-| BlackRock ⭐ | 🆕 Program Management - Aladdin Private Credit, Director | Director | NY7 - 50 Hudson Yards, New York |  | 1d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Program-Management---Aladdin-Private-Credit--Director_R267590) |
-| Capital One ⭐ | 🆕 Director, Tech Risk & Analysis (req R1007740) | Director | McLean, VA +3 | $251K–$287K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Tech-Risk---Analysis_R1007740-1) |
-| Fiserv ⭐ | 🆕 Director, Information Technology | Director | Omaha, Nebraska +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Senior-IT-Manager_R-10401842) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10401842EXTERNALENUS) |
-| VALERIS | 🆕 VP, Distinguished Architect | VP | Remote, North Carolina |  | 1d | [Apply](https://valeris.wd108.myworkdayjobs.com/Valeris/job/Remote-North-Carolina/VP--Distinguished-Architect_JR1276) |
 | NextPower | 🆕 Director, Field Safety, High-Risk Operations and Technical Training | Director | 2 Locations |  | 2d | [Apply](https://nextracker.wd5.myworkdayjobs.com/en-US/nextpower_careers/job/Minnesota---Remote---USA/Director--Field-Safety--High-Risk-Operations-and-Technical-Training_NX-5331-1) |
 | Mastercard ⭐ | 🆕 Vice President, Product Management, Data and Analytics | VP | 3 Locations |  | 2d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Vice-President--Product-Management_R-282392) |
 | Hearst | 🆕 Director, Technology Integration and Implementation | Director | Omaha, NE, United States |  | 2d | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4555518009) ⚡ |
@@ -263,6 +257,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| DPR Construction | 🆕 Director - AI Enablement | Director | Tomball, TX, USA |  | 0d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
 | Houston Methodist | 🆕 🔁 Director Telecom & Data Networks | Director | Houston, TX, USA |  | 0d | [Apply](https://click.appcast.io/t/j5fBNvr0deP6wyof_edKgrKbIqsAzQhLTcq8jFIXe_I=) |
 | Slihrms | 🆕 Director, Estimating - Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive +8 | $180K–$240K | 1d | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director--Estimating---Data-Centers_R-174196) |
 | STP | IT Director | Director | Houston, TX, USA | $160K–$200K | 1d | [Apply](https://www.indeed.com/viewjob?jk=28925845814b69aa) [alt](https://www.simplyhired.com/job/Ps4VcemY-W99U8a2M-dbyiL_BGL3jjSGEaO_sSXtVZuvO_dP24mhdw) |
@@ -491,7 +486,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Salesforce ⭐ | 🆕 Manager, Office of the Chief Information Security Officer (CISO) | C-level | California - San Francisco | $179K–$246K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Manager--Office-of-the-Chief-Information-Security-Officer--CISO-_JR369422) |
 | Albany Medical Center | 🆕 Chief Data & Analytics Officer | C-level | Albany, NY, USA | $284K–$424K | 1d | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/Albany_Med/job/628-Madison-Avenue-Albany-NY-12208/Chief-Data---Analytics-Officer_72647) |
 | System 9 | 🆕 Chief Technology Officer | C-level | Remote, USA | $270K–$350K | 1d | [Apply](https://www.indeed.com/viewjob?jk=474c6e895bd54e2a) |
-| Ejta | 🆕 Chief Information Security Officer (CISO) | C-level | Remote, United States |  | 1d | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11612) |
+| Ejta | Chief Information Security Officer (CISO) | C-level | Remote, United States |  | 1d | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11612) |
 | Elpixel | Chief Technology Officer (CTO) – Artificial Intelligence (USA) | C-level | Remote | $275K–$350K | 1d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-cto-artificial-intelligence-usa--san-francisco--e3b5444244213b9369c7d2775d12763e8) |
 | Elpixel | Remote AI Chief Technology Officer / Shape Product Strategy | C-level | Remote | $275K–$350K | 1d | [Apply](https://www.jobleads.com/us/job/remote-ai-chief-technology-officer-shape-product-strategy--san-francisco--e26a2ec634948f1fd687561d618b5baf8) |
 | Iron Forge Development | Chief Technology Officer | C-level | Palm Beach Gardens, FL, USA | $263K–$360K | 1d | [Apply](https://www.indeed.com/viewjob?jk=7ef2f54ff5e33bc2) |
@@ -946,7 +941,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Watkins, Minnesota |  | 17d | [Apply](https://www.recruit.net/job/program-director-cloud-infrastructure-security-jobs/21415776B9B71FBB) [alt](https://www.recruit.net/job/program-director-cloud-infrastructure-security-jobs/9B106B21C4EE3ECD) |
 | MUFG | Global Security Operations Center (GSOC) Manager, Vice President (req 10080727-WD) | VP | 2 Locations |  | 18d | [Apply](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Tempe-AZ/Global-Security-Operations-Center--GSOC--Manager--Vice-President_10080727-WD) |
 
-_295 older roles in this section are in data/roles.json on the `data` branch._
+_293 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -954,6 +949,11 @@ _295 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Home Depot ⭐ | 🆕 Administrative Assistant - Sr Director, AI Enablement | Sr. Director | Atlanta, GA, US |  | 0d | [Apply](https://careers.homedepot.com/job/24331116/administrative-assistant-sr-director-ai-enablement-atlanta-ga/) |
+| Cummins | 🆕 Global Employee Insights, Measurement & AI Director | Director | Indianapolis, IN, United States |  | 0d | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444452) |
+| Eli Lilly | 🆕 Head of Lilly Data Factory (LDF) | Head | US: South San Francisco Haskins | $267K–$392K | 0d | [Apply](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-South-San-Francisco-Haskins/Head-of-Lilly-Data-Factory--LDF-_R-117288) |
+| Texas Health Resources | 🆕 Director Analytics Engineering | Director | Arlington, TX, USA |  | 0d | [Apply](https://TexasHealthResources.contacthr.com/154570343) |
+| DPR Construction | 🆕 Director - AI Enablement | Director | Tomball, TX, USA |  | 0d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
 | Eeho | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/343500) |
 | Oracle | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343500) |
 | Houston Methodist | 🆕 🔁 Director Telecom & Data Networks | Director | Houston, TX, USA |  | 0d | [Apply](https://click.appcast.io/t/j5fBNvr0deP6wyof_edKgrKbIqsAzQhLTcq8jFIXe_I=) |
@@ -996,10 +996,10 @@ _295 older roles in this section are in data/roles.json on the `data` branch._
 | UnitedHealth Group ⭐ | 🆕 Sr. Director of Product Management, AI & Product Office - Remote in Southern California | Sr. Director | Los Angeles, California, United States +1 · Remote | $159K–$273K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/los-angeles/sr-director-of-product-management-ai-and-product-office-remote-in-southern-california/34088/104729942704) |
 | athenahealth | 🆕 Executive Director, AI Engineering - Productivity Solutions | ED | Boston MA +1 · Remote | $216K–$366K | 1d | [Apply](https://athenahealth.wd1.myworkdayjobs.com/External/job/Boston-MA/Executive-Director--AI-Engineering---Productivity-Solutions_R15783-1) |
 | VALERIS | 🆕 VP, Distinguished AI Architect | VP | Remote, North Carolina |  | 1d | [Apply](https://valeris.wd108.myworkdayjobs.com/Valeris/job/Remote-North-Carolina/VP--Distinguished-AI-Architect_JR1275) |
-| EVERSANA | 🆕 VP, Product Design – AI Agency | VP | Chicago, IL, us · Remote |  | 1d | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000167741029-vp-product-design-ai-agency) ⚡ |
-| Optum | 🆕 Sr. Director of Product Management, AI & Product Office - Remote in Southern California | Sr. Director | Los Angeles, CA, USA · Remote | $159K–$273K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408254&lang=en) |
-| Thatch | 🆕 Head of Data | Head | Austin, Texas, United States +3 · Remote | $230K–$290K | 1d | [Apply](https://thatch.com/jobs/5505549008?gh_jid=5505549008) ⚡ |
-| Citi (jobs.citi.com) ⭐ | 🆕 Customer Master Data Management Dev Lead - VP | VP | Irving, TX, US |  | 1d | [Apply](https://jobs.citi.com/job/irving/customer-master-data-management-dev-lead-vp/287/104728368592) |
+| EVERSANA | VP, Product Design – AI Agency | VP | Chicago, IL, us · Remote |  | 1d | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000167741029-vp-product-design-ai-agency) ⚡ |
+| Optum | Sr. Director of Product Management, AI & Product Office - Remote in Southern California | Sr. Director | Los Angeles, CA, USA · Remote | $159K–$273K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408254&lang=en) |
+| Thatch | Head of Data | Head | Austin, Texas, United States +3 · Remote | $230K–$290K | 1d | [Apply](https://thatch.com/jobs/5505549008?gh_jid=5505549008) ⚡ |
+| Citi (jobs.citi.com) ⭐ | Customer Master Data Management Dev Lead - VP | VP | Irving, TX, US |  | 1d | [Apply](https://jobs.citi.com/job/irving/customer-master-data-management-dev-lead-vp/287/104728368592) |
 | American Express | Director, Cybersecurity Research – AI, Applied Cryptography & Emerging Technologies | Director | Sunrise, FL, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018180) |
 | Ejhp | Senior Director, AI Value Realization and Governance | Sr. Director | Cleveland, OH, United States |  | 1d | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631583) |
 | Hcib | Vice President, Data Center Commissioning | VP | UT, United States |  | 1d | [Apply](https://hcib.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17166) |
@@ -1199,13 +1199,8 @@ _295 older roles in this section are in data/roles.json on the `data` branch._
 | Genpact | Delivery Director, Data and AI 3 | Director | 3409-Genpact LLC: California WFH - Virtual |  | 7d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-Genpact-LLC-California-WFH---Virtual-US/Delivery-Director--Data-and-AI-3_JR10040588) |
 | Genpact | Delivery Director, Data and AI 3 | Director | 3409-G LLC: 233 North Michigan Ave, Chicag |  | 7d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-G-LLC-233-North-Michigan-Ave-Chicago-IL/Delivery-Director--Data-and-AI-3_JR10040589) |
 | Optum | Vice President of AI/ML Engineering | VP | Eden Prairie, MN, USA | $200K–$344K | 7d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403472&lang=en) |
-| ParetoHealth | Vice President, Data & Science | VP | Remote |  | 7d | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4734245006) ⚡ |
-| City of New York | 🔁 Deputy Director of Data | Director | Queens, NY, us |  | 7d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389561-deputy-director-of-data) ⚡ |
-| City of New York | Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017389766) | Director | East Elmhurst, NY, us |  | 7d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389766-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
-| Jobgether | VP AI Transformation | VP | US · Remote |  | 7d | [Apply](https://jobs.lever.co/jobgether/ec2da2f6-c881-4cc9-abd2-d58552db31a2) ⚡ |
-| Citi (jobs.citi.com) ⭐ | Data Engineering Technical Lead - Vice President | VP | Pune, MH, IN |  | 7d | [Apply](https://jobs.citi.com/job/pune/data-engineering-technical-lead-vice-president/287/104462240128) |
 
-_1472 older roles in this section are in data/roles.json on the `data` branch._
+_1477 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1225,8 +1220,8 @@ _1472 older roles in this section are in data/roles.json on the `data` branch._
 | Capital One ⭐ | 🆕 Staff Engineer (Director IC) - Site Reliability Engineering | Director | McLean, VA +2 | $294K–$335K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Staff-Engineer--Director-IC----Site-Reliability-Engineering_R1007873-1) |
 | Archdiocese of Hartford | 🆕 Director of IT Operations | Director | Bloomfield, CT, USA |  | 1d | [Apply](https://secure3.saashr.com/ta/PPC8400.jobs?ShowJob=872627271) |
 | Excelitas Technologies | 🆕 Director, Operations Digital Solutions | Director | TX, USA |  | 1d | [Apply](https://jobs.excelitas.com/job/Texas-Director%2C-Operations-Digital-Solutions/1467021933/) |
-| Crocs | 🆕 VP, Global Infrastructure & Operations | VP | Broomfield, CO, USA | $258K–$412K | 1d | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job-invite/19155/?utm_source=Indeed&locale=en_US) |
-| Crocs | 🆕 VP, Global Infrastructure & Operations | VP | Westwood, MA, USA | $258K–$412K | 1d | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job-invite/19155/?utm_source=Indeed&locale=en_US) |
+| Crocs | VP, Global Infrastructure & Operations | VP | Broomfield, CO, USA | $258K–$412K | 1d | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job-invite/19155/?utm_source=Indeed&locale=en_US) |
+| Crocs | VP, Global Infrastructure & Operations | VP | Westwood, MA, USA | $258K–$412K | 1d | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job-invite/19155/?utm_source=Indeed&locale=en_US) |
 | Anduril | Head of Operations, Software Platform | Head | Seattle, WA, USA | $220K–$292K | 1d | [Apply](https://grnh.se/953sc5927us) |
 | Blue Cross and Blue Shield of North Carolina | VP, Business Operations & Technology CuraCor Group | VP | Durham, NC, USA |  | 1d | [Apply](https://bcbsnc.wd5.myworkdayjobs.com/en-US/BCBSNC/job/Hybrid-Flex---Durham/VP--Business-Operations---Technology-CuraCor-Group_RQ0019963) |
 | CNA National Warranty Corporation | IT Infrastructure and Operations Director | Director | Scottsdale, AZ, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b9ef6cee-613c-4868-83cb-d375f74facaf&ccId=19000101_000001&jobId=586948&source=IN&lang=en_US) |
@@ -1472,6 +1467,7 @@ _251 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Alpha Origin | 🆕 Head of Infrastructure | Head | DC HQ · Remote | $275K–$340K | 0d | [Apply](https://jobs.ashbyhq.com/alphaorigin/547b241c-65d4-4a56-9f64-86305995e349) ⚡ |
 | Salesforce ⭐ | 🆕 Director of Product Management, Salesforce Core CRM Platform | Director | California - San Francisco | $238K–$345K | 0d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497) |
 | State Street ⭐ | 🆕 Head of Solutions Consulting, CRD Wealth and Advisor Platforms - Managing Director / Charles River Development | MD | Burlington Massachusetts +1 | $170K–$268K | 0d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Head-of-Solutions-Consulting--CRD-Wealth-and-Advisor-Platforms---Managing-Director---Charles-River-Development_R-802508) |
 | International Finance Bank | 🆕 VP IT Infrastructure | VP | Miami, FL, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f11833cc-4d61-46ef-bd5d-f2e13fe78fff&ccId=19000101_000001&jobId=583160&source=IN&lang=en_US) |
@@ -1484,7 +1480,7 @@ _251 older roles in this section are in data/roles.json on the `data` branch._
 | Goldman Sachs | 🆕 The Core Engineering, Vice President, Cloud Solution Architect / Software Engineering | VP | Dallas, TX, USA |  | 1d | [Apply](https://higher.gs.com/roles/182496) |
 | HARSHIT THAPA PVT LTD | 🆕 VICE PRESIDENT – ENTERPRISE INFRASTRUCTURE & CLOUD TRANSFORMATION | VP | Westbury, NY, USA | $290K | 1d | [Apply](https://www.indeed.com/viewjob?jk=fa142d418d3f3afe) |
 | Archera | 🆕 Director of Cloud Alliances | Director | Remote, United States |  | 1d | [Apply](https://job-boards.greenhouse.io/archera/jobs/5514156008) ⚡ |
-| Hdpc | 🆕 The Core Engineering, Vice President, Cloud Solution Architect / Software Engineering | VP | Dallas, TX, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182496) |
+| Hdpc | The Core Engineering, Vice President, Cloud Solution Architect / Software Engineering | VP | Dallas, TX, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182496) |
 | Cruxclimate | VP, Industry Coverage & Advisory (Platform Transactions) (opening #2) | VP | Remote (US) |  | 1d | [Apply](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) ⚡ |
 | Citi (jobs.citi.com) ⭐ | Developer Experience and DevOps Lead - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/developer-experience-and-devops-lead-vice-president/287/104722408272) |
 | State Street ⭐ | Cryptographic Platform Engineer, Vice President | VP | Quincy, Massachusetts +7 | $120K–$202K | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer_R-795011-1) |
@@ -1721,9 +1717,8 @@ _251 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Director, Adaptive Defense & Agentic Platform Technology | Director | New York, NY, US |  | 17d | [Apply](https://jobs.citi.com/job/new-york/director-adaptive-defense-and-agentic-platform-technology/287/104055784384) |
 | Ares Management | VP, Platform Architect – Client Technology | VP | New York, NY, USA | $250K–$275K | 17d | [Apply](https://aresmgmt.wd1.myworkdayjobs.com/en-US/External/job/New-York-NY/VP--Platform-Architect---Client-Technology_R8843) |
 | BlackRock ⭐ | Cloud Network Engineer, Enterprise Infrastructure – Cloud Services - Vice President | VP | Atlanta, GA |  | 17d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Atlanta-GA/Cloud-Network-Engineer--Enterprise-Infrastructure---Cloud-Services---Vice-President_R267326) |
-| Evac | Director IS Applications Engineering - Oracle Cloud EPM and Reporting | Director | Renton, WA, United States |  | 17d | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/475354) |
 
-_386 older roles in this section are in data/roles.json on the `data` branch._
+_387 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -1739,8 +1734,8 @@ _386 older roles in this section are in data/roles.json on the `data` branch._
 | EY | 🆕 Microsoft Alliance Deal Architect Director | Director | Chicago, IL, USA | $315K–$722K | 1d | [Apply](https://careers.ey.com/ey/job/Chicago-Microsoft-Alliance-Deal-Architect-Director-IL-60606/1467026333/) |
 | GSK ⭐ | 🆕 Enterprise Architecture - Sr. Director, Solution Architect | Sr. Director | 2 Locations |  | 1d | [Apply](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---Philadelphia/Enterprise-Architecture---Sr-Director--Solution-Architect_449209) |
 | Cardinal Health ⭐ | 🆕 Director, Enterprise Architecture | Director | OH-Ohio-FIELD |  | 1d | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Ohio-FIELD/Director--Enterprise-Architecture_20191378-1) |
-| Vertiv | 🆕 Director, Solution Architect-Hyperscale Thermal (req 20293085) | Director | Westerville, OH, United States | $253K–$337K | 1d | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293085) |
-| VALERIS | 🆕 VP, Distinguished Architect | VP | Remote, North Carolina |  | 1d | [Apply](https://valeris.wd108.myworkdayjobs.com/Valeris/job/Remote-North-Carolina/VP--Distinguished-Architect_JR1276) |
+| Vertiv | Director, Solution Architect-Hyperscale Thermal (req 20293085) | Director | Westerville, OH, United States | $253K–$337K | 1d | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293085) |
+| VALERIS | VP, Distinguished Architect | VP | Remote, North Carolina |  | 1d | [Apply](https://valeris.wd108.myworkdayjobs.com/Valeris/job/Remote-North-Carolina/VP--Distinguished-Architect_JR1276) |
 | GSK | Enterprise Architecture - Sr. Director, Solution Architect | Sr. Director | Philadelphia, Pennsylvania, United States  |  | 1d | [Apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB449209EXTERNALENGB) |
 | EY | Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 2d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
 | Fluor Corp. | Director I, Architecture | Director | Greenville, SC, USA | $166K–$310K | 2d | [Apply](https://careers.fluor.com/careers/job/1099557707938) |
@@ -1947,6 +1942,8 @@ _386 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| AbbVie ⭐ | 🆕 🔁 Senior Director, People Strategy & Transformation | Sr. Director | North Chicago, IL, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017541946-senior-director-people-strategy-transformation) ⚡ |
+| ICF | 🆕 Director, Digital Growth | Director | Reston, Virginia, United States of America |  | 0d | [Apply](https://careers.icf.com/us/en/job/IIIIIIUSR2603080EXTERNALENUS) |
 | World Food Programme | 🆕 Business Transformation Officer (Head of TEC) | Head | Maputo, Mozambique, Republic of |  | 0d | [Apply](https://wd3.myworkdaysite.com/recruiting/wfp/extprivateposting/job/Maputo-Mozambique-Republic-of/Business-Transformation-Officer--Head-of-TEC-_JR129167) |
 | SAAB | 🆕 Head of Digital Transformation Office | Head | Linköping - Bröderna Ugglas Gata |  | 0d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Digital-Transformation-Office_REQ_47832) |
 | Company 1 - The Manufacturers Life Insurance | 🆕 Director, GHNW Strategy & Transformation | Director | 2 Locations |  | 0d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Singapore/Director--GHNW-Strategy---Transformation_JR26120222) |
@@ -1959,8 +1956,8 @@ _386 older roles in this section are in data/roles.json on the `data` branch._
 | Humana ⭐ | 🆕 Director, IT Portfolio Management - Core Admin, Claims & Medicare | Director | 4 Locations |  | 1d | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Louisville-KY/Director--IT-Portfolio-Management---Core-Admin--Claims---Medicare_R-439483) |
 | Capital One ⭐ | 🆕 Director, Technical Program Management (req R1007352) | Director | McLean, VA +3 | $230K–$263K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Technical-Program-Management_R1007352-1) |
 | Capital One ⭐ | 🆕 Director, Technical Program Management | Director | Chicago, IL +3 | $230K–$263K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Director--Technical-Program-Management_R1007353-1) |
-| Rich Products | 🆕 Vice President, IT Business Partner, USC & Enterprise Digital Products | VP | Buffalo, NY, USA | $196K–$363K | 1d | [Apply](https://careers.rich.com/job/Buffalo-Vice-President%2C-IT-Business-Partner%2C-USC-&-Enterprise-Digital-Products-NY-14213/1459631500/) |
-| BlackRock ⭐ | 🆕 Program Management - Aladdin Private Credit, Director | Director | NY7 - 50 Hudson Yards, New York |  | 1d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Program-Management---Aladdin-Private-Credit--Director_R267590) |
+| Rich Products | Vice President, IT Business Partner, USC & Enterprise Digital Products | VP | Buffalo, NY, USA | $196K–$363K | 1d | [Apply](https://careers.rich.com/job/Buffalo-Vice-President%2C-IT-Business-Partner%2C-USC-&-Enterprise-Digital-Products-NY-14213/1459631500/) |
+| BlackRock ⭐ | Program Management - Aladdin Private Credit, Director | Director | NY7 - 50 Hudson Yards, New York |  | 1d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Program-Management---Aladdin-Private-Credit--Director_R267590) |
 | Travel + Leisure Co. | Director, Digital Product Management | Director | Orlando Corporate Headquarters |  | 1d | [Apply](https://wynd.wd5.myworkdayjobs.com/External/job/Orlando-Corporate-Headquarters/Director--Digital-Product-Management_R-133354) |
 | Citi (jobs.citi.com) ⭐ | Vice President - Program management | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/vice-president-program-management/287/104716274912) |
 | Jobgether | Managing Director, Enterprise Transformation Office - Retail and Hospitality | MD | US · Remote | $240K–$290K | 1d | [Apply](https://jobs.lever.co/jobgether/983d5024-35d5-42cb-957f-4bf72fdda40d) ⚡ |
@@ -2195,10 +2192,8 @@ _386 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | 🔁 Technology Delivery Director | Director | Irving, TX, US |  | 14d | [Apply](https://jobs.citi.com/job/irving/technology-delivery-director/287/104173338032) |
 | Citi ⭐ | Technology Delivery Director (req 261013046) | Director | Irving Texas United States |  | 14d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology-Delivery-Director_261013046-1) |
 | factory | Head of Digital Natives | Head | San Francisco, CA |  | 14d | [Apply](https://jobs.ashbyhq.com/factory/112758b1-52cf-459a-b2cc-b07ceca061fd) ⚡ |
-| Summit Therapeutics | Senior Director, Program Management | Sr. Director | Palo Alto, California, United States | $217K–$271K | 15d | [Apply](https://job-boards.greenhouse.io/summittherapeutics/jobs/4532278009) ⚡ |
-| Smithfield Packaged Meats | Director, IT Application Delivery | Director | Smithfield, VA | $160K–$202K | 15d | [Apply](https://smithfieldfoods.wd1.myworkdayjobs.com/Careers/job/Smithfield-VA/Director--IT-Application-Delivery_R-2026-16879) |
 
-_618 older roles in this section are in data/roles.json on the `data` branch._
+_620 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2206,6 +2201,8 @@ _618 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Zillow | 🆕 Director, Engineering – Monetization (Agent & Broker) | Director | Remote-USA |  | 0d | [Apply](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Engineering---Monetization--Agent---Broker-_P752295-1) |
+| Sony Music Global Job Board | 🆕 Senior Director of Engineering, Abacus - PDEGO | Sr. Director | New York, NY, USA | $245K–$270K | 0d | [Apply](https://grnh.se/nhnj7y952us) |
 | Speak | 🆕 Head of Enterprise Engineering | Head | San Francisco · Remote | $230K–$320K | 0d | [Apply](https://jobs.ashbyhq.com/speak/00c76b50-dd23-45cb-9efe-79794c6b2a86) ⚡ |
 | Beyond Space | 🆕 Director of Information Technology | Director | Los Angeles, CA, USA | $180K–$260K | 0d | [Apply](https://www.indeed.com/viewjob?jk=c96c96825f120ffa) |
 | Blocknative | 🆕 Vice President of Engineering | VP | San Francisco, CA, USA | $250K–$320K | 0d | [Apply](https://www.indeed.com/viewjob?jk=09550aa0afd6bee7) |
@@ -2233,7 +2230,6 @@ _618 older roles in this section are in data/roles.json on the `data` branch._
 | Roche | 🆕 Director, Quality Engineering Validation | Director | Hillsboro | $142K–$263K | 1d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/Hillsboro/Director--Quality-Engineering-Validation_202612-132658-2) |
 | Super Micro Computer, Inc. | 🆕 Sr. Director, IT Employee Services | Sr. Director | San Jose, CA, USA | $175K–$205K | 1d | [Apply](https://jobs.supermicro.com/job/San-Jose-Sr_-Director%2C-IT-Employee-Services-Cali/1458876600/) |
 | Hdpc | 🆕 GBM - Public Dept-New York-Vice President-Software Engineering | VP | New York, NY, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191542) |
-| GC AI | 🆕 Senior Director of Strategic Technology Partnerships | Sr. Director | San Mateo, California | $300K–$330K | 1d | [Apply](https://jobs.ashbyhq.com/gc-ai/433a2055-3047-4981-a53d-ea2a0dc30c68) ⚡ |
 | Woolpert | 🆕 Ohio Transportation Engineering Sale Director | Director | Cincinnati, OH +3 | $165K–$247K | 1d | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4519168009) ⚡ |
 | American Chemistry Coun | 🆕 Senior Director, Information Technology | Sr. Director | Washington, DC, USA | $186K–$223K | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fe95c0ee-352f-4f35-9bab-10a1d951ac6d&ccId=1586553104138789_2931&jobId=677244&source=IN&lang=en_US) |
 | Best Veterinary Solutions, Inc. | 🆕 Director of Information Technology | Director | Ellsworth, IA, USA |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=134b20030c65c789) [alt](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742985) |
@@ -2246,9 +2242,9 @@ _618 older roles in this section are in data/roles.json on the `data` branch._
 | Emory University | 🆕 Director of IT and Enterprise Solutions - Task Force for Global Health | Director | Decatur, GA, USA |  | 1d | [Apply](https://staff-emory.icims.com/jobs/238470/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Exodigo | 🆕 Director of Engineering | Director | Remote, USA | $200K–$280K | 1d | [Apply](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) [alt](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-8C.40E?coref=1.11.pEC_3E14) |
 | Fiserv | 🆕 Director Information Technology I | Director | Alpharetta, Georgia, United States of Amer |  | 1d | [Apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10409038EXTERNALENUS) |
-| Plymouth Rock Assurance | 🆕 Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
-| Bank of America ⭐ | 🆕 Vice President; Software Engineer | VP | Charlotte |  | 1d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
-| Fiserv ⭐ | 🆕 Director, Information Technology | Director | Omaha, Nebraska +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Senior-IT-Manager_R-10401842) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10401842EXTERNALENUS) |
+| Plymouth Rock Assurance | Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
+| Bank of America ⭐ | Vice President; Software Engineer | VP | Charlotte |  | 1d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
+| Fiserv ⭐ | Director, Information Technology | Director | Omaha, Nebraska +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Senior-IT-Manager_R-10401842) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10401842EXTERNALENUS) |
 | WSP | Vice President, Structural Engineering | VP | Philadelphia, PA, United States |  | 1d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101498) |
 | Wells Fargo ⭐ | Technology Director (Operational & Enterprise Risk) | Director | CHARLOTTE, NC +1 |  | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Technology-Director--Operational---Enterprise-Risk-_R-591386) |
 | Fivetran | Director, Systems Engineering | Director | Oakland, California, United States, AMER | $205K–$257K | 1d | [Apply](https://www.fivetran.com/careers/job?gh_jid=8230282003) ⚡ |
@@ -2455,9 +2451,8 @@ _618 older roles in this section are in data/roles.json on the `data` branch._
 | City of New York | Deputy Director (Technical) (req 3743990017413366) | Director | New York City, NY, us |  | 6d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413366-deputy-director-technical-) ⚡ |
 | CleanCapital LLC | Director of IT | Director | New York, NY, USA | $170K–$230K | 6d | [Apply](https://cleancapital.applytojob.com/apply/1c4agOXvwh/Director-Of-IT?source=INDE&~) |
 | Tooele County School District | Director of Information Technology | Director | Tooele, UT, USA |  | 6d | [Apply](https://www.applitrack.com/tooele/onlineapp/default.aspx?all=1&AppliTrackJobId=11219) |
-| HealthTech Partners | Vice President of Technology | VP | Maplewood, NJ, USA · Remote | $175K–$210K | 6d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a0a7898-17ba-43dc-b2d4-18785bcde6e3&ccId=19000101_000001&jobId=959109&source=IN&lang=en_US) |
 
-_1629 older roles in this section are in data/roles.json on the `data` branch._
+_1631 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2465,6 +2460,8 @@ _1629 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Ebct | 🆕 Director, Finance - Samuel Engineered Systems Group | Director | Marinette, WI, United States |  | 0d | [Apply](https://ebct.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/225895) |
+| FA Evxo Saasfaprod1 | 🆕 Director, Information Systems | Director | Lufkin, TX, United States |  | 0d | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/173785) |
 | The Aerospace Corporation | 🆕 Associate Systems Director - Space-Based Surveillance & Reconnaissance Systems | Director | El Segundo, CA |  | 0d | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Associate-Systems-Director---Space-Based-Surveillance---Reconnaissance-Systems_R017533) |
 | Jobgether | 🆕 Director Capital Project Systems & Innovation | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/02baeea0-faf8-4fc3-900d-8322d2fed43f) ⚡ |
 | Capital One ⭐ | 🆕 Staff Engineer, Director (IC) | Director | McLean, VA +3 | $294K–$335K | 0d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2) |
@@ -2477,8 +2474,8 @@ _1629 older roles in this section are in data/roles.json on the `data` branch._
 | Sorenson Communications | 🆕 Director AppSec | Director | Salt Lake City, UT, USA · Remote | $144K–$239K | 1d | [Apply](https://recruiting2.ultipro.com/SOR1001SORE/JobBoard/1fe5e40e-4e0c-4b11-86e3-9a8e1f396263/OpportunityDetail?opportunityId=fa6b5894-b1de-4804-b932-3acadc092f63&postingId=78287342-2d68-4585-84f1-11161d2b342d) |
 | EDB | 🆕 VP, Strategic Alliances - USA | VP | Remote - United States |  | 1d | [Apply](https://www.enterprisedb.com/careers/job-openings?gh_jid=8238256003) ⚡ |
 | Capital One ⭐ | 🆕 Staff Full Stack Engineer (Director - IC) (req R1007561) | Director | New York, NY +2 | $294K–$335K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Staff-Full-Stack-Engineer--Director---IC-_R1007561) |
-| Slalom Consulting | 🆕 Director, Databricks Center of Excellence | Director | Atlanta, GA, USA | $190K–$311K | 1d | [Apply](https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4426) |
-| Capital One ⭐ | 🆕 Director, Tech Risk & Analysis (req R1007740) | Director | McLean, VA +3 | $251K–$287K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Tech-Risk---Analysis_R1007740-1) |
+| Slalom Consulting | Director, Databricks Center of Excellence | Director | Atlanta, GA, USA | $190K–$311K | 1d | [Apply](https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4426) |
+| Capital One ⭐ | Director, Tech Risk & Analysis (req R1007740) | Director | McLean, VA +3 | $251K–$287K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Tech-Risk---Analysis_R1007740-1) |
 | Obsidian Therapeutics | Director, Computer Systems Assurance | Director | Bedford, MA (HYBRID) | $200K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/obsidiantherapeutics/jobs/6296323004) ⚡ |
 | Structure Health | VP Developer Experience | VP | Remote, USA | $240K–$280K | 1d | [Apply](https://careers-cotiviti.icims.com/jobs/27353/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Information Technology Senior Management Forum | Director, Full-Stack Engineer | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/e4j5d7/director-full-stack-engineer/mclean/va) |
@@ -2713,10 +2710,8 @@ _1629 older roles in this section are in data/roles.json on the `data` branch._
 | Uniphore | Sr. Director, Customer Suucess | Sr. Director | USA - CA - Palo Alto | $233K–$291K | 30d | [Apply](https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/USA---CA---Palo-Alto/Sr-Director--Customer-Suucess_JR101239-1) |
 | JPMorgan Chase ⭐ | Quant Modeling Director - Model Risk Governance Review - Executive Director | ED | Jersey City, NJ, United States |  | 30d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810105) |
 | JPMorgan Chase ⭐ | Vice President, Product Manager - Open Banking | VP | New York, NY, United States |  | 30d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810250) |
-| Citi (jobs.citi.com) ⭐ | Java Angular full stack Lead developer - Vice President | VP | Chennai, TN, IN |  | 30d | [Apply](https://jobs.citi.com/job/chennai/java-angular-full-stack-lead-developer-vice-president/287/103467908704) |
-| Citi (jobs.citi.com) ⭐ | Java Tech lead - Vice President | VP | Pune, MH, IN |  | 30d | [Apply](https://jobs.citi.com/job/pune/java-tech-lead-vice-president/287/103467912496) |
 
-_221 older roles in this section are in data/roles.json on the `data` branch._
+_223 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2726,6 +2721,9 @@ _221 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Leidos Holdings | 🔒 Cyber Command Senior Director | Sr. Director | Odenton, MD |  | 35d | Closed [alt](https://careers.leidos.com/jobs/18482682-cyber-command-senior-director?tm_job=R-00197008&tm_event=view&tm_company=2502) |
+| 3Cloud | 🔒 Consulting Director - Cloud Security | Director | Remote - US |  | 43d | Closed |
+| GC AI | 🔒 Senior Director of Strategic Technology Partnerships | Sr. Director | San Mateo, California | $300K–$330K | 1d | Closed |
 | Hdpc | 🔒 Internal Audit, Technology Audit, Vice President, Dallas | VP | Dallas, TX, United States |  | 39d | Closed |
 | DaVita | 🔒 Sr Director, Technical Delivery (Technology) | Sr. Director | 09567 - Denver HQ Non-CA or CO Remote +3 |  | 25d | Closed |
 | DaVita | 🔒 Sr Director, Data Domain Owner (Technology) | Sr. Director | 05555 - Casa del Mundo Office (Denver HQ) +3 · Remote |  | 66d | Closed |
@@ -3023,9 +3021,6 @@ _221 older roles in this section are in data/roles.json on the `data` branch._
 | Automox | 🔒 Director, Customer Adoption & Digital Success | Director | Remote - US | $208K–$416K | 29d | Closed |
 | Nox Metals | 🔒 Director of Engineering | Director | Los Angeles | $200K–$350K | 68d | Closed |
 | DoorDash ⭐ | 🔒 Director of Engineering, Search | Director | San Francisco, CA +2 | $269K–$395K | 14d | Closed |
-| JPMorgan Chase ⭐ | 🔒 Lead Credit Officer - Infrastructure and Green Economy Credit Risk - Vice President | VP | NY, United States |  | 45d | Closed |
-| JPMorgan Chase ⭐ | 🔒 Data Scientist Lead, Vice President - American Dream | VP | OH, United States |  | 60d | Closed |
-| JPMorgan Chase ⭐ | 🔒 Product Delivery Director - Compute Infrastructure | Director | Plano, TX, United States |  | 28d | Closed |
 
 </details>
 

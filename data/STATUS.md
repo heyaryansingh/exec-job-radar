@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-18T20:56:19+00:00 UTC, 1099s
-- Companies working: 489 of 694
-- New roles last run: 10; roles in feed: 1854
-- Universe (all other known career sites): 11508 boards, 6237 checked in the last hour, 306 errors; 3 employer names learned; 0 new employer sites found via job boards
-- Job boards and aggregators: {"senior titles from boards/aggregators": 0}
-- Companies with open roles: 2471
-- Skipped (backing off broken sites): 5073; ran out of time: 0
+- Last run: 2026-12-18T21:16:00+00:00 UTC, 1143s
+- Companies working: 482 of 694
+- New roles last run: 12; roles in feed: 1859
+- Universe (all other known career sites): 11508 boards, 5985 checked in the last hour, 418 errors; 1 employer names learned; 2 new employer sites found via job boards
+- Job boards and aggregators: {"board-indeed (raw)": 440, "senior titles from boards/aggregators": 234}
+- Companies with open roles: 2477
+- Skipped (backing off broken sites): 5220; ran out of time: 0
 
 ## Failing companies
 
@@ -101,6 +101,7 @@
 | Dow | 6 | HTTP 429 for https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs |
 | Dow Jones | 6 | HTTP 429 for https://dowjones.wd1.myworkdayjobs.com/wday/cxs/dowjones/News_Corp_Australia_Careers/jo |
 | ERCOT | 6 | HTTP 429 for https://ercot.wd1.myworkdayjobs.com/wday/cxs/ercot/ercot_careers/jobs |
+| Entegris | 6 | HTTP 429 for https://entegris.wd1.myworkdayjobs.com/wday/cxs/entegris/EntegrisCareers/jobs |
 | Equinor | 6 | HTTP 429 for https://equinor.wd3.myworkdayjobs.com/wday/cxs/equinor/EQNR/jobs |
 | Fannie Mae | 6 | HTTP 429 for https://fanniemae.wd1.myworkdayjobs.com/wday/cxs/fanniemae/FannieMaeCareers/jobs |
 | GE Vernova | 6 | HTTP 429 for https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs |

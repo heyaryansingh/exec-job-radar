@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,943 open roles** at **2,422 companies** · **204 new in the last 24 hours** · 12,190 company career sites watched · updated hourly · last update Dec 17, 2026 09:41 PM ET
+**6,942 open roles** at **2,422 companies** · **203 new in the last 24 hours** · 12,190 company career sites watched · updated hourly · last update Dec 17, 2026 09:57 PM ET
 
-By level: Director 3756 · VP 1185 · Sr. Director 945 · Head 480 · C-level 193 · EVP/SVP 170 · ED 148 · MD 65
+By level: Director 3755 · VP 1185 · Sr. Director 945 · Head 480 · C-level 193 · EVP/SVP 170 · ED 148 · MD 65
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,9 +45,9 @@ By level: Director 3756 · VP 1185 · Sr. Director 945 · Head 480 · C-level 19
 - [☁️ Cloud & Infrastructure (632)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (862)](#transformation-delivery)
-- [🛠️ Engineering & Software (1852)](#engineering-software)
+- [🛠️ Engineering & Software (1851)](#engineering-software)
 - [📌 Other Senior Roles (462)](#other-senior-roles)
-- [🔒 Recently closed (1346)](#recently-closed)
+- [🔒 Recently closed (1347)](#recently-closed)
 - Daily digests: [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -164,7 +164,6 @@ By level: Director 3756 · VP 1185 · Sr. Director 945 · Head 480 · C-level 19
 | Obsidian Therapeutics | 🆕 Director, Computer Systems Assurance | Director | Bedford, MA (HYBRID) | $200K–$250K | 1d | [Apply](https://job-boards.greenhouse.io/obsidiantherapeutics/jobs/6296323004) ⚡ |
 | Ejov | 🆕 Technical Director (Water / Wastewater) | Director | HARRISBURG, PA, United States |  | 1d | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29837) |
 | Hdpc | 🆕 GBM - Public Dept-Salt Lake City-Vice President-Software Engineering | VP | Salt Lake City, UT, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) |
-| Marvell ⭐ | 🆕 Application Engineering Director | Director | Santa Clara, CA |  | 1d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Application-Engineering-Director_2605768) |
 | Cruxclimate | 🆕 VP, Industry Coverage & Advisory (Platform Transactions) (opening #2) | VP | Remote (US) |  | 1d | [Apply](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) ⚡ |
 | Anduril | 🆕 Head of Operations, Software Platform | Head | Seattle, WA, USA | $220K–$292K | 1d | [Apply](https://grnh.se/953sc5927us) |
 | Blue Cross and Blue Shield of North Carolina | 🆕 VP, Business Operations & Technology CuraCor Group | VP | Durham, NC, USA |  | 1d | [Apply](https://bcbsnc.wd5.myworkdayjobs.com/en-US/BCBSNC/job/Hybrid-Flex---Durham/VP--Business-Operations---Technology-CuraCor-Group_RQ0019963) |
@@ -2223,7 +2222,6 @@ _612 older roles in this section are in data/roles.json on the `data` branch._
 | Nextdoor | 🆕 Vice President, Software Engineering - Monetization | VP | US Remote | $400K–$500K | 1d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497161) ⚡ |
 | Ejov | 🆕 Technical Director (Water / Wastewater) | Director | HARRISBURG, PA, United States |  | 1d | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29837) |
 | Hdpc | 🆕 GBM - Public Dept-Salt Lake City-Vice President-Software Engineering | VP | Salt Lake City, UT, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) |
-| Marvell ⭐ | 🆕 Application Engineering Director | Director | Santa Clara, CA |  | 1d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Application-Engineering-Director_2605768) |
 | HLP Integration | 🆕 Head of Technology and Engineering | Head | Washington, DC, USA |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=df70256c20922f14) |
 | Cyclic Materials Inc. | 🆕 Director Metallization Technology | Director | South Carolina |  | 1d | [Apply](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4517618009) ⚡ |
 | WSP | 🆕 Senior Roadway Engineer/Technical Director | Director | El Paso, TX, United States |  | 1d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101446) |
@@ -2447,8 +2445,9 @@ _612 older roles in this section are in data/roles.json on the `data` branch._
 | DATA DEVICE CORPORATION | IT Director | Director | Bohemia, NY, USA | $170K–$200K | 7d | [Apply](https://apply.clearcompany.com/ddc?jobId=84a6dfd7-351a-e808-3685-4bc41215143a&source=JB-1014) |
 | Nextern | Director of IT | Director | Maple Grove, MN, USA | $150K–$200K | 7d | [Apply](https://apply.workable.com/j/9DB585D105) |
 | Nex | Director, Internationalization Engineering | Director | United States | $200K–$250K | 7d | [Apply](https://job-boards.greenhouse.io/nex/jobs/5509015008) ⚡ |
+| Hilton ⭐ | Director Brands and Partnerships Technology | Director | McLean, VA, United States | $145K–$210K | 7d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232370) |
 
-_1602 older roles in this section are in data/roles.json on the `data` branch._
+_1601 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2717,6 +2716,7 @@ _212 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marvell ⭐ | 🔒 Application Engineering Director | Director | Santa Clara, CA |  | 1d | Closed |
 | factory | 🔒 Head of Cyber Partnerships | Head | San Francisco, CA +2 · Remote |  | 8d | Closed |
 | Alkhai Intelligence LLC | 🔒 Chief Technology Officer | C-level | Remote, USA |  | 32d | Closed |
 | Amazon.com | 🔒 Director, Software Engineering - DC Security Systems, AWS Infra. Security | Director | Herndon, VA, USA | $264K–$350K | 31d | Closed |
@@ -3016,7 +3016,6 @@ _212 older roles in this section are in data/roles.json on the `data` branch._
 | Cast AI | 🔒 VP Channel / USA | VP | United States |  | 21d | Closed |
 | American Express | 🔒 Director-Control Management AI & Reporting Enablement | Director | New York, NY, United States |  | 18d | Closed |
 | Embedding VC | 🔒 Director of Product | Director | San Francisco Bay Area |  | 66d | Closed |
-| American Express | 🔒 Director - Software Engineering | Director | Phoenix, AZ, United States |  | 18d | Closed |
 
 </details>
 

@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,942 open roles** at **2,422 companies** · **203 new in the last 24 hours** · 12,190 company career sites watched · updated hourly · last update Dec 17, 2026 09:57 PM ET
+**6,945 open roles** at **2,422 companies** · **206 new in the last 24 hours** · 12,190 company career sites watched · updated hourly · last update Dec 17, 2026 10:43 PM ET
 
-By level: Director 3755 · VP 1185 · Sr. Director 945 · Head 480 · C-level 193 · EVP/SVP 170 · ED 148 · MD 65
+By level: Director 3756 · VP 1185 · Sr. Director 946 · Head 480 · C-level 194 · EVP/SVP 170 · ED 148 · MD 65
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (204)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (206)](#new-in-the-last-24-hours)
 - [🤠 Houston area (208)](#houston-area)
-- [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (533)](#security-risk-technology)
 - [🧠 Data & AI (1702)](#data-ai)
 - [🚦 Reliability & Operations (496)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (632)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (862)](#transformation-delivery)
-- [🛠️ Engineering & Software (1851)](#engineering-software)
+- [🛠️ Engineering & Software (1853)](#engineering-software)
 - [📌 Other Senior Roles (462)](#other-senior-roles)
 - [🔒 Recently closed (1347)](#recently-closed)
 - Daily digests: [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md) · [12-12](data/daily/2026-12-12.md) · [12-11](data/daily/2026-12-11.md)
@@ -56,11 +56,14 @@ By level: Director 3755 · VP 1185 · Sr. Director 945 · Head 480 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Sggovterp | 🆕 DEPUTY CHIEF INFORMATION OFFICER - DIGITAL SERVICES & TECHNOLOGY OFFICE | C-level | Ngee Ann Polytechnic, Clementi Campus |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/Ngee-Ann-Polytechnic-Clementi-Campus/DEPUTY-CHIEF-INFORMATION-OFFICER---DIGITAL-SERVICES---TECHNOLOGY-OFFICE_JR-10000052647) |
 | Baylor Scott & White Health | 🆕 Director Enterprise Data | Director | Dallas, TX, USA |  | 0d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26022989&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26022989%2FDirector-Enterprise-Data%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dd18600cb-fa47-11f1-9e25-4d0517851429%26rx_job%3D26022989%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000409Z%26rx_vp%3Dcpc) |
 | Information Technology Senior Management Forum | 🆕 VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 0d | [Apply](https://jobs.itsmfleaders.org/job/bjubpb/vp-global-commercial-technology-transformation/franklin-lakes/nj) |
 | Sggovterp | 🆕 Deputy Director, Second Line Technology and Cyber Risk Management (CCSO) (Perm) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--Second-Line-Technology-and-Cyber-Risk-Management--CCSO-_JR-10000058531) |
 | City and County of San Francisco | 🆕 Technology Director (0933) - Port of San Francisco (163429) (req 3743990017525976) | Director | San Francisco, CA, us | $187K–$238K | 0d | [Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017525976-technology-director-0933-port-of-san-francisco-163429-) ⚡ |
 | Nokia | 🆕 Director PIC Production Test | Director | United States |  | 0d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43146) |
+| Fresenius Kabi USA | 🆕 Sr Director, Technical Service & Product Complaint Management (IV Therapy) | Sr. Director | 7 Locations |  | 1d | [Apply](https://freseniusglobal.wd3.myworkdayjobs.com/en-US/fk_careers/job/United-States-of-America-Remote/Sr-Director--Technical-Service---Product-Complaint-Management--IV-Therapy-_R-01033607) |
+| Roche | 🆕 Director, Quality Engineering Validation | Director | Hillsboro | $142K–$263K | 1d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/Hillsboro/Director--Quality-Engineering-Validation_202612-132658-2) |
 | Salesforce ⭐ | 🆕 Manager, Office of the Chief Information Security Officer (CISO) | C-level | California - San Francisco | $179K–$246K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Manager--Office-of-the-Chief-Information-Security-Officer--CISO-_JR369422) |
 | BD | 🆕 VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 1d | [Apply](https://jobs.bd.com/en/job/franklin-lakes/vp-global-commercial-technology-transformation/159/104732349312) |
 | L3Harris | 🆕 Director, Program Management | Director | Cincinnati, OH, USA | $160K–$297K | 1d | [Apply](https://careers.harris.com/job/-/-/4832/104703604992) |
@@ -483,6 +486,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Sggovterp | 🆕 DEPUTY CHIEF INFORMATION OFFICER - DIGITAL SERVICES & TECHNOLOGY OFFICE | C-level | Ngee Ann Polytechnic, Clementi Campus |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/Ngee-Ann-Polytechnic-Clementi-Campus/DEPUTY-CHIEF-INFORMATION-OFFICER---DIGITAL-SERVICES---TECHNOLOGY-OFFICE_JR-10000052647) |
 | Salesforce ⭐ | 🆕 Manager, Office of the Chief Information Security Officer (CISO) | C-level | California - San Francisco | $179K–$246K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Manager--Office-of-the-Chief-Information-Security-Officer--CISO-_JR369422) |
 | Albany Medical Center | 🆕 Chief Data & Analytics Officer | C-level | Albany, NY, USA | $284K–$424K | 1d | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/Albany_Med/job/628-Madison-Avenue-Albany-NY-12208/Chief-Data---Analytics-Officer_72647) |
 | System 9 | 🆕 Chief Technology Officer | C-level | Remote, USA | $270K–$350K | 1d | [Apply](https://www.indeed.com/viewjob?jk=474c6e895bd54e2a) |
@@ -2197,6 +2201,8 @@ _612 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | City and County of San Francisco | 🆕 Technology Director (0933) - Port of San Francisco (163429) (req 3743990017525976) | Director | San Francisco, CA, us | $187K–$238K | 0d | [Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017525976-technology-director-0933-port-of-san-francisco-163429-) ⚡ |
+| Fresenius Kabi USA | 🆕 Sr Director, Technical Service & Product Complaint Management (IV Therapy) | Sr. Director | 7 Locations |  | 1d | [Apply](https://freseniusglobal.wd3.myworkdayjobs.com/en-US/fk_careers/job/United-States-of-America-Remote/Sr-Director--Technical-Service---Product-Complaint-Management--IV-Therapy-_R-01033607) |
+| Roche | 🆕 Director, Quality Engineering Validation | Director | Hillsboro | $142K–$263K | 1d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/Hillsboro/Director--Quality-Engineering-Validation_202612-132658-2) |
 | Super Micro Computer, Inc. | 🆕 Sr. Director, IT Employee Services | Sr. Director | San Jose, CA, USA | $175K–$205K | 1d | [Apply](https://jobs.supermicro.com/job/San-Jose-Sr_-Director%2C-IT-Employee-Services-Cali/1458876600/) |
 | Hdpc | 🆕 GBM - Public Dept-New York-Vice President-Software Engineering | VP | New York, NY, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191542) |
 | GC AI | 🆕 Senior Director of Strategic Technology Partnerships | Sr. Director | San Mateo, California | $300K–$330K | 1d | [Apply](https://jobs.ashbyhq.com/gc-ai/433a2055-3047-4981-a53d-ea2a0dc30c68) ⚡ |
@@ -2444,10 +2450,8 @@ _612 older roles in this section are in data/roles.json on the `data` branch._
 | BriteCore | Senior Director of Forward Deployed Engineering | Sr. Director | Remote, USA |  | 7d | [Apply](https://jobs.lever.co/britecore/e0d8bcde-7831-4231-b745-275c96431616?lever-source=Indeed) |
 | DATA DEVICE CORPORATION | IT Director | Director | Bohemia, NY, USA | $170K–$200K | 7d | [Apply](https://apply.clearcompany.com/ddc?jobId=84a6dfd7-351a-e808-3685-4bc41215143a&source=JB-1014) |
 | Nextern | Director of IT | Director | Maple Grove, MN, USA | $150K–$200K | 7d | [Apply](https://apply.workable.com/j/9DB585D105) |
-| Nex | Director, Internationalization Engineering | Director | United States | $200K–$250K | 7d | [Apply](https://job-boards.greenhouse.io/nex/jobs/5509015008) ⚡ |
-| Hilton ⭐ | Director Brands and Partnerships Technology | Director | McLean, VA, United States | $145K–$210K | 7d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232370) |
 
-_1601 older roles in this section are in data/roles.json on the `data` branch._
+_1603 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

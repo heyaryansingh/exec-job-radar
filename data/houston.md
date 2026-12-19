@@ -6,7 +6,7 @@
 |---|---|---|---|---|---:|---|
 | KPMG US | 🆕 Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 1d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Danaher ⭐ | 🆕 Vice President, Information Technology | VP | Deer Park, Illinois, United States | $300K–$350K | 1d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459) |
-| DPR Construction | 🆕 Director - AI Enablement | Director | Tomball, TX, USA |  | 1d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
+| DPR Construction | Director - AI Enablement | Director | Tomball, TX, USA |  | 1d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
 | Houston Methodist | 🔁 Director Telecom & Data Networks | Director | Houston, TX, USA |  | 1d | [Apply](https://click.appcast.io/t/j5fBNvr0deP6wyof_edKgrKbIqsAzQhLTcq8jFIXe_I=) |
 | Slihrms | Director, Estimating - Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive +8 | $180K–$240K | 2d | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director--Estimating---Data-Centers_R-174196) |
 | STP | IT Director | Director | Houston, TX, USA | $160K–$200K | 2d | [Apply](https://www.indeed.com/viewjob?jk=28925845814b69aa) [alt](https://www.simplyhired.com/job/Ps4VcemY-W99U8a2M-dbyiL_BGL3jjSGEaO_sSXtVZuvO_dP24mhdw) |

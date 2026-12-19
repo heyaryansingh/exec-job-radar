@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,071 open roles** at **2,460 companies** · **142 new in the last 24 hours** · 12,208 company career sites watched · updated hourly · last update Dec 19, 2026 11:32 AM ET
+**7,071 open roles** at **2,460 companies** · **135 new in the last 24 hours** · 12,208 company career sites watched · updated hourly · last update Dec 19, 2026 12:25 PM ET
 
 By level: Director 3846 · VP 1191 · Sr. Director 965 · Head 490 · C-level 189 · EVP/SVP 173 · ED 147 · MD 69
 
@@ -36,7 +36,7 @@ By level: Director 3846 · VP 1191 · Sr. Director 965 · Head 490 · C-level 18
 
 ## Contents
 
-- [🆕 New in the last 24 hours (142)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (135)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (554)](#security-risk-technology)
@@ -177,12 +177,6 @@ By level: Director 3846 · VP 1191 · Sr. Director 965 · Head 490 · C-level 18
 | Eeho | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/343500) |
 | Oracle | 🆕 Senior Director, Data Center Operations | Sr. Director | Irving, TX, United States | $170K–$355K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343500) |
 | Salesforce ⭐ | 🆕 Director of Product Management, Salesforce Core CRM Platform | Director | California - San Francisco | $238K–$345K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497) |
-| Hdpc | 🆕 Vice President - Site Reliability Engineering (SRE) – The Core Engineering | VP | Dallas, TX, United States | $130K–$250K | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182983) |
-| Hdpc | 🆕 The Core Engineering, Site Reliability Engineering, Dallas, Vice President | VP | Dallas, TX, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191279) |
-| Four Seasons | 🆕 Director of Security & Safety | Director | Samaná, Samaná, Dominican Republic |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10385358EXTERNALENUS) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Mississauga, ON, CA |  | 1d | [Apply](https://jobs.citi.com/job/mississauga/global-procure-to-pay-systems-operations-lead-senior-vice-president/287/104765098848) |
-| The Aerospace Corporation | 🆕 Associate Systems Director - Space-Based Surveillance & Reconnaissance Systems | Director | El Segundo, CA |  | 1d | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Associate-Systems-Director---Space-Based-Surveillance---Reconnaissance-Systems_R017533) |
-| U.S. Bank | 🆕 BTIG: Technology, Director of Application Security, Director | Director | New York, NY |  | 1d | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/New-York-NY/BTIG--Technology--Director-of-Application-Security--Director_2026-0038626) |
 | JPMorgan Chase ⭐ | 🆕 Applied AI/ML-Vice President | VP | Chicago, IL, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816157) |
 | Launch Legends | 🆕 Remote VP, Security Engineering & Protocol Security Autheo / Cloud, Infrastructure & Smart-Contract | VP | Remote |  | 2d | [Apply](https://www.talent.com/view?id=650953764071674897) |
 | Calm.com | 🆕 Director, Data Science | Director | US Remote | $205K–$315K | 2d | [Apply](https://job-boards.greenhouse.io/calm/jobs/8991285002) ⚡ |
@@ -192,7 +186,6 @@ By level: Director 3846 · VP 1191 · Sr. Director 965 · Head 490 · C-level 18
 | Oracle | 🆕 🔁 Director, Technical Program Management | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354614) |
 | Citadel Aviation | 🆕 Director of Engineering – VIP Cabin Programs | Director | Lake Charles, LA, USA |  | 2d | [Apply](https://ats.rippling.com/citadel-aviation/jobs/c57c4f6d-b4e1-4e89-9687-45da1590ac46?jobSite=Indeed) |
 | Airasia | 🆕 Head of Tech (Hotels) | Head | Wisma Capital A |  | 2d | [Apply](https://airasia.wd3.myworkdayjobs.com/Careers/job/Wisma-Capital-A/Head-of-Tech--Hotels-_JR0035885) |
-| ClassDojo | 🆕 Head of Analytics Engineering | Head | Remote | $285K–$320K | 2d | [Apply](https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2) ⚡ |
 | JPMorgan Chase ⭐ | 🆕 Vice President, Global Technology Strategy – Enterprise Cybersecurity & Technology Controls | VP | New York, NY, United States |  | 3d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817269) |
 | Quince | 🆕 Director of Data Science - Storefront | Director | Palo Alto, California, United States | $291K–$333K | 3d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5238950008) ⚡ |
 | Eeho | 🆕 Program Management Director | Director | Seattle, WA, United States | $126K–$264K | 3d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354360) |
@@ -641,8 +634,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | PwC | 🆕 Security & Risk Engineering - Cloud Security Consultant - Director | Director | IL-Chicago |  | 1d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS781411WDEXTERNALENUS) |
 | Hyatt | 🆕 Vice President Global Health, Safety and Security | VP | Chicago, IL, USA | $202K–$325K | 1d | [Apply](https://careers.hyatt.com/en-US/careers/details/10780/CHI015780) |
 | Stearns Bank NA | 🆕 Sr. Director of Information Security | Sr. Director | Remote, USA | $200K–$275K | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbc61a9e-850d-4133-ba7a-16f730256632&ccId=19000101_000001&jobId=574475&source=IN&lang=en_US) |
-| Four Seasons | 🆕 Director of Security & Safety | Director | Samaná, Samaná, Dominican Republic |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10385358EXTERNALENUS) |
-| U.S. Bank | 🆕 BTIG: Technology, Director of Application Security, Director | Director | New York, NY |  | 1d | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/New-York-NY/BTIG--Technology--Director-of-Application-Security--Director_2026-0038626) |
+| Four Seasons | Director of Security & Safety | Director | Samaná, Samaná, Dominican Republic |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10385358EXTERNALENUS) |
+| U.S. Bank | BTIG: Technology, Director of Application Security, Director | Director | New York, NY |  | 1d | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/New-York-NY/BTIG--Technology--Director-of-Application-Security--Director_2026-0038626) |
 | BNY ⭐ | Senior Director, Information Security Manager (Governance, Practices & Methodology) | Sr. Director | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84342) |
 | Capital One ⭐ | Director, Cyber Security (IAM Product Manager) | Director | McLean, VA +3 | $294K–$335K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Cyber-Security--IAM-Product-Manager-_R1007998-1) |
 | Titan Security Group | Director of Security - Commercial Class A - Chicago | Director | Chicago, IL |  | 1d | [Apply](https://job-boards.greenhouse.io/tsg/jobs/4554490009) ⚡ |
@@ -944,7 +937,7 @@ _304 older roles in this section are in data/roles.json on the `data` branch._
 | Baylor Scott & White Health | Director Enterprise Data | Director | Dallas, TX, USA |  | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26022989&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26022989%2FDirector-Enterprise-Data%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dd18600cb-fa47-11f1-9e25-4d0517851429%26rx_job%3D26022989%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000409Z%26rx_vp%3Dcpc) |
 | JPMorgan Chase ⭐ | 🆕 Applied AI/ML-Vice President | VP | Chicago, IL, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816157) |
 | Calm.com | 🆕 Director, Data Science | Director | US Remote | $205K–$315K | 2d | [Apply](https://job-boards.greenhouse.io/calm/jobs/8991285002) ⚡ |
-| ClassDojo | 🆕 Head of Analytics Engineering | Head | Remote | $285K–$320K | 2d | [Apply](https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2) ⚡ |
+| ClassDojo | Head of Analytics Engineering | Head | Remote | $285K–$320K | 2d | [Apply](https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2) ⚡ |
 | Slihrms | Director, Estimating - Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive +8 | $180K–$240K | 2d | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director--Estimating---Data-Centers_R-174196) |
 | MSD | Director, Data Science (Translational PK/PD) | Director | USA - California - South San Francisco (Gr +2 | $260K–$410K | 2d | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---South-San-Francisco-Grand-Ave/Director--Data-Science--Translational-PK-PD-_R432080-1) |
 | Revance Therapeutics | Director, Data Engineering | Director | Dallas, TX, USA · Remote |  | 2d | [Apply](https://grnh.se/drnp0m8l2us) |
@@ -1160,9 +1153,9 @@ _1487 older roles in this section are in data/roles.json on the `data` branch._
 | 2K | 🆕 Director of Creative Production, NBA | Director | Novato, California, United States |  | 1d | [Apply](https://job-boards.greenhouse.io/2k/jobs/8231790003) ⚡ |
 | Grant Thornton | 🆕 Operations Transformation Director (opening #2) | Director | New York, NY, United States |  | 1d | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116384) |
 | TENEX.AI | 🆕 Director of Incident Response | Director | Kansas City, MO SOC +2 · Remote |  | 1d | [Apply](https://jobs.ashbyhq.com/tenex/b3c52e53-447a-41d2-a12a-a9e52066caf2) ⚡ |
-| Hdpc | 🆕 Vice President - Site Reliability Engineering (SRE) – The Core Engineering | VP | Dallas, TX, United States | $130K–$250K | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182983) |
-| Hdpc | 🆕 The Core Engineering, Site Reliability Engineering, Dallas, Vice President | VP | Dallas, TX, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191279) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Mississauga, ON, CA |  | 1d | [Apply](https://jobs.citi.com/job/mississauga/global-procure-to-pay-systems-operations-lead-senior-vice-president/287/104765098848) |
+| Hdpc | Vice President - Site Reliability Engineering (SRE) – The Core Engineering | VP | Dallas, TX, United States | $130K–$250K | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182983) |
+| Hdpc | The Core Engineering, Site Reliability Engineering, Dallas, Vice President | VP | Dallas, TX, United States |  | 1d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191279) |
+| Citi (jobs.citi.com) ⭐ | Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Mississauga, ON, CA |  | 1d | [Apply](https://jobs.citi.com/job/mississauga/global-procure-to-pay-systems-operations-lead-senior-vice-president/287/104765098848) |
 | Youtube | Head of Strategy Operations and Technical Program Management, Partner Engineering, YouTube | Head | Los Angeles, CA, USA | $234K–$325K | 1d | [Apply](https://careers.google.com/jobs/results/80504529090421446-head-of-strategy-operations-and-technical-program-management/) |
 | Youtube | Head of Strategy Operations and Technical Program Management, Partner Engineering, YouTube | Head | New York, NY, USA | $234K–$325K | 1d | [Apply](https://careers.google.com/jobs/results/80504529090421446-head-of-strategy-operations-and-technical-program-management/) |
 | Nokia | Director PIC Production Test | Director | United States |  | 1d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43146) |
@@ -2408,7 +2401,7 @@ _1634 older roles in this section are in data/roles.json on the `data` branch._
 | Virginia Tech | 🆕 Director, Intelligent Systems Division | Director | Arlington, VA, USA |  | 1d | [Apply](https://www.jobs.virginia.gov/jobs/director-intelligent-systems-division-arlington-virginia-united-states-6ed97fc2-9d76-409c-9b23-8803ab300e32) [alt](https://jobs.apply.vt.edu/jobs/director-intelligent-systems-division-arlington-virginia-united-states) |
 | Ebct | 🆕 Director, Finance - Samuel Engineered Systems Group | Director | Marinette, WI, United States |  | 1d | [Apply](https://ebct.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/225895) |
 | FA Evxo Saasfaprod1 | 🆕 Director, Information Systems | Director | Lufkin, TX, United States |  | 1d | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/173785) |
-| The Aerospace Corporation | 🆕 Associate Systems Director - Space-Based Surveillance & Reconnaissance Systems | Director | El Segundo, CA |  | 1d | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Associate-Systems-Director---Space-Based-Surveillance---Reconnaissance-Systems_R017533) |
+| The Aerospace Corporation | Associate Systems Director - Space-Based Surveillance & Reconnaissance Systems | Director | El Segundo, CA |  | 1d | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Associate-Systems-Director---Space-Based-Surveillance---Reconnaissance-Systems_R017533) |
 | Jobgether | Director Capital Project Systems & Innovation | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/02baeea0-faf8-4fc3-900d-8322d2fed43f) ⚡ |
 | Capital One ⭐ | Staff Engineer, Director (IC) | Director | McLean, VA +3 | $294K–$335K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2) |
 | Food Source International | Director of Enterprise Business Systems | Director | Exton, PA, USA |  | 1d | [Apply](https://apply.appone.com:443/job/6b245ef13f260684448a26d8?utm_source=INDEED) |

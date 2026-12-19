@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-19T00:50:01+00:00 UTC, 1012s
-- Companies working: 543 of 694
-- New roles last run: 5; roles in feed: 1715
-- Universe (all other known career sites): 11510 boards, 6024 checked in the last hour, 265 errors; 0 employer names learned; 0 new employer sites found via job boards
+- Last run: 2026-12-19T01:09:30+00:00 UTC, 1132s
+- Companies working: 490 of 694
+- New roles last run: 4; roles in feed: 1719
+- Universe (all other known career sites): 11510 boards, 5902 checked in the last hour, 366 errors; 0 employer names learned; 0 new employer sites found via job boards
 - Job boards and aggregators: {"senior titles from boards/aggregators": 0}
 - Companies with open roles: 2446
-- Skipped (backing off broken sites): 5331; ran out of time: 0
+- Skipped (backing off broken sites): 5353; ran out of time: 0
 
 ## Failing companies
 

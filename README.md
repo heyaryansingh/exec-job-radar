@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,067 open roles** at **2,455 companies** · **177 new in the last 24 hours** · 12,209 company career sites watched · updated hourly · last update Dec 19, 2026 05:45 AM ET
+**7,066 open roles** at **2,455 companies** · **173 new in the last 24 hours** · 12,209 company career sites watched · updated hourly · last update Dec 19, 2026 06:46 AM ET
 
-By level: Director 3845 · VP 1188 · Sr. Director 965 · Head 490 · C-level 190 · EVP/SVP 172 · ED 148 · MD 68
+By level: Director 3844 · VP 1188 · Sr. Director 965 · Head 490 · C-level 190 · EVP/SVP 172 · ED 148 · MD 68
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (177)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (173)](#new-in-the-last-24-hours)
 - [🤠 Houston area (214)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (554)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3845 · VP 1188 · Sr. Director 965 · Head 490 · C-level 19
 - [☁️ Cloud & Infrastructure (638)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (875)](#transformation-delivery)
-- [🛠️ Engineering & Software (1882)](#engineering-software)
+- [🛠️ Engineering & Software (1881)](#engineering-software)
 - [📌 Other Senior Roles (478)](#other-senior-roles)
-- [🔒 Recently closed (1346)](#recently-closed)
+- [🔒 Recently closed (1345)](#recently-closed)
 - Daily digests: [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -203,10 +203,6 @@ By level: Director 3845 · VP 1188 · Sr. Director 965 · Head 490 · C-level 19
 | Walmart Global Tech ⭐ | 🆕 GROUP DIRECTOR, SOFTWARE ENGINEERING | Director | IN KA BANGALORE Home Office Building 10 |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/GROUP-DIRECTOR--SOFTWARE-ENGINEERING_R-2740674-1) |
 | Jobgether | 🆕 VP, Product Design – AI Agency | VP | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/b38d7bfd-ad50-433c-a1f5-bc3b0cc69cf7) ⚡ |
 | Genpact | 🆕 Director, Data Engineering 3 (req JR10041888) | Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 1d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Director--Data-Engineering-3_JR10041888) |
-| Food Source International | 🆕 Director of Enterprise Business Systems | Director | Exton, PA, USA |  | 1d | [Apply](https://apply.appone.com:443/job/6b245ef13f260684448a26d8?utm_source=INDEED) |
-| L3Harris | 🆕 Director, Engineering Management | Director | Fort Wayne, IN, USA |  | 1d | [Apply](https://careers.harris.com/job/-/-/4832/104753210880) |
-| Tyler Technologies | 🆕 Vice President, Engineering | VP | Overland Park, KS, USA |  | 1d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CTf9YfwZ&s=Indeed) |
-| Eedu | 🆕 Head of Enterprise Cryptography | Head | New York, NY, United States |  | 1d | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/202607855) |
 | Calm.com | 🆕 Director, Data Science | Director | US Remote | $205K–$315K | 2d | [Apply](https://job-boards.greenhouse.io/calm/jobs/8991285002) ⚡ |
 | Quince | 🆕 Director, IT & Security | Director | Palo Alto, California, United States | $250K–$320K | 2d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5495005008) ⚡ |
 | Ukgrantt | 🆕 Finance Transformation  Director | Director | 5 Locations |  | 2d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
@@ -2212,8 +2208,8 @@ _625 older roles in this section are in data/roles.json on the `data` branch._
 | Baltimore County, MD | 🆕 Director, Office of Information Technology | Director | Towson, MD, USA | $180K–$283K | 1d | [Apply](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5584669/director-office-of-information-technology) |
 | Leidos Holdings | 🆕 Director of Open Air Sensors Software Engineering | Director | Huntsville, AL |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Director-of-Open-Air-Sensors-Software-Engineering_R-00199474) |
 | Walmart Global Tech ⭐ | 🆕 GROUP DIRECTOR, SOFTWARE ENGINEERING | Director | IN KA BANGALORE Home Office Building 10 |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/GROUP-DIRECTOR--SOFTWARE-ENGINEERING_R-2740674-1) |
-| L3Harris | 🆕 Director, Engineering Management | Director | Fort Wayne, IN, USA |  | 1d | [Apply](https://careers.harris.com/job/-/-/4832/104753210880) |
-| Tyler Technologies | 🆕 Vice President, Engineering | VP | Overland Park, KS, USA |  | 1d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CTf9YfwZ&s=Indeed) |
+| L3Harris | Director, Engineering Management | Director | Fort Wayne, IN, USA |  | 1d | [Apply](https://careers.harris.com/job/-/-/4832/104753210880) |
+| Tyler Technologies | Vice President, Engineering | VP | Overland Park, KS, USA |  | 1d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CTf9YfwZ&s=Indeed) |
 | Citi (jobs.citi.com) ⭐ | Full Stack Java and React Software Engineer - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904) |
 | Tyler Technologies | Vice President, Engineering | VP | Troy, MI, USA |  | 1d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CPH9Xfwm&s=Indeed) |
 | Valley Credit Union | SVP of Technology | EVP/SVP | Billings, MT, USA |  | 1d | [Apply](https://secure.entertimeonline.com/ta/ValleyCU.careers?ShowJob=554023621) |
@@ -2426,7 +2422,7 @@ _625 older roles in this section are in data/roles.json on the `data` branch._
 | Axiom Solutions International, Inc. | Director of Product Engineering (Fluid Systems and Thermal Management) | Director | Littleton, MA, USA | $177K–$244K | 5d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-MA-Littleton/Director-of-Product-Engineering--Fluid-Systems-and-Thermal-Management-_WD235713) |
 | Axiom Solutions International, Inc. | Senior Director Enterprise Applications | Sr. Director | Austin, TX, USA |  | 5d | [Apply](https://flextronics.wd1.myworkdayjobs.com/en-US/flextronics/job/USA-TX-Austin/Senior-Director-Enterprise-Applications_WD234449) |
 
-_1632 older roles in this section are in data/roles.json on the `data` branch._
+_1631 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2445,8 +2441,8 @@ _1632 older roles in this section are in data/roles.json on the `data` branch._
 | The Aerospace Corporation | 🆕 Associate Systems Director - Space-Based Surveillance & Reconnaissance Systems | Director | El Segundo, CA |  | 1d | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Associate-Systems-Director---Space-Based-Surveillance---Reconnaissance-Systems_R017533) |
 | Jobgether | 🆕 Director Capital Project Systems & Innovation | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/02baeea0-faf8-4fc3-900d-8322d2fed43f) ⚡ |
 | Capital One ⭐ | 🆕 Staff Engineer, Director (IC) | Director | McLean, VA +3 | $294K–$335K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2) |
-| Food Source International | 🆕 Director of Enterprise Business Systems | Director | Exton, PA, USA |  | 1d | [Apply](https://apply.appone.com:443/job/6b245ef13f260684448a26d8?utm_source=INDEED) |
-| Eedu | 🆕 Head of Enterprise Cryptography | Head | New York, NY, United States |  | 1d | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/202607855) |
+| Food Source International | Director of Enterprise Business Systems | Director | Exton, PA, USA |  | 1d | [Apply](https://apply.appone.com:443/job/6b245ef13f260684448a26d8?utm_source=INDEED) |
+| Eedu | Head of Enterprise Cryptography | Head | New York, NY, United States |  | 1d | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/202607855) |
 | Danaher ⭐ | Senior Director, Quality Systems | Sr. Director | Lodi, California, United States |  | 1d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Lodi-California-United-States/Senior-Director--Quality-Systems_R1324860) |
 | National Institutes of Health | Director, NIH Business Systems | Director | Bethesda, MD, USA | $152K–$228K | 1d | [Apply](https://hr.nih.gov/careers/open-positions/job-896981100) |
 | Jefferies LLC | VP, Messaging & Collaboration Engineer | VP | New York, NY, United States | $200K–$225K | 1d | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5090) |
@@ -2695,6 +2691,7 @@ _228 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City and County of San Francisco | 🔒 Technology Director (0933) - Port of San Francisco (163429) | Director | San Francisco, CA, us | $187K–$238K | 15d | Closed |
 | City and County of San Francisco | 🔒 Technology Director (0933) - Port of San Francisco (163429) (opening #2) | Director | San Francisco, CA, us | $187K–$238K | 1d | Closed |
 | American Express | 🔒 Vice President, Product Operations & Business Architecture | VP | New York, NY, United States |  | 12d | Closed |
 | Marriott International ⭐ | 🔒 Director, GPO Data and Operations | Director | Bethesda, MD, United States |  | 8d | Closed |
@@ -2994,7 +2991,6 @@ _228 older roles in this section are in data/roles.json on the `data` branch._
 | Encore Global | 🔒 Director, Event Technology II Hotel Zaza Museum District | Director | Houston, Texas | $900K–$3.75M | 34d | Closed |
 | forhyre.com | 🔒 Chief Technology Officer | C-level | Mt Pleasant, Pennsylvania |  | 34d | Closed |
 | Lumira Search | 🔒 Chief Technology Officer | C-level | Upper Darby Township, Pennsylvania | $180K–$280K | 34d | Closed |
-| MedFlo AI | 🔒 Chief Technology Officer | C-level | Camden, New Jersey | $240K–$360K | 34d | Closed |
 
 </details>
 

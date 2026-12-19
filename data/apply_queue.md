@@ -286,24 +286,24 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 280 | 59 | Sherwin-Williams | [Senior Director, AI Value Realization and Governance](https://click.appcast.io/t/mU3Wcgv656ZmVb-YXcCBEt7GQo_U7jbrMmHpvvUy7s4=) | Cleveland, OH, USA | $255,110 | via job board |  |
 | 281 | 59 | FICO | [Director/Senior Director - Product Management - Originations](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Work-from-Home-United-States/Director-Senior-Director---Product-Management---Originations_32484) | Remote, USA | $258,500 | via job board |  |
 | 282 | 59 | FICO | [Director/Senior Director - Product Management - Collections](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Work-from-Home-United-States/Director-Senior-Director---Product-Management---Collections_32486) | Remote, USA | $258,500 | via job board |  |
-| 283 | 58 | Geode Capital Management, LLC | [Director, Information Security Officer](https://jobs.ashbyhq.com/geode-capital/f728773e-0d4d-43e8-8b89-46cc6df28978) | Boston, MA | $210,000 | ⚡ quick form |  |
-| 284 | 58 | Two Six Technologies | [Associate Research Director – Artificial Intelligence & Machine Learning](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) | Arlington, Virginia | $250,000 | ⚡ quick form | 16 |
-| 285 | 58 | Cruxclimate | [VP, Industry Coverage & Advisory (Platform Transactions)](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) | Remote (US) |  | ⚡ quick form |  |
-| 286 | 58 | Hdpc | [GBM - Public Dept-Salt Lake City-Vice President-Software Engineering](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) | Salt Lake City, UT, United States |  | account |  |
-| 287 | 58 | SAAB | [Head of Digital Transformation Office](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Digital-Transformation-Office_REQ_47832) | Linköping - Bröderna Ugglas Gata |  | account |  |
-| 288 | 58 | Amazon | [Director of Software Development](https://www.amazon.jobs/en/jobs/10633645/director-of-software-development) | Seattle, Washington, USA |  | account |  |
-| 289 | 58 | Capital One | [Business Director, Digital Product Strategy and Analytics  (Enterprise Consumer Product)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1) | McLean, VA; New York, NY | $286,900 | account |  |
-| 290 | 58 | KPMG US | [Director, Governed Cyber Threat Exposure Management Lead](https://www.linkedin.com/jobs/view/director-governed-cyber-threat-exposure-management-lead-at-kpmg-us-4501843588) | Houston, Texas |  | via job board |  |
-| 291 | 58 | HLP Integration | [Head of Technology and Engineering](https://www.indeed.com/viewjob?jk=df70256c20922f14) | Washington, DC, USA |  | via job board |  |
-| 292 | 58 | Exodigo | [Director of Engineering](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) | Remote, USA | $280,000 | via job board |  |
-| 293 | 58 | Validity | [VP of DevSecOps](https://validity.applytojob.com/apply/60inAxwiFd/VP-Of-DevSecOps?source=INDE&~) | Boston, MA, USA | $275,000 | via job board |  |
-| 294 | 58 | Ochsner Health | [VP, Platform & Product Engineering](https://careers.ochsner.org/job/new-orleans/vp-platform-and-product-engineering/47519/104722807088) | New Orleans, LA, USA |  | via job board |  |
-| 295 | 58 | Baltimore County, MD | [Director, Office of Information Technology](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5584669/director-office-of-information-technology) | Towson, MD, USA | $282,906 | via job board |  |
-| 296 | 58 | Beyond Space | [Director of Information Technology](https://www.indeed.com/viewjob?jk=c96c96825f120ffa) | Los Angeles, CA, USA | $260,000 | via job board |  |
-| 297 | 58 | Electronic Arts | [Principal Technical Director - Trust & Safety](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director-Trust-Safety/217032) | Redwood City, CA, USA | $344,700 | via job board |  |
-| 298 | 58 | Optum | [Director, Domain Agent Engineering](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403418&lang=en) | Eden Prairie, MN, USA | $302,900 | via job board |  |
-| 299 | 57 | Elite Technology | [Vice President, Enterprise Data and Financial Operations](https://job-boards.greenhouse.io/elitetechnology/jobs/5510307008) | US - Remote |  | ⚡ quick form | 3 |
-| 300 | 57 | Tulip Interfaces | [Head of IT and Central Systems](https://tulip.co/careers/job-posting/?gh_jid=8234867003) | Somerville, MA |  | ⚡ quick form | 4 |
+| 283 | 58 | Two Six Technologies | [Associate Research Director – Artificial Intelligence & Machine Learning](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) | Arlington, Virginia | $250,000 | ⚡ quick form | 16 |
+| 284 | 58 | Cruxclimate | [VP, Industry Coverage & Advisory (Platform Transactions)](https://jobs.ashbyhq.com/cruxclimate/ff437f8a-b653-440a-b126-477a29862d86) | Remote (US) |  | ⚡ quick form |  |
+| 285 | 58 | Hdpc | [GBM - Public Dept-Salt Lake City-Vice President-Software Engineering](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) | Salt Lake City, UT, United States |  | account |  |
+| 286 | 58 | SAAB | [Head of Digital Transformation Office](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Digital-Transformation-Office_REQ_47832) | Linköping - Bröderna Ugglas Gata |  | account |  |
+| 287 | 58 | Amazon | [Director of Software Development](https://www.amazon.jobs/en/jobs/10633645/director-of-software-development) | Seattle, Washington, USA |  | account |  |
+| 288 | 58 | Capital One | [Business Director, Digital Product Strategy and Analytics  (Enterprise Consumer Product)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1) | McLean, VA; New York, NY | $286,900 | account |  |
+| 289 | 58 | KPMG US | [Director, Governed Cyber Threat Exposure Management Lead](https://www.linkedin.com/jobs/view/director-governed-cyber-threat-exposure-management-lead-at-kpmg-us-4501843588) | Houston, Texas |  | via job board |  |
+| 290 | 58 | HLP Integration | [Head of Technology and Engineering](https://www.indeed.com/viewjob?jk=df70256c20922f14) | Washington, DC, USA |  | via job board |  |
+| 291 | 58 | Exodigo | [Director of Engineering](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) | Remote, USA | $280,000 | via job board |  |
+| 292 | 58 | Validity | [VP of DevSecOps](https://validity.applytojob.com/apply/60inAxwiFd/VP-Of-DevSecOps?source=INDE&~) | Boston, MA, USA | $275,000 | via job board |  |
+| 293 | 58 | Ochsner Health | [VP, Platform & Product Engineering](https://careers.ochsner.org/job/new-orleans/vp-platform-and-product-engineering/47519/104722807088) | New Orleans, LA, USA |  | via job board |  |
+| 294 | 58 | Baltimore County, MD | [Director, Office of Information Technology](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5584669/director-office-of-information-technology) | Towson, MD, USA | $282,906 | via job board |  |
+| 295 | 58 | Beyond Space | [Director of Information Technology](https://www.indeed.com/viewjob?jk=c96c96825f120ffa) | Los Angeles, CA, USA | $260,000 | via job board |  |
+| 296 | 58 | Electronic Arts | [Principal Technical Director - Trust & Safety](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director-Trust-Safety/217032) | Redwood City, CA, USA | $344,700 | via job board |  |
+| 297 | 58 | Optum | [Director, Domain Agent Engineering](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403418&lang=en) | Eden Prairie, MN, USA | $302,900 | via job board |  |
+| 298 | 57 | Elite Technology | [Vice President, Enterprise Data and Financial Operations](https://job-boards.greenhouse.io/elitetechnology/jobs/5510307008) | US - Remote |  | ⚡ quick form | 3 |
+| 299 | 57 | Tulip Interfaces | [Head of IT and Central Systems](https://tulip.co/careers/job-posting/?gh_jid=8234867003) | Somerville, MA |  | ⚡ quick form | 4 |
+| 300 | 57 | OneStream | [Senior Director, Technology Alliances](https://job-boards.greenhouse.io/onestream/jobs/4555002009) | United States | $259,000 | ⚡ quick form | 20 |
 
 ## Houston area (8)
 

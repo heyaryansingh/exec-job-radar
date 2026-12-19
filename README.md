@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,053 open roles** at **2,450 companies** · **182 new in the last 24 hours** · 12,207 company career sites watched · updated hourly · last update Dec 19, 2026 12:59 AM ET
+**7,053 open roles** at **2,450 companies** · **182 new in the last 24 hours** · 12,208 company career sites watched · updated hourly · last update Dec 19, 2026 01:39 AM ET
 
 By level: Director 3831 · VP 1188 · Sr. Director 965 · Head 490 · C-level 190 · EVP/SVP 172 · ED 148 · MD 68
 
@@ -56,9 +56,9 @@ By level: Director 3831 · VP 1188 · Sr. Director 965 · Head 490 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Capital Health | 🆕 Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 0d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
-| Synapse ITS | 🆕 Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
 | Obsidian Entertainment | 🆕 IT Director | Director | Irvine, CA, USA | $200K–$260K | 0d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
+| Synapse ITS | 🆕 Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
+| Capital Health | 🆕 Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 0d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
 | UnitedHealth Group ⭐ | 🆕 Director, Platform Engineering | Director | Eden Prairie, Minnesota, United States +1 · Remote | $135K–$231K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/director-platform-engineering/34088/104788015136) |
 | Fluke Health Solutions | 🆕 Senior Director, Information Technology | Sr. Director | Glenwood, IL, USA · Remote | $136K–$253K | 0d | [Apply](https://fortive.eightfold.ai/careers/job/893399301306?domain=fortive.com) |
 | Optum | 🆕 Director, Platform Engineering | Director | Eden Prairie, MN, USA | $135K–$231K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403432&lang=en) |
@@ -70,8 +70,8 @@ By level: Director 3831 · VP 1188 · Sr. Director 965 · Head 490 · C-level 19
 | Dexcom | 🆕 Director - Quality Management Systems | Director | San Diego, California |  | 0d | [Apply](https://dexcom.wd1.myworkdayjobs.com/en-US/Dexcom/job/San-Diego-California/Director---Quality-Management-Systems_JR122455) |
 | USAA ⭐ | 🆕 Director, Digital/Technical Product Management | Director | 6 Locations |  | 0d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Digital-Technical-Product-Management_R0120864) |
 | Amgen ⭐ | 🆕 Data Science Sr Director, Research Data Domain Lead | Sr. Director | 2 Locations |  | 0d | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Data-Science-Sr-Director--Research-Data-Domain-Lead_R-255129) |
-| Diné Development Corporation | 🆕 Director of Integration | Director | Remote |  | 1d | [Apply](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Director-of-Integration_JR100520) |
 | Education Service Center Region XIII | 🆕 Director of Safety, Security and Operations | Director | Austin, TX, USA |  | 1d | [Apply](https://esc13.net/careers#job5775) |
+| Diné Development Corporation | 🆕 Director of Integration | Director | Remote |  | 1d | [Apply](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Director-of-Integration_JR100520) |
 | Collins Community Credit Union | 🆕 Vice President IT Platform Engineering | VP | Cedar Rapids, IA, USA |  | 1d | [Apply](https://apply.clearcompany.com/collinscu?jobId=36a88b84-b429-60c2-82fb-e7a4118e63db&source=JB-1014) |
 | Yale University | 🆕 IT Director, Network and Data Center Services | Director | New Haven, Connecticut, United States of A |  | 1d | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140678WDEXTERNALENUS) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/global-procure-to-pay-systems-operations-lead-senior-vice-president/287/104783904624) |
@@ -2180,8 +2180,8 @@ _623 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Synapse ITS | 🆕 Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
 | Obsidian Entertainment | 🆕 IT Director | Director | Irvine, CA, USA | $200K–$260K | 0d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
+| Synapse ITS | 🆕 Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
 | Fluke Health Solutions | 🆕 Senior Director, Information Technology | Sr. Director | Glenwood, IL, USA · Remote | $136K–$253K | 0d | [Apply](https://fortive.eightfold.ai/careers/job/893399301306?domain=fortive.com) |
 | American Express | 🆕 Director, Software Engineering - Financial Crimes | Director | Chennai, TN, India |  | 0d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017874) |
 | Vecna Robotics | 🆕 VP of Software Engineering | VP | Waltham, MA, USA | $285K–$350K | 0d | [Apply](https://vecnarobotics.com/company/careers/#open-positions?gnk=job&gni=8a78839ea2397fdc01a2571fa88b73e8&gns=Indeed+Free) |

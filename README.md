@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,081 open roles** at **2,462 companies** · **105 new in the last 24 hours** · 12,211 company career sites watched · updated hourly · last update Dec 19, 2026 04:26 PM ET
+**7,082 open roles** at **2,462 companies** · **106 new in the last 24 hours** · 12,211 company career sites watched · updated hourly · last update Dec 19, 2026 04:45 PM ET
 
-By level: Director 3853 · VP 1192 · Sr. Director 966 · Head 490 · C-level 189 · EVP/SVP 173 · ED 147 · MD 70
+By level: Director 3853 · VP 1193 · Sr. Director 966 · Head 490 · C-level 189 · EVP/SVP 173 · ED 147 · MD 70
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (105)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (106)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (555)](#security-risk-technology)
@@ -45,7 +45,7 @@ By level: Director 3853 · VP 1192 · Sr. Director 966 · Head 490 · C-level 18
 - [☁️ Cloud & Infrastructure (642)](#cloud-infrastructure)
 - [🏛️ Architecture (208)](#architecture)
 - [🔄 Transformation & Delivery (877)](#transformation-delivery)
-- [🛠️ Engineering & Software (1885)](#engineering-software)
+- [🛠️ Engineering & Software (1886)](#engineering-software)
 - [📌 Other Senior Roles (478)](#other-senior-roles)
 - [🔒 Recently closed (1353)](#recently-closed)
 - Daily digests: [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md)
@@ -156,6 +156,7 @@ By level: Director 3853 · VP 1192 · Sr. Director 966 · Head 490 · C-level 18
 | Ukgrantt | 🆕 Finance Transformation  Director | Director | 5 Locations |  | 2d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
 | Eeho | 🆕 Director, Technical Program Management | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354614) |
 | Oracle | 🆕 🔁 Director, Technical Program Management | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354614) |
+| SAPINC Saputo | 🆕 Vice President, Engineering & Capital Projects | VP | 3 Locations |  | 3d | [Apply](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Milwaukee-WI/Vice-President--Engineering---Capital-Projects_JR69084) |
 | Prudential | 🆕 Director, Lead Management Platform | Director | Thành phố Hồ Chí Minh |  | 3d | [Apply](https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232) |
 | JPMorgan Chase ⭐ | 🆕 Vice President, Global Technology Strategy – Enterprise Cybersecurity & Technology Controls | VP | New York, NY, United States |  | 3d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817269) |
 | Quince | 🆕 Director of Data Science - Storefront | Director | Palo Alto, California, United States | $291K–$333K | 3d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5238950008) ⚡ |
@@ -2206,6 +2207,7 @@ _627 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | Director of Engineering | Director | Tokoriki, Fiji, Fiji |  | 2d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163805) |
 | Eeho | Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353679) |
 | Oracle | Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
+| SAPINC Saputo | 🆕 Vice President, Engineering & Capital Projects | VP | 3 Locations |  | 3d | [Apply](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Milwaukee-WI/Vice-President--Engineering---Capital-Projects_JR69084) |
 | Hearst | Director, Technology Integration and Implementation | Director | Omaha, NE, United States |  | 3d | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4555518009) ⚡ |
 | Butcher Power Products | Information Technology Director | Director | Pearland, Texas |  | 3d | [Apply](https://talents.vaia.com/companies/butcher-power-products/pearland/information-technology-director-283318797/) |
 | Live Nation Worldwide, Inc. | Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) | Sr. Director | Houston, Texas |  | 3d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Senior-Manager--Technical-Service-Delivery_JR-83938) |
@@ -2353,9 +2355,8 @@ _627 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | Senior Director, Global Technology Programs | Sr. Director | Bethesda, MD, United States |  | 5d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137603) |
 | Efuq | Asst Director Engineering | Director | Kitty Hawk, NC, United States |  | 5d | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28359) |
 | Citi (jobs.citi.com) ⭐ | Technology Product Owner- Vice President | VP | Pune, MH, IN |  | 5d | [Apply](https://jobs.citi.com/job/pune/technology-product-owner-vice-president/287/104590719232) |
-| Citi (jobs.citi.com) ⭐ | Applications Development Senior Manager - Vice President | VP | Pune, MH, IN |  | 5d | [Apply](https://jobs.citi.com/job/pune/applications-development-senior-manager-vice-president/287/104586879088) |
 
-_1635 older roles in this section are in data/roles.json on the `data` branch._
+_1636 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

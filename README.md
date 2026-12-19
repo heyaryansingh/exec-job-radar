@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,068 open roles** at **2,458 companies** · **171 new in the last 24 hours** · 12,209 company career sites watched · updated hourly · last update Dec 19, 2026 07:38 AM ET
+**7,069 open roles** at **2,458 companies** · **172 new in the last 24 hours** · 12,209 company career sites watched · updated hourly · last update Dec 19, 2026 07:55 AM ET
 
-By level: Director 3843 · VP 1191 · Sr. Director 964 · Head 490 · C-level 190 · EVP/SVP 172 · ED 148 · MD 69
+By level: Director 3843 · VP 1191 · Sr. Director 964 · Head 490 · C-level 190 · EVP/SVP 173 · ED 148 · MD 69
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (171)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (172)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (554)](#security-risk-technology)
 - [🧠 Data & AI (1740)](#data-ai)
-- [🚦 Reliability & Operations (497)](#reliability-operations)
+- [🚦 Reliability & Operations (498)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (639)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (875)](#transformation-delivery)
@@ -75,9 +75,10 @@ By level: Director 3843 · VP 1191 · Sr. Director 964 · Head 490 · C-level 19
 | Dexcom | 🆕 Director - Quality Management Systems | Director | San Diego, California |  | 0d | [Apply](https://dexcom.wd1.myworkdayjobs.com/en-US/Dexcom/job/San-Diego-California/Director---Quality-Management-Systems_JR122455) |
 | USAA ⭐ | 🆕 Director, Digital/Technical Product Management | Director | 6 Locations |  | 0d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Digital-Technical-Product-Management_R0120864) |
 | Amgen ⭐ | 🆕 Data Science Sr Director, Research Data Domain Lead | Sr. Director | 2 Locations |  | 0d | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Data-Science-Sr-Director--Research-Data-Domain-Lead_R-255129) |
+| Citi ⭐ | 🆕 Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Tampa Florida United States |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Global-Procure-to-Pay-Systems-Operations-Lead--Senior-Vice-President_261016271) |
+| KPMG US | 🆕 Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 1d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Selby Jennings | 🆕 VP, AI Transformation | VP | Charlotte, North Carolina |  | 1d | [Apply](https://www.selbyjennings.com/job/vp-ai-transformation-pr623589_1797621602) |
 | Tenfold Search & Advisory | 🆕 VP, Renewables and Power Infrastructure | VP | New York, New York |  | 1d | [Apply](https://www.linkedin.com/jobs/view/vp-renewables-and-power-infrastructure-at-tenfold-search-advisory-4502553863) |
-| KPMG US | 🆕 Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 1d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Fourseasons | 🆕 Director of Security & Safety | Director | Four Seasons Dominican Republic |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Dominican-Republic/Director-of-Security_REQ10385358) |
 | Prove | 🆕 Director, Enterprise AI Transformation | Director | New York, NY | $200K–$230K | 1d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297499004) ⚡ |
 | Prove | 🆕 Director of Strategic Program Management | Director | New York, NY |  | 1d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297510004) ⚡ |
@@ -1180,6 +1181,7 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Information Technology Senior Management Forum | 🆕 Staff Engineer (Director IC) - Site Reliability Engineering | Director | McLean, VA, USA | $245K–$335K | 0d | [Apply](https://jobs.itsmfleaders.org/job/zm7krn/staff-engineer-(director-ic)-site-reliability-engineering/mclean/va) |
+| Citi ⭐ | 🆕 Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Tampa Florida United States |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Global-Procure-to-Pay-Systems-Operations-Lead--Senior-Vice-President_261016271) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/global-procure-to-pay-systems-operations-lead-senior-vice-president/287/104783904624) |
 | Ivy Tech | 🆕 Vice President of Technology Operations | VP | Indianapolis, IN |  | 1d | [Apply](https://ivytech.wd1.myworkdayjobs.com/Ivy_Tech_Careers/job/Indianapolis-IN/Vice-President-of-Technology-Operations_JR0000109615) |
 | Aecon Group Inc. | 🆕 Senior Director, Engineering Operations | Sr. Director | Charlotte, NC, USA |  | 1d | [Apply](https://jobs.aecon.com/job/Charlotte-Senior-Director%2C-Engineering-Operations-NC-28201/609118417/) |

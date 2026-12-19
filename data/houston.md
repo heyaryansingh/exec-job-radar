@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-214 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+215 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| KPMG US | 🆕 Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 1d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Danaher ⭐ | 🆕 Vice President, Information Technology | VP | Deer Park, Illinois, United States | $300K–$350K | 1d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459) |
 | DPR Construction | 🆕 Director - AI Enablement | Director | Tomball, TX, USA |  | 1d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
 | Houston Methodist | 🆕 🔁 Director Telecom & Data Networks | Director | Houston, TX, USA |  | 1d | [Apply](https://click.appcast.io/t/j5fBNvr0deP6wyof_edKgrKbIqsAzQhLTcq8jFIXe_I=) |
@@ -12,8 +13,8 @@
 | Eohh | Director of Security Services I- Community | Director | Houston, TX, United States |  | 2d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429516) |
 | Texas Children's Hospital | Director of Security Services I- Community | Director | Houston, TX, United States |  | 2d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/429516) |
 | ENFRA | VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 2d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) [alt](https://careers-enfra.icims.com/jobs/14124/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| Butcher Power Products | 🆕 Information Technology Director | Director | Pearland, Texas |  | 3d | [Apply](https://talents.vaia.com/companies/butcher-power-products/pearland/information-technology-director-283318797/) |
-| Live Nation Worldwide, Inc. | 🆕 Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) | Sr. Director | Houston, Texas |  | 3d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Senior-Manager--Technical-Service-Delivery_JR-83938) |
+| Butcher Power Products | Information Technology Director | Director | Pearland, Texas |  | 3d | [Apply](https://talents.vaia.com/companies/butcher-power-products/pearland/information-technology-director-283318797/) |
+| Live Nation Worldwide, Inc. | Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) | Sr. Director | Houston, Texas |  | 3d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Senior-Manager--Technical-Service-Delivery_JR-83938) |
 | EY | Eco-Systems Deal Architect - Director | Director | Houston, Texas | $320K–$705K | 3d | [Apply](https://ey.jobs/houston-tx/eco-systems-deal-architect-director/861DC8E13EB54EC3A91B2BB6B3CD053B/job/) |
 | HCA Houston Healthcare | Division Director Simulation and Technology | Director | Houston, Texas |  | 3d | [Apply](https://www.indeed.com/viewjob?jk=8f30d87ab72370dc) |
 | KPMG US | Director, Cyber SecOps & Agentic Lead | Director | Houston, Texas |  | 3d | [Apply](https://www.linkedin.com/jobs/view/director-cyber-secops-agentic-lead-at-kpmg-us-4501887128) |

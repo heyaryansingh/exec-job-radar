@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,082 open roles** at **2,462 companies** · **106 new in the last 24 hours** · 12,211 company career sites watched · updated hourly · last update Dec 19, 2026 04:45 PM ET
+**7,082 open roles** at **2,462 companies** · **103 new in the last 24 hours** · 12,211 company career sites watched · updated hourly · last update Dec 19, 2026 05:16 PM ET
 
-By level: Director 3853 · VP 1193 · Sr. Director 966 · Head 490 · C-level 189 · EVP/SVP 173 · ED 147 · MD 70
+By level: Director 3854 · VP 1192 · Sr. Director 966 · Head 490 · C-level 189 · EVP/SVP 173 · ED 147 · MD 70
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (106)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (103)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (195)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (555)](#security-risk-technology)
 - [🧠 Data & AI (1740)](#data-ai)
 - [🚦 Reliability & Operations (501)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (642)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (641)](#cloud-infrastructure)
 - [🏛️ Architecture (208)](#architecture)
-- [🔄 Transformation & Delivery (877)](#transformation-delivery)
+- [🔄 Transformation & Delivery (878)](#transformation-delivery)
 - [🛠️ Engineering & Software (1886)](#engineering-software)
 - [📌 Other Senior Roles (478)](#other-senior-roles)
-- [🔒 Recently closed (1353)](#recently-closed)
+- [🔒 Recently closed (1347)](#recently-closed)
 - Daily digests: [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -142,10 +142,7 @@ By level: Director 3853 · VP 1193 · Sr. Director 966 · Head 490 · C-level 18
 | Yale University | 🆕 Executive Director - Data Intensive Social Science Center (DISSC) | ED | New Haven, Connecticut, United States of A |  | 1d | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140682WDEXTERNALENUS) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Director of Data Governance and Controls (C15) | Director | New York, NY, US |  | 1d | [Apply](https://jobs.citi.com/job/new-york/director-of-data-governance-and-controls-c15/287/104777970064) |
 | QVC | 🆕 Director of Engineering & Process Improvement | Director | 2 Locations |  | 1d | [Apply](https://qvc.wd5.myworkdayjobs.com/en-US/QRG/job/USA-PA-West-Chester/Director-of-Engineering---Process-Improvement_R84218) |
-| Florida Blue | 🆕 IT Director, Core Platform Implementation | Director | Jacksonville, FL, United States | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42523) |
-| AbbVie ⭐ | 🆕 Director I, Transformation & Enablement, U.S. Market Access | Director | Mettawa, IL, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017545616-director-i-transformation-enablement-u-s-market-access) ⚡ |
-| Capital One ⭐ | 🆕 Business Director, Digital Product Strategy and Analytics  (Enterprise Consumer Product) | Director | McLean, VA +1 | $251K–$287K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1) |
-| Dick's Sporting Goods | 🆕 Director - Athlete Activation Data & Analytics | Director | Remote - US |  | 1d | [Apply](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Remote---US/Director---Athlete-Activation-Data---Analytics_202608859-1) |
+| Equinix ⭐ | 🆕 Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 2d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
 | Equinix ⭐ | 🆕 Senior Director, Network Platform Engineering | Sr. Director | Redwood City |  | 2d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Redwood-City/Senior-Director--Network-Platform-Engineering_JR-163544) |
 | Vizient | 🆕 Senior Product Director, Data Management Solutions | Director | Chicago, IL 60607 +2 |  | 2d | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Senior-Product-Strategy---Management-Dir--Data-Management-Solutions_35966R) |
 | JLL ⭐ | 🆕 Director, Cloud Infrastructure | Director | Jalisco,MEX · Remote |  | 2d | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/JaliscoMEX/Director--Cloud-Infrastructure_REQ550431) |
@@ -876,8 +873,8 @@ _305 older roles in this section are in data/roles.json on the `data` branch._
 | Spring Health | 🆕 AI Transformation Director, Enterprise | Director | New York (Hybrid) · Remote | $208K–$258K | 1d | [Apply](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/a2a9baea-80ea-48d5-9da1-49c1892e5fd8) ⚡ |
 | Yale University | 🆕 Executive Director - Data Intensive Social Science Center (DISSC) | ED | New Haven, Connecticut, United States of A |  | 1d | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140682WDEXTERNALENUS) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Director of Data Governance and Controls (C15) | Director | New York, NY, US |  | 1d | [Apply](https://jobs.citi.com/job/new-york/director-of-data-governance-and-controls-c15/287/104777970064) |
-| Capital One ⭐ | 🆕 Business Director, Digital Product Strategy and Analytics  (Enterprise Consumer Product) | Director | McLean, VA +1 | $251K–$287K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1) |
-| Dick's Sporting Goods | 🆕 Director - Athlete Activation Data & Analytics | Director | Remote - US |  | 1d | [Apply](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Remote---US/Director---Athlete-Activation-Data---Analytics_202608859-1) |
+| Capital One ⭐ | Business Director, Digital Product Strategy and Analytics  (Enterprise Consumer Product) | Director | McLean, VA +1 | $251K–$287K | 1d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1) |
+| Dick's Sporting Goods | Director - Athlete Activation Data & Analytics | Director | Remote - US |  | 1d | [Apply](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Remote---US/Director---Athlete-Activation-Data---Analytics_202608859-1) |
 | Optum | Director Data Science - Remote | Director | Eden Prairie, MN, USA | $135K–$231K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404975&lang=en) |
 | Soundcloud | Director, Data Science & Analytics | Director | New York, NY, USA | $230K–$270K | 1d | [Apply](https://grnh.se/1w8cq3vw2us) |
 | The Hartford | Director, Early Career Programs, Technology, Data & AI | Director | 2 Locations |  | 1d | [Apply](https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External/job/Hartford-CT/Director--Early-Career-Programs--Technology--Data---AI_R2628163) |
@@ -1383,7 +1380,7 @@ _251 older roles in this section are in data/roles.json on the `data` branch._
 | American Express | 🆕 Director - Insurance Digital Product Management; Core Platforms & Integrations | Director | New York, NY, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018108) |
 | Eeho | 🆕 Senior Director, Platform Software Engineering | Sr. Director | Santa Clara, CA, United States | $141K–$414K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354844) |
 | Oracle | 🆕 Senior Director, Platform Software Engineering | Sr. Director | Santa Clara, CA, United States | $141K–$414K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354844) |
-| Florida Blue | 🆕 IT Director, Core Platform Implementation | Director | Jacksonville, FL, United States | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42523) |
+| Florida Blue | IT Director, Core Platform Implementation | Director | Jacksonville, FL, United States | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42523) |
 | 1st Franklin Financial Corporation | VP - IT/Infrastructure - Hybrid (Toccoa, GA /Greenville, SC) | VP | Toccoa, GA, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001244237400&c=2186907&d=1FFCExternalCareer&rb=INDEED&idUnique=5001244237400) |
 | Alpha Origin | Head of Infrastructure | Head | DC HQ · Remote | $275K–$340K | 1d | [Apply](https://jobs.ashbyhq.com/alphaorigin/547b241c-65d4-4a56-9f64-86305995e349) ⚡ |
 | Salesforce ⭐ | Director of Product Management, Salesforce Core CRM Platform | Director | California - San Francisco | $238K–$345K | 1d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497) |
@@ -1623,7 +1620,7 @@ _251 older roles in this section are in data/roles.json on the `data` branch._
 | Heven AeroTech | VP Engineering, Vehicle Platform | VP | Bingen, Washington | $170K–$260K | 17d | [Apply](https://job-boards.greenhouse.io/hevenaerotech/jobs/4525190009) ⚡ |
 | Citi (jobs.citi.com) ⭐ | DevOps and Platform Engineering Lead - Vice President | VP | Pune, MH, IN |  | 17d | [Apply](https://jobs.citi.com/job/pune/devops-and-platform-engineering-lead-vice-president/287/104074999328) |
 
-_392 older roles in this section are in data/roles.json on the `data` branch._
+_391 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -1856,7 +1853,7 @@ _392 older roles in this section are in data/roles.json on the `data` branch._
 | Warner Bros. Discovery | 🆕 Director of CNN Digital Programming, PM | Director | Washington, DC, USA | $119K–$221K | 1d | [Apply](https://careers.wbd.com/es/es/job/WAMEGLOBALR000110356EXTERNALESES/Director-of-CNN-Digital-Programming-PM?utm_source=indeed&utm_medium=phenom-feeds) [alt](https://careers.wbd.com/es/es/job/WAMEGLOBALR000110356EXTERNALESES) |
 | Blue Origin | 🆕 Director, Technical Program Management - Development & Systems Integration - Sunrise | Director | Central Texas |  | 1d | [Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Central-Texas/Director--Technical-Program-Management---Development---Systems-Integration---Sunrise_R76958-1) |
 | American Express | 🆕 🔁 Director-Digital Product Management | Director | New York, NY, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018094) |
-| AbbVie ⭐ | 🆕 Director I, Transformation & Enablement, U.S. Market Access | Director | Mettawa, IL, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017545616-director-i-transformation-enablement-u-s-market-access) ⚡ |
+| AbbVie ⭐ | Director I, Transformation & Enablement, U.S. Market Access | Director | Mettawa, IL, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017545616-director-i-transformation-enablement-u-s-market-access) ⚡ |
 | ICF | Director, Digital Growth | Director | Reston, Virginia, United States of America |  | 1d | [Apply](https://careers.icf.com/us/en/job/IIIIIIUSR2603080EXTERNALENUS) |
 | AbbVie ⭐ | 🔁 Senior Director, People Strategy & Transformation | Sr. Director | North Chicago, IL, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017541946-senior-director-people-strategy-transformation) ⚡ |
 | World Food Programme | Business Transformation Officer (Head of TEC) | Head | Maputo, Mozambique, Republic of |  | 1d | [Apply](https://wd3.myworkdaysite.com/recruiting/wfp/extprivateposting/job/Maputo-Mozambique-Republic-of/Business-Transformation-Officer--Head-of-TEC-_JR129167) |
@@ -1864,6 +1861,7 @@ _392 older roles in this section are in data/roles.json on the `data` branch._
 | Company 1 - The Manufacturers Life Insurance | Director, GHNW Strategy & Transformation | Director | 2 Locations |  | 1d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Singapore/Director--GHNW-Strategy---Transformation_JR26120222) |
 | Meta | Director, Technical Program Management — Meta Subscriptions & Paid Messaging | Director | Menlo Park, CA, USA | $245K–$309K | 1d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006o3lUAA&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F4300742433556946%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D7a764908-fa37-11f1-974a-45578c10adda%26rx_job%3Da1KiE0000006o3lUAA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T040410Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Information Technology Senior Management Forum | VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 1d | [Apply](https://jobs.itsmfleaders.org/job/bjubpb/vp-global-commercial-technology-transformation/franklin-lakes/nj) |
+| Equinix ⭐ | 🆕 Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 2d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
 | Ukgrantt | 🆕 Finance Transformation  Director | Director | 5 Locations |  | 2d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
 | Eeho | 🆕 Director, Technical Program Management | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354614) |
 | Oracle | 🆕 🔁 Director, Technical Program Management | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354614) |
@@ -2095,9 +2093,8 @@ _392 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Program Management Snr Director | Director | United States | $146K–$306K | 15d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/352884) |
 | Walmart Global Tech ⭐ | Group Director, Technical Program Management - Strategic Partnerships - Enterprise Technology (Microsoft & Nvidia) | Director | (USA) San Bruno - 850 Cherry CA San Bruno  |  | 15d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-San-Bruno---850-Cherry-CA-San-Bruno-Home-Office/Group-Director--Technical-Program-Management---Strategic-Partnerships---Enterprise-Technology_R-2712877) |
 | FTI Consulting, Inc. | Director, Business Transformation / Corporate Finance | Director | Chicago, IL +2 |  | 15d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Chicago-IL/Director--Business-Transformation---Corporate-Finance_JR262000) |
-| FTI Consulting, Inc. | Senior Director, Business Transformation / Corporate Finance | Sr. Director | Atlanta, GA +2 |  | 15d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Atlanta-GA/Senior-Director--Business-Transformation---Corporate-Finance_JR262001) |
 
-_627 older roles in this section are in data/roles.json on the `data` branch._
+_628 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2625,6 +2622,7 @@ _228 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🔒 Workplace Solutions, Equity Administration Platform, Product Manager, Vice President | VP | Atlanta, GA, United States |  | 66d | Closed |
 | JD Power | 🔒 Director, Data Acquisition | Director | JD Power USA - Troy +1 · Remote |  | 36d | Closed |
 | Clera | 🔒 Director of Artificial Intelligence | Director | Pittsburgh · Remote | $225K–$300K | 7d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Product Manager, Vice President - Deposits 2.0 AI Enablement | VP | Columbus, OH, United States |  | 64d | Closed |
@@ -2924,7 +2922,6 @@ _228 older roles in this section are in data/roles.json on the `data` branch._
 | TheMasonGroup | 🔒 Director of Engineering | Director | Langhorne, PA, USA |  | 33d | Closed |
 | US Naval Facilities Engineering Systems Command | 🔒 DIRECTOR, SHORE INFRASTRUCTURE INDUSTRIAL BASE | Director | Washington Navy Yard, DC, USA | $169K–$210K | 33d | Closed |
 | Bayonet Plumbing | 🔒 Vice President, Information Technology (IT) | VP | Sugar Land, Texas |  | 34d | Closed |
-| Confidential | 🔒 Vice President of Technology | VP | San Antonio, Texas |  | 35d | Closed |
 
 </details>
 

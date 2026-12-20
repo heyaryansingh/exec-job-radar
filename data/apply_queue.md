@@ -237,8 +237,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 231 | 56 | Amazon.com | [Director of Software Development](https://www.amazon.jobs/jobs/10633645/director-of-software-development?cmpid=DA_INAD200785B) | Seattle, WA, USA | $350,000 | via job board |  |
 | 232 | 56 | Optum | [Director AI/ML Applied Science](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408690&lang=en) | Eden Prairie, MN, USA | $222,900 | via job board |  |
 | 233 | 56 | UL Standards & Engagement | [Director, AI Portfolio](https://ulse.wd5.myworkdayjobs.com/en-US/ulsecareers/job/Evanston-IL/Director--AI-Portfolio_JR1660-1) | Evanston, IL, USA | $264,096 | via job board |  |
-| 234 | 56 | JPMorgan Chase Bank, N.A. | [Vice President, Global Technology Strategy](https://www.whatjobs.com/jobs/vice-president-global-technology-strategy/chelsea?id=3410459601) | New York, New York |  | via job board |  |
-| 235 | 56 | CAI | [Vice President, Technology Solutions](https://kyjobs.usnlx.com/frankfort-ky/vice-president-technology-solutions/EB2E0066B88B461ABA11B4B522EA3B3C/job/) | Frankfort, Kentucky |  | via job board |  |
+| 234 | 56 | CAI | [Vice President, Technology Solutions](https://kyjobs.usnlx.com/frankfort-ky/vice-president-technology-solutions/EB2E0066B88B461ABA11B4B522EA3B3C/job/) | Frankfort, Kentucky |  | via job board |  |
+| 235 | 56 | JPMorgan Chase Bank, N.A. | [Vice President, Global Technology Strategy](https://www.whatjobs.com/jobs/vice-president-global-technology-strategy/chelsea?id=3410459601) | New York, New York |  | via job board |  |
 | 236 | 56 | Office of Info and Tech Services | [Chief Technology Officer](https://www.usajobs.gov/job/897306100) | Washington, District of Columbia |  | via job board |  |
 | 237 | 55 | Artefact | [Director, AI Applied Engineer](https://job-boards.greenhouse.io/artefact/jobs/8990401002) | Stationsplein 32, 3511 ED Utrecht |  | ⚡ quick form | 9 |
 | 238 | 55 | GoDaddy | [Director Enterprise Learning AI Workforce Skills and Strategy](https://careers.godaddy/jobs?gh_jid=8036591003) | Tempe, Arizona, United States | $278,000 | ⚡ quick form | 20 |

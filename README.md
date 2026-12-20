@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,997 open roles** at **2,423 companies** · **50 new in the last 24 hours** · 12,213 company career sites watched · updated hourly · last update Dec 20, 2026 12:06 AM ET
+**6,997 open roles** at **2,423 companies** · **45 new in the last 24 hours** · 12,213 company career sites watched · updated hourly · last update Dec 20, 2026 01:04 AM ET
 
 By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 184 · EVP/SVP 171 · ED 144 · MD 70
 
@@ -36,7 +36,7 @@ By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 18
 
 ## Contents
 
-- [🆕 New in the last 24 hours (50)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (45)](#new-in-the-last-24-hours)
 - [🤠 Houston area (214)](#houston-area)
 - [👑 Executive Technology Leadership (190)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (551)](#security-risk-technology)
@@ -72,9 +72,6 @@ By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 18
 | Amazon.com | 🆕 Director AI & AGI Security, AmSec | Director | Seattle, WA, USA | $250K–$338K | 1d | [Apply](https://www.amazon.jobs/jobs/10633787/director-ai--agi-security-amsec?cmpid=DA_INAD200785B) |
 | Information Technology Senior Management Forum | 🆕 Staff Engineer, Director (IC) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/8kxhhq/staff-engineer-director-(ic)/mclean/va) |
 | Fourseasons | 🆕 Director of Security | Director | Four Seasons Denver |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Denver/Director-of-Security_REQ10401644) |
-| Obsidian Entertainment | 🆕 IT Director | Director | Irvine, CA, USA | $200K–$260K | 1d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
-| Synapse ITS | 🆕 Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
-| Capital Health | 🆕 Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 1d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
 | Klaviyo | 🆕 Director of Engineering, Mobile Channels | Director | Boston, MA | $244K–$366K | 2d | [Apply](https://www.klaviyo.com/careers/jobs/8239031003?gh_jid=8239031003) ⚡ |
 | Seic | 🆕 Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 2d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
 | Citi ⭐ | 🆕 Director of Data Governance and Controls (C15) | Director | New York New York United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Director-of-Data-Governance-and-Controls--C15-_261015787) |
@@ -94,8 +91,6 @@ By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 18
 | Prove | 🆕 Director, Enterprise AI Transformation | Director | New York, NY | $200K–$230K | 2d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297499004) ⚡ |
 | Prove | 🆕 Director of Strategic Program Management | Director | New York, NY |  | 2d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297510004) ⚡ |
 | Group14 Technologies | 🆕 Director of Engineering | Director | Woodinville, WA | $160K–$210K | 2d | [Apply](https://job-boards.greenhouse.io/group14/jobs/5327807007) ⚡ |
-| Education Service Center Region XIII | 🆕 Director of Safety, Security and Operations | Director | Austin, TX, USA |  | 2d | [Apply](https://esc13.net/careers#job5775) |
-| Diné Development Corporation | 🆕 Director of Integration | Director | Remote |  | 2d | [Apply](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Director-of-Integration_JR100520) |
 | Nwacc | 🆕 Director of CRM & Student Systems | Director | NWACC, Arkansas |  | 3d | [Apply](https://nwacc.wd1.myworkdayjobs.com/NWACC_External_Career_Site/job/NWACC-Arkansas/Director-of-CRM---Student-Systems_JR-1343) |
 | Equinix ⭐ | 🆕 Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 3d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
 | Equinix ⭐ | 🆕 Senior Director, Network Platform Engineering | Sr. Director | Redwood City |  | 3d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Redwood-City/Senior-Director--Network-Platform-Engineering_JR-163544) |
@@ -538,7 +533,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Amazon.com | 🆕 Director AI & AGI Security, AmSec | Director | Seattle, WA, USA | $250K–$338K | 1d | [Apply](https://www.amazon.jobs/jobs/10633787/director-ai--agi-security-amsec?cmpid=DA_INAD200785B) |
 | Fourseasons | 🆕 Director of Security | Director | Four Seasons Denver |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Denver/Director-of-Security_REQ10401644) |
 | Fourseasons | 🆕 Director of Security & Safety | Director | Four Seasons Dominican Republic |  | 2d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Dominican-Republic/Director-of-Security_REQ10385358) |
-| Education Service Center Region XIII | 🆕 Director of Safety, Security and Operations | Director | Austin, TX, USA |  | 2d | [Apply](https://esc13.net/careers#job5775) |
+| Education Service Center Region XIII | Director of Safety, Security and Operations | Director | Austin, TX, USA |  | 2d | [Apply](https://esc13.net/careers#job5775) |
 | R1 RCM | US-Cyber Security Director | Director | Remote, USA |  | 2d | [Apply](https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Remote-USA/US-Cyber-Security-Director_R260000008848-1) |
 | Amazon ⭐ | Director AI & AGI Security, AmSec | Director | Seattle, Washington, USA |  | 2d | [Apply](https://www.amazon.jobs/en/jobs/10633787/director-ai-agi-security-amsec) |
 | Four Seasons | Director of Security | Director | Denver, Colorado, United States of America |  | 2d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10401644EXTERNALENUS) |
@@ -1778,7 +1773,7 @@ _387 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | West Pharmaceutical Services | 🆕 Director, Program Management | Director | Clearwater, FL, USA |  | 1d | [Apply](https://careers.westpharma.com/job/Clearwater-Director%2C-Program-Management-FL-33730/1467940433/) |
 | Information Technology Senior Management Forum | 🆕 Director, Technical Program Management | Director | Chicago, IL, USA | $210K–$239K | 1d | [Apply](https://jobs.itsmfleaders.org/job/t752qp/director-technical-program-management/chicago/il) |
-| Capital Health | 🆕 Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 1d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
+| Capital Health | Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 1d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
 | AAA Mountain West Group | Director, Digital Product Management (req J142813) | Director | Walnut Creek, CA |  | 1d | [Apply](https://ncnu.wd1.myworkdayjobs.com/en-US/AAA_NCNU_Careers/job/Walnut-Creek-CA/Director--Digital-Product-Management_J142813) |
 | USAA ⭐ | Director, Digital/Technical Product Management | Director | 6 Locations |  | 1d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Digital-Technical-Product-Management_R0120864) |
 | Prove | 🆕 Director of Strategic Program Management | Director | New York, NY |  | 2d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297510004) ⚡ |
@@ -2037,8 +2032,8 @@ _618 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | City of San Diego, CA | 🆕 Assistant Deputy Director - Engineering & Capital Projects Department - 1163 (Unclassified) | Director | San Diego, CA, USA | $225K | 1d | [Apply](https://www.governmentjobs.com/careers/sandiego/jobs/5585765/assistant-deputy-director-engineering-capital-projects-department-1163-unc) |
 | Curi Capital | 🆕 Senior Director of IT | Sr. Director | Chicago, IL, USA |  | 1d | [Apply](https://grnh.se/8buioktl9us) |
-| Obsidian Entertainment | 🆕 IT Director | Director | Irvine, CA, USA | $200K–$260K | 1d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
-| Synapse ITS | 🆕 Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
+| Obsidian Entertainment | IT Director | Director | Irvine, CA, USA | $200K–$260K | 1d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
+| Synapse ITS | Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
 | Fluke Health Solutions | Senior Director, Information Technology | Sr. Director | Glenwood, IL, USA · Remote | $136K–$253K | 1d | [Apply](https://fortive.eightfold.ai/careers/job/893399301306?domain=fortive.com) |
 | American Express | Director, Software Engineering - Financial Crimes | Director | Chennai, TN, India |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017874) |
 | Vecna Robotics | VP of Software Engineering | VP | Waltham, MA, USA | $285K–$350K | 1d | [Apply](https://vecnarobotics.com/company/careers/#open-positions?gnk=job&gni=8a78839ea2397fdc01a2571fa88b73e8&gns=Indeed+Free) |
@@ -2296,7 +2291,7 @@ _1612 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Information Technology Senior Management Forum | 🆕 Staff Engineer, Director (IC) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/8kxhhq/staff-engineer-director-(ic)/mclean/va) |
 | Dexcom | Director - Quality Management Systems | Director | San Diego, California |  | 1d | [Apply](https://dexcom.wd1.myworkdayjobs.com/en-US/Dexcom/job/San-Diego-California/Director---Quality-Management-Systems_JR122455) |
-| Diné Development Corporation | 🆕 Director of Integration | Director | Remote |  | 2d | [Apply](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Director-of-Integration_JR100520) |
+| Diné Development Corporation | Director of Integration | Director | Remote |  | 2d | [Apply](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Remote/Director-of-Integration_JR100520) |
 | FICO | Director/Senior Director - Product Management - Originations | Sr. Director | Remote, USA | $164K–$258K | 2d | [Apply](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Work-from-Home-United-States/Director-Senior-Director---Product-Management---Originations_32484) |
 | FICO | Director/Senior Director - Product Management - Collections | Sr. Director | Remote, USA | $164K–$258K | 2d | [Apply](https://fico.wd1.myworkdayjobs.com/en-US/External/job/Work-from-Home-United-States/Director-Senior-Director---Product-Management---Collections_32486) |
 | Virginia Tech | Director, Intelligent Systems Division | Director | Arlington, VA, USA |  | 2d | [Apply](https://www.jobs.virginia.gov/jobs/director-intelligent-systems-division-arlington-virginia-united-states-6ed97fc2-9d76-409c-9b23-8803ab300e32) [alt](https://jobs.apply.vt.edu/jobs/director-intelligent-systems-division-arlington-virginia-united-states) |

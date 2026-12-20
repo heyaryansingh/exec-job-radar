@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,997 open roles** at **2,423 companies** · **45 new in the last 24 hours** · 12,215 company career sites watched · updated hourly · last update Dec 20, 2026 01:44 AM ET
+**6,997 open roles** at **2,423 companies** · **43 new in the last 24 hours** · 12,215 company career sites watched · updated hourly · last update Dec 20, 2026 02:03 AM ET
 
 By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 184 · EVP/SVP 171 · ED 144 · MD 70
 
@@ -36,7 +36,7 @@ By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 18
 
 ## Contents
 
-- [🆕 New in the last 24 hours (45)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (43)](#new-in-the-last-24-hours)
 - [🤠 Houston area (214)](#houston-area)
 - [👑 Executive Technology Leadership (190)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (551)](#security-risk-technology)
@@ -71,7 +71,6 @@ By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 18
 | Florida Blue (Blue Cross and Blue Shield of Florida) | 🆕 IT Director, Core Platform Implementation | Director | Jacksonville, FL, USA | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42523) |
 | Amazon.com | 🆕 Director AI & AGI Security, AmSec | Director | Seattle, WA, USA | $250K–$338K | 1d | [Apply](https://www.amazon.jobs/jobs/10633787/director-ai--agi-security-amsec?cmpid=DA_INAD200785B) |
 | Information Technology Senior Management Forum | 🆕 Staff Engineer, Director (IC) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/8kxhhq/staff-engineer-director-(ic)/mclean/va) |
-| Fourseasons | 🆕 Director of Security | Director | Four Seasons Denver |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Denver/Director-of-Security_REQ10401644) |
 | Klaviyo | 🆕 Director of Engineering, Mobile Channels | Director | Boston, MA | $244K–$366K | 2d | [Apply](https://www.klaviyo.com/careers/jobs/8239031003?gh_jid=8239031003) ⚡ |
 | Seic | 🆕 Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 2d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
 | Citi ⭐ | 🆕 Director of Data Governance and Controls (C15) | Director | New York New York United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Director-of-Data-Governance-and-Controls--C15-_261015787) |
@@ -100,7 +99,6 @@ By level: Director 3803 · VP 1182 · Sr. Director 953 · Head 489 · C-level 18
 | Launch Legends | 🆕 Remote VP, Security Engineering & Protocol Security Autheo / Cloud, Infrastructure & Smart-Contract | VP | Remote |  | 3d | [Apply](https://www.talent.com/view?id=650953764071674897) |
 | Calm.com | 🆕 Director, Data Science | Director | US Remote | $205K–$315K | 3d | [Apply](https://job-boards.greenhouse.io/calm/jobs/8991285002) ⚡ |
 | Quince | 🆕 Director, IT & Security | Director | Palo Alto, California, United States | $250K–$320K | 3d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5495005008) ⚡ |
-| Ukgrantt | 🆕 Finance Transformation  Director | Director | 5 Locations |  | 3d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
 
 <a name="houston-area"></a>
 
@@ -531,7 +529,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Information Technology Senior Management Forum | 🆕 Director, Cyber Security (IAM Product Manager) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/yn8tpu/director-cyber-security-(iam-product-manager)/mclean/va) |
 | Efuq | 🆕 Director of Security | Director | Honolulu, HI, United States |  | 1d | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28603) |
 | Amazon.com | 🆕 Director AI & AGI Security, AmSec | Director | Seattle, WA, USA | $250K–$338K | 1d | [Apply](https://www.amazon.jobs/jobs/10633787/director-ai--agi-security-amsec?cmpid=DA_INAD200785B) |
-| Fourseasons | 🆕 Director of Security | Director | Four Seasons Denver |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Denver/Director-of-Security_REQ10401644) |
+| Fourseasons | Director of Security | Director | Four Seasons Denver |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Denver/Director-of-Security_REQ10401644) |
 | Fourseasons | 🆕 Director of Security & Safety | Director | Four Seasons Dominican Republic |  | 2d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Dominican-Republic/Director-of-Security_REQ10385358) |
 | Education Service Center Region XIII | Director of Safety, Security and Operations | Director | Austin, TX, USA |  | 2d | [Apply](https://esc13.net/careers#job5775) |
 | R1 RCM | US-Cyber Security Director | Director | Remote, USA |  | 2d | [Apply](https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Remote-USA/US-Cyber-Security-Director_R260000008848-1) |
@@ -1791,7 +1789,7 @@ _387 older roles in this section are in data/roles.json on the `data` branch._
 | Meta | Director, Technical Program Management — Meta Subscriptions & Paid Messaging | Director | Menlo Park, CA, USA | $245K–$309K | 2d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006o3lUAA&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F4300742433556946%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D7a764908-fa37-11f1-974a-45578c10adda%26rx_job%3Da1KiE0000006o3lUAA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T040410Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Information Technology Senior Management Forum | VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 2d | [Apply](https://jobs.itsmfleaders.org/job/bjubpb/vp-global-commercial-technology-transformation/franklin-lakes/nj) |
 | Equinix ⭐ | 🆕 Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 3d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
-| Ukgrantt | 🆕 Finance Transformation  Director | Director | 5 Locations |  | 3d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
+| Ukgrantt | Finance Transformation  Director | Director | 5 Locations |  | 3d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
 | Eeho | Director, Technical Program Management | Director | United States | $146K–$306K | 3d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354614) |
 | Oracle | 🔁 Director, Technical Program Management | Director | United States | $146K–$306K | 3d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354614) |
 | BD | VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 3d | [Apply](https://jobs.bd.com/en/job/franklin-lakes/vp-global-commercial-technology-transformation/159/104732349312) |

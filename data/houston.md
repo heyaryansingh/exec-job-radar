@@ -4,7 +4,7 @@
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| KPMG US | 🆕 Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 2d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
+| KPMG US | Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 2d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Danaher ⭐ | Vice President, Information Technology | VP | Deer Park, Illinois, United States | $300K–$350K | 2d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459) |
 | DPR Construction | Director - AI Enablement | Director | Tomball, TX, USA |  | 2d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |
 | Houston Methodist | 🔁 Director Telecom & Data Networks | Director | Houston, TX, USA |  | 2d | [Apply](https://click.appcast.io/t/j5fBNvr0deP6wyof_edKgrKbIqsAzQhLTcq8jFIXe_I=) |

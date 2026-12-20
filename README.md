@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,992 open roles** at **2,421 companies** · **61 new in the last 24 hours** · 12,211 company career sites watched · updated hourly · last update Dec 19, 2026 08:16 PM ET
+**6,993 open roles** at **2,421 companies** · **61 new in the last 24 hours** · 12,211 company career sites watched · updated hourly · last update Dec 19, 2026 08:33 PM ET
 
-By level: Director 3798 · VP 1182 · Sr. Director 954 · Head 488 · C-level 184 · EVP/SVP 171 · ED 144 · MD 70
+By level: Director 3798 · VP 1182 · Sr. Director 954 · Head 489 · C-level 184 · EVP/SVP 171 · ED 144 · MD 70
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 3798 · VP 1182 · Sr. Director 954 · Head 488 · C-level 18
 - [☁️ Cloud & Infrastructure (637)](#cloud-infrastructure)
 - [🏛️ Architecture (200)](#architecture)
 - [🔄 Transformation & Delivery (868)](#transformation-delivery)
-- [🛠️ Engineering & Software (1861)](#engineering-software)
+- [🛠️ Engineering & Software (1862)](#engineering-software)
 - [📌 Other Senior Roles (471)](#other-senior-roles)
 - [🔒 Recently closed (1370)](#recently-closed)
 - Daily digests: [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md) · [12-13](data/daily/2026-12-13.md)
@@ -56,8 +56,8 @@ By level: Director 3798 · VP 1182 · Sr. Director 954 · Head 488 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| City of San Diego, CA | 🆕 Assistant Deputy Director - Engineering & Capital Projects Department - 1163 (Unclassified) | Director | San Diego, CA, USA | $225K | 1d | [Apply](https://www.governmentjobs.com/careers/sandiego/jobs/5585765/assistant-deputy-director-engineering-capital-projects-department-1163-unc) |
 | Aura Technologies, LLC | 🆕 Director of AI & Data Science | Director | NC, USA · Remote |  | 1d | [Apply](https://auratech.bamboohr.com/careers/137?source=indeed&src=indeed&postedDate=2026-12-18) |
+| City of San Diego, CA | 🆕 Assistant Deputy Director - Engineering & Capital Projects Department - 1163 (Unclassified) | Director | San Diego, CA, USA | $225K | 1d | [Apply](https://www.governmentjobs.com/careers/sandiego/jobs/5585765/assistant-deputy-director-engineering-capital-projects-department-1163-unc) |
 | Information Technology Senior Management Forum | 🆕 Director, Cyber Security (IAM Product Manager) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/yn8tpu/director-cyber-security-(iam-product-manager)/mclean/va) |
 | West Pharmaceutical Services | 🆕 Director, Program Management | Director | Clearwater, FL, USA |  | 1d | [Apply](https://careers.westpharma.com/job/Clearwater-Director%2C-Program-Management-FL-33730/1467940433/) |
 | Efuq | 🆕 Director of Security | Director | Honolulu, HI, United States |  | 1d | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28603) |
@@ -2297,7 +2297,7 @@ _618 older roles in this section are in data/roles.json on the `data` branch._
 | Marriott International ⭐ | Senior Director, Global Technology Programs | Sr. Director | Bethesda, MD, United States |  | 6d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137603) |
 | Efuq | Asst Director Engineering | Director | Kitty Hawk, NC, United States |  | 6d | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28359) |
 
-_1611 older roles in this section are in data/roles.json on the `data` branch._
+_1612 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

@@ -160,3 +160,4 @@ These responded with jobs but the address didn't clearly match the company name.
 - Platinum Equity: - {name: "Platinum Equity", ats: "greenhouse", slug: "platinumdermpapp", tier: 3, sector: "private equity"}
 - Victory Capital: - {name: "Victory Capital", ats: "workday", host: "artbrew.wd501.myworkdayjobs.com", site: "Victory_Brewing", tier: 3, sector: "asset management"}
 - Liberty Mutual: - {name: "Liberty Mutual", ats: "workday", host: "libertyglobal.wd3.myworkdayjobs.com", site: "Liberty_Global_Careers", tier: 1, sector: "insurance"}
+- Southwest Airlines: - {name: "Southwest Airlines", ats: "greenhouse", slug: "southwesttitleloans", tier: 1, sector: "transportation"}

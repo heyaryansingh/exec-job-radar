@@ -729,3 +729,8 @@
 - {name: "CF Industries", ats: "workday", host: "cfindustries.wd1.myworkdayjobs.com", site: "careers", tier: 3, sector: "chemicals"}
 - {name: "Postman", ats: "workday", host: "postman.wd108.myworkdayjobs.com", site: "careers", tier: 2, sector: "tech"}
 - {name: "KBR", ats: "workday", host: "kbr.wd5.myworkdayjobs.com", site: "KBR_Careers", tier: 2, sector: "energy"}
+- {name: "Selective Insurance", ats: "workday", host: "selective.wd504.myworkdayjobs.com", site: "Selective_Insurance_Careers", tier: 3, sector: "insurance"}
+- {name: "Zoom", ats: "workday", host: "zoom.wd5.myworkdayjobs.com", site: "Zoom", tier: 1, sector: "tech"}
+- {name: "Palo Alto Networks", ats: "workday", host: "paloaltonetworks.wd5.myworkdayjobs.com", site: "panwexternalcareers", tier: 1, sector: "security"}
+- {name: "Check Point", ats: "smartrecruiters", slug: "CheckPointSoftwareTechnologies2", tier: 2, sector: "security"}
+- {name: "Gartner", ats: "workday", host: "gartner.wd5.myworkdayjobs.com", site: "EXT", tier: 1, sector: "consulting"}

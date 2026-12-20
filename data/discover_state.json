@@ -619,7 +619,11 @@
    "host": "blueowl.wd1.myworkdayjobs.com",
    "site": "blueowl"
   },
-  "Selective Insurance": null,
+  "Selective Insurance": {
+   "ats": "workday",
+   "host": "selective.wd504.myworkdayjobs.com",
+   "site": "Selective_Insurance_Careers"
+  },
   "Arch Capital": null,
   "Aon": null,
   "Everest Group": {
@@ -1154,7 +1158,11 @@
    "site": "Ext"
   },
   "Box": null,
-  "Zoom": null,
+  "Zoom": {
+   "ats": "workday",
+   "host": "zoom.wd5.myworkdayjobs.com",
+   "site": "Zoom"
+  },
   "Dropbox Inc": {
    "duplicate_of": "greenhouse|dropbox||"
   },
@@ -1543,7 +1551,11 @@
   "Zscaler Inc": {
    "duplicate_of": "greenhouse|zscaler||"
   },
-  "Palo Alto Networks": null,
+  "Palo Alto Networks": {
+   "ats": "workday",
+   "host": "paloaltonetworks.wd5.myworkdayjobs.com",
+   "site": "panwexternalcareers"
+  },
   "Netskope": {
    "ats": "greenhouse",
    "slug": "netskope"
@@ -1616,7 +1628,10 @@
    "host": "arcticwolf.wd1.myworkdayjobs.com",
    "site": "External"
   },
-  "Check Point": null,
+  "Check Point": {
+   "ats": "smartrecruiters",
+   "slug": "CheckPointSoftwareTechnologies2"
+  },
   "Armis": {
    "ats": "smartrecruiters",
    "slug": "Armis"
@@ -3232,7 +3247,12 @@
   "Becton Dickinson": null,
   "Tata Consultancy Services": null,
   "3M": null,
-  "Southwest Airlines": null,
+  "Southwest Airlines": {
+   "review": {
+    "ats": "greenhouse",
+    "slug": "southwesttitleloans"
+   }
+  },
   "Wipro": null,
   "Genpact": {
    "ats": "workday",
@@ -3258,7 +3278,11 @@
    "site": "ProtivitiNA"
   },
   "Slalom": null,
-  "Gartner": null,
+  "Gartner": {
+   "ats": "workday",
+   "host": "gartner.wd5.myworkdayjobs.com",
+   "site": "EXT"
+  },
   "Guidehouse": {
    "ats": "workday",
    "host": "guidehouse.wd1.myworkdayjobs.com",

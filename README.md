@@ -28,25 +28,25 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,007 open roles** at **2,426 companies** · **40 new in the last 24 hours** · 12,215 company career sites watched · updated hourly · last update Dec 20, 2026 04:55 AM ET
+**7,009 open roles** at **2,426 companies** · **39 new in the last 24 hours** · 12,215 company career sites watched · updated hourly · last update Dec 20, 2026 05:54 AM ET
 
-By level: Director 3808 · VP 1182 · Sr. Director 953 · Head 494 · C-level 184 · EVP/SVP 171 · ED 144 · MD 70
+By level: Director 3810 · VP 1182 · Sr. Director 953 · Head 494 · C-level 184 · EVP/SVP 171 · ED 144 · MD 70
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (40)](#new-in-the-last-24-hours)
-- [🤠 Houston area (214)](#houston-area)
+- [🆕 New in the last 24 hours (39)](#new-in-the-last-24-hours)
+- [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (190)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (552)](#security-risk-technology)
-- [🧠 Data & AI (1727)](#data-ai)
+- [🧠 Data & AI (1728)](#data-ai)
 - [🚦 Reliability & Operations (495)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (637)](#cloud-infrastructure)
 - [🏛️ Architecture (200)](#architecture)
 - [🔄 Transformation & Delivery (869)](#transformation-delivery)
 - [🛠️ Engineering & Software (1864)](#engineering-software)
-- [📌 Other Senior Roles (473)](#other-senior-roles)
+- [📌 Other Senior Roles (474)](#other-senior-roles)
 - [🔒 Recently closed (1370)](#recently-closed)
 - Daily digests: [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md)
 
@@ -68,8 +68,6 @@ By level: Director 3808 · VP 1182 · Sr. Director 953 · Head 494 · C-level 18
 | Curi Capital | 🆕 Senior Director of IT | Sr. Director | Chicago, IL, USA |  | 1d | [Apply](https://grnh.se/8buioktl9us) |
 | Georgia-Pacific | 🆕 Director, IT Operations | Director | Atlanta, GA, USA |  | 1d | [Apply](https://ars2.equest.com/?response_id=06ee3d0a54323b84a5aa95a1cc8b85fd) |
 | Georgia-Pacific | 🆕 Director, IT Reliability Engineering | Director | Atlanta, GA, USA |  | 1d | [Apply](https://ars2.equest.com/?response_id=4fe64b438ec321ef0afcae91f6efd427) |
-| Eccalon | 🆕 Assistant Director of Data Center Operations | Director | Detroit, MI, USA |  | 1d | [Apply](https://www.appone.com/applinkportal.asp?r_id=7234535&AdCode=Indeed24021) |
-| Florida Blue (Blue Cross and Blue Shield of Florida) | 🆕 IT Director, Core Platform Implementation | Director | Jacksonville, FL, USA | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42523) |
 | TD Bank ⭐ | 🆕 2LOD Director of AI Risk Oversight & Governance (US) | Director | New York, New York +4 | $149K–$240K | 2d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2LOD-Director-of-AI-Risk-Oversight---Governance--US-_R_1517928) |
 | Warnerbros | 🆕 Director, Product Design, AI Platforms | Director | 3 Locations |  | 2d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/NY-New-York-30-Hudson-Yards/Director--Product-Design--AI-Platforms_R000110317) |
 | Warnerbros | 🆕 Director of CNN Digital Programming, PM | Director | 2 Locations |  | 2d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/XMLNAME--Director-of-CNN-Digital-Programming--PM_R000110356) |
@@ -88,6 +86,7 @@ By level: Director 3808 · VP 1182 · Sr. Director 953 · Head 494 · C-level 18
 | KPMG US | 🆕 Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 2d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Selby Jennings | 🆕 VP, AI Transformation | VP | Charlotte, North Carolina |  | 2d | [Apply](https://www.selbyjennings.com/job/vp-ai-transformation-pr623589_1797621602) |
 | Tenfold Search & Advisory | 🆕 VP, Renewables and Power Infrastructure | VP | New York, New York |  | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-renewables-and-power-infrastructure-at-tenfold-search-advisory-4502553863) |
+| Vertex Pharmaceuticals | 🆕 Director Quality Systems | Director | Boston, MA +4 | $180K–$270K | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director-Quality-Systems_REQ-30808) |
 | Carl Zeiss SMT | 🆕 Head of Technical Customer Projects (m/f/x) | Head | Oberkochen +1 |  | 3d | [Apply](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Head-of-Technical-Customer-Projects--m-f-x-_JR_1056206) |
 | Nwacc | 🆕 Director of CRM & Student Systems | Director | NWACC, Arkansas |  | 3d | [Apply](https://nwacc.wd1.myworkdayjobs.com/NWACC_External_Career_Site/job/NWACC-Arkansas/Director-of-CRM---Student-Systems_JR-1343) |
 | Equinix ⭐ | 🆕 Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 3d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
@@ -219,6 +218,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Houstonisd Ibffqy | Deputy Chief Technology Officer – Enterprise Applications, Data, and Modernization | C-level | Houston, TX, United States |  | 17d | [Apply](https://houstonisd-ibffqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4850) |
 | Enchanted Rock | Director, Revenue Operations | Director | Houston, TX, USA |  | 17d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706392/Enchanted-Rock-Management-LLC/Director-Revenue-Operations?source=Indeed_Feed) |
 | Enchanted Rock | Director, Utility Partnerships | Director | Houston, TX, USA |  | 17d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706369/Enchanted-Rock-Management-LLC/Director-Utility-Partnerships?source=Indeed_Feed) |
+| Accenture ⭐ | Healthcare AI & Data Enterprise Architect Director | Director | Chicago, Accenture Tower, Corp +42 | $132K–$338K | 18d | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Healthcare-Enterprise-Architect-Director_R00369684) |
 | SailPoint Technologies Holdings, Inc. | VP, Enterprise AI & Technology Transformation | VP | Houston, Texas | $215K–$362K | 18d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5681286528/e/) |
 | Confidential | Chief AI Officer | C-level | Houston, Texas |  | 18d | [Apply](https://www.talent.com/view?id=645793185167120704) |
 | FTI Consulting, Inc. | Senior Director, Transformation | Sr. Director | Boston, MA +7 |  | 18d | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Boston-MA/Senior-Director--Finance-Transformation_JR260031) |
@@ -784,7 +784,7 @@ _302 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Molex | 🆕 Director, Product Management – Strategic AI Customer Programs | Director | Fremont, CA, USA | $225K–$250K | 0d | [Apply](https://ars2.equest.com/?response_id=a3a5ad38704ec80d5f2cfca937eb0730) |
 | Aura Technologies, LLC | 🆕 Director of AI & Data Science | Director | NC, USA · Remote |  | 1d | [Apply](https://auratech.bamboohr.com/careers/137?source=indeed&src=indeed&postedDate=2026-12-18) |
-| Eccalon | 🆕 Assistant Director of Data Center Operations | Director | Detroit, MI, USA |  | 1d | [Apply](https://www.appone.com/applinkportal.asp?r_id=7234535&AdCode=Indeed24021) |
+| Eccalon | Assistant Director of Data Center Operations | Director | Detroit, MI, USA |  | 1d | [Apply](https://www.appone.com/applinkportal.asp?r_id=7234535&AdCode=Indeed24021) |
 | Amgen ⭐ | Data Science Sr Director, Research Data Domain Lead | Sr. Director | 2 Locations |  | 1d | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Data-Science-Sr-Director--Research-Data-Domain-Lead_R-255129) |
 | TD Bank ⭐ | 🆕 2LOD Director of AI Risk Oversight & Governance (US) | Director | New York, New York +4 | $149K–$240K | 2d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2LOD-Director-of-AI-Risk-Oversight---Governance--US-_R_1517928) |
 | Warnerbros | 🆕 Director, Product Design, AI Platforms | Director | 3 Locations |  | 2d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/NY-New-York-30-Hudson-Yards/Director--Product-Design--AI-Platforms_R000110317) |
@@ -1033,7 +1033,7 @@ _302 older roles in this section are in data/roles.json on the `data` branch._
 | Mercury Insurance Company | Senior Director, Technical Product Management - Applied AI | Sr. Director | Remote, USA | $145K–$421K | 8d | [Apply](https://careers-mercuryinsurance.icims.com/jobs/9135/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Veterinary United | Senior Director of AI and Technology | Sr. Director | Clinton Township, MI, USA |  | 8d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53ad25cb-cc74-4ae1-87e3-8123a39f433c&ccId=19000101_000001&jobId=594209&source=IN&lang=en_US) |
 
-_1477 older roles in this section are in data/roles.json on the `data` branch._
+_1478 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1300,7 +1300,7 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Florida Blue (Blue Cross and Blue Shield of Florida) | 🆕 IT Director, Core Platform Implementation | Director | Jacksonville, FL, USA | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42523) |
+| Florida Blue (Blue Cross and Blue Shield of Florida) | IT Director, Core Platform Implementation | Director | Jacksonville, FL, USA | $152K–$247K | 1d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42523) |
 | UnitedHealth Group ⭐ | Director, Platform Engineering | Director | Eden Prairie, Minnesota, United States +1 · Remote | $135K–$231K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/director-platform-engineering/34088/104788015136) |
 | Optum | Director, Platform Engineering | Director | Eden Prairie, MN, USA | $135K–$231K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403432&lang=en) |
 | Tenfold Search & Advisory | 🆕 VP, Renewables and Power Infrastructure | VP | New York, New York |  | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-renewables-and-power-infrastructure-at-tenfold-search-advisory-4502553863) |
@@ -2300,6 +2300,7 @@ _1614 older roles in this section are in data/roles.json on the `data` branch._
 | Danaher ⭐ | Senior Director, Quality Systems | Sr. Director | Lodi, California, United States |  | 2d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Lodi-California-United-States/Senior-Director--Quality-Systems_R1324860) |
 | National Institutes of Health | Director, NIH Business Systems | Director | Bethesda, MD, USA | $152K–$228K | 2d | [Apply](https://hr.nih.gov/careers/open-positions/job-896981100) |
 | Jefferies LLC | VP, Messaging & Collaboration Engineer | VP | New York, NY, United States | $200K–$225K | 2d | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5090) |
+| Vertex Pharmaceuticals | 🆕 Director Quality Systems | Director | Boston, MA +4 | $180K–$270K | 3d | [Apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director-Quality-Systems_REQ-30808) |
 | Nwacc | 🆕 Director of CRM & Student Systems | Director | NWACC, Arkansas |  | 3d | [Apply](https://nwacc.wd1.myworkdayjobs.com/NWACC_External_Career_Site/job/NWACC-Arkansas/Director-of-CRM---Student-Systems_JR-1343) |
 | Airasia | Head of Tech (Hotels) | Head | Wisma Capital A |  | 3d | [Apply](https://airasia.wd3.myworkdayjobs.com/Careers/job/Wisma-Capital-A/Head-of-Tech--Hotels-_JR0035885) |
 | Validity | VP of DevSecOps | VP | Boston, MA, USA | $225K–$275K | 3d | [Apply](https://validity.applytojob.com/apply/60inAxwiFd/VP-Of-DevSecOps?source=INDE&~) |
@@ -2533,9 +2534,8 @@ _1614 older roles in this section are in data/roles.json on the `data` branch._
 | Capital One ⭐ | Senior Director, Full-stack Engineer | Sr. Director | Plano, TX | $286K–$327K | 31d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Senior-Director--Full-stack-Engineer_R1006051-1) |
 | Anduril Industries | Director, Intelligence Systems | Director | Reston, Virginia, United States | $241K–$319K | 31d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5301932007?gh_jid=5301932007) ⚡ |
 | BNY ⭐ | Vice President, Full-Stack Engineer (req 75956) | VP | Pittsburgh, PA, United States |  | 31d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/75956) |
-| GSK ⭐ | Senior Director, CMC & Lab Specialization | Sr. Director | USA - Massachusetts - Cambridge · Remote | $196K–$326K | 32d | [Apply](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Massachusetts---Cambridge/Senior-Director--CMC---Lab-Specialization_441932) |
 
-_223 older roles in this section are in data/roles.json on the `data` branch._
+_224 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 

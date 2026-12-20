@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,036 open roles** at **2,433 companies** · **39 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 01:51 PM ET
+**7,035 open roles** at **2,433 companies** · **37 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 02:36 PM ET
 
-By level: Director 3826 · VP 1186 · Sr. Director 958 · Head 495 · C-level 185 · EVP/SVP 171 · ED 144 · MD 70
+By level: Director 3826 · VP 1185 · Sr. Director 958 · Head 495 · C-level 185 · EVP/SVP 171 · ED 144 · MD 70
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (39)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (37)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (191)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (554)](#security-risk-technology)
 - [🧠 Data & AI (1734)](#data-ai)
-- [🚦 Reliability & Operations (496)](#reliability-operations)
+- [🚦 Reliability & Operations (495)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (639)](#cloud-infrastructure)
 - [🏛️ Architecture (200)](#architecture)
 - [🔄 Transformation & Delivery (874)](#transformation-delivery)
 - [🛠️ Engineering & Software (1872)](#engineering-software)
 - [📌 Other Senior Roles (476)](#other-senior-roles)
-- [🔒 Recently closed (1368)](#recently-closed)
+- [🔒 Recently closed (1369)](#recently-closed)
 - Daily digests: [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -82,8 +82,6 @@ By level: Director 3826 · VP 1186 · Sr. Director 958 · Head 495 · C-level 18
 | Seic | 🆕 Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 2d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
 | Citi ⭐ | 🆕 Director of Data Governance and Controls (C15) | Director | New York New York United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Director-of-Data-Governance-and-Controls--C15-_261015787) |
 | UL Standards & Engagement | 🆕 Director, AI Portfolio | Director | Evanston, IL, USA | $192K–$264K | 2d | [Apply](https://ulse.wd5.myworkdayjobs.com/en-US/ulsecareers/job/Evanston-IL/Director--AI-Portfolio_JR1660-1) |
-| Barrywehmiller | 🆕 Project Director, Data Center | Director | Dallas, TX |  | 2d | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Dallas-TX/Project-Director--Data-Center_R023885) |
-| Citi ⭐ | 🆕 Test Data Mgmt / Sr App Development Engineer - VP | VP | 14000 CITI CARDS WAY BUILDING C JACKSONVIL +1 |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/14000-CITI-CARDS-WAY-BUILDING-C-JACKSONVILLE/Test-Data-Mgmt---Sr-App-Development-Engineer---VP_26972544) |
 | Gartner ⭐ | 🆕 Director, Program Management Strategy & Insights | Director | Stamford, CT |  | 3d | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Director--Program-Management-Strategy---Insights--Global-Conferences_116522) |
 | Nexstar Media Group, Inc. | 🆕 Audience and Platforms Director | Director | CA-Sacramento +1 |  | 3d | [Apply](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-Sacramento4655-Fruitridge-Road-Tribune-KTXL/Audience-and-Platforms-Director_REQ-43989) |
 | Palo Alto Networks ⭐ | 🆕 Director of Engineering (Managed AIRS Service) (req JR-025349) | Director | Santa Clara, United States of America |  | 3d | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Director-of-Engineering--Managed-AIRS-Service-_JR-025349) |
@@ -797,8 +795,8 @@ _304 older roles in this section are in data/roles.json on the `data` branch._
 | Seic | 🆕 Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 2d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
 | Citi ⭐ | 🆕 Director of Data Governance and Controls (C15) | Director | New York New York United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Director-of-Data-Governance-and-Controls--C15-_261015787) |
 | UL Standards & Engagement | 🆕 Director, AI Portfolio | Director | Evanston, IL, USA | $192K–$264K | 2d | [Apply](https://ulse.wd5.myworkdayjobs.com/en-US/ulsecareers/job/Evanston-IL/Director--AI-Portfolio_JR1660-1) |
-| Barrywehmiller | 🆕 Project Director, Data Center | Director | Dallas, TX |  | 2d | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Dallas-TX/Project-Director--Data-Center_R023885) |
-| Citi ⭐ | 🆕 Test Data Mgmt / Sr App Development Engineer - VP | VP | 14000 CITI CARDS WAY BUILDING C JACKSONVIL +1 |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/14000-CITI-CARDS-WAY-BUILDING-C-JACKSONVILLE/Test-Data-Mgmt---Sr-App-Development-Engineer---VP_26972544) |
+| Barrywehmiller | Project Director, Data Center | Director | Dallas, TX |  | 2d | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Dallas-TX/Project-Director--Data-Center_R023885) |
+| Citi ⭐ | Test Data Mgmt / Sr App Development Engineer - VP | VP | 14000 CITI CARDS WAY BUILDING C JACKSONVIL +1 |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/14000-CITI-CARDS-WAY-BUILDING-C-JACKSONVILLE/Test-Data-Mgmt---Sr-App-Development-Engineer---VP_26972544) |
 | BOELTER | Director of Data & AI | Director | Pewaukee, WI, USA |  | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/boelter/CANDIDATEPORTAL/jobs/4903) |
 | JPMorgan Chase ⭐ | J.P. Morgan Wealth Management – Executive Director, Reporting & Data Analytics | ED | Chicago, IL, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818181) |
 | JPMorgan Chase ⭐ | Vice President - GenAI & Agentic Product Manager | VP | Jersey City, NJ, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818422) |
@@ -1055,7 +1053,6 @@ _1484 older roles in this section are in data/roles.json on the `data` branch._
 | 2K | Director of Creative Production, NBA | Director | Novato, California, United States |  | 2d | [Apply](https://job-boards.greenhouse.io/2k/jobs/8231790003) ⚡ |
 | Grant Thornton | Operations Transformation Director (opening #2) | Director | New York, NY, United States |  | 2d | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116384) |
 | TENEX.AI | Director of Incident Response | Director | Kansas City, MO SOC +2 · Remote |  | 2d | [Apply](https://jobs.ashbyhq.com/tenex/b3c52e53-447a-41d2-a12a-a9e52066caf2) ⚡ |
-| Hdpc | Vice President - Site Reliability Engineering (SRE) – The Core Engineering | VP | Dallas, TX, United States | $130K–$250K | 2d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182983) |
 | Hdpc | The Core Engineering, Site Reliability Engineering, Dallas, Vice President | VP | Dallas, TX, United States |  | 2d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191279) |
 | Citi (jobs.citi.com) ⭐ | Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Mississauga, ON, CA |  | 2d | [Apply](https://jobs.citi.com/job/mississauga/global-procure-to-pay-systems-operations-lead-senior-vice-president/287/104765098848) |
 | Youtube | Head of Strategy Operations and Technical Program Management, Partner Engineering, YouTube | Head | Los Angeles, CA, USA | $234K–$325K | 2d | [Apply](https://careers.google.com/jobs/results/80504529090421446-head-of-strategy-operations-and-technical-program-management/) |
@@ -1292,8 +1289,9 @@ _1484 older roles in this section are in data/roles.json on the `data` branch._
 | Casella Waste Systems, Inc. | Director of IT Infrastructure & Support Services | Director | Rutland, VT, USA | $164K–$214K | 26d | [Apply](https://careers-casella.icims.com/jobs/13667/job) |
 | McCormick & Company | Director, Enterprise Architect - Technology Operations | Director | Hunt Valley, MD, USA |  | 26d | [Apply](https://careers.mccormick.com/job/HUNT-VALLEY-Director%2C-Enterprise-Architect-Technology-Operations-MD-21031/1453413000/) |
 | Fox Corporation | Director, Commerce Production and Content Strategy | Director | New York, New York, USA |  | 26d | [Apply](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/New-York-New-York-USA/Director--Commerce-Production-and-Content-Strategy_R50034370) |
+| CHAOS Industries | VP of Business Systems and Operations | VP | El Segundo, California, United States | $350K–$624K | 26d | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5307051007) ⚡ |
 
-_246 older roles in this section are in data/roles.json on the `data` branch._
+_245 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2546,6 +2544,7 @@ _226 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hdpc | 🔒 Vice President - Site Reliability Engineering (SRE) – The Core Engineering | VP | Dallas, TX, United States | $130K–$250K | 2d | Closed |
 | Ejhp | 🔒 Senior Director, AI Value Realization and Governance | Sr. Director | Cleveland, OH, United States |  | 3d | Closed |
 | Intel | 🔒 Sr Director, XSE Design Verification Engineering | Sr. Director | US, California, Santa Clara |  | 48d | Closed |
 | Aero Simulation, Inc. (ASI) | 🔒 DIRECTOR OF PRODUCTION | Director | Tampa, FL, USA |  | 31d | Closed |
@@ -2845,7 +2844,6 @@ _226 older roles in this section are in data/roles.json on the `data` branch._
 | West Monroe | 🔒 Managing Director, Software Engineering | MD | New York, NY, USA | $280K–$378K | 33d | Closed |
 | West Shore Home | 🔒 Director of Business Systems Engineering | Director | Mechanicsburg, PA, USA |  | 33d | Closed |
 | Liberty Mutual Insurance | 🔒 Director - Data Delivery Leader | Director | Portsmouth, New Hampshire, United States +4 |  | 36d | Closed |
-| Liberty Mutual Insurance | 🔒 Assistant Director, Data Science, Solaria Labs | Director | Boston, Massachusetts, United States +1 · Remote |  | 34d | Closed |
 
 </details>
 

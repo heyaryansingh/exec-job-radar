@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,038 open roles** at **2,436 companies** · **35 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 05:41 PM ET
+**7,038 open roles** at **2,436 companies** · **33 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 06:25 PM ET
 
 By level: Director 3826 · VP 1187 · Sr. Director 958 · Head 495 · C-level 185 · EVP/SVP 171 · ED 144 · MD 71
 
@@ -36,7 +36,7 @@ By level: Director 3826 · VP 1187 · Sr. Director 958 · Head 495 · C-level 18
 
 ## Contents
 
-- [🆕 New in the last 24 hours (35)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (33)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (191)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (554)](#security-risk-technology)
@@ -72,8 +72,6 @@ By level: Director 3826 · VP 1187 · Sr. Director 958 · Head 495 · C-level 18
 | JPMorgan Chase Bank, N.A. | 🆕 Vice President, Global Technology Strategy | VP | New York, New York |  | 1d | [Apply](https://www.whatjobs.com/jobs/vice-president-global-technology-strategy/chelsea?id=3410459601) |
 | Aura Technologies, LLC | 🆕 Director of AI & Data Science | Director | NC, USA · Remote |  | 1d | [Apply](https://auratech.bamboohr.com/careers/137?source=indeed&src=indeed&postedDate=2026-12-18) |
 | City of San Diego, CA | 🆕 Assistant Deputy Director - Engineering & Capital Projects Department - 1163 (Unclassified) | Director | San Diego, CA, USA | $225K | 1d | [Apply](https://www.governmentjobs.com/careers/sandiego/jobs/5585765/assistant-deputy-director-engineering-capital-projects-department-1163-unc) |
-| Information Technology Senior Management Forum | 🆕 Director, Cyber Security (IAM Product Manager) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/yn8tpu/director-cyber-security-(iam-product-manager)/mclean/va) |
-| West Pharmaceutical Services | 🆕 Director, Program Management | Director | Clearwater, FL, USA |  | 1d | [Apply](https://careers.westpharma.com/job/Clearwater-Director%2C-Program-Management-FL-33730/1467940433/) |
 | Flextronics | 🆕 Director, AI Transformation Leader - Operations | Director | USA, TX, Austin |  | 2d | [Apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-TX-Austin/Director--AI-Transformation-Leader---Operations_WD236381) |
 | Xcel Energy | 🆕 Senior Director, Data Governance & AI Risk and Governance | Sr. Director | 2 Locations |  | 2d | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Minneapolis-MN-55401/Senior-Director--Data-Governance---AI-Risk-and-Governance_JR118118-1) |
 | Xcel Energy | 🆕 Director, Data Science & AI Solutions | Director | Minneapolis, MN, 55401 +1 |  | 2d | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Minneapolis-MN-55401/Director--Data-Science---AI-Solutions_JR118120-1) |
@@ -520,7 +518,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Information Technology Senior Management Forum | 🆕 Director, Cyber Security (IAM Product Manager) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/yn8tpu/director-cyber-security-(iam-product-manager)/mclean/va) |
+| Information Technology Senior Management Forum | Director, Cyber Security (IAM Product Manager) | Director | McLean, VA, USA | $245K–$307K | 1d | [Apply](https://jobs.itsmfleaders.org/job/yn8tpu/director-cyber-security-(iam-product-manager)/mclean/va) |
 | Efuq | Director of Security | Director | Honolulu, HI, United States |  | 1d | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28603) |
 | Amazon.com | Director AI & AGI Security, AmSec | Director | Seattle, WA, USA | $250K–$338K | 1d | [Apply](https://www.amazon.jobs/jobs/10633787/director-ai--agi-security-amsec?cmpid=DA_INAD200785B) |
 | Fourseasons | Director of Security | Director | Four Seasons Denver |  | 1d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/en-US/search/job/Four-Seasons-Denver/Director-of-Security_REQ10401644) |
@@ -1765,7 +1763,7 @@ _389 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Vertex Pharmaceuticals | 🆕 Director, Market Transformation – Health Information Technology & Digital Health | Director | Boston, MA |  | 0d | [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Director--Market-Transformation---Health-Information-Technology---Digital-Health_REQ-30892-1) |
 | JPMorgan Chase Bank, N.A. | 🆕 Vice President, Global Technology Strategy | VP | New York, New York |  | 1d | [Apply](https://www.whatjobs.com/jobs/vice-president-global-technology-strategy/chelsea?id=3410459601) |
-| West Pharmaceutical Services | 🆕 Director, Program Management | Director | Clearwater, FL, USA |  | 1d | [Apply](https://careers.westpharma.com/job/Clearwater-Director%2C-Program-Management-FL-33730/1467940433/) |
+| West Pharmaceutical Services | Director, Program Management | Director | Clearwater, FL, USA |  | 1d | [Apply](https://careers.westpharma.com/job/Clearwater-Director%2C-Program-Management-FL-33730/1467940433/) |
 | Information Technology Senior Management Forum | Director, Technical Program Management | Director | Chicago, IL, USA | $210K–$239K | 1d | [Apply](https://jobs.itsmfleaders.org/job/t752qp/director-technical-program-management/chicago/il) |
 | Capital Health | Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 1d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
 | AAA Mountain West Group | Director, Digital Product Management (req J142813) | Director | Walnut Creek, CA |  | 1d | [Apply](https://ncnu.wd1.myworkdayjobs.com/en-US/AAA_NCNU_Careers/job/Walnut-Creek-CA/Director--Digital-Product-Management_J142813) |

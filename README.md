@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,004 open roles** at **2,416 companies** · **37 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 21, 2026 05:06 AM ET
+**7,006 open roles** at **2,416 companies** · **38 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 21, 2026 06:09 AM ET
 
-By level: Director 3814 · VP 1183 · Sr. Director 949 · Head 493 · C-level 185 · EVP/SVP 167 · ED 140 · MD 72
+By level: Director 3814 · VP 1184 · Sr. Director 950 · Head 493 · C-level 185 · EVP/SVP 167 · ED 140 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (37)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (38)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (191)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (552)](#security-risk-technology)
@@ -44,8 +44,8 @@ By level: Director 3814 · VP 1183 · Sr. Director 949 · Head 493 · C-level 18
 - [🚦 Reliability & Operations (495)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (636)](#cloud-infrastructure)
 - [🏛️ Architecture (196)](#architecture)
-- [🔄 Transformation & Delivery (872)](#transformation-delivery)
-- [🛠️ Engineering & Software (1863)](#engineering-software)
+- [🔄 Transformation & Delivery (873)](#transformation-delivery)
+- [🛠️ Engineering & Software (1864)](#engineering-software)
 - [📌 Other Senior Roles (475)](#other-senior-roles)
 - [🔒 Recently closed (1344)](#recently-closed)
 - Daily digests: [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md)
@@ -83,6 +83,7 @@ By level: Director 3814 · VP 1183 · Sr. Director 949 · Head 493 · C-level 18
 | Morgan Stanley ⭐ | 🆕 Institutional Investment Platform Product Strategy - Vice President | VP | 2 Locations |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Purchase-New-York-United-States-of-America/Institutional-Investment-Platform-Product-Strategy---Vice-President_PT-JR047808) |
 | CAI | 🆕 Vice President, Technology Solutions | VP | Frankfort, Kentucky |  | 2d | [Apply](https://kyjobs.usnlx.com/frankfort-ky/vice-president-technology-solutions/EB2E0066B88B461ABA11B4B522EA3B3C/job/) |
 | JPMorgan Chase Bank, N.A. | 🆕 Vice President, Global Technology Strategy | VP | New York, New York |  | 2d | [Apply](https://www.whatjobs.com/jobs/vice-president-global-technology-strategy/chelsea?id=3410459601) |
+| University of Texas at Austin | 🆕 Digital Content Strategist, Office of the Vice President for Research | VP | AUSTIN, TX |  | 3d | [Apply](https://utaustin.wd1.myworkdayjobs.com/en-US/UTstaff/job/AUSTIN-TX/Digital-Content-Strategist--Office-of-the-Vice-President-for-Research_R_00050571) |
 | Generac Power Systems | 🆕 Director IT- Shared Services Technology | Director | Waukesha, WI - USA |  | 3d | [Apply](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Director-IT--Shared-Services-Technology_JR19261) |
 | UCF | 🆕 Director, Business Systems Management | Director | Orlando, FL (Main Campus) |  | 3d | [Apply](https://ucf.wd1.myworkdayjobs.com/en-US/careers/job/Orlando-FL-Main-Campus/Director--Business-Systems-Management_R114811) |
 | Perry Ellis International | 🆕 Director of Technical Design | Director | New York, New York, United States |  | 3d | [Apply](https://job-boards.greenhouse.io/perryellisinternational/jobs/4736773006) ⚡ |
@@ -1768,6 +1769,7 @@ _386 older roles in this section are in data/roles.json on the `data` branch._
 | Capital Health | Sr Director Technology and Transformation | Sr. Director | Pennington, NJ |  | 2d | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/en-US/CapitalHealthCareers/job/Pennington-NJ/Sr-Director-Technology-and-Transformation_JR111242) |
 | AAA Mountain West Group | Director, Digital Product Management (req J142813) | Director | Walnut Creek, CA |  | 2d | [Apply](https://ncnu.wd1.myworkdayjobs.com/en-US/AAA_NCNU_Careers/job/Walnut-Creek-CA/Director--Digital-Product-Management_J142813) |
 | USAA ⭐ | Director, Digital/Technical Product Management | Director | 6 Locations |  | 2d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--Digital-Technical-Product-Management_R0120864) |
+| University of Texas at Austin | 🆕 Digital Content Strategist, Office of the Vice President for Research | VP | AUSTIN, TX |  | 3d | [Apply](https://utaustin.wd1.myworkdayjobs.com/en-US/UTstaff/job/AUSTIN-TX/Digital-Content-Strategist--Office-of-the-Vice-President-for-Research_R_00050571) |
 | Regeneron | 🆕 Director, IT Program Management | Director | SLEEPY HOLLOW |  | 3d | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/SLEEPY-HOLLOW/Dir-IT-Program-Management_R53894) |
 | Warnerbros | Director of CNN Digital Programming, PM | Director | 2 Locations |  | 3d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/XMLNAME--Director-of-CNN-Digital-Programming--PM_R000110356) |
 | Prove | Director of Strategic Program Management | Director | New York, NY |  | 3d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297510004) ⚡ |
@@ -2010,9 +2012,8 @@ _386 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Senior Director, Technical Program Management (req 353082) | Sr. Director | Santa Clara, CA, United States | $170K–$355K | 16d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353082) |
 | City of New York | Director - Capital Program Engineering (req 3743990017267196) | Director | New York City, NY, us |  | 16d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267196-director-capital-program-engineering) ⚡ |
 | City of New York | Director - Capital Program Engineering (req 3743990017267226) | Director | New York City, NY, us |  | 16d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267226-director-capital-program-engineering) ⚡ |
-| Rowan Digital Infrastructure | Senior Director, Gas Strategy and Contracting | Sr. Director | Denver, CO, USA | $195K–$250K | 16d | [Apply](https://jobs.ashbyhq.com/rowan/85e52a2d-66c7-4638-b4ef-d3b9ea823658?utm_source=pqOKQx2Rq9) |
 
-_622 older roles in this section are in data/roles.json on the `data` branch._
+_623 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2082,6 +2083,7 @@ _622 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Full Stack Java and React Software Engineer - Vice President | VP | Pune, MH, IN |  | 3d | [Apply](https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904) |
 | Tyler Technologies | Vice President, Engineering | VP | Troy, MI, USA |  | 3d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CPH9Xfwm&s=Indeed) |
 | Valley Credit Union | SVP of Technology | EVP/SVP | Billings, MT, USA |  | 3d | [Apply](https://secure.entertimeonline.com/ta/ValleyCU.careers?ShowJob=554023621) |
+| Boston Dynamics | Senior Director, Hardware Engineering- Spot | Sr. Director | Waltham, MA | $275K–$360K | 4d | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-MA/Senior-Director--Hardware-Engineering--Spot_R3542) |
 | Palo Alto Networks ⭐ | Director of Engineering (Managed AIRS Service) (req JR-025349) | Director | Santa Clara, United States of America |  | 4d | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Director-of-Engineering--Managed-AIRS-Service-_JR-025349) |
 | Laravel LLC. | VP of Technology | VP | Maplewood, New Jersey |  | 4d | [Apply](https://us.trabajo.org/job-5653-5dd02703b0b6794c8f53c54badbc4232) |
 | Carl Zeiss SMT | Head of Technical Customer Projects (m/f/x) | Head | Oberkochen +1 |  | 4d | [Apply](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Head-of-Technical-Customer-Projects--m-f-x-_JR_1056206) |
@@ -2269,9 +2271,8 @@ _622 older roles in this section are in data/roles.json on the `data` branch._
 | North Wind | Vice President of IT | VP | Newport News, VA, USA | $130K–$200K | 7d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f98fa7ab-a90c-4c3d-9d0f-acc72295894f&ccId=19000101_000001&jobId=562602&source=IN&lang=en_US) |
 | Stoneage Tools | VP of Technology | VP | Durango, CO, USA | $190K–$220K | 7d | [Apply](https://jobs.dayforcehcm.com/en-US/stoneagehold/CANDIDATEPORTAL/jobs/806) |
 | Walmart | Senior Director, Software Engineering | Sr. Director | Bentonville, AR, USA | $160K–$320K | 7d | [Apply](https://click.appcast.io/t/gewuZm9-aSSbhQv2ON-G2zCxwm7ywk2qX3eWxxck-Hc=) |
-| Xometry | Director, IT & Cybersecurity Audit | Director | North Bethesda, MD |  | 7d | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5326739007) ⚡ |
 
-_1613 older roles in this section are in data/roles.json on the `data` branch._
+_1614 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

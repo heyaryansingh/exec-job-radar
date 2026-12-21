@@ -28,27 +28,27 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,984 open roles** at **2,412 companies** · **26 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 11:16 PM ET
+**6,986 open roles** at **2,412 companies** · **28 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 21, 2026 12:17 AM ET
 
-By level: Director 3802 · VP 1178 · Sr. Director 948 · Head 493 · C-level 184 · EVP/SVP 166 · ED 140 · MD 72
+By level: Director 3802 · VP 1179 · Sr. Director 948 · Head 493 · C-level 185 · EVP/SVP 166 · ED 140 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (26)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
-- [👑 Executive Technology Leadership (190)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (191)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (551)](#security-risk-technology)
 - [🧠 Data & AI (1721)](#data-ai)
 - [🚦 Reliability & Operations (493)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (635)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (636)](#cloud-infrastructure)
 - [🏛️ Architecture (196)](#architecture)
 - [🔄 Transformation & Delivery (869)](#transformation-delivery)
 - [🛠️ Engineering & Software (1856)](#engineering-software)
 - [📌 Other Senior Roles (473)](#other-senior-roles)
 - [🔒 Recently closed (1345)](#recently-closed)
-- Daily digests: [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md)
+- Daily digests: [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -56,6 +56,7 @@ By level: Director 3802 · VP 1178 · Sr. Director 948 · Head 493 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 IT Director/CISO | C-level | US · Remote | $180K–$210K | 0d | [Apply](https://jobs.lever.co/jobgether/4e2b0cf2-602a-4eb7-9aa4-cb642a72f7bb) ⚡ |
 | Fictiv | 🆕 Director of IT - Oakland (CA) | Director | Oakland, CA Office | $220K–$260K | 1d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8960390002) ⚡ |
 | Fictiv | 🆕 Director of IT - Schaumburg (IL) | Director | Schaumburg, IL | $220K–$260K | 1d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8994837002) ⚡ |
 | West Monroe | 🆕 Managing Director, Software Engineering | MD | Minneapolis, MN, USA | $280K–$378K | 1d | [Apply](https://grnh.se/17tb69qs4us) |
@@ -75,6 +76,7 @@ By level: Director 3802 · VP 1178 · Sr. Director 948 · Head 493 · C-level 18
 | Morgan Stanley ⭐ | 🆕 Institutional Investment Platform Product Strategy - Vice President | VP | 2 Locations |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Purchase-New-York-United-States-of-America/Institutional-Investment-Platform-Product-Strategy---Vice-President_PT-JR047808) |
 | CAI | 🆕 Vice President, Technology Solutions | VP | Frankfort, Kentucky |  | 2d | [Apply](https://kyjobs.usnlx.com/frankfort-ky/vice-president-technology-solutions/EB2E0066B88B461ABA11B4B522EA3B3C/job/) |
 | JPMorgan Chase Bank, N.A. | 🆕 Vice President, Global Technology Strategy | VP | New York, New York |  | 2d | [Apply](https://www.whatjobs.com/jobs/vice-president-global-technology-strategy/chelsea?id=3410459601) |
+| State Street ⭐ | 🆕 Azure Cloud Product Manager, Vice President | VP | Quincy, Massachusetts +5 | $120K–$218K | 3d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Azure-Cloud-Product-Manager--Vice-President_R-789197-1) |
 | Bank of America ⭐ | 🆕 Vice President; Technology Manager | VP | Pennington |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Vice-President--Technology-Manager_26046509) |
 | Flextronics | 🆕 Director, AI Transformation Leader - Operations | Director | USA, TX, Austin |  | 3d | [Apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-TX-Austin/Director--AI-Transformation-Leader---Operations_WD236381) |
 | Xcel Energy | 🆕 Senior Director, Data Governance & AI Risk and Governance | Sr. Director | 2 Locations |  | 3d | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Minneapolis-MN-55401/Senior-Director--Data-Governance---AI-Risk-and-Governance_JR118118-1) |
@@ -313,6 +315,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 IT Director/CISO | C-level | US · Remote | $180K–$210K | 0d | [Apply](https://jobs.lever.co/jobgether/4e2b0cf2-602a-4eb7-9aa4-cb642a72f7bb) ⚡ |
 | Honeywell ⭐ | Senior Director Chief Technology Officer - OT Cybersecurity | C-level | Atlanta, GA, United States |  | 3d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163967) |
 | Fluke Health Solutions | Chief Information Security Officer (CISO) | C-level | Remote, USA | $136K–$253K | 3d | [Apply](https://fortive.eightfold.ai/careers/job/893399301308?domain=fortive.com) |
 | Sggovterp | DEPUTY CHIEF INFORMATION OFFICER - DIGITAL SERVICES & TECHNOLOGY OFFICE | C-level | Ngee Ann Polytechnic, Clementi Campus |  | 3d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/Ngee-Ann-Polytechnic-Clementi-Campus/DEPUTY-CHIEF-INFORMATION-OFFICER---DIGITAL-SERVICES---TECHNOLOGY-OFFICE_JR-10000052647) |
@@ -1291,6 +1294,7 @@ _243 older roles in this section are in data/roles.json on the `data` branch._
 | Florida Blue (Blue Cross and Blue Shield of Florida) | IT Director, Core Platform Implementation | Director | Jacksonville, FL, USA | $152K–$247K | 2d | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42523) |
 | UnitedHealth Group ⭐ | Director, Platform Engineering | Director | Eden Prairie, Minnesota, United States +1 · Remote | $135K–$231K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/director-platform-engineering/34088/104788015136) |
 | Optum | Director, Platform Engineering | Director | Eden Prairie, MN, USA | $135K–$231K | 2d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403432&lang=en) |
+| State Street ⭐ | 🆕 Azure Cloud Product Manager, Vice President | VP | Quincy, Massachusetts +5 | $120K–$218K | 3d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Azure-Cloud-Product-Manager--Vice-President_R-789197-1) |
 | Tenfold Search & Advisory | VP, Renewables and Power Infrastructure | VP | New York, New York |  | 3d | [Apply](https://www.linkedin.com/jobs/view/vp-renewables-and-power-infrastructure-at-tenfold-search-advisory-4502553863) |
 | Collins Community Credit Union | Vice President IT Platform Engineering | VP | Cedar Rapids, IA, USA |  | 3d | [Apply](https://apply.clearcompany.com/collinscu?jobId=36a88b84-b429-60c2-82fb-e7a4118e63db&source=JB-1014) |
 | Yale University | IT Director, Core Infrastructure Engineering | Director | New Haven, Connecticut, United States of A |  | 3d | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140677WDEXTERNALENUS) |
@@ -1536,9 +1540,8 @@ _243 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Head of Credit and Risk Decisioning Platforms and Delivery - Managing Director - Irving | MD | Irving, TX, US |  | 19d | [Apply](https://jobs.citi.com/job/irving/head-of-credit-and-risk-decisioning-platforms-and-delivery-managing-director-irving/287/104090428448) |
 | Citi ⭐ | Head of Credit and Risk Decisioning Platforms and Delivery - Managing Director - Irving | MD | Irving Texas United States |  | 19d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Head-of-Credit-and-Risk-Decisioning-Platforms-and-Delivery---Managing-Director---Irving_261010532) |
 | Fiserv ⭐ | EMEA Director of Platform Compliance | Director | Basildon, Endeavour Drive |  | 19d | [Apply](https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Basildon-Endeavour-Drive/EMEA-Director-of-Platform-Compliance_R-10408157) |
-| MUFG | Cybersecurity Cloud Control Testing Lead, VP | VP | Jersey City, NJ |  | 19d | [Apply](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Jersey-City-NJ/Cybersecurity-Control-Testing-Lead--VP_10077186-WD) |
 
-_385 older roles in this section are in data/roles.json on the `data` branch._
+_386 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 

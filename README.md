@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**6,982 open roles** at **2,411 companies** · **27 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 09:43 PM ET
+**6,984 open roles** at **2,412 companies** · **28 new in the last 24 hours** · 12,216 company career sites watched · updated hourly · last update Dec 20, 2026 10:15 PM ET
 
-By level: Director 3800 · VP 1178 · Sr. Director 948 · Head 493 · C-level 184 · EVP/SVP 166 · ED 140 · MD 72
+By level: Director 3802 · VP 1178 · Sr. Director 948 · Head 493 · C-level 184 · EVP/SVP 166 · ED 140 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (27)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
 - [🤠 Houston area (215)](#houston-area)
 - [👑 Executive Technology Leadership (190)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (551)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3800 · VP 1178 · Sr. Director 948 · Head 493 · C-level 18
 - [☁️ Cloud & Infrastructure (635)](#cloud-infrastructure)
 - [🏛️ Architecture (196)](#architecture)
 - [🔄 Transformation & Delivery (869)](#transformation-delivery)
-- [🛠️ Engineering & Software (1854)](#engineering-software)
+- [🛠️ Engineering & Software (1856)](#engineering-software)
 - [📌 Other Senior Roles (473)](#other-senior-roles)
-- [🔒 Recently closed (1346)](#recently-closed)
+- [🔒 Recently closed (1345)](#recently-closed)
 - Daily digests: [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md) · [12-15](data/daily/2026-12-15.md) · [12-14](data/daily/2026-12-14.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3800 · VP 1178 · Sr. Director 948 · Head 493 · C-level 18
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fictiv | 🆕 Director of IT - Oakland (CA) | Director | Oakland, CA Office | $220K–$260K | 1d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8960390002) ⚡ |
+| Fictiv | 🆕 Director of IT - Schaumburg (IL) | Director | Schaumburg, IL | $220K–$260K | 1d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8994837002) ⚡ |
 | West Monroe | 🆕 Managing Director, Software Engineering | MD | Minneapolis, MN, USA | $280K–$378K | 1d | [Apply](https://grnh.se/17tb69qs4us) |
 | Novartis ⭐ | 🆕 Director, AI Foundations Engineering | Director | Maroussi |  | 1d | [Apply](https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Maroussi/Director--AI-Foundations-Engineering_REQ-10095208-1) |
 | West Monroe | 🆕 Managing Director, Software Engineering | MD | Dallas, TX, USA | $280K–$378K | 1d | [Apply](https://grnh.se/80fx091h4us) |
@@ -82,7 +84,6 @@ By level: Director 3800 · VP 1178 · Sr. Director 948 · Head 493 · C-level 18
 | Warnerbros | 🆕 Director, Product Design, AI Platforms | Director | 3 Locations |  | 3d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/NY-New-York-30-Hudson-Yards/Director--Product-Design--AI-Platforms_R000110317) |
 | Warnerbros | 🆕 Director of CNN Digital Programming, PM | Director | 2 Locations |  | 3d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/XMLNAME--Director-of-CNN-Digital-Programming--PM_R000110356) |
 | Klaviyo | 🆕 Director of Engineering, Mobile Channels | Director | Boston, MA | $244K–$366K | 3d | [Apply](https://www.klaviyo.com/careers/jobs/8239031003?gh_jid=8239031003) ⚡ |
-| Seic | 🆕 Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 3d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
 
 <a name="houston-area"></a>
 
@@ -785,7 +786,7 @@ _301 older roles in this section are in data/roles.json on the `data` branch._
 | Xcel Energy | 🆕 Director, Data Science & AI Solutions | Director | Minneapolis, MN, 55401 +1 |  | 3d | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Minneapolis-MN-55401/Director--Data-Science---AI-Solutions_JR118120-1) |
 | TD Bank ⭐ | 🆕 2LOD Director of AI Risk Oversight & Governance (US) | Director | New York, New York +4 | $149K–$240K | 3d | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2LOD-Director-of-AI-Risk-Oversight---Governance--US-_R_1517928) |
 | Warnerbros | 🆕 Director, Product Design, AI Platforms | Director | 3 Locations |  | 3d | [Apply](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/NY-New-York-30-Hudson-Yards/Director--Product-Design--AI-Platforms_R000110317) |
-| Seic | 🆕 Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 3d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
+| Seic | Director, Enterprise Technology & Data Delivery | Director | USA - PA - Oaks |  | 3d | [Apply](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/Director--Enterprise-Technology---Data-Delivery_R0039385) |
 | Citi ⭐ | Director of Data Governance and Controls (C15) | Director | New York New York United States |  | 3d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Director-of-Data-Governance-and-Controls--C15-_261015787) |
 | UL Standards & Engagement | Director, AI Portfolio | Director | Evanston, IL, USA | $192K–$264K | 3d | [Apply](https://ulse.wd5.myworkdayjobs.com/en-US/ulsecareers/job/Evanston-IL/Director--AI-Portfolio_JR1660-1) |
 | Barrywehmiller | Project Director, Data Center | Director | Dallas, TX |  | 3d | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Dallas-TX/Project-Director--Data-Center_R023885) |
@@ -2009,6 +2010,8 @@ _619 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fictiv | 🆕 Director of IT - Oakland (CA) | Director | Oakland, CA Office | $220K–$260K | 1d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8960390002) ⚡ |
+| Fictiv | 🆕 Director of IT - Schaumburg (IL) | Director | Schaumburg, IL | $220K–$260K | 1d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8994837002) ⚡ |
 | West Monroe | 🆕 Managing Director, Software Engineering | MD | Minneapolis, MN, USA | $280K–$378K | 1d | [Apply](https://grnh.se/17tb69qs4us) |
 | West Monroe | 🆕 Managing Director, Software Engineering | MD | Dallas, TX, USA | $280K–$378K | 1d | [Apply](https://grnh.se/80fx091h4us) |
 | Align Engineering | 🆕 Vice President of Engineering | VP | Crestwood, KY, USA | $231K–$250K | 1d | [Apply](https://www.indeed.com/viewjob?jk=944d3493a54f8006) |
@@ -2257,10 +2260,8 @@ _619 older roles in this section are in data/roles.json on the `data` branch._
 | Merck | Global Technical Director - Poultry | Director | Rahway, New Jersey, United States of Ameri |  | 7d | [Apply](https://jobs.merck.com/us/en/job/MERCUSR431289ENUS) |
 | Eeho | Senior Director, Systems Engineering | Sr. Director | Nashville, TN, United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353764) |
 | Oracle | Senior Director, Systems Engineering | Sr. Director | Nashville, TN, United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353764) |
-| WSP | Senior Roadway Engineer/Technical Director | Director | San Antonio, TX, United States |  | 7d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101233) |
-| BlackRock ⭐ | COO – Cross Functional Technology (XFT), Director | Director | New York, NY |  | 7d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/COO---Cross-Functional-Technology--XFT---Director_R267414-1) |
 
-_1604 older roles in this section are in data/roles.json on the `data` branch._
+_1606 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

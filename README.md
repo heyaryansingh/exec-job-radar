@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,116 open roles** at **2,440 companies** · **165 new in the last 24 hours** · 12,230 company career sites watched · updated hourly · last update Dec 22, 2026 12:11 PM ET
+**7,121 open roles** at **2,441 companies** · **171 new in the last 24 hours** · 12,230 company career sites watched · updated hourly · last update Dec 22, 2026 12:34 PM ET
 
-By level: Director 3859 · VP 1210 · Sr. Director 964 · Head 501 · C-level 192 · EVP/SVP 172 · ED 143 · MD 74
+By level: Director 3861 · VP 1211 · Sr. Director 964 · Head 503 · C-level 192 · EVP/SVP 172 · ED 143 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (165)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (171)](#new-in-the-last-24-hours)
 - [🤠 Houston area (216)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (551)](#security-risk-technology)
-- [🧠 Data & AI (1748)](#data-ai)
+- [🧠 Data & AI (1752)](#data-ai)
 - [🚦 Reliability & Operations (504)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (639)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (887)](#transformation-delivery)
-- [🛠️ Engineering & Software (1908)](#engineering-software)
+- [🔄 Transformation & Delivery (886)](#transformation-delivery)
+- [🛠️ Engineering & Software (1910)](#engineering-software)
 - [📌 Other Senior Roles (480)](#other-senior-roles)
 - [🔒 Recently closed (1325)](#recently-closed)
 - Daily digests: [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md)
@@ -56,6 +56,12 @@ By level: Director 3859 · VP 1210 · Sr. Director 964 · Head 501 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Zoom ⭐ | 🆕 Head of Product and Technology Finance | Head | Remote  (US) |  | 0d | [Apply](https://zoom.wd5.myworkdayjobs.com/Zoom/job/Remote--US/Head-of-Product-and-Technology-Finance_R19916-2) |
+| PIMCO ⭐ | 🆕 Head of Compliance Technology | Head | Newport Beach, CA USA |  | 0d | [Apply](https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/Newport-Beach-CA-USA/Head-of-Compliance-Technology_R107151) |
+| Hdpc | 🆕 Asset & Wealth Management- Data Engineering - Cloud Architect - Software Engineer - Vice President - Dallas | VP | Dallas, TX, United States |  | 0d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191877) |
+| Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Denton, Texas (TX), us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168582731-director-of-warehouse-operations-data-center-logistics) ⚡ |
+| Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Pleasant-Prairie, Wisconsin (WI), us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168583889-director-of-warehouse-operations-data-center-logistics) ⚡ |
+| Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Fayetteville, Georgia (GA), us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168583859-director-of-warehouse-operations-data-center-logistics) ⚡ |
 | Lila Sciences | 🆕 Director, Business Systems Data & Integration | Director | Cambridge, MA USA | $168K–$224K | 0d | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4551680009) ⚡ |
 | Independence Pet | 🆕 SVP Data - North America | EVP/SVP | Chicago, IL | $220K–$375K | 0d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/Chicago-IL/SVP-Data---North-America_JR103395) |
 | Glia | 🆕 Director, Banking AI Advisory | Director | US-Remote |  | 0d | [Apply](https://jobs.ashbyhq.com/glia/046232af-71fd-4d39-941b-96a993b8e05e) ⚡ |
@@ -917,6 +923,10 @@ _301 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hdpc | 🆕 Asset & Wealth Management- Data Engineering - Cloud Architect - Software Engineer - Vice President - Dallas | VP | Dallas, TX, United States |  | 0d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191877) |
+| Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Denton, Texas (TX), us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168582731-director-of-warehouse-operations-data-center-logistics) ⚡ |
+| Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Pleasant-Prairie, Wisconsin (WI), us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168583889-director-of-warehouse-operations-data-center-logistics) ⚡ |
+| Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Fayetteville, Georgia (GA), us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168583859-director-of-warehouse-operations-data-center-logistics) ⚡ |
 | Lila Sciences | 🆕 Director, Business Systems Data & Integration | Director | Cambridge, MA USA | $168K–$224K | 0d | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4551680009) ⚡ |
 | Independence Pet | 🆕 SVP Data - North America | EVP/SVP | Chicago, IL | $220K–$375K | 0d | [Apply](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/Chicago-IL/SVP-Data---North-America_JR103395) |
 | Glia | 🆕 Director, Banking AI Advisory | Director | US-Remote |  | 0d | [Apply](https://jobs.ashbyhq.com/glia/046232af-71fd-4d39-941b-96a993b8e05e) ⚡ |
@@ -1163,12 +1173,8 @@ _301 older roles in this section are in data/roles.json on the `data` branch._
 | Staples | Director, AI Development Lifecycle & Platform Engineering | Director | Framingham, MA, USA | $167K–$229K | 7d | [Apply](https://careers.staples.com/job/-/-/44412/104634447968) |
 | Togetherwork | Vice President, Architecture & AI Enablement | VP | Austin, TX, USA |  | 7d | [Apply](https://grnh.se/jwmf1suz2us) |
 | Trace3 | Senior Director, AI Platforms | Sr. Director | United States | $225K–$250K | 7d | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8487875?gh_jid=8487875) ⚡ |
-| UnitedHealth Group ⭐ | Vice President, C&S AI/Technology Operations - Remote | VP | Washington, District of Columbia, United S +1 · Remote | $159K–$273K | 7d | [Apply](https://careers.unitedhealthgroup.com/job/washington-d-c/vice-president-c-and-s-ai-technology-operations-remote/34088/104642243648) |
-| JPMorgan Chase ⭐ | Vice President, Product Owner – Modeling Product (Data Management) | VP | Plano, TX, United States |  | 7d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815365) |
-| Citi ⭐ | Lead Data Engineer – Database & Data Integration, Vice President | VP | Irving Texas United States |  | 7d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Lead-Data-Engineer---Database---Data-Integration--Vice-President_261016087) |
-| Citi ⭐ | Digital Data Engineer - Vice President - TAMPA | VP | Tampa Florida United States |  | 7d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Apps-Dev-Tech-Lead-Analyst---C13---TAMPA_261016563) |
 
-_1498 older roles in this section are in data/roles.json on the `data` branch._
+_1502 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2153,7 +2159,7 @@ _389 older roles in this section are in data/roles.json on the `data` branch._
 | Parsons | Technical Director of Traditional Delivery – Transportation | Director | US - MO, Saint Louis +1 |  | 15d | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---MO-Saint-Louis/Technical-Director-of-Traditional-Delivery---Transportation_R189354) |
 | Salesforce ⭐ | Director - Technical Program Management | Director | California - San Francisco | $206K–$298K | 15d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director---Technical-Program-Management_JR370341) |
 
-_637 older roles in this section are in data/roles.json on the `data` branch._
+_636 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2161,6 +2167,8 @@ _637 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Zoom ⭐ | 🆕 Head of Product and Technology Finance | Head | Remote  (US) |  | 0d | [Apply](https://zoom.wd5.myworkdayjobs.com/Zoom/job/Remote--US/Head-of-Product-and-Technology-Finance_R19916-2) |
+| PIMCO ⭐ | 🆕 Head of Compliance Technology | Head | Newport Beach, CA USA |  | 0d | [Apply](https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/Newport-Beach-CA-USA/Head-of-Compliance-Technology_R107151) |
 | Midlothian School District 143 | 🆕 Director of Technology | Director | Midlothian, IL, USA |  | 0d | [Apply](https://jobs.redroverk12.com/org/msd143/opening/222821?sourceName=Indeed) |
 | Jobgether | 🆕 VP, Engineering | VP | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/78a2ed50-a125-4b6c-8122-62963b490bec) ⚡ |
 | Jobgether | 🆕 VP, Engineering | VP | New York, NY · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/aa81dbda-6a3f-4850-bc94-746e5f4ba646) ⚡ |
@@ -2409,10 +2417,8 @@ _637 older roles in this section are in data/roles.json on the `data` branch._
 | CVS Health (Phenom) ⭐ | Executive Director, Software Engineering | ED | Work at Home, California, United States |  | 7d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1118292EXTERNALENUS) |
 | CVS Health (Phenom) ⭐ | Lead Director, Software Development Engineering - Payer Insights | Director | Work at Home, Connecticut, United States |  | 7d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1128564EXTERNALENUS) |
 | CVS Health ⭐ | Executive Director, Software Engineering | ED | CA - Work from home · Remote |  | 7d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Work-from-home/Executive-Director--Software-Engineering_R1118292-1) |
-| CVS Health ⭐ | Lead Director, Software Development Engineering - Payer Insights | Director | CT - Work from home |  | 7d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director--Software-Development-Engineering---Payer-Insights_R1128564) |
-| Voyager Technologies, Inc. | Director of Engineering | Director | Littleton, CO | $200K–$250K | 7d | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4545648009) ⚡ |
 
-_1658 older roles in this section are in data/roles.json on the `data` branch._
+_1660 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2681,6 +2687,7 @@ _230 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Grant Thornton | 🔒 Technology Strategy Director | Director | Denver, CO, United States |  | 36d | Closed |
 | Equus Workforce Solutions | 🔒 Integration Program Director (930991) | Director | Louisville, KY, us · Remote |  | 21d | Closed |
 | True Anomaly | 🔒 Director of Government Security | Director | Denver, CO +1 | $185K–$270K | 55d | Closed |
 | Efds | 🔒 Director, FCSD Data Analytics & Business Intelligence | Director | Dearborn, MI, United States |  | 16d | Closed |
@@ -2980,7 +2987,6 @@ _230 older roles in this section are in data/roles.json on the `data` branch._
 | SoFi | 🔒 Senior Director, Enterprise Architect | Sr. Director | CA - San Francisco |  | 36d | Closed |
 | Amazon ⭐ | 🔒 Director, Product Management — Forward Deployed Engineering, AWS Forward Deployed Engineering (FDE) | Director | Boston, Massachusetts, USA |  | 34d | Closed |
 | 5C Data Centers USA, Inc. | 🔒 Director, Technical Program Management | Director | Springfield, OH, USA · Remote | $200K–$250K | 35d | Closed |
-| AdventHealth Orlando Support | 🔒 Director, Study Intake Program Management | Director | Orlando, FL, USA | $122K–$227K | 34d | Closed |
 
 </details>
 

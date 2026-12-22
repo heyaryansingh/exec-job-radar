@@ -1,14 +1,15 @@
 # 🤠 Senior technology roles in the Houston area
 
-219 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+220 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| GEOSPACE TECHNOLOGIES CORPORATION GROUP | 🆕 Senior Director, Technology | Sr. Director | Houston, TX, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/4BAFD702BEED0FC9B42B8B1789876F47/jobs/207064?source=Indeed) |
 | Enverus | 🆕 Director of Product - 26489 | Director | Houston, TX, USA |  | 0d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oEMdBfwY&loc=CbVvVfwg&s=Indeed) |
 | Axiom Space | 🆕 Director, Program Management | Director | Houston |  | 0d | [Apply](https://axiomspace.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Houston/Director--Program-Management_JR101003) |
 | Primoris Services Corporation | 🆕 Director of Technical Services - Primoris Energy Services | Director | Pearland, TX |  | 0d | [Apply](https://prim.wd108.myworkdayjobs.com/Primoris/job/Pearland-TX/Director-of-Technical-Services---Primoris-Energy-Services_) |
 | Hewlett Packard Enterprise / HPE | 🆕 Director, End-to-End Deal Finance Management | Director | Spring, TX, USA | $146K–$353K | 0d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220637EXTERNALENUS/Director-End-to-End-Deal-Finance-Management?utm_source=indeed&utm_medium=phenom-feeds) |
-| City of Sugar Land, TX | 🆕 Assistant Director of Utilities | Director | Sugar Land, TX, USA |  | 1d | [Apply](https://www.governmentjobs.com/careers/sugarlandtx/jobs/5587184/assistant-director-of-utilities) |
+| City of Sugar Land, TX | Assistant Director of Utilities | Director | Sugar Land, TX, USA |  | 1d | [Apply](https://www.governmentjobs.com/careers/sugarlandtx/jobs/5587184/assistant-director-of-utilities) |
 | Baylor College of Medicine | Investments Operations Director | Director | Houston, TX, USA | $175K–$300K | 1d | [Apply](https://jobs.bcm.edu/job/Houston-Investments-Operations-Director-TX-77001/1460286100/?feedId=424300&utm_source=Indeed&utm_campaign=Baylor_Indeed) |
 | KPMG US | Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 4d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Danaher ⭐ | Vice President, Information Technology | VP | Deer Park, Illinois, United States | $300K–$350K | 4d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459) |

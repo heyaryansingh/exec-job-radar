@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,087 open roles** at **2,433 companies** · **146 new in the last 24 hours** · 12,228 company career sites watched · updated hourly · last update Dec 22, 2026 04:41 AM ET
+**7,089 open roles** at **2,434 companies** · **147 new in the last 24 hours** · 12,228 company career sites watched · updated hourly · last update Dec 22, 2026 05:26 AM ET
 
-By level: Director 3841 · VP 1204 · Sr. Director 961 · Head 501 · C-level 192 · EVP/SVP 170 · ED 143 · MD 74
+By level: Director 3842 · VP 1204 · Sr. Director 962 · Head 501 · C-level 192 · EVP/SVP 170 · ED 143 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (148)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (147)](#new-in-the-last-24-hours)
 - [🤠 Houston area (216)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (550)](#security-risk-technology)
@@ -45,7 +45,7 @@ By level: Director 3841 · VP 1204 · Sr. Director 961 · Head 501 · C-level 19
 - [☁️ Cloud & Infrastructure (639)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (886)](#transformation-delivery)
-- [🛠️ Engineering & Software (1890)](#engineering-software)
+- [🛠️ Engineering & Software (1892)](#engineering-software)
 - [📌 Other Senior Roles (479)](#other-senior-roles)
 - [🔒 Recently closed (1323)](#recently-closed)
 - Daily digests: [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md)
@@ -85,6 +85,7 @@ By level: Director 3841 · VP 1204 · Sr. Director 961 · Head 501 · C-level 19
 | BlackRock ⭐ | 🆕 Engineering Team Lead - Aladdin Trader, Director | Director | New York, NY |  | 0d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/Engineering-Team-Lead---Aladdin-Trader--Director_R267316) |
 | CVS Health ⭐ | 🆕 Lead Director - Software Development Engineering | Director | 5 Locations |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Lead-Director---Software-Development-Engineering_R1130356) |
 | Micron ⭐ | 🆕 Director, ITP AI Development Infrastructure & Data Governance | Director | San Jose, CA |  | 0d | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Director--ITP-AI-Development-Infrastructure---Data-Governance_JR120706) |
+| Ourhrconnect | 🆕 Director of People Technology | Director | Columbia, South Carolina |  | 1d | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/People-Technology-Director_R1053302) |
 | Anduril | 🆕 Director, Software Engineering (Carbon) | Director | San Diego, CA, USA | $260K–$345K | 1d | [Apply](https://grnh.se/84fn7h3e7us) |
 | Leidos Holdings | 🆕 Cloud Security Director | Director | Concord, MA |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Concord-MA/Cloud-Security-Director_R-00199669) |
 | DaVita | 🆕 Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 1d | [Apply](https://davita.wd1.myworkdayjobs.com/en-US/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1) |
@@ -2150,6 +2151,7 @@ _636 older roles in this section are in data/roles.json on the `data` branch._
 | Treasure Coast Hospice | 🆕 Vice President of Information Technology | VP | Stuart, FL, USA |  | 0d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a2744ee1-31d2-4121-aabe-e53d14e5b4bc&ccId=19000101_000001&jobId=664569&source=IN&lang=en_US) |
 | BlackRock ⭐ | 🆕 Engineering Team Lead - Aladdin Trader, Director | Director | New York, NY |  | 0d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/Engineering-Team-Lead---Aladdin-Trader--Director_R267316) |
 | CVS Health ⭐ | 🆕 Lead Director - Software Development Engineering | Director | 5 Locations |  | 0d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Lead-Director---Software-Development-Engineering_R1130356) |
+| Ourhrconnect | 🆕 Director of People Technology | Director | Columbia, South Carolina |  | 1d | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/People-Technology-Director_R1053302) |
 | Anduril | 🆕 Director, Software Engineering (Carbon) | Director | San Diego, CA, USA | $260K–$345K | 1d | [Apply](https://grnh.se/84fn7h3e7us) |
 | Visa | 🆕 Sr. Director; Software Engineering-Mainframe Skills | Sr. Director | IN - Bengaluru, India |  | 1d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Software-Engineering_REF091940W) |
 | Visa | 🆕 Director; Software-Engineering-Mainframe | Director | IN - Bengaluru, India |  | 1d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director--Software-Engineering-Mainframe_REF091942W) |
@@ -2247,6 +2249,7 @@ _636 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Full Stack Java and React Software Engineer - Vice President | VP | Pune, MH, IN |  | 4d | [Apply](https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904) |
 | Tyler Technologies | Vice President, Engineering | VP | Troy, MI, USA |  | 4d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CPH9Xfwm&s=Indeed) |
 | Valley Credit Union | SVP of Technology | EVP/SVP | Billings, MT, USA |  | 4d | [Apply](https://secure.entertimeonline.com/ta/ValleyCU.careers?ShowJob=554023621) |
+| Vantage | Senior Director, Development Integration, NA | Sr. Director | 2 Locations |  | 5d | [Apply](https://vantagedc.wd1.myworkdayjobs.com/en-US/Vantage/job/Denver-Colorado/Senior-Director--Delivery-Integration--NA_R25855) |
 | Boston Dynamics | Senior Director, Hardware Engineering- Spot | Sr. Director | Waltham, MA | $275K–$360K | 5d | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-MA/Senior-Director--Hardware-Engineering--Spot_R3542) |
 | Palo Alto Networks ⭐ | Director of Engineering (Managed AIRS Service) (req JR-025349) | Director | Santa Clara, United States of America |  | 5d | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Director-of-Engineering--Managed-AIRS-Service-_JR-025349) |
 | Laravel LLC. | VP of Technology | VP | Maplewood, New Jersey |  | 5d | [Apply](https://us.trabajo.org/job-5653-5dd02703b0b6794c8f53c54badbc4232) |
@@ -2390,10 +2393,8 @@ _636 older roles in this section are in data/roles.json on the `data` branch._
 | Modernizing Medicine, Inc. | Director, Software Engineering (req R4897) | Director | Boca Raton, FL |  | 7d | [Apply](https://modmed.wd501.myworkdayjobs.com/Confidential12/job/Boca-Raton-FL/Director--Software-Engineering_R4897) |
 | OpenLoop Health | Director, IT Service Management | Director | United States - Remote |  | 7d | [Apply](https://jobs.ashbyhq.com/openloophealth/69eec9c2-73f7-4ea1-ae9b-9e481951e1e5) ⚡ |
 | West Shore Home | Director of Business Systems Engineering | Director | Philadelphia, PA, USA |  | 7d | [Apply](https://jobs.dayforcehcm.com/en-US/westshorehome/CANDIDATEPORTAL/jobs/30301) |
-| Awardco | Director, IT | Director | Lindon, Utah |  | 7d | [Apply](https://award.co/position?gh_jid=6289976004) ⚡ |
-| Mozilla Corporation | VP, Engineering (req 8473186) | VP | Remote | $265K–$300K | 7d | [Apply](https://job-boards.greenhouse.io/mozilla/jobs/8473186) ⚡ |
 
-_1640 older roles in this section are in data/roles.json on the `data` branch._
+_1642 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

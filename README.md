@@ -28,18 +28,18 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,147 open roles** at **2,453 companies** · **144 new in the last 24 hours** · 12,232 company career sites watched · updated hourly · last update Dec 22, 2026 05:01 PM ET
+**7,146 open roles** at **2,452 companies** · **145 new in the last 24 hours** · 12,232 company career sites watched · updated hourly · last update Dec 22, 2026 05:21 PM ET
 
-By level: Director 3878 · VP 1216 · Sr. Director 969 · Head 502 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
+By level: Director 3876 · VP 1217 · Sr. Director 969 · Head 502 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (144)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (145)](#new-in-the-last-24-hours)
 - [🤠 Houston area (220)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (553)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (552)](#security-risk-technology)
 - [🧠 Data & AI (1752)](#data-ai)
 - [🚦 Reliability & Operations (503)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (641)](#cloud-infrastructure)
@@ -47,7 +47,7 @@ By level: Director 3878 · VP 1216 · Sr. Director 969 · Head 502 · C-level 19
 - [🔄 Transformation & Delivery (893)](#transformation-delivery)
 - [🛠️ Engineering & Software (1924)](#engineering-software)
 - [📌 Other Senior Roles (482)](#other-senior-roles)
-- [🔒 Recently closed (1319)](#recently-closed)
+- [🔒 Recently closed (1313)](#recently-closed)
 - Daily digests: [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3878 · VP 1216 · Sr. Director 969 · Head 502 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi (jobs.citi.com) ⭐ | 🆕 NAM Transformation Lead - Client Success Management, Vice President | VP | New York, NY, US |  | 0d | [Apply](https://jobs.citi.com/job/new-york/nam-transformation-lead-client-success-management-vice-president/287/104940202416) |
 | Eczd | 🆕 Director, IT Service Delivery & Portfolio Optimization | Director | Louisville, KY, United States | $109K–$213K | 0d | [Apply](https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5896) |
 | Arclin | 🆕 VP, Enterprise Application Service Delivery & Integration | VP | Alpharetta, GA, USA |  | 0d | [Apply](https://recruiting.ultipro.com/NEW1036NAUH/JobBoard/9e4ff5c7-b0b3-4663-bb4d-feefeea038d6/OpportunityDetail?opportunityId=5753cd78-8420-46a2-ae8a-78d3fdd1b59b&postingId=1b3571b1-018e-46f8-9fae-d77ec846bdaa) |
 | Arvato | 🆕 Director of Warehouse Operations, Data Center Logistics | Director | Denton, TX, USA |  | 0d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168584038-director-of-warehouse-operations-data-center-logistics) |
@@ -64,7 +65,7 @@ By level: Director 3878 · VP 1216 · Sr. Director 969 · Head 502 · C-level 19
 | GEOSPACE TECHNOLOGIES CORPORATION GROUP | 🆕 Senior Director, Technology | Sr. Director | Houston, TX, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/4BAFD702BEED0FC9B42B8B1789876F47/jobs/207064?source=Indeed) |
 | Goldman Sachs | 🆕 Asset & Wealth Management- Data Engineering - Cloud Architect - Software Engineer - Vice President - Dallas | VP | Dallas, TX, USA |  | 0d | [Apply](https://higher.gs.com/roles/191877) |
 | Integress Inc | 🆕 Vice President of Technology | VP | Costa Mesa, CA, USA | $175K–$220K | 0d | [Apply](https://integressinc.com/job/vice-president-of-technology-costa-mesa-ca/) |
-| WSP | 🆕 Technical Director, Program Management (req 101778) | Director | Vancouver, WA, United States | $175K–$230K | 0d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101778) |
+| WSP | 🆕 Technical Director, Program Management (opening #2) | Director | Vancouver, WA, United States | $175K–$230K | 0d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101778) |
 | Anduril Industries | 🆕 Director of Classified Systems | Director | Costa Mesa, California, United States +2 | $220K–$292K | 0d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5334106007?gh_jid=5334106007) ⚡ |
 | Efuq | 🆕 Asst Director Engineering | Director | New York, NY, United States |  | 0d | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28685) |
 | JPMorgan Chase ⭐ | 🆕 Product Director — Chase Experiences Platform | Director | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809847) |
@@ -892,7 +893,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Cloudflare ⭐ | Senior Director, Security Engineering (PSIRT) | Sr. Director | Hybrid | $350K–$481K | 20d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8386814?gh_jid=8386814) ⚡ |
 | Accumen | IT Security & Compliance Director | Director | Remote, USA |  | 20d | [Apply](https://www.indeed.com/viewjob?jk=0fc489062f3d042c) |
 
-_303 older roles in this section are in data/roles.json on the `data` branch._
+_302 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -1885,9 +1886,10 @@ _391 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi (jobs.citi.com) ⭐ | 🆕 NAM Transformation Lead - Client Success Management, Vice President | VP | New York, NY, US |  | 0d | [Apply](https://jobs.citi.com/job/new-york/nam-transformation-lead-client-success-management-vice-president/287/104940202416) |
 | Eczd | 🆕 Director, IT Service Delivery & Portfolio Optimization | Director | Louisville, KY, United States | $109K–$213K | 0d | [Apply](https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5896) |
 | Arclin | 🆕 VP, Enterprise Application Service Delivery & Integration | VP | Alpharetta, GA, USA |  | 0d | [Apply](https://recruiting.ultipro.com/NEW1036NAUH/JobBoard/9e4ff5c7-b0b3-4663-bb4d-feefeea038d6/OpportunityDetail?opportunityId=5753cd78-8420-46a2-ae8a-78d3fdd1b59b&postingId=1b3571b1-018e-46f8-9fae-d77ec846bdaa) |
-| WSP | 🆕 Technical Director, Program Management (req 101778) | Director | Vancouver, WA, United States | $175K–$230K | 0d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101778) |
+| WSP | 🆕 Technical Director, Program Management (opening #2) | Director | Vancouver, WA, United States | $175K–$230K | 0d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101778) |
 | UnitedHealth Group ⭐ | 🆕 Senior Director, Digital Product- Payer Strategy & App Leader - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-digital-product-payer-strategy-and-app-leader-remote/34088/104934565152) |
 | Optum | 🆕 Senior Director, Digital Product- Payer Strategy & App Leader - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408767&lang=en) |
 | Axiom Space | 🆕 Director, Program Management | Director | Houston |  | 0d | [Apply](https://axiomspace.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Houston/Director--Program-Management_JR101003) |
@@ -2134,7 +2136,6 @@ _391 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Program Management Snr Director | Director | Seattle, WA, United States | $146K–$306K | 15d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353202) |
 | Marathon Petroleum | Product Engineering Director - Digital | Director | 3 Locations |  | 15d | [Apply](https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Houston-Texas/Product-Engineering-Director_00025417-1) |
 | Eeho | Director, Program Management | Director | Nashville, TN, United States | $126K–$264K | 15d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353200) |
-| Oracle | Director, Program Management (req 353200) | Director | Nashville, TN, United States | $126K–$264K | 15d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353200) |
 
 _643 older roles in this section are in data/roles.json on the `data` branch._
 
@@ -2664,6 +2665,8 @@ _232 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| WSP | 🔒 Technical Director, Program Management | Director | Vancouver, WA, United States | $175K–$230K | 61d | Closed |
+| Lantern | 🔒 Director, Application & AI Security | Director | Remote, USA |  | 36d | Closed |
 | Jobgether | 🔒 Vice President, Enterprise Data and Financial Operations | VP | US · Remote |  | 7d | Closed |
 | Jobgether | 🔒 Director, Data & AI Product Management | Director | US · Remote |  | 7d | Closed |
 | Jobgether | 🔒 Head of Data & AI | Head | US · Remote |  | 7d | Closed |
@@ -2962,8 +2965,6 @@ _232 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | 🔒 Product Director - Data Services | Director | Jersey City, NJ, United States |  | 64d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Executive Director, Data Lineage Delivery Lead | ED | New York, NY, United States |  | 74d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Executive Director - Senior Technical Account Manager - Data and AI Fusion Platform | ED | New York, NY, United States |  | 62d | Closed |
-| JPMorgan Chase ⭐ | 🔒 Vice President, Data Lineage Program Manager | VP | New York, NY, United States |  | 74d | Closed |
-| JPMorgan Chase ⭐ | 🔒 Home Lending Data Owners Product Manager Vice President | VP | Seattle, WA, United States |  | 25d | Closed |
 
 </details>
 

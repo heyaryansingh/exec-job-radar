@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,090 open roles** at **2,435 companies** · **148 new in the last 24 hours** · 12,228 company career sites watched · updated hourly · last update Dec 22, 2026 06:22 AM ET
+**7,090 open roles** at **2,435 companies** · **148 new in the last 24 hours** · 12,229 company career sites watched · updated hourly · last update Dec 22, 2026 07:22 AM ET
 
-By level: Director 3843 · VP 1204 · Sr. Director 962 · Head 501 · C-level 192 · EVP/SVP 170 · ED 143 · MD 74
+By level: Director 3844 · VP 1204 · Sr. Director 962 · Head 501 · C-level 191 · EVP/SVP 170 · ED 143 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -38,8 +38,8 @@ By level: Director 3843 · VP 1204 · Sr. Director 962 · Head 501 · C-level 19
 
 - [🆕 New in the last 24 hours (148)](#new-in-the-last-24-hours)
 - [🤠 Houston area (216)](#houston-area)
-- [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (550)](#security-risk-technology)
+- [👑 Executive Technology Leadership (197)](#executive-technology-leadership)
+- [🛡️ Security & Risk Technology (551)](#security-risk-technology)
 - [🧠 Data & AI (1740)](#data-ai)
 - [🚦 Reliability & Operations (504)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (639)](#cloud-infrastructure)
@@ -47,7 +47,7 @@ By level: Director 3843 · VP 1204 · Sr. Director 962 · Head 501 · C-level 19
 - [🔄 Transformation & Delivery (886)](#transformation-delivery)
 - [🛠️ Engineering & Software (1893)](#engineering-software)
 - [📌 Other Senior Roles (479)](#other-senior-roles)
-- [🔒 Recently closed (1323)](#recently-closed)
+- [🔒 Recently closed (1324)](#recently-closed)
 - Daily digests: [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md) · [12-16](data/daily/2026-12-16.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3843 · VP 1204 · Sr. Director 962 · Head 501 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City of New York | 🆕 Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580481-director-of-security) ⚡ |
 | St. David's HealthCare | 🆕 Associate IT Director | Director | Austin, TX, USA |  | 0d | [Apply](https://careers.hcahealthcare.com/en/jobs/18597204-associate-it-director?tm_job=1-INFOR-5251467&tm_event=view&tm_company=2537) |
 | Nebula Technologies Inc. | 🆕 Director of Process Engineering, PVD | Director | Carlsbad, CA, USA | $180K–$250K | 0d | [Apply](https://apply.appone.com:443/job/6b29d7372a37b1734340f954?utm_source=INDEED) |
 | Jobgether | 🆕 VP of Channels and Alliances | VP | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/67ee1d1c-6bd1-4708-881c-3b9ca00e43a5) ⚡ |
@@ -197,7 +198,6 @@ By level: Director 3843 · VP 1204 · Sr. Director 962 · Head 501 · C-level 19
 | Truist | 🆕 AI & Data Director - Data Privacy | Director | Charlotte, NC +2 |  | 1d | [Apply](https://truist.wd1.myworkdayjobs.com/Careers/job/Charlotte-NC/AI---Data-Director---Data-Lifecycle-Management_R0118263) [alt](https://careers.truist.com/us/en/job/TBJTBFUSR0118263EXTERNALENUS) |
 | Jobgether | 🆕 Director of Engineering, Excel/Plugins | Director | US · Remote | $307K–$400K | 1d | [Apply](https://jobs.lever.co/jobgether/9f2e451a-56a7-49c5-8c46-6f8d0826ff9b) ⚡ |
 | Astrazeneca | 🆕 Digital Strategy Director, Oncology - Evinova | Director | US - Boston - MA |  | 2d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Digital-Strategy-Director--Oncology_R-262501-1) |
-| Gdit | 🆕 Software Development Capability Senior Director | Sr. Director | 2 Locations |  | 2d | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/Software-Development-Capability-Senior-Director_RQ234168) |
 | IA | 🆕 Head of Investment Engineering and Analytics, General Funds and Asset Allocation | Head | 3 Locations |  | 3d | [Apply](https://ia.wd3.myworkdayjobs.com/en-US/Professional/job/Toronto-Ontario/Head-of-Investment-Engineering-and-Analytics--General-Funds-and-Asset-Allocation_JR10028822) |
 | Yale | 🆕 Director, Research Technology & Data Services | Director | Science Park Bldg 25 |  | 3d | [Apply](https://yale.wd1.myworkdayjobs.com/en-US/external_career_site/job/Science-Park-Bldg-25/Director--Research-Technology---Data-Services_140150WD) |
 | Yale | 🆕 IT Director, Core Infrastructure Engineering | Director | Science Park Bldg 25 |  | 3d | [Apply](https://yale.wd1.myworkdayjobs.com/en-US/external_career_site/job/Science-Park-Bldg-25/IT-Director--Core-Infrastructure-Engineering_140677WD) |
@@ -497,7 +497,6 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Lenovo | Chief Technology Officer, Banking and Financial Services | C-level |  |  | 13d | [Apply](https://execthread.com/job/2026-12-greater-raleigh-nc-area-chief-technology-officer-cto-banking-financial-services) |
 | Lenovo | Chief Technology Officer, Banking and Financial Services | C-level | Morrisville, NC, USA · Remote | $195K–$300K | 13d | [Apply](https://jobs.lenovo.com/en_US/careers/JobDetail/Chief-Technology-Officer-Banking-and-Financial-Services/84646) |
 | Department of the Chief Information Officer | Chief Information Security Officer | C-level | Washington, District of Columbia |  | 14d | [Apply](https://www.usajobs.gov/job/895594000) |
-| City of New York | Deputy Chief Information Security Officer | C-level | New York, NY, us |  | 14d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301796-deputy-chief-information-security-officer) ⚡ |
 | DEL MAR COLLEGE | Vice President of Information Technology/CIO | C-level | Corpus Christi, TX, USA |  | 14d | [Apply](https://dmcjobs.delmar.edu/postings/37705) |
 | lumesp | Chief Technology Office / CTO | C-level | Lawrence, New York |  | 15d | [Apply](https://www.learn4good.com/jobs/new-york/info_technology/5712959937/e/) |
 | Third Coast Bank | Chief Information Security Officer | C-level | Humble, TX, USA |  | 15d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5bdddc39-8e77-4136-b616-9be18ec82e52&ccId=9200436546530_2&jobId=621540&source=IN&lang=en_US) [alt](https://www.linkedin.com/jobs/view/chief-information-security-officer-at-third-coast-bank-4496480742) |
@@ -641,6 +640,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City of New York | 🆕 Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580481-director-of-security) ⚡ |
 | Jobgether | 🆕 Senior Director of Cyber Defense | Sr. Director | US · Remote | $221K–$367K | 0d | [Apply](https://jobs.lever.co/jobgether/791c5d35-e253-4bac-a179-512a5e0fb1a3) ⚡ |
 | Leidos Holdings | 🆕 Cloud Security Director | Director | Concord, MA |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Concord-MA/Cloud-Security-Director_R-00199669) |
 | Goldman Sachs | 🆕 Engineering - Identity & Access Management Engineering - Software Engineer - Vice President - Dallas | VP | Dallas, TX, USA |  | 1d | [Apply](https://higher.gs.com/roles/191615) |
@@ -890,9 +890,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Commonwealth of Massachusetts | Director of Network and Security Services | Director | Chelsea, MA, USA | $130K–$203K | 20d | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008B2&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | Invesco | Director, Data Security & Strategy Execution | Director | Atlanta, Georgia +1 |  | 20d | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Director--Data-Security---Strategy-Execution_R-16079) |
 | Arm | Director, Security Strategy, Risk & Transformation | Director | Austin, TX, USA | $244K–$331K | 20d | [Apply](https://careers.arm.com/job/austin/director-security-strategy-risk-and-transformation/33099/104078871200) |
-| Citi ⭐ | Director, Cyber Data & Analytics Platform Engineering | Director | 2 Locations |  | 20d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Director--Cyber-Data---Analytics-Platform-Engineering_261011930) |
 
-_300 older roles in this section are in data/roles.json on the `data` branch._
+_301 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -2192,7 +2191,7 @@ _636 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | SVP, Information Technology | EVP/SVP | US · Remote | $295K–$350K | 1d | [Apply](https://jobs.lever.co/jobgether/1c18b353-512e-4497-a3a2-bbb354d2b923) ⚡ |
 | Jobgether | Vice President, Technology Solutions | VP | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/51a0847b-6abe-4e39-a283-0d5c025969e8) ⚡ |
 | Ehpv | Information Technology Director | Director | Kocaeli, Türkiye |  | 1d | [Apply](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28867) |
-| Gdit | 🆕 Software Development Capability Senior Director | Sr. Director | 2 Locations |  | 2d | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/Software-Development-Capability-Senior-Director_RQ234168) |
+| Gdit | Software Development Capability Senior Director | Sr. Director | 2 Locations |  | 2d | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/Software-Development-Capability-Senior-Director_RQ234168) |
 | Fictiv | Director of IT - Oakland (CA) | Director | Oakland, CA Office | $220K–$260K | 2d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8960390002) ⚡ |
 | Fictiv | Director of IT - Schaumburg (IL) | Director | Schaumburg, IL | $220K–$260K | 2d | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8994837002) ⚡ |
 | West Monroe | Managing Director, Software Engineering | MD | Minneapolis, MN, USA | $280K–$378K | 2d | [Apply](https://grnh.se/17tb69qs4us) |
@@ -2664,6 +2663,7 @@ _229 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City of New York | 🔒 Deputy Chief Information Security Officer | C-level | New York, NY, us |  | 14d | Closed |
 | American Express | 🔒 Vice President, Cross Platform Delivery | VP | New York, NY, United States |  | 15d | Closed |
 | Magna Legal Services | 🔒 Head of Software Engineering | Head | Remote |  | 62d | Closed |
 | Marriott International ⭐ | 🔁 🔒 Assistant Director of Engineering | Director | Atlanta, GA, United States |  | 1d | Closed |
@@ -2963,7 +2963,6 @@ _229 older roles in this section are in data/roles.json on the `data` branch._
 | Brown & Brown Insurance | 🔒 Director, Enterprise Customer Platforms | Director | Plano, TX, USA |  | 35d | Closed |
 | Business Communications, Inc. | 🔒 Cloud Services Director | Director | Ridgeland, MS, USA |  | 34d | Closed |
 | Business Communications, Inc. | 🔒 Cloud Services Director | Director | Little Rock, AR, USA |  | 34d | Closed |
-| CAMP Facility Services | 🔒 Vice President of IT | VP | Houston, TX, USA |  | 34d | Closed |
 
 </details>
 

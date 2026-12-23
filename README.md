@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,172 open roles** at **2,466 companies** · **138 new in the last 24 hours** · 12,236 company career sites watched · updated hourly · last update Dec 22, 2026 09:45 PM ET
+**7,173 open roles** at **2,466 companies** · **139 new in the last 24 hours** · 12,236 company career sites watched · updated hourly · last update Dec 22, 2026 10:01 PM ET
 
-By level: Director 3890 · VP 1223 · Sr. Director 974 · Head 503 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
+By level: Director 3891 · VP 1223 · Sr. Director 974 · Head 503 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (138)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (139)](#new-in-the-last-24-hours)
 - [🤠 Houston area (221)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (555)](#security-risk-technology)
@@ -44,7 +44,7 @@ By level: Director 3890 · VP 1223 · Sr. Director 974 · Head 503 · C-level 19
 - [🚦 Reliability & Operations (506)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (645)](#cloud-infrastructure)
 - [🏛️ Architecture (203)](#architecture)
-- [🔄 Transformation & Delivery (891)](#transformation-delivery)
+- [🔄 Transformation & Delivery (892)](#transformation-delivery)
 - [🛠️ Engineering & Software (1930)](#engineering-software)
 - [📌 Other Senior Roles (483)](#other-senior-roles)
 - [🔒 Recently closed (1293)](#recently-closed)
@@ -56,9 +56,10 @@ By level: Director 3890 · VP 1223 · Sr. Director 974 · Head 503 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Domino's | 🆕 Director, Data Platform Engineering (req 744000168664395) | Director | Ann Arbor, MI, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Dominos/744000168664395-director-data-platform-engineering) ⚡ |
-| Oracle | 🆕 Senior Director, Core Infrastructure Engineering (req 355004) | Sr. Director | United States | $194K–$414K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355004) |
+| Sggovterp | 🆕 Assistant Director (Digital Transformation Office) | Director | PAS-Peoples Association Headquarters |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/PAS-Peoples-Association-Headquarters/Assistant-Director--Digital-Transformation-Office-_JR-10000058612) |
 | Eeho | 🆕 Senior Director, Core Infrastructure Engineering | Sr. Director | United States | $194K–$414K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355004) |
+| Oracle | 🆕 Senior Director, Core Infrastructure Engineering (req 355004) | Sr. Director | United States | $194K–$414K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355004) |
+| Domino's | 🆕 Director, Data Platform Engineering (req 744000168664395) | Director | Ann Arbor, MI, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/Dominos/744000168664395-director-data-platform-engineering) ⚡ |
 | Modexus Solutions | 🆕 Service Operations Director - Data Centers | Director | Remote, USA | $170K–$250K | 0d | [Apply](https://careers.modine.com/job/Remote-Service-Operations-Director-Data-Centers/1460821100/?feedId=407100&utm_source=Indeed&utm_campaign=Modine_Indeed) |
 | Optum | 🆕 Sr. Director of Product Management, AI and Product Office - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409636&lang=en) |
 | Redwire Space | 🆕 VP of Redwire Space Engineering (Vice President, Engineering) | VP | Denver, CO, USA | $215K–$275K | 0d | [Apply](https://careers.redwirespace.com/apply/?gnk=job&gni=8a78859ea2397f1201a29a4242a779ee&gns=Indeed+Free) |
@@ -1413,8 +1414,8 @@ _256 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Oracle | 🆕 Senior Director, Core Infrastructure Engineering (req 355004) | Sr. Director | United States | $194K–$414K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355004) |
 | Eeho | 🆕 Senior Director, Core Infrastructure Engineering | Sr. Director | United States | $194K–$414K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355004) |
+| Oracle | 🆕 Senior Director, Core Infrastructure Engineering (req 355004) | Sr. Director | United States | $194K–$414K | 0d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355004) |
 | Advantage Healthcare Services | 🆕 Director, Infrastructure Services | Director | Huntington Beach, CA, USA | $180K–$220K | 1d | [Apply](http://j.brt.mv/jb.do?reqGK=27791362) |
 | University of Florida | 🆕 SCHOOL DIRECTOR & PROFESSOR, Engineering School of Sustainable Infrastructure & Environment | Director | Gainesville, FL, USA |  | 1d | [Apply](https://explore.jobs.ufl.edu/jobs/school-director-professor-engineering-school-of-sustainable-infrastructure-environment-main-campus-gainesville-fl-florida-united-states) |
 | Mercury | 🆕 VP of Engineering - Platform | VP | San Francisco, CA, New York, NY, Portland, · Remote | $380K–$475K | 1d | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6304825004) ⚡ |
@@ -1882,6 +1883,7 @@ _395 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Sggovterp | 🆕 Assistant Director (Digital Transformation Office) | Director | PAS-Peoples Association Headquarters |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/PAS-Peoples-Association-Headquarters/Assistant-Director--Digital-Transformation-Office-_JR-10000058612) |
 | Alkami | 🆕 VP Customer Strategy & Transformation | VP | US Remote | $225K–$250K | 1d | [Apply](https://alkami.wd12.myworkdayjobs.com/Alkami/job/US-Remote/VP-Customer-Strategy---Transformation_JR-000983) |
 | Qualified Health PBC | 🆕 Director, Technical Program Management | Director | Palo Alto, CA +1 · Remote |  | 1d | [Apply](https://jobs.ashbyhq.com/qualified-health-pbc/06d08ff1-ff2d-44f7-bf56-54bd0794e2c4) ⚡ |
 | Citi (jobs.citi.com) ⭐ | 🆕 NAM Transformation Lead - Client Success Management, Vice President | VP | New York, NY, US |  | 1d | [Apply](https://jobs.citi.com/job/new-york/nam-transformation-lead-client-success-management-vice-president/287/104940202416) |
@@ -2131,9 +2133,8 @@ _395 older roles in this section are in data/roles.json on the `data` branch._
 | Sevita | Program Management Program Director | Director | Milan, IN, US |  | 16d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS804024EXTERNALENUS) |
 | Eeho | Program Management Snr Director | Director | Seattle, WA, United States | $146K–$306K | 16d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353202) |
 | Oracle | Program Management Snr Director | Director | Seattle, WA, United States | $146K–$306K | 16d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353202) |
-| Marathon Petroleum | Product Engineering Director - Digital | Director | 3 Locations |  | 16d | [Apply](https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Houston-Texas/Product-Engineering-Director_00025417-1) |
 
-_641 older roles in this section are in data/roles.json on the `data` branch._
+_642 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

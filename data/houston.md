@@ -1,9 +1,10 @@
 # 🤠 Senior technology roles in the Houston area
 
-227 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+228 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Worley | 🆕 Director, Project Digital Execution | Director | Houston, TX, USA |  | 0d | [Apply](https://jobs.worley.com/careers/job/1133917718576) |
 | EH Energy | 🆕 Director of Strategic Projects | Director | Houston +1 |  | 0d | [Apply](https://jobs.ashbyhq.com/eh-energy/08f5042c-c3a0-45be-b0db-3762eaa5fc95) ⚡ |
 | Baylor Miraca Genetics Laboratories LLC | 🆕 Director Business Analytics | Director | Houston, TX, USA |  | 0d | [Apply](https://recruiting2.ultipro.com/BAY1006BML/JobBoard/0669eed3-5441-4f8e-a7b1-c5df596a4dfe/OpportunityDetail?opportunityId=566e029a-21db-4175-baef-d952032c384a&postingId=6f951ee5-b7eb-4a05-b621-b02f5019791f) |
 | EH Energy | 🆕 Director of Revenue Operations | Director | Houston +1 |  | 0d | [Apply](https://jobs.ashbyhq.com/eh-energy/7c6930b4-8bf6-470f-a5c1-ad8088b2cf6c) ⚡ |

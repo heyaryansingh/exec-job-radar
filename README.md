@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,192 open roles** at **2,473 companies** · **136 new in the last 24 hours** · 12,239 company career sites watched · updated hourly · last update Dec 23, 2026 05:29 AM ET
+**7,191 open roles** at **2,473 companies** · **136 new in the last 24 hours** · 12,239 company career sites watched · updated hourly · last update Dec 23, 2026 05:46 AM ET
 
-By level: Director 3899 · VP 1229 · Sr. Director 978 · Head 504 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
+By level: Director 3899 · VP 1229 · Sr. Director 977 · Head 504 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -47,7 +47,7 @@ By level: Director 3899 · VP 1229 · Sr. Director 978 · Head 504 · C-level 19
 - [🔄 Transformation & Delivery (892)](#transformation-delivery)
 - [🛠️ Engineering & Software (1939)](#engineering-software)
 - [📌 Other Senior Roles (485)](#other-senior-roles)
-- [🔒 Recently closed (1295)](#recently-closed)
+- [🔒 Recently closed (1296)](#recently-closed)
 - Daily digests: [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,8 +56,8 @@ By level: Director 3899 · VP 1229 · Sr. Director 978 · Head 504 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Citi (jobs.citi.com) ⭐ | 🆕 Vice President (C13) – Olympus Data Modelling Lead | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/vice-president-c13-olympus-data-modelling-lead/287/104957453520) |
 | Citi (jobs.citi.com) ⭐ | 🆕 🔁 Senior Java Technical Lead - Vice President | VP | Pune, MH, IN +1 |  | 0d | [Apply](https://jobs.citi.com/job/pune/senior-java-technical-lead-vice-president/287/101350289376) |
+| Citi (jobs.citi.com) ⭐ | 🆕 Vice President (C13) – Olympus Data Modelling Lead | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/vice-president-c13-olympus-data-modelling-lead/287/104957453520) |
 | Darigold | 🆕 Senior Director, Cybersecurity | Sr. Director | Seattle, WA, USA | $201K–$302K | 0d | [Apply](https://recruiting2.ultipro.com/DAR1001DARI/JobBoard/79e8d37a-ba2b-4b20-a8cb-97d585ea8433/OpportunityDetail?opportunityId=0f61cdf5-f639-4363-b8ae-26af244239a8&postingId=694cdf2f-b5e5-4cc3-821e-3d3fc5ec768b) |
 | Trend Capital Holdings, Inc. | 🆕 VP, Business Intelligence & Data Science | VP | Vancouver, WA, USA | $220K–$260K | 0d | [Apply](https://jobs.avahr.com/40999-trend-capital-holdings-inc/87243-vp-business-intelligence-data-science/?source=indeed) |
 | Jobgether | 🆕 Head of AI-Native Social, Influencers & Creators | Head | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/d891a69b-e39e-4370-b8e1-ec8f07dec022) ⚡ |
@@ -2659,6 +2659,7 @@ _235 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Oracle | 🔒 Senior Director, Data Center Operations | Sr. Director | Abilene, TX, United States | $170K–$355K | 75d | Closed |
 | Eeho | 🔒 Director, Data Center Infrastructure Delivery | Director | VA, United States |  | 21d | Closed |
 | Oracle | 🔒 Director, Data Center Infrastructure Delivery (opening #2) | Director | VA, United States |  | 21d | Closed |
 | American Express | 🔒 Director-Digital Product Management | Director | Sunrise, FL, United States |  | 15d | Closed |
@@ -2958,7 +2959,6 @@ _235 older roles in this section are in data/roles.json on the `data` branch._
 | AT&T ⭐ | 🔒 Director, Technology - Enterprise Architecture | Director | Plano, Texas, United States |  | 34d | Closed |
 | Citi (jobs.citi.com) ⭐ | 🔒 IT Project Managment Tech Lead - VP | VP | Tampa, FL, US |  | 35d | Closed |
 | Citi (jobs.citi.com) ⭐ | 🔒 Data Engineer - Vice President | VP | Tampa, FL, US |  | 35d | Closed |
-| Citi (jobs.citi.com) ⭐ | 🔒 Vice President, Digital Asset Custody Operations, PUNE | VP | Pune, MH, IN |  | 34d | Closed |
 
 </details>
 

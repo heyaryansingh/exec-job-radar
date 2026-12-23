@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,173 open roles** at **2,466 companies** · **139 new in the last 24 hours** · 12,236 company career sites watched · updated hourly · last update Dec 22, 2026 10:01 PM ET
+**7,173 open roles** at **2,466 companies** · **137 new in the last 24 hours** · 12,236 company career sites watched · updated hourly · last update Dec 22, 2026 10:41 PM ET
 
 By level: Director 3891 · VP 1223 · Sr. Director 974 · Head 503 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
 
@@ -36,7 +36,7 @@ By level: Director 3891 · VP 1223 · Sr. Director 974 · Head 503 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (139)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (137)](#new-in-the-last-24-hours)
 - [🤠 Houston area (221)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (555)](#security-risk-technology)
@@ -181,7 +181,6 @@ By level: Director 3891 · VP 1223 · Sr. Director 974 · Head 503 · C-level 19
 | TriWest Healthcare Alliance | 🆕 VP, Data Analytics & Services | VP | Phoenix, AZ, USA | $236K–$277K | 1d | [Apply](https://recruiter.triwest.com/psc/hrprdcg/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=31862&PostingSeq=1) |
 | Broadview Federal Credit Union | 🆕 Head of Technology | Head | Albany, NY |  | 1d | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/en-US/broadviewfcucareers/job/Albany-NY/Head-of-Technology_R4268) [alt](https://broadviewfcu.wd1.myworkdayjobs.com/en-US/broadviewfcucareers/job/Albany-NY/Head-of-Technology_R4268) |
 | Lloyds Bank | 🆕 Director Digital Assets | Director | 3 Locations |  | 1d | [Apply](https://lbg.wd3.myworkdayjobs.com/en-US/LBG_Careers/job/London/Director-Digital-Assets_164641) |
-| HPE | 🆕 GMA Chief Technology Officer (CTO) | C-level | 3 Locations |  | 1d | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/All-California-United-States-of-America/GMA-Chief-Technology-Officer--CTO-_1219434-3) |
 | ProFound | 🆕 Director, Information Technology | Director | Watertown, MA | $172K–$236K | 2d | [Apply](https://www.profoundtx.com/jobs?gh_jid=8994773002&gh_jid=8994773002) ⚡ |
 | Feld Entertainment, Inc. | 🆕 Sr. Director, IT Operations | Sr. Director | Ellenton, Florida - E-Verify |  | 2d | [Apply](https://jobs.lever.co/feldinc/0e35a35c-f052-418e-8a5e-8423d5b4b23f) ⚡ [alt](https://jobs.lever.co/feldinc/0e35a35c-f052-418e-8a5e-8423d5b4b23f?lever-source=Indeed) |
 | CAI | 🆕 Vice President, Technology Solutions | VP | Harrisburg, Pennsylvania |  | 2d | [Apply](https://lensa.com/job-v1/cai/harrisburg-pa/vice-president-of-technology/7a503113c77c594647c807c5310e58b6) |
@@ -193,7 +192,6 @@ By level: Director 3891 · VP 1223 · Sr. Director 974 · Head 503 · C-level 19
 | Mastercard ⭐ | 🆕 Director, AI & Data Operations | Director | Arlington, Virginia |  | 2d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Arlington-Virginia/Director--AI---Data-Operations_R-296875) |
 | Visa | 🆕 Sr. Director; Software Engineering-Mainframe Skills | Sr. Director | IN - Bengaluru, India |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Software-Engineering_REF091940W) |
 | Visa | 🆕 Director; Software-Engineering-Mainframe | Director | IN - Bengaluru, India |  | 2d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director--Software-Engineering-Mainframe_REF091942W) |
-| HPE ⭐ | 🆕 GMA Chief Technology Officer (CTO) | C-level | All, California, United States of America |  | 2d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219434EXTERNALENUS) |
 | Astrazeneca | 🆕 Digital Strategy Director, Oncology - Evinova | Director | US - Boston - MA |  | 3d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Digital-Strategy-Director--Oncology_R-262501-1) |
 
 <a name="houston-area"></a>
@@ -434,9 +432,9 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | US Supreme Court of the United States | 🆕 Chief Technology Officer | C-level | Washington, DC, USA | $169K–$230K | 1d | [Apply](https://www.usajobs.gov:443/job/897606400) |
 | Hewlett Packard Enterprise / HPE | 🆕 GMA Chief Technology Officer (CTO) | C-level | CA, USA | $215K–$495K | 1d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219434EXTERNALENUS/GMA-Chief-Technology-Officer-CTO?utm_source=indeed&utm_medium=phenom-feeds) |
-| HPE | 🆕 GMA Chief Technology Officer (CTO) | C-level | 3 Locations |  | 1d | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/All-California-United-States-of-America/GMA-Chief-Technology-Officer--CTO-_1219434-3) |
+| HPE | GMA Chief Technology Officer (CTO) | C-level | 3 Locations |  | 1d | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/All-California-United-States-of-America/GMA-Chief-Technology-Officer--CTO-_1219434-3) |
 | Bowdoin College | Senior Vice President & Chief Information Officer | C-level | Brunswick, ME, USA | $315K–$330K | 1d | [Apply](https://careers.bowdoin.edu/postings/18767) |
-| HPE ⭐ | 🆕 GMA Chief Technology Officer (CTO) | C-level | All, California, United States of America |  | 2d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219434EXTERNALENUS) |
+| HPE ⭐ | GMA Chief Technology Officer (CTO) | C-level | All, California, United States of America |  | 2d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219434EXTERNALENUS) |
 | Rsm | Enterprise Chief Information Security Officer | C-level | 7 Locations |  | 2d | [Apply](https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Minneapolis/Enterprise-Chief-Information-Security-Officer_JR121824) |
 | Evac | Deputy Chief Information Security Officer | C-level | Renton, WA, United States |  | 2d | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/478976) |
 | Jobgether | IT Director/CISO | C-level | US · Remote | $180K–$210K | 2d | [Apply](https://jobs.lever.co/jobgether/4e2b0cf2-602a-4eb7-9aa4-cb642a72f7bb) ⚡ |

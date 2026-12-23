@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,185 open roles** at **2,471 companies** · **135 new in the last 24 hours** · 12,238 company career sites watched · updated hourly · last update Dec 23, 2026 02:43 AM ET
+**7,186 open roles** at **2,471 companies** · **134 new in the last 24 hours** · 12,238 company career sites watched · updated hourly · last update Dec 23, 2026 03:32 AM ET
 
-By level: Director 3900 · VP 1225 · Sr. Director 975 · Head 503 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
+By level: Director 3900 · VP 1226 · Sr. Director 975 · Head 503 · C-level 192 · EVP/SVP 171 · ED 144 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (135)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (134)](#new-in-the-last-24-hours)
 - [🤠 Houston area (221)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (557)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3900 · VP 1225 · Sr. Director 975 · Head 503 · C-level 19
 - [☁️ Cloud & Infrastructure (647)](#cloud-infrastructure)
 - [🏛️ Architecture (203)](#architecture)
 - [🔄 Transformation & Delivery (892)](#transformation-delivery)
-- [🛠️ Engineering & Software (1937)](#engineering-software)
+- [🛠️ Engineering & Software (1938)](#engineering-software)
 - [📌 Other Senior Roles (484)](#other-senior-roles)
-- [🔒 Recently closed (1294)](#recently-closed)
+- [🔒 Recently closed (1293)](#recently-closed)
 - Daily digests: [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3900 · VP 1225 · Sr. Director 975 · Head 503 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 VP of Engineering | VP | Michigan · Remote | $180K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/a8b28227-90d6-4bfb-b1f5-0665aadfc5e5) ⚡ |
 | Viant Medical | 🆕 Technical Solutions Director | Director | Remote, USA |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32392) |
 | CENSYS | 🆕 Director of Offensive Security | Director | Remote (US) |  | 0d | [Apply](https://job-boards.greenhouse.io/censys/jobs/8891490002) ⚡ |
 | Jobgether | 🆕 🔁 Director of Engineering | Director | US · Remote | $180K–$200K | 0d | [Apply](https://jobs.lever.co/jobgether/a774b1b5-a558-480e-a8b1-0e237e5af97d) ⚡ |
@@ -188,8 +189,6 @@ By level: Director 3900 · VP 1225 · Sr. Director 975 · Head 503 · C-level 19
 | Ourhrconnect | 🆕 Director of People Technology | Director | Columbia, South Carolina |  | 2d | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/People-Technology-Director_R1053302) |
 | Anduril | 🆕 Director, Software Engineering (Carbon) | Director | San Diego, CA, USA | $260K–$345K | 2d | [Apply](https://grnh.se/84fn7h3e7us) |
 | Leidos Holdings | 🆕 Cloud Security Director | Director | Concord, MA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Concord-MA/Cloud-Security-Director_R-00199669) |
-| DaVita | 🆕 Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 2d | [Apply](https://davita.wd1.myworkdayjobs.com/en-US/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1) |
-| Mastercard ⭐ | 🆕 Director, AI & Data Operations | Director | Arlington, Virginia |  | 2d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Arlington-Virginia/Director--AI---Data-Operations_R-296875) |
 | Astrazeneca | 🆕 Digital Strategy Director, Oncology - Evinova | Director | US - Boston - MA |  | 3d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Digital-Strategy-Director--Oncology_R-262501-1) |
 
 <a name="houston-area"></a>
@@ -928,7 +927,7 @@ _307 older roles in this section are in data/roles.json on the `data` branch._
 | TriWest Healthcare Alliance | VP, Data Analytics & Services | VP | Phoenix, AZ, USA | $236K–$277K | 1d | [Apply](https://recruiter.triwest.com/psc/hrprdcg/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=31862&PostingSeq=1) |
 | Winmark Corporation | Director, AI Strategy & Execution | Director | Plymouth, MN, USA | $150K–$200K | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=645500ef-55c8-4dd9-8fee-d1a815bb5c5c&ccId=19000101_000001&jobId=926773&source=IN&lang=en_US) |
 | Micron ⭐ | Director, ITP AI Development Infrastructure & Data Governance | Director | San Jose, CA |  | 1d | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Director--ITP-AI-Development-Infrastructure---Data-Governance_JR120706) |
-| Mastercard ⭐ | 🆕 Director, AI & Data Operations | Director | Arlington, Virginia |  | 2d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Arlington-Virginia/Director--AI---Data-Operations_R-296875) |
+| Mastercard ⭐ | Director, AI & Data Operations | Director | Arlington, Virginia |  | 2d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Arlington-Virginia/Director--AI---Data-Operations_R-296875) |
 | Eeho | Director, Data Center Low Voltage (req 354974) | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354974) |
 | Oracle | Director, Data Center Low Voltage (req 354974) | Director | United States | $146K–$306K | 2d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354974) |
 | Cepheid | Senior Director, Global Customer Master Data | Sr. Director | Remote, USA | $180K–$220K | 2d | [Apply](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Senior-Director--Global-Customer-Master-Data_R1324835) |
@@ -1674,7 +1673,7 @@ _397 older roles in this section are in data/roles.json on the `data` branch._
 | NorthMark | 🆕 VP, Finance Applications & Architecture | VP | Dallas TX |  | 1d | [Apply](https://northmark.wd108.myworkdayjobs.com/NMS/job/Dallas-TX/VP--Finance-Applications---Architecture_R13543) |
 | Booz Allen Hamilton | Federal Mission Technology Solution Architecture Director | Director | McLean, VA, USA | $186K–$345K | 1d | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Federal-Mission-Technology-Solution-Architecture-Director_R0255757) |
 | Gama-1 Technologies | VP of Technology Strategy and Architecture | VP | Remote, USA |  | 1d | [Apply](https://secure.entertimeonline.com/ta/PayServ214003.careers?ShowJob=554028101) |
-| DaVita | 🆕 Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 2d | [Apply](https://davita.wd1.myworkdayjobs.com/en-US/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1) |
+| DaVita | Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 2d | [Apply](https://davita.wd1.myworkdayjobs.com/en-US/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1) |
 | JPMorgan Chase ⭐ | Client Solutions Architect-Payments-Vice President | VP | Atlanta, GA, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814518) |
 | Harvard University | 🔁 Managing Director, Technology Strategy & IT Architecture | MD | Boston, MA, us | $217K–$222K | 2d | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017557986-managing-director-technology-strategy-it-architecture) ⚡ |
 | autostore | Director, CubeVerse Software Architecture | Director | Atlanta, GA, USA |  | 5d | [Apply](https://autostore.wd3.myworkdayjobs.com/autostore/job/Atlanta-GA-USA/Senior-Director--CubeVerse-Software-Architecture_JR102890) |
@@ -2138,6 +2137,7 @@ _642 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 VP of Engineering | VP | Michigan · Remote | $180K–$260K | 0d | [Apply](https://jobs.lever.co/jobgether/a8b28227-90d6-4bfb-b1f5-0665aadfc5e5) ⚡ |
 | Viant Medical | 🆕 Technical Solutions Director | Director | Remote, USA |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32392) |
 | Jobgether | 🆕 🔁 Director of Engineering | Director | US · Remote | $180K–$200K | 0d | [Apply](https://jobs.lever.co/jobgether/a774b1b5-a558-480e-a8b1-0e237e5af97d) ⚡ |
 | Silver Falls Capital | 🆕 Director of Engineering | Director | Monroe, WA, USA | $175K–$200K | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751991/Silver-Falls-Capital/Director-of-Engineering?source=Indeed_Feed) |
@@ -2387,9 +2387,8 @@ _642 older roles in this section are in data/roles.json on the `data` branch._
 | Cloudflare ⭐ | Engineering Director, Deploy at Scale | Director | Hybrid | $286K–$393K | 7d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8474725?gh_jid=8474725) ⚡ |
 | Capital One ⭐ | Director, Demand Generation- Capital One Software (Remote) | Director | Richmond, VA +1 · Remote | $187K–$214K | 7d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Director--Demand-Generation--Capital-One-Software--Remote-_R999798-1) |
 | Ampeers | Director of Equipment Engineering | Director | Houston |  | 7d | [Apply](https://jobs.ashbyhq.com/ampeers/f2c0f4c3-8013-44a1-801e-d88265637b0b) ⚡ |
-| BNY ⭐ | Senior Vice President, POM Technical Product Management (req 84903) | EVP/SVP | New York, NY, United States |  | 7d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84903) |
 
-_1687 older roles in this section are in data/roles.json on the `data` branch._
+_1688 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

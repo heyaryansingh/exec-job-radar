@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-221 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+222 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -12,6 +12,7 @@
 | Hewlett Packard Enterprise / HPE | Director, End-to-End Deal Finance Management | Director | Spring, TX, USA | $146K–$353K | 1d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220637EXTERNALENUS/Director-End-to-End-Deal-Finance-Management?utm_source=indeed&utm_medium=phenom-feeds) |
 | City of Sugar Land, TX | Assistant Director of Utilities | Director | Sugar Land, TX, USA |  | 2d | [Apply](https://www.governmentjobs.com/careers/sugarlandtx/jobs/5587184/assistant-director-of-utilities) |
 | Baylor College of Medicine | Investments Operations Director | Director | Houston, TX, USA | $175K–$300K | 2d | [Apply](https://jobs.bcm.edu/job/Houston-Investments-Operations-Director-TX-77001/1460286100/?feedId=424300&utm_source=Indeed&utm_campaign=Baylor_Indeed) |
+| Technology Recruiting Solutions | 🆕 Head of Infrastructure and Cybersecurity | Head | Houston, Texas |  | 3d | [Apply](https://jooble.org/rjdp/3545393302303509444) |
 | KPMG US | Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 5d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Danaher ⭐ | Vice President, Information Technology | VP | Deer Park, Illinois, United States | $300K–$350K | 5d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459) |
 | DPR Construction | Director - AI Enablement | Director | Tomball, TX, USA |  | 5d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |

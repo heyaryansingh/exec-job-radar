@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-234 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+235 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -25,6 +25,7 @@
 | Baylor College of Medicine | Investments Operations Director | Director | Houston, TX, USA | $175K–$300K | 3d | [Apply](https://jobs.bcm.edu/job/Houston-Investments-Operations-Director-TX-77001/1460286100/?feedId=424300&utm_source=Indeed&utm_campaign=Baylor_Indeed) |
 | Energy Transfer | Director of Enterprise Transformation | Director | Dallas, Texas +1 |  | 4d | [Apply](https://energytransfer.wd503.myworkdayjobs.com/alljobs/job/Dallas-Texas/Director-of-Enterprise-Transformation_JR101346-2) |
 | Technology Recruiting Solutions | Head of Infrastructure and Cybersecurity | Head | Houston, Texas |  | 4d | [Apply](https://jooble.org/rjdp/3545393302303509444) |
+| LaGrange Acquisitions LP | Director of Enterprise Transformation | Director | Dallas, Texas +1 |  | 6d | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Dallas-Texas/Director-of-Enterprise-Transformation_JR101346-1) |
 | KPMG US | Associate Managing Director, Federal Services - GovCloud Technology Lead | MD | Houston, Texas | $171K–$310K | 6d | [Apply](https://www.linkedin.com/jobs/view/associate-managing-director-federal-services-govcloud-technology-lead-at-kpmg-us-4502991983) |
 | Danaher ⭐ | Vice President, Information Technology | VP | Deer Park, Illinois, United States | $300K–$350K | 6d | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459) |
 | DPR Construction | Director - AI Enablement | Director | Tomball, TX, USA |  | 6d | [Apply](https://careers.dpr.com/careers/job/1443155225547) |

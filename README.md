@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,291 open roles** at **2,499 companies** · **114 new in the last 24 hours** · 12,255 company career sites watched · updated hourly · last update Dec 24, 2026 01:27 PM ET
+**7,294 open roles** at **2,502 companies** · **117 new in the last 24 hours** · 12,255 company career sites watched · updated hourly · last update Dec 24, 2026 02:10 PM ET
 
-By level: Director 3955 · VP 1241 · Sr. Director 990 · Head 514 · C-level 194 · EVP/SVP 173 · ED 149 · MD 74
+By level: Director 3957 · VP 1241 · Sr. Director 990 · Head 514 · C-level 195 · EVP/SVP 173 · ED 149 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (114)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (117)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
-- [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (566)](#security-risk-technology)
-- [🧠 Data & AI (1776)](#data-ai)
+- [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
+- [🛡️ Security & Risk Technology (567)](#security-risk-technology)
+- [🧠 Data & AI (1777)](#data-ai)
 - [🚦 Reliability & Operations (518)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (654)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (912)](#transformation-delivery)
 - [🛠️ Engineering & Software (1962)](#engineering-software)
 - [📌 Other Senior Roles (498)](#other-senior-roles)
-- [🔒 Recently closed (1279)](#recently-closed)
+- [🔒 Recently closed (1278)](#recently-closed)
 - Daily digests: [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,9 @@ By level: Director 3955 · VP 1241 · Sr. Director 990 · Head 514 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Gastro Health | 🆕 Director of Data Engineering | Director | Miami, FL, USA · Remote |  | 0d | [Apply](https://mygastrohr06.rec.pro.ukg.net/GAS1006GHHL/JobBoard/cc69ea87-2d39-4d97-81de-4caa27dfc71c/OpportunityDetail?opportunityId=3b4e0641-b515-487c-94ae-d36fc4c708d2&postingId=4b3fb199-901d-45b3-8117-8a5f44642536) |
+| Frontline Education | 🆕 Information Security Operations Director | Director | USA | $180K–$200K | 0d | [Apply](https://careers.frontlineeducation.com/jobs/18603288-information-security-operations-director?tm_job=618&tm_event=view&tm_company=94000) |
+| Mindgruve | 🆕 Chief Technology Officer | C-level | Covington, KY, USA |  | 0d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 0d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
 | Jobgether | 🆕 Director, Solutions Architecture | Director | US · Remote | $153K–$261K | 0d | [Apply](https://jobs.lever.co/jobgether/d61f177a-21c2-49c7-b8fb-5801044c38c4) ⚡ |
 | Jobgether | 🆕 🔁 Chief Information Security Officer (CISO) | C-level | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/f42271b4-477a-4eda-846a-be79c833612a) ⚡ |
@@ -421,6 +424,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Mindgruve | 🆕 Chief Technology Officer | C-level | Covington, KY, USA |  | 0d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Jobgether | 🆕 🔁 Chief Information Security Officer (CISO) | C-level | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/f42271b4-477a-4eda-846a-be79c833612a) ⚡ |
 | Commonwealth of PA, Information Technology Office | 🆕 Employment, Banking, and Revenue Chief Technology Officer (Information Technology Executive 4) | C-level | Harrisburg, Pennsylvania |  | 1d | [Apply](https://www.dice.com/job-detail/c10a6f92-1837-4351-967d-d53c851fcfa5) |
 | UnitedHealth Group ⭐ | CIO, Health Systems | C-level | Eden Prairie, Minnesota, United States +1 · Remote | $200K–$344K | 1d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/cio-health-systems/34088/104970716560) |
@@ -628,6 +632,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Frontline Education | 🆕 Information Security Operations Director | Director | USA | $180K–$200K | 0d | [Apply](https://careers.frontlineeducation.com/jobs/18603288-information-security-operations-director?tm_job=618&tm_event=view&tm_company=94000) |
 | Jobgether | 🆕 Director of Offensive Security | Director | US · Remote | $250K–$297K | 0d | [Apply](https://jobs.lever.co/jobgether/2a4abcb1-5530-4119-91c2-3c602640d5ee) ⚡ |
 | Slalom | 🆕 Director, Cloud Security (US) | Director | Denver, Colorado |  | 1d | [Apply](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494747611) |
 | Chubb Insurance | 🆕 Head of Application Security and Cyber Strategy | Head | Philadelphia, PA, USA |  | 1d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/39748) |
@@ -877,9 +882,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | BlackRock ⭐ | Director, Regional Head of Security - Americas | Head | New York, NY |  | 20d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/Director--Regional-Head-of-Security---Americas_R267412-1) |
 | tastylive | Head of Security | Head | Chicago, IL or NYC | $200K–$250K | 20d | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6273965004) ⚡ |
 | tastytrade | Head of Security | Head | Chicago, IL or NYC | $200K–$250K | 20d | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6273964004) ⚡ |
-| 1Password | Director of Product Management, Agentic Identity | Director | United States +1 · Remote |  | 20d | [Apply](https://jobs.ashbyhq.com/1password/a3078b9e-113f-4067-959b-abaf4dc0363e) ⚡ |
 
-_316 older roles in this section are in data/roles.json on the `data` branch._
+_317 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -887,6 +891,7 @@ _316 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Gastro Health | 🆕 Director of Data Engineering | Director | Miami, FL, USA · Remote |  | 0d | [Apply](https://mygastrohr06.rec.pro.ukg.net/GAS1006GHHL/JobBoard/cc69ea87-2d39-4d97-81de-4caa27dfc71c/OpportunityDetail?opportunityId=3b4e0641-b515-487c-94ae-d36fc4c708d2&postingId=4b3fb199-901d-45b3-8117-8a5f44642536) |
 | EPAM Systems | 🆕 Data Analytics Principal/ Director | Director | New York, NY, USA | $135K–$230K | 0d | [Apply](https://careers.epam.com/en/vacancy/blt6inlsu5rl1bttgp0_en?city=New%20York&state=NY&country=USA&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta) |
 | City of New York | 🆕 Director of Data Engineering | Director | Queens, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619746-director-of-data-engineering) ⚡ |
 | Jobgether | 🆕 Director: Enterprise AI Enablement and AI Platform | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/7eeffbcc-7a1a-4457-a775-b49798c03ff3) ⚡ |
@@ -1136,9 +1141,8 @@ _316 older roles in this section are in data/roles.json on the `data` branch._
 | Sanofi ⭐ | Senior Director Specialty Channel Data Management | Sr. Director | Cambridge, MA +1 |  | 8d | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/Senior-Director-Specialty-Channel-Data-Management_R2883181) |
 | OKX | Data Science Director, Compliance & AI | Director | San Jose, California, United States |  | 8d | [Apply](https://job-boards.greenhouse.io/okx/jobs/8237409003) ⚡ |
 | Pfizer ⭐ | Senior Director, Data & Analytics Architecture, Innovation & Engineering | Sr. Director | 3 Locations |  | 8d | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Director--Data---Analytics-Architecture--Innovation---Engineering_4969452-1) |
-| RTX ⭐ | Director, AI Learning (Remote) | Director | US-CT-REMOTE |  | 8d | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Director--AI-Learning--Remote-_01895165) |
 
-_1526 older roles in this section are in data/roles.json on the `data` branch._
+_1527 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

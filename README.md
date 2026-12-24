@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,246 open roles** at **2,483 companies** · **135 new in the last 24 hours** · 12,251 company career sites watched · updated hourly · last update Dec 24, 2026 02:55 AM ET
+**7,248 open roles** at **2,484 companies** · **136 new in the last 24 hours** · 12,251 company career sites watched · updated hourly · last update Dec 24, 2026 03:45 AM ET
 
-By level: Director 3937 · VP 1233 · Sr. Director 985 · Head 507 · C-level 190 · EVP/SVP 171 · ED 148 · MD 74
+By level: Director 3937 · VP 1233 · Sr. Director 985 · Head 509 · C-level 190 · EVP/SVP 171 · ED 148 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (135)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (136)](#new-in-the-last-24-hours)
 - [🤠 Houston area (228)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (563)](#security-risk-technology)
@@ -44,10 +44,10 @@ By level: Director 3937 · VP 1233 · Sr. Director 985 · Head 507 · C-level 19
 - [🚦 Reliability & Operations (516)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (650)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (902)](#transformation-delivery)
-- [🛠️ Engineering & Software (1951)](#engineering-software)
+- [🔄 Transformation & Delivery (903)](#transformation-delivery)
+- [🛠️ Engineering & Software (1952)](#engineering-software)
 - [📌 Other Senior Roles (493)](#other-senior-roles)
-- [🔒 Recently closed (1294)](#recently-closed)
+- [🔒 Recently closed (1293)](#recently-closed)
 - Daily digests: [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3937 · VP 1233 · Sr. Director 985 · Head 507 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hciq | 🆕 Head of Technology Transformation & Portfolio Management | Head | United Arab Emirates |  | 0d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5059) |
+| Hciq | 🆕 Head of Technology Risk, Compliance and Quality Assurance | Head | United Arab Emirates |  | 0d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5058) |
 | Jobgether | 🆕 Senior Director, Information Technology | Sr. Director | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/ea255667-3bd9-495e-aad2-2691e77a7564) ⚡ |
 | Jobgether | 🆕 Director: Enterprise AI Enablement and AI Platform | Director | US · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/7eeffbcc-7a1a-4457-a775-b49798c03ff3) ⚡ |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | 🆕 Production Control and Logistics Director | Director | Tucson, AZ, USA | $186K–$354K | 0d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Production-Control-and-Logistics-Director_01893241) |
@@ -164,7 +166,6 @@ By level: Director 3937 · VP 1233 · Sr. Director 985 · Head 507 · C-level 19
 | Jobgether | 🆕 Head of AI-Native Social, Influencers & Creators | Head | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/d891a69b-e39e-4370-b8e1-ec8f07dec022) ⚡ |
 | Eeho | 🆕 🔁 Senior Director, Core Infrastructure Engineering (req 355271) | Sr. Director | Seattle, WA, United States | $194K–$414K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355271) |
 | Oracle | 🆕 🔁 Senior Director, Core Infrastructure Engineering (req 355271) | Sr. Director | Seattle, WA, United States | $194K–$414K | 1d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355271) |
-| Jobgether | 🆕 VP of Engineering | VP | Michigan · Remote | $180K–$260K | 1d | [Apply](https://jobs.lever.co/jobgether/a8b28227-90d6-4bfb-b1f5-0665aadfc5e5) ⚡ |
 | Fidelity ⭐ | 🆕 Director AI Data Strategy (SAI) | Director | Boston, MA |  | 2d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director-AI-Data-Strategy--SAI-_2139115-1) |
 | SAAB | 🆕 Deputy Head of Security to Saab Surveillance | Head | 2 Locations |  | 2d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Deputy-Head-of-Security-to-Saab-BA-Surveillance_REQ_48753) |
 | SAAB | 🆕 Head of Operational Transformation | Head | 3 Locations |  | 2d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Head-of-Operational-Transformation_REQ_48367) |
@@ -1882,6 +1883,7 @@ _400 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hciq | 🆕 Head of Technology Transformation & Portfolio Management | Head | United Arab Emirates |  | 0d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5059) |
 | SAAB | 🆕 Head of Transformation, Business Area Aeronautics | Head | Linköping - Bröderna Ugglas Gata |  | 1d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Transformation--Business-Area-Aeronautics_REQ_48850-1) |
 | Revolut | 🆕 Executive Director, Portfolio Systems & Strategy Integration | ED | Redwood City, California, United States | $265K–$331K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8242798003) ⚡ |
 | Children's Wisconsin | 🆕 Executive Director of IT PMO and Technology Business Relationship Management | ED | Milwaukee, WI, USA |  | 1d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/Milwaukee-WI/Executive-Director-of-IT-PMO-and-Technology-Business-Relationship-Management_R17676-1) |
@@ -2131,9 +2133,8 @@ _400 older roles in this section are in data/roles.json on the `data` branch._
 | Sunrise Senior Living | Senior Director Digital Products | Sr. Director | McLean, VA - Community Support Office · Remote |  | 16d | [Apply](https://sunriseseniorliving.wd12.myworkdayjobs.com/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/Senior-Director-Digital-Products_JR133168) |
 | Unum | Director, IT Delivery - Long Term Care | Director | 4 Locations |  | 16d | [Apply](https://unum.wd1.myworkdayjobs.com/en-US/External/job/Chattanooga-Tennessee-USA/Director--IT-Delivery---Long-Term-Care_836861) |
 | Buzz Solutions | Head of Delivery & Implementation | Head | Remote, US |  | 16d | [Apply](https://job-boards.greenhouse.io/buzzsolutions/jobs/5505579008) ⚡ |
-| Bloomberg ⭐ | Head of Corporate FP &A Finance Transformation | Head | Arlington, VA - 1801 S Bell (INDG) |  | 16d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/en-US/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Head-of-Corporate-FP--A-Finance-Transformation_146237) |
 
-_652 older roles in this section are in data/roles.json on the `data` branch._
+_653 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2141,6 +2142,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hciq | 🆕 Head of Technology Risk, Compliance and Quality Assurance | Head | United Arab Emirates |  | 0d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5058) |
 | Jobgether | 🆕 Senior Director, Information Technology | Sr. Director | Chicago · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/ea255667-3bd9-495e-aad2-2691e77a7564) ⚡ |
 | The KPM Group | 🆕 Director of Engineering | Director | Seymour, CT, USA | $180K–$200K | 0d | [Apply](https://thekpmgroup.com/other-openings/#!/3072518a-8dfe-4b0e-99d3-0a04fcf9f58c/detail) |
 | BrightKey Inc. | 🆕 Vice President of Information Technology | VP | Annapolis Junction, MD, USA | $160K–$210K | 1d | [Apply](https://brightkeyinc.applytojob.com/apply/uGaI3B9TFY/Vice-President-Of-Information-Technology?source=INDE&~) |
@@ -2167,7 +2169,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Honeywell ⭐ | 🆕 Director Software Engineering | Director | NJ, United States | $232K–$270K | 1d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163424) |
 | City of New York | 🆕 Senior Director of Enterprise Application Services (EAS) | Sr. Director | New York, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603841-senior-director-of-enterprise-application-services-eas-) ⚡ |
 | Citi (jobs.citi.com) ⭐ | 🆕 🔁 Senior Java Technical Lead - Vice President | VP | Pune, MH, IN +1 |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-java-technical-lead-vice-president/287/101350289376) |
-| Jobgether | 🆕 VP of Engineering | VP | Michigan · Remote | $180K–$260K | 1d | [Apply](https://jobs.lever.co/jobgether/a8b28227-90d6-4bfb-b1f5-0665aadfc5e5) ⚡ |
+| Jobgether | VP of Engineering | VP | Michigan · Remote | $180K–$260K | 1d | [Apply](https://jobs.lever.co/jobgether/a8b28227-90d6-4bfb-b1f5-0665aadfc5e5) ⚡ |
 | Viant Medical | Technical Solutions Director | Director | Remote, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32392) |
 | Jobgether | 🔁 Director of Engineering | Director | US · Remote | $180K–$200K | 1d | [Apply](https://jobs.lever.co/jobgether/a774b1b5-a558-480e-a8b1-0e237e5af97d) ⚡ |
 | Silver Falls Capital | Director of Engineering | Director | Monroe, WA, USA | $175K–$200K | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751991/Silver-Falls-Capital/Director-of-Engineering?source=Indeed_Feed) |
@@ -2390,9 +2392,8 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Senior Director, Application Software Engineering | Sr. Director | Nashville, TN, United States |  | 7d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353679) |
 | Mutual of Omaha | IS Area Director - Technology Partner API Enablement Workplace Solutions | Director | Remote |  | 8d | [Apply](https://mutualofomaha.wd108.myworkdayjobs.com/External/job/Remote/IS-Area-Director---Technology-Partner-API-Enablement-Workplace-Solutions_JR100352) [alt](https://mutualofomaha.wd108.myworkdayjobs.com/en-US/External/job/Remote/IS-Area-Director---Technology-Partner-API-Enablement-Workplace-Solutions_JR100352) |
 | Nexstar Media Group, Inc. | Technical Director | Director | VA, Roanoke |  | 8d | [Apply](https://nexstar.wd5.myworkdayjobs.com/en-US/nexstar/job/VA-Roanoke/Technical-Director_REQ-43988) |
-| Selective Insurance | Director, Claims Software Engineering (Hybrid) | Director | Charlotte, NC |  | 8d | [Apply](https://selective.wd504.myworkdayjobs.com/Selective_Insurance_Careers/job/Charlotte-NC/Director--Claims-Software-Engineering--Hybrid-_JR100027) |
 
-_1701 older roles in this section are in data/roles.json on the `data` branch._
+_1702 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

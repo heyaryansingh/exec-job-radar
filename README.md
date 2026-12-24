@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,234 open roles** at **2,481 companies** · **136 new in the last 24 hours** · 12,250 company career sites watched · updated hourly · last update Dec 23, 2026 10:40 PM ET
+**7,233 open roles** at **2,481 companies** · **136 new in the last 24 hours** · 12,250 company career sites watched · updated hourly · last update Dec 23, 2026 10:58 PM ET
 
-By level: Director 3930 · VP 1232 · Sr. Director 984 · Head 504 · C-level 190 · EVP/SVP 171 · ED 148 · MD 74
+By level: Director 3929 · VP 1232 · Sr. Director 984 · Head 504 · C-level 190 · EVP/SVP 171 · ED 148 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -42,12 +42,12 @@ By level: Director 3930 · VP 1232 · Sr. Director 984 · Head 504 · C-level 19
 - [🛡️ Security & Risk Technology (560)](#security-risk-technology)
 - [🧠 Data & AI (1770)](#data-ai)
 - [🚦 Reliability & Operations (513)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (652)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (651)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (900)](#transformation-delivery)
 - [🛠️ Engineering & Software (1950)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1296)](#recently-closed)
+- [🔒 Recently closed (1297)](#recently-closed)
 - Daily digests: [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md) · [12-17](data/daily/2026-12-17.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1666,7 +1666,7 @@ _263 older roles in this section are in data/roles.json on the `data` branch._
 | Maryland Energy Advisors | VP of Energy Infrastructure | VP | Baltimore, MD, USA | $195K–$225K | 20d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=940ca09d-5bf0-42cd-96fc-f4e2644c6e83&ccId=19000101_000001&jobId=625008&source=IN&lang=en_US) |
 | Information Technology Senior Management Forum | Director, Technical Program Management - Global Payment Network | Director | Plano, TX, USA | $210K–$263K | 20d | [Apply](https://jobs.itsmfleaders.org/job/bcx5nq/director-technical-program-management-global-payment-network/plano/tx) |
 
-_402 older roles in this section are in data/roles.json on the `data` branch._
+_401 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -2661,6 +2661,7 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Definitive Healthcare, US | 🔒 Platform Partnerships Director | Director | Remote | $153K–$230K | 78d | Closed |
 | Atoms | 🔒 Director - Platform, Ecosystem & Financial Products | Director | San Francisco, CA | $236K–$277K | 39d | Closed |
 | Oracle | 🔒 Director, Power Operations (on-site Shackelford County, TX) | Director | Abilene, TX, United States | $146K–$306K | 65d | Closed |
 | Patronus AI, Inc. | 🔒 Head of IT & Security (Contract) | Head | Remote - US +1 | $175K–$250K | 31d | Closed |
@@ -2960,7 +2961,6 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 | Ascension | 🔒 Senior Director Revenue Cycle Oracle Systems | Sr. Director | USA · Remote | $139K–$236K | 35d | Closed |
 | Aspire Public Schools | 🔒 Senior Director, AI, Data & Systems Enablement | Sr. Director | Oakland, CA, USA | $168K–$216K | 35d | Closed |
 | BioBridge Global | 🔒 Director, Cybersecurity & IT Compliance | Director | San Antonio, TX, USA |  | 35d | Closed |
-| Blackhawk Network | 🔒 Director, Enterprise Systems | Director | Coppell, TX, USA | $156K–$210K | 35d | Closed |
 
 </details>
 

@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,265 open roles** at **2,488 companies** · **140 new in the last 24 hours** · 12,252 company career sites watched · updated hourly · last update Dec 24, 2026 07:10 AM ET
+**7,266 open roles** at **2,488 companies** · **135 new in the last 24 hours** · 12,252 company career sites watched · updated hourly · last update Dec 24, 2026 07:46 AM ET
 
-By level: Director 3946 · VP 1238 · Sr. Director 985 · Head 511 · C-level 190 · EVP/SVP 172 · ED 148 · MD 74
+By level: Director 3947 · VP 1238 · Sr. Director 985 · Head 511 · C-level 190 · EVP/SVP 172 · ED 148 · MD 74
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (140)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (135)](#new-in-the-last-24-hours)
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (196)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (565)](#security-risk-technology)
@@ -44,7 +44,7 @@ By level: Director 3946 · VP 1238 · Sr. Director 985 · Head 511 · C-level 19
 - [🚦 Reliability & Operations (516)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (652)](#cloud-infrastructure)
 - [🏛️ Architecture (202)](#architecture)
-- [🔄 Transformation & Delivery (907)](#transformation-delivery)
+- [🔄 Transformation & Delivery (908)](#transformation-delivery)
 - [🛠️ Engineering & Software (1958)](#engineering-software)
 - [📌 Other Senior Roles (494)](#other-senior-roles)
 - [🔒 Recently closed (1285)](#recently-closed)
@@ -165,9 +165,6 @@ By level: Director 3946 · VP 1238 · Sr. Director 985 · Head 511 · C-level 19
 | Jobgether | 🆕 Director, Research Security & Export Controls | Director | Virginia · Remote | $180K–$200K | 1d | [Apply](https://jobs.lever.co/jobgether/4b617fdc-6ea0-4ff7-a836-9dc0d28ed63f) ⚡ |
 | Jobgether | 🆕 Director of Information Technology & Security | Director | US · Remote | $250K–$300K | 1d | [Apply](https://jobs.lever.co/jobgether/76a3b8ed-4728-49f5-a18f-39162c109743) ⚡ |
 | Johnson Controls | 🆕 Director - Quality & Reliability | Director | Burlington-Massachusetts-United States of  | $146K–$225K | 1d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Director---Quality---Reliability_WD30286166) |
-| City of New York | 🆕 Senior Director of Enterprise Application Services (EAS) | Sr. Director | New York, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603841-senior-director-of-enterprise-application-services-eas-) ⚡ |
-| City of New York | 🆕 Director of Research & Evaluation Operations, Bureau of Equitable Health Systems | Director | Long Island City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017604026-director-of-research-evaluation-operations-bureau-of-equitable-health-systems) ⚡ |
-| Walmart Global Tech ⭐ | 🆕 Director, Site Reliability Engineering | Director | Bentonville, AR |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Director--Site-Reliability-Engineering_R-2739699) |
 | Energy Transfer | 🆕 Director of Enterprise Transformation | Director | Houston, TX, USA |  | 2d | [Apply](https://energytransfer.wd503.myworkdayjobs.com/alljobs/job/Dallas-Texas/Director-of-Enterprise-Transformation_JR101346-2) |
 | Fidelity ⭐ | 🆕 Director AI Data Strategy (SAI) | Director | Boston, MA |  | 2d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director-AI-Data-Strategy--SAI-_2139115-1) |
 | SAAB | 🆕 Deputy Head of Security to Saab Surveillance | Head | 2 Locations |  | 2d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Deputy-Head-of-Security-to-Saab-BA-Surveillance_REQ_48753) |
@@ -181,8 +178,6 @@ By level: Director 3946 · VP 1238 · Sr. Director 985 · Head 511 · C-level 19
 | NVIDIA ⭐ | 🆕 Director, AI Cybersecurity Policy and Strategy | Director | US, CA, Santa Clara +3 · Remote |  | 2d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--AI-Cybersecurity-Policy-and-Strategy_JR2032107) |
 | Metso | 🆕 Director, Product Engineering - HRC | Director | Manchester, Pennsylvania |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-product-engineering-hrc-at-metso-4504480634) |
 | Virginia Farm Bureau Family of Companies | 🆕 Vice President of Data & AI | VP | Richmond, Virginia | $228K–$240K | 2d | [Apply](https://www.linkedin.com/jobs/view/vice-president-of-data-ai-at-virginia-farm-bureau-family-of-companies-4504612228) |
-| Walmart Global Tech ⭐ | 🆕 (USA) Director, Technology Operations (req R-2670000) | Director | (USA) Upstream Building AR Bentonville Hom |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2670000-1) |
-| Walmart Global Tech ⭐ | 🆕 (USA) Director, Data Stewardship | Director | (USA) Sparky Building AR Bentonville Home  +1 |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Sparky-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Data-Stewardship_R-2738999) |
 | Flagship Pioneering, Inc. | 🆕 SVP of Platform, Prologue | EVP/SVP | Cambridge, MA USA |  | 3d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8598701002?gh_jid=8598701002) ⚡ |
 | Flagship Pioneering, Inc. | 🆕 Director of IT Infrastructure | Director | Cambridge, MA USA | $172K–$236K | 3d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8988811002?gh_jid=8988811002) ⚡ |
 | Flagship Pioneering, Inc. | 🆕 Director, Information Technology | Director | Watertown, MA USA | $172K–$236K | 3d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8994772002?gh_jid=8994772002) ⚡ |
@@ -938,7 +933,7 @@ _315 older roles in this section are in data/roles.json on the `data` branch._
 | CrowdStrike ⭐ | 🆕 Vice President, AI Safety | VP | USA - Remote | $350K–$375K | 2d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/VP--AI-Safety_R31497) |
 | NVIDIA ⭐ | 🆕 Director, AI Cybersecurity Policy and Strategy | Director | US, CA, Santa Clara +3 · Remote |  | 2d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--AI-Cybersecurity-Policy-and-Strategy_JR2032107) |
 | Virginia Farm Bureau Family of Companies | 🆕 Vice President of Data & AI | VP | Richmond, Virginia | $228K–$240K | 2d | [Apply](https://www.linkedin.com/jobs/view/vice-president-of-data-ai-at-virginia-farm-bureau-family-of-companies-4504612228) |
-| Walmart Global Tech ⭐ | 🆕 (USA) Director, Data Stewardship | Director | (USA) Sparky Building AR Bentonville Home  +1 |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Sparky-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Data-Stewardship_R-2738999) |
+| Walmart Global Tech ⭐ | (USA) Director, Data Stewardship | Director | (USA) Sparky Building AR Bentonville Home  +1 |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Sparky-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Data-Stewardship_R-2738999) |
 | UnitedHealth Group ⭐ | Sr. Director of Product Management, AI and Product Office - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-of-product-management-ai-and-product-office-remote/34088/104947022768) |
 | University of Minnesota | Assistant Director of Data Storage | Director | Minneapolis, MN, USA |  | 2d | [Apply](https://hr.myu.umn.edu/jobs/ext/377657) |
 | 1000 Kyndryl, Inc. | Director, AI Innovation Lab, Vital Studio Lead | Director | Frisco, TX, USA | $180K–$410K | 2d | [Apply](https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=11636&source=Indeed) |
@@ -1176,9 +1171,9 @@ _1525 older roles in this section are in data/roles.json on the `data` branch._
 | Falcata | 🆕 Deputy Director of Production | Director | Huntsville, AL Discovery |  | 1d | [Apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL-Discovery/Deputy-Director-of-Production_JR3039) |
 | Quince | 🆕 Director, Operations IT | Director | United States | $215K–$286K | 1d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5518863008) ⚡ |
 | Johnson Controls | 🆕 Director - Quality & Reliability | Director | Burlington-Massachusetts-United States of  | $146K–$225K | 1d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Director---Quality---Reliability_WD30286166) |
-| City of New York | 🆕 Director of Research & Evaluation Operations, Bureau of Equitable Health Systems | Director | Long Island City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017604026-director-of-research-evaluation-operations-bureau-of-equitable-health-systems) ⚡ |
-| Walmart Global Tech ⭐ | 🆕 Director, Site Reliability Engineering | Director | Bentonville, AR |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Director--Site-Reliability-Engineering_R-2739699) |
-| Walmart Global Tech ⭐ | 🆕 (USA) Director, Technology Operations (req R-2670000) | Director | (USA) Upstream Building AR Bentonville Hom |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2670000-1) |
+| City of New York | Director of Research & Evaluation Operations, Bureau of Equitable Health Systems | Director | Long Island City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017604026-director-of-research-evaluation-operations-bureau-of-equitable-health-systems) ⚡ |
+| Walmart Global Tech ⭐ | Director, Site Reliability Engineering | Director | Bentonville, AR |  | 1d | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Director--Site-Reliability-Engineering_R-2739699) |
+| Walmart Global Tech ⭐ | (USA) Director, Technology Operations (req R-2670000) | Director | (USA) Upstream Building AR Bentonville Hom |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2670000-1) |
 | Starz | VP, Physical Production | VP | Los Angeles, CA (Santa Monica) |  | 2d | [Apply](https://starz.wd5.myworkdayjobs.com/en-US/Starz/job/Los-Angeles-CA-Santa-Monica/VP--Physical-Production_JR100481) |
 | AEG Worldwide | VP Technology Operations | VP | Los Angeles, CA |  | 2d | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8984564002) ⚡ |
 | Gama-1 Technologies | Director, Operations | Director | Remote, USA |  | 2d | [Apply](https://secure.entertimeonline.com/ta/PayServ214003.careers?ShowJob=554028102) |
@@ -1993,6 +1988,7 @@ _402 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | Director, Transformation Programs | Director | US · Remote |  | 7d | [Apply](https://jobs.lever.co/jobgether/1e990454-0ce0-405c-996e-e5933295f485) ⚡ |
 | Southern Sports Medicine Partners | VP of Technology & Business Transformation | VP | Tampa, FL, USA |  | 7d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/87383D1CD86E8359C61A03B6ADF6CC3B/jobs/210612?source=Indeed) |
 | United Site Services | VP Enterprise Strategy & Transformation | VP | Meridian, ID, USA · Remote | $219K–$361K | 7d | [Apply](https://careers.unitedsiteservices.com/jobs/25045/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Philips | Director, Program Management- Ultrasound New Product Development (Bothell, WA or Cambridge, MA) | Director | Bothell, Washington, United States +1 | $184K–$292K | 8d | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Director--Program-Management--Ultrasound-New-Product-Development--Bothell--WA-or-Cambridge--MA-_596257) |
 | Astrazeneca | Head of Enterprise Digital Engineering | Head | US - Gaithersburg - MD |  | 8d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Head-of-Enterprise-Digital-Engineering_R-261080) |
 | Axiom Solutions International, Inc. | Director, Technical Program Management | Director | USA, CA, Milpitas |  | 8d | [Apply](https://flextronics.wd1.myworkdayjobs.com/AXIOM_Careers/job/USA-CA-Milpitas/Director--Technical-Program-Management_WD234158) |
 | JPMorgan Chase ⭐ | Vice President, Global Technology Strategy – Enterprise Cybersecurity & Technology Controls | VP | New York, NY, United States |  | 8d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817269) |
@@ -2140,9 +2136,8 @@ _402 older roles in this section are in data/roles.json on the `data` branch._
 | Slalom | Sr Director, Mainframe Modernization | Sr. Director | Houston, Texas | $275K–$310K | 16d | [Apply](https://www.linkedin.com/jobs/view/sr-director-mainframe-modernization-at-slalom-4489422406) |
 | xe | Head of Compliance, Digital Products - NAM | Head | US-Remote |  | 16d | [Apply](https://jobs.ashbyhq.com/xe/74c86d94-a79d-454b-81a6-f6b050003cf4) ⚡ |
 | Arctic Wolf | Senior Director, Digital Strategy | Sr. Director | Eden Prairie, MN, USA +1 · Remote |  | 16d | [Apply](https://arcticwolf.wd1.myworkdayjobs.com/External/job/Eden-Prairie-MN-USA/Director--Digital-Marketing_R26_969) |
-| Baccarat Hotel | Director, Digital Content & Social Media | Director | Starwood Hotels - Florida |  | 16d | [Apply](https://shhotelsandresorts.wd12.myworkdayjobs.com/SHG/job/Starwood-Hotels---Florida/Director-of-Digital-Content---Social-Media_JR105734-1) |
 
-_657 older roles in this section are in data/roles.json on the `data` branch._
+_658 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2178,7 +2173,7 @@ _657 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🆕 Director of Engineering | Director | Pennsylvania · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/35ed3c19-c0c9-4d6a-9a87-406f2f3cb714) ⚡ |
 | Jobgether | 🆕 Head of Product and Technology Finance | Head | US · Remote | $184K–$403K | 1d | [Apply](https://jobs.lever.co/jobgether/5c4bc6d0-8325-4b68-b6e4-3a5c39318f51) ⚡ |
 | Honeywell ⭐ | 🆕 Director Software Engineering | Director | NJ, United States | $232K–$270K | 1d | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163424) |
-| City of New York | 🆕 Senior Director of Enterprise Application Services (EAS) | Sr. Director | New York, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603841-senior-director-of-enterprise-application-services-eas-) ⚡ |
+| City of New York | Senior Director of Enterprise Application Services (EAS) | Sr. Director | New York, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603841-senior-director-of-enterprise-application-services-eas-) ⚡ |
 | Citi (jobs.citi.com) ⭐ | 🔁 Senior Java Technical Lead - Vice President | VP | Pune, MH, IN +1 |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-java-technical-lead-vice-president/287/101350289376) |
 | Jobgether | VP of Engineering | VP | Michigan · Remote | $180K–$260K | 1d | [Apply](https://jobs.lever.co/jobgether/a8b28227-90d6-4bfb-b1f5-0665aadfc5e5) ⚡ |
 | Viant Medical | Technical Solutions Director | Director | Remote, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32392) |

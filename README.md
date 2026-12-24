@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,295 open roles** at **2,506 companies** · **89 new in the last 24 hours** · 12,256 company career sites watched · updated hourly · last update Dec 24, 2026 05:24 PM ET
+**7,294 open roles** at **2,506 companies** · **88 new in the last 24 hours** · 12,256 company career sites watched · updated hourly · last update Dec 24, 2026 06:18 PM ET
 
-By level: Director 3959 · VP 1242 · Sr. Director 991 · Head 512 · C-level 195 · EVP/SVP 173 · ED 149 · MD 73
+By level: Director 3958 · VP 1242 · Sr. Director 991 · Head 512 · C-level 195 · EVP/SVP 173 · ED 149 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (89)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (88)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (567)](#security-risk-technology)
 - [🧠 Data & AI (1776)](#data-ai)
 - [🚦 Reliability & Operations (518)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (655)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (654)](#cloud-infrastructure)
 - [🏛️ Architecture (206)](#architecture)
 - [🔄 Transformation & Delivery (907)](#transformation-delivery)
 - [🛠️ Engineering & Software (1966)](#engineering-software)
 - [📌 Other Senior Roles (499)](#other-senior-roles)
-- [🔒 Recently closed (1269)](#recently-closed)
+- [🔒 Recently closed (1270)](#recently-closed)
 - Daily digests: [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -124,7 +124,6 @@ By level: Director 3959 · VP 1242 · Sr. Director 991 · Head 512 · C-level 19
 | Patient Funding Alternatives | 🆕 Senior Vice President, Information Technology | EVP/SVP | Woburn, MA, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/PatientFundingAlternatives/3743990017615556-senior-vice-president-information-technology) ⚡ [alt](https://jobs.smartrecruiters.com/PatientFundingAlternatives/3743990017615585-senior-vice-president-information-technology) |
 | Citi ⭐ | 🆕 Agentic Commerce & Digital Wallet Analytics, VP | VP | Wilmington Delaware United States +1 |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Wilmington-Delaware-United-States/Agentic-Commerce---Digital-Wallet-Analytics--VP_261018632) |
 | Northrop Grumman ⭐ | 🆕 Director 1 - Safety Management Systems (SMS) Administrator | Director | United States-California-San Diego |  | 1d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Director-1---Safety-Management-Systems--SMS--Administrator_R10264875) |
-| Abbott | 🆕 Global Director, Digital Health Solutions Enterprise Accounts | Director | Abbott Park, Illinois, United States |  | 1d | [Apply](https://www.jobs.abbott/us/en/job/ABLAUS31170526ENUSEXTERNAL) |
 | Talentmanagementsolution | 🆕 Director of Engineering | Director | 2 Locations |  | 2d | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareCanada/job/Canada---Toronto---Ontario/Director-of-Engineering_R56027) |
 | USAA ⭐ | 🆕 Director, AI Risk Management & Oversight | Director | San Antonio Home Office I +3 | $143K–$274K | 2d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--AI-Risk-Management---Oversight_R0123327) |
 | Abracadabra+ | 🆕 Chief AI Officer / Co-founder | C-level | Remote |  | 2d | [Apply](https://www.linkedin.com/jobs/view/chief-ai-officer-co-founder-at-abracadabra%2B-4505158899) |
@@ -1632,7 +1631,7 @@ _268 older roles in this section are in data/roles.json on the `data` branch._
 | Applied Materials | Head of Hardware Engineering – New Product Platform | Head | Santa Clara, CA, USA | $200K–$275K | 20d | [Apply](https://careers.appliedmaterials.com/careers/job/790319879540) |
 | JPMorgan Chase ⭐ | Paymments-Digital Banking-Entitlements & Permissions Platform-Product Manager-Vice President | VP | Palo Alto, CA, United States |  | 20d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810586) |
 
-_405 older roles in this section are in data/roles.json on the `data` branch._
+_404 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -1862,7 +1861,7 @@ _405 older roles in this section are in data/roles.json on the `data` branch._
 | Revolut | 🆕 Executive Director, Portfolio Systems & Strategy Integration | ED | Redwood City, California, United States | $265K–$331K | 1d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8242798003) ⚡ |
 | Children's Wisconsin | 🆕 Executive Director of IT PMO and Technology Business Relationship Management | ED | Milwaukee, WI, USA |  | 1d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/Milwaukee-WI/Executive-Director-of-IT-PMO-and-Technology-Business-Relationship-Management_R17676-1) |
 | Worley | 🆕 Director, Project Digital Execution | Director | Houston, TX, USA |  | 1d | [Apply](https://jobs.worley.com/careers/job/1133917718576) |
-| Abbott | 🆕 Global Director, Digital Health Solutions Enterprise Accounts | Director | Abbott Park, Illinois, United States |  | 1d | [Apply](https://www.jobs.abbott/us/en/job/ABLAUS31170526ENUSEXTERNAL) |
+| Abbott | Global Director, Digital Health Solutions Enterprise Accounts | Director | Abbott Park, Illinois, United States |  | 1d | [Apply](https://www.jobs.abbott/us/en/job/ABLAUS31170526ENUSEXTERNAL) |
 | Bon Secours Mercy Health | System Director, Transformation Portfolio and Delivery | Director | Any city in Ohio, Ohio, United States of A |  | 1d | [Apply](https://careers.bsmhealth.org/us/en/job/BSMBSMUSR296382EXTERNALENUS) |
 | Snowflake | Senior Technical Delivery Director | Director | Menlo Park, California, United States |  | 1d | [Apply](https://careers.snowflake.com/us/en/job/SNCOUS2CF09CB277E34BAEA5DD5BE7B964F41FEXTERNALENUS3AA4159F3132416DB46C9E8A198C3810) |
 | CWI | Executive Director of IT PMO and Technology Business Relationship Management | ED | Milwaukee, WI |  | 1d | [Apply](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/Milwaukee-WI/Executive-Director-of-IT-PMO-and-Technology-Business-Relationship-Management_R17676-1) |
@@ -2632,6 +2631,7 @@ _249 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Oracle | 🔒 Director, Platform Software Engineering (opening #3) | Director | United States | $122K–$355K | 57d | Closed |
 | Bank of America ⭐ | 🔒 Vice President; Delivery Lead - Technology | VP | Charlotte |  | 14d | Closed |
 | Jobgether | 🔒 Director, Transformation Programs | Director | US · Remote |  | 7d | Closed |
 | Jobgether | 🔒 Head of Technical Program Management | Head | US · Remote | $256K–$384K | 7d | Closed |
@@ -2931,7 +2931,6 @@ _249 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | 🔒 Java Applications Development - Vice President | VP | Chennai, TN, IN |  | 34d | Closed |
 | Citi (jobs.citi.com) ⭐ | 🔒 VP Senior Java Software Engineer - Prime Brokerage Technology | VP | Tampa, FL, US |  | 34d | Closed |
 | Citi (jobs.citi.com) ⭐ | 🔒 SVP Principal AI Transformation Engineer – Credit Risk Technology | EVP/SVP | Irving, TX, US |  | 34d | Closed |
-| Citi (jobs.citi.com) ⭐ | 🔒 Senior Principal AI Engineer - Senior Vice President | EVP/SVP | Tampa, FL, US |  | 34d | Closed |
 
 </details>
 

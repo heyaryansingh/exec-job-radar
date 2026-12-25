@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,253 open roles** at **2,488 companies** · **47 new in the last 24 hours** · 12,260 company career sites watched · updated hourly · last update Dec 25, 2026 10:49 AM ET
+**7,254 open roles** at **2,488 companies** · **47 new in the last 24 hours** · 12,260 company career sites watched · updated hourly · last update Dec 25, 2026 11:48 AM ET
 
-By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
+By level: Director 3936 · VP 1240 · Sr. Director 979 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,10 +44,10 @@ By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 19
 - [🚦 Reliability & Operations (517)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (649)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
-- [🔄 Transformation & Delivery (902)](#transformation-delivery)
+- [🔄 Transformation & Delivery (903)](#transformation-delivery)
 - [🛠️ Engineering & Software (1952)](#engineering-software)
 - [📌 Other Senior Roles (497)](#other-senior-roles)
-- [🔒 Recently closed (1264)](#recently-closed)
+- [🔒 Recently closed (1263)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -62,6 +62,7 @@ By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 19
 | City of New York | 🆕 Assistant Executive Director - Operations Support (Financial Systems) | ED | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624341-assistant-executive-director-operations-support-financial-systems-) ⚡ |
 | Agua Caliente Casinos | 🆕 Chief Information Officer (38210) | C-level | Rancho Mirage, CA, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/6D1353D45F206B1C1F44D6CCC28333BA/jobs/464012) |
 | Amkor Technology, Inc. | 🆕 Senior Director, Quality and Reliability | Sr. Director | Phoenix, AZ, USA |  | 0d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=amkor&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=29197&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=RO2Va6rUCNeTAwDANiWFcIXVHe8uchqe1yRryX4Ysus%3d) |
+| Leidos Holdings | 🆕 Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | Optum | 🆕 Vice President, C&S AI/Technology Operations | VP | Remote | $159K–$273K | 1d | [Apply](https://jobgether.com/offer/6b2d3b0229a150d735a3525d-vice-president-c-s-ai-technology-operations---remote) |
 | State Street ⭐ | 🆕 Security Content Engineer , Vice President | VP | 3 Locations |  | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Dublin-2-Ireland/Security-Content-Engineer---Vice-President_R-799601) |
 | OPSWAT | 🆕 Chief Information Security Officer (CISO) | C-level | Tampa, Florida, United States |  | 1d | [Apply](https://www.opswat.com/jobs/4766973005?gh_jid=4766973005) ⚡ |
@@ -84,7 +85,6 @@ By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 19
 | Citi (jobs.citi.com) ⭐ | 🆕 Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 1d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
 | Jobgether | 🆕 Director, Solutions Architecture | Director | US · Remote | $153K–$261K | 1d | [Apply](https://jobs.lever.co/jobgether/d61f177a-21c2-49c7-b8fb-5801044c38c4) ⚡ |
 | Jobgether | 🆕 🔁 Chief Information Security Officer (CISO) | C-level | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/f42271b4-477a-4eda-846a-be79c833612a) ⚡ |
-| Bose Corporation U.S.A | 🆕 Sr. Director, Architect - Research Franchises | Sr. Director | US, MA - Framingham | $271K–$373K | 1d | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Sr-Director--Architect---Research-Franchises_R28872) |
 | Employbridge | 🆕 Vice President, Product and Engineering | VP | Remote |  | 2d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
 | 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, TX |  | 2d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Ilitch | 🆕 Technical Director | Director | Lakeland |  | 2d | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/Detroit-Tigers/job/Lakeland/Technical-Director_R10011) |
@@ -1594,7 +1594,7 @@ _399 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Jobgether | 🆕 Director, Solutions Architecture | Director | US · Remote | $153K–$261K | 1d | [Apply](https://jobs.lever.co/jobgether/d61f177a-21c2-49c7-b8fb-5801044c38c4) ⚡ |
-| Bose Corporation U.S.A | 🆕 Sr. Director, Architect - Research Franchises | Sr. Director | US, MA - Framingham | $271K–$373K | 1d | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Sr-Director--Architect---Research-Franchises_R28872) |
+| Bose Corporation U.S.A | Sr. Director, Architect - Research Franchises | Sr. Director | US, MA - Framingham | $271K–$373K | 1d | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Sr-Director--Architect---Research-Franchises_R28872) |
 | Bank of America ⭐ | Vice President; Architect | VP | Charlotte |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Vice-President--Architect_26047013) |
 | BNY ⭐ | Vice President, Business Architect | VP | Jersey City, NJ, United States |  | 2d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83127) |
 | Travelers | Senior Director, Business Architecture | Sr. Director | CT - Hartford +1 |  | 3d | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Senior-Director--Business-Architecture_R-54124) |
@@ -1804,6 +1804,7 @@ _399 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Leidos Holdings | 🆕 Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 1d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | Sutter Health | Senior Director, Enterprise Workforce Policy, Governance & Transformation | Sr. Director | Sacramento |  | 1d | [Apply](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Senior-Director--Enterprise-Workforce-Policy--Governance---Transformation_R-150812) [alt](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR150812EXTERNALENUS) |
 | City of New York | Program Director, Office of Performance and Program Management (OPPM) | Director | Corona, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619196-program-director-office-of-performance-and-program-management-oppm-) ⚡ |
 | Hciq | Head of Technology Transformation & Portfolio Management | Head | United Arab Emirates |  | 1d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5059) |
@@ -2053,9 +2054,8 @@ _399 older roles in this section are in data/roles.json on the `data` branch._
 | Slalom | Sr Director, Mainframe Modernization | Sr. Director | Houston, Texas | $275K–$310K | 17d | [Apply](https://www.linkedin.com/jobs/view/sr-director-mainframe-modernization-at-slalom-4489422406) |
 | xe | Head of Compliance, Digital Products - NAM | Head | US-Remote |  | 17d | [Apply](https://jobs.ashbyhq.com/xe/74c86d94-a79d-454b-81a6-f6b050003cf4) ⚡ |
 | Arctic Wolf | Senior Director, Digital Strategy | Sr. Director | Eden Prairie, MN, USA +1 · Remote |  | 17d | [Apply](https://arcticwolf.wd1.myworkdayjobs.com/External/job/Eden-Prairie-MN-USA/Director--Digital-Marketing_R26_969) |
-| Baccarat Hotel | Director, Digital Content & Social Media | Director | Starwood Hotels - Florida |  | 17d | [Apply](https://shhotelsandresorts.wd12.myworkdayjobs.com/SHG/job/Starwood-Hotels---Florida/Director-of-Digital-Content---Social-Media_JR105734-1) |
 
-_652 older roles in this section are in data/roles.json on the `data` branch._
+_653 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

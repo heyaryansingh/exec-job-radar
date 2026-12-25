@@ -4,6 +4,7 @@
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, TX |  | 2d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Crane Worldwide Logistics | Director: Enterprise AI Enablement and AI Platform | Director | Houston, TX, USA |  | 2d | [Apply](https://recruiting2.ultipro.com/CRA1009CRWL/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=999b86e5-38cd-4221-bb8e-d32c728f2d65&postingId=5ec67d87-c486-4ada-bf0e-7aba7bc59250) |
 | Worley | Director, Project Digital Execution | Director | Houston, TX, USA |  | 2d | [Apply](https://jobs.worley.com/careers/job/1133917718576) |
 | EH Energy | Director of Strategic Projects | Director | Houston +1 |  | 2d | [Apply](https://jobs.ashbyhq.com/eh-energy/08f5042c-c3a0-45be-b0db-3762eaa5fc95) ⚡ |
@@ -12,7 +13,6 @@
 | EH Energy | Director of IT and Business Operations | Director | Houston +1 |  | 2d | [Apply](https://jobs.ashbyhq.com/eh-energy/04b2f892-4f30-4160-a05e-cc0310aaa3e7) ⚡ |
 | Turner & Townsend Pty Limited | Commercial Director | Director | Houston, Texas, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000168777494-commercial-director) ⚡ |
 | University of Houston | Enterprise IT Security Director | Director | Houston, TX, USA |  | 2d | [Apply](https://careers.uh.edu/jobs/enterprise-it-security-director-houston-texas-united-states-cb4adebd-1dd8-453a-918b-3a15534c3ac6) |
-| 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, Texas |  | 3d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Environmental Resources Management | Technical Consulting Director, Cultural Heritage (req R00033312) | Director | Houston, Texas +5 |  | 3d | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Houston-Texas/Technical-Consulting-Director--Cultural-Heritage_R00033312-1) |
 | Energy Transfer | Director of Enterprise Transformation | Director | Houston, TX, USA |  | 3d | [Apply](https://energytransfer.wd503.myworkdayjobs.com/alljobs/job/Dallas-Texas/Director-of-Enterprise-Transformation_JR101346-2) |
 | GEOSPACE TECHNOLOGIES CORPORATION GROUP | Senior Director, Technology | Sr. Director | Houston, TX, USA |  | 3d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/4BAFD702BEED0FC9B42B8B1789876F47/jobs/207064?source=Indeed) |

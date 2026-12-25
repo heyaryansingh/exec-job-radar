@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,257 open roles** at **2,490 companies** · **46 new in the last 24 hours** · 12,260 company career sites watched · updated hourly · last update Dec 25, 2026 12:50 PM ET
+**7,258 open roles** at **2,490 companies** · **44 new in the last 24 hours** · 12,260 company career sites watched · updated hourly · last update Dec 25, 2026 01:38 PM ET
 
-By level: Director 3938 · VP 1240 · Sr. Director 980 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
+By level: Director 3939 · VP 1240 · Sr. Director 980 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (46)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (44)](#new-in-the-last-24-hours)
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (568)](#security-risk-technology)
@@ -45,7 +45,7 @@ By level: Director 3938 · VP 1240 · Sr. Director 980 · Head 509 · C-level 19
 - [☁️ Cloud & Infrastructure (649)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (904)](#transformation-delivery)
-- [🛠️ Engineering & Software (1953)](#engineering-software)
+- [🛠️ Engineering & Software (1954)](#engineering-software)
 - [📌 Other Senior Roles (497)](#other-senior-roles)
 - [🔒 Recently closed (1260)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
@@ -83,7 +83,6 @@ By level: Director 3938 · VP 1240 · Sr. Director 980 · Head 509 · C-level 19
 | Frontline Education | 🆕 Information Security Operations Director | Director | USA | $180K–$200K | 1d | [Apply](https://careers.frontlineeducation.com/jobs/18603288-information-security-operations-director?tm_job=618&tm_event=view&tm_company=94000) |
 | Gastro Health | 🆕 Director of Data Engineering | Director | Miami, FL, USA · Remote |  | 1d | [Apply](https://mygastrohr06.rec.pro.ukg.net/GAS1006GHHL/JobBoard/cc69ea87-2d39-4d97-81de-4caa27dfc71c/OpportunityDetail?opportunityId=3b4e0641-b515-487c-94ae-d36fc4c708d2&postingId=4b3fb199-901d-45b3-8117-8a5f44642536) |
 | Mindgruve | 🆕 Chief Technology Officer | C-level | Covington, KY, USA |  | 1d | [Apply](https://grnh.se/8qnc2scf7us) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 1d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
 | Employbridge | 🆕 Vice President, Product and Engineering | VP | Remote |  | 2d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
 | 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, TX |  | 2d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Ilitch | 🆕 Technical Director | Director | Lakeland |  | 2d | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/Detroit-Tigers/job/Lakeland/Technical-Director_R10011) |
@@ -92,7 +91,6 @@ By level: Director 3938 · VP 1240 · Sr. Director 980 · Head 509 · C-level 19
 | CVS Health ⭐ | 🆕 Executive Director, Exposure Management & Cyber Threat Intelligence | ED | RI - Woonsocket |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Executive-Director--Exposure-Management---Cyber-Threat-Intelligence_R1111409) |
 | CVS Health ⭐ | 🆕 Lead Director - Artificial Intelligence (AI) Operations and Excellence | Director | CT - Work from home |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774) |
 | BRPH | 🆕 Director of Civil Engineering | Director | Melbourne, Florida, United States |  | 2d | [Apply](https://job-boards.greenhouse.io/brph/jobs/4566921009) ⚡ |
-| PAE | 🆕 Engineering Deputy Director - Design Engineering Services Manager | Director | US-VA-Hampton |  | 2d | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Hampton/Engineering-Deputy-Director---Design-Engineering-Services-Manager_R0179114) |
 | Vaxcyte | 🆕 Director, Project Management, Digital Enablement | Director | San Carlos, California, United States | $235K–$275K | 3d | [Apply](https://boards.greenhouse.io/vaxcyte/jobs/5517215008?gh_jid=5517215008) ⚡ |
 | BrightKey, Inc | 🆕 Vice President of Information Technology | VP | Annapolis, Maryland | $160K–$210K | 3d | [Apply](https://brightkeyinc.applytojob.com/apply/uGaI3B9TFY/Vice-President-Of-Information-Technology) |
 | BrightKey, Inc | 🆕 Vice President of Information Technology | VP | Columbia, Maryland | $160K–$210K | 3d | [Apply](https://us.trabajo.org/job-4111-6f7a2eaf7c80a9c5a587435d2ab944c0) |
@@ -2075,7 +2073,7 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | Ilitch | 🆕 Technical Director | Director | Lakeland |  | 2d | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/Detroit-Tigers/job/Lakeland/Technical-Director_R10011) |
 | Palmetto Clean Technology | 🆕 VP, Enterprise Technology and Cybersecurity | VP | 1616 Camden Rd Charlotte, NC 28203 |  | 2d | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5519794008) ⚡ |
 | BRPH | 🆕 Director of Civil Engineering | Director | Melbourne, Florida, United States |  | 2d | [Apply](https://job-boards.greenhouse.io/brph/jobs/4566921009) ⚡ |
-| PAE | 🆕 Engineering Deputy Director - Design Engineering Services Manager | Director | US-VA-Hampton |  | 2d | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Hampton/Engineering-Deputy-Director---Design-Engineering-Services-Manager_R0179114) |
+| PAE | Engineering Deputy Director - Design Engineering Services Manager | Director | US-VA-Hampton |  | 2d | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Hampton/Engineering-Deputy-Director---Design-Engineering-Services-Manager_R0179114) |
 | Bank of America ⭐ | Vice President; Software Engineer | VP | Pennington |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Vice-President--Software-Engineer_26047135) |
 | Bank of America ⭐ | Vice President; Software Engineer | VP | Chicago |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Vice-President--Software-Engineer_26047137) |
 | Kelso Industries | Director of Technology Innovation | Director | Salt Lake City, UT, USA |  | 2d | [Apply](https://grnh.se/xf3sgosg8us) |
@@ -2270,6 +2268,7 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Full Stack Java and React Software Engineer - Vice President | VP | Pune, MH, IN |  | 7d | [Apply](https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904) |
 | Tyler Technologies | Vice President, Engineering | VP | Troy, MI, USA |  | 7d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CPH9Xfwm&s=Indeed) |
 | Valley Credit Union | SVP of Technology | EVP/SVP | Billings, MT, USA |  | 7d | [Apply](https://secure.entertimeonline.com/ta/ValleyCU.careers?ShowJob=554023621) |
+| Fourseasons | Director of Engineering - Four Seasons Hotel Luxor, Egypt | Director | Four Seasons Luxor |  | 8d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Luxor/Director-of-Engineering---Four-Seasons-Hotel-Luxor--Egypt_REQ10397372) |
 | Trumpf | Head of process engineering team (k/m) | Head | Zielonka +1 |  | 8d | [Apply](https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Graduates_and_Professionals/job/Zielonka/Head-of-process-engineering-team--k-m-_R00042518-1) |
 | AVEVA | VP, Technical Solutions | VP | London Cannon Street +1 |  | 8d | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/London-Cannon-Street/VP--Solutions-Engineering_R016190-1) |
 | Vantage | Senior Director, Development Integration, NA | Sr. Director | 2 Locations |  | 8d | [Apply](https://vantagedc.wd1.myworkdayjobs.com/en-US/Vantage/job/Denver-Colorado/Senior-Director--Delivery-Integration--NA_R25855) |
@@ -2311,9 +2310,8 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | Nextdoor | Vice President, Software Engineering - Monetization | VP | US Remote | $400K–$500K | 8d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497161) ⚡ |
 | Ejov | Technical Director (Water / Wastewater) | Director | HARRISBURG, PA, United States |  | 8d | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29837) |
 | Hdpc | GBM - Public Dept-Salt Lake City-Vice President-Software Engineering | VP | Salt Lake City, UT, United States |  | 8d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191468) |
-| HLP Integration | Head of Technology and Engineering | Head | Washington, DC, USA |  | 8d | [Apply](https://www.indeed.com/viewjob?jk=df70256c20922f14) |
 
-_1703 older roles in this section are in data/roles.json on the `data` branch._
+_1704 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2322,7 +2320,7 @@ _1703 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Point Digital Finance, Inc. | 🆕 Director of Total Rewards and Systems | Director | United States | $237K–$261K | 1d | [Apply](https://point.com/hiring?gh_jid=8990017002) ⚡ |
-| Citi (jobs.citi.com) ⭐ | 🆕 Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 1d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
+| Citi (jobs.citi.com) ⭐ | Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 1d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
 | Citi ⭐ | Java Lead Engineer - Vice President | VP | Jersey City New Jersey United States |  | 1d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Java-Lead-Engineer---Vice-President_261017961) |
 | Unlimit | Head of Risk Management (Chief Risk Officer) | Head | Limassol |  | 1d | [Apply](https://jobs.lever.co/unlimit/8faf0d66-7093-408a-b0c6-db1bf7074fe9) ⚡ |
 | Fair Isaac | Senior Director - Product Management – Customer Management - Decisioning | Sr. Director | Work from Home, United States | $164K–$258K | 2d | [Apply](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Senior-Director---Product-Management---Customer-Management---Decisioning_32494) |

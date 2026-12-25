@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,225 open roles** at **2,478 companies** · **76 new in the last 24 hours** · 12,255 company career sites watched · updated hourly · last update Dec 24, 2026 07:15 PM ET
+**7,225 open roles** at **2,478 companies** · **74 new in the last 24 hours** · 12,255 company career sites watched · updated hourly · last update Dec 24, 2026 08:15 PM ET
 
 By level: Director 3925 · VP 1232 · Sr. Director 976 · Head 507 · C-level 192 · EVP/SVP 171 · ED 148 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3925 · VP 1232 · Sr. Director 976 · Head 507 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (76)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (74)](#new-in-the-last-24-hours)
 - [🤠 Houston area (229)](#houston-area)
 - [👑 Executive Technology Leadership (198)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (565)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3925 · VP 1232 · Sr. Director 976 · Head 507 · C-level 19
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1944)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1342)](#recently-closed)
+- [🔒 Recently closed (1269)](#recently-closed)
 - Daily digests: [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md) · [12-18](data/daily/2026-12-18.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -89,9 +89,8 @@ By level: Director 3925 · VP 1232 · Sr. Director 976 · Head 507 · C-level 19
 | Jobgether | 🆕 Director of Offensive Security | Director | US · Remote | $250K–$297K | 1d | [Apply](https://jobs.lever.co/jobgether/2a4abcb1-5530-4119-91c2-3c602640d5ee) ⚡ |
 | The KPM Group | 🆕 Director of Engineering | Director | Seymour, CT, USA | $180K–$200K | 1d | [Apply](https://thekpmgroup.com/other-openings/#!/3072518a-8dfe-4b0e-99d3-0a04fcf9f58c/detail) |
 | JPMorgan Chase ⭐ | 🆕 Executive Director, Channel Execution Transformation and Martech Operations | ED | Wilmington, DE, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819602) |
-| OpenAI ⭐ | 🆕 Global Head of AI Transformation Academy | Head | San Francisco · Remote | $347K–$405K | 1d | [Apply](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) ⚡ |
-| CVS Health ⭐ | 🆕 Lead Director - Artificial Intelligence (AI) Operations and Excellence | Director | CT - Work from home |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774) |
 | CVS Health ⭐ | 🆕 Executive Director, Exposure Management & Cyber Threat Intelligence | ED | RI - Woonsocket |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Executive-Director--Exposure-Management---Cyber-Threat-Intelligence_R1111409) |
+| CVS Health ⭐ | 🆕 Lead Director - Artificial Intelligence (AI) Operations and Excellence | Director | CT - Work from home |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774) |
 | BRPH | 🆕 Director of Civil Engineering | Director | Melbourne, Florida, United States |  | 2d | [Apply](https://job-boards.greenhouse.io/brph/jobs/4566921009) ⚡ |
 | PAE | 🆕 Engineering Deputy Director - Design Engineering Services Manager | Director | US-VA-Hampton |  | 2d | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Hampton/Engineering-Deputy-Director---Design-Engineering-Services-Manager_R0179114) |
 | Fair Isaac | 🆕 Senior Director - Product Management – Customer Management - Decisioning | Sr. Director | Work from Home, United States | $164K–$258K | 2d | [Apply](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Senior-Director---Product-Management---Customer-Management---Decisioning_32494) |
@@ -117,7 +116,6 @@ By level: Director 3925 · VP 1232 · Sr. Director 976 · Head 507 · C-level 19
 | Strata Clean Energy LLC | 🆕 Director, Substation Engineering | Director | Durham, NC, USA |  | 2d | [Apply](https://onestrata.rec.pro.ukg.net/STR1027SSOL/JobBoard/4cdebbe6-1c51-4682-a249-d2695057d2e0/OpportunityDetail?opportunityId=90a157df-28d0-4c82-b15b-17de8fce17b3&postingId=87ff9c8a-4353-48af-b227-b48e1ed0249a) |
 | Grant Street Group | 🆕 VP, Software Quality Engineering | VP | United States (Remote) | $200K–$300K | 2d | [Apply](https://jobs.lever.co/grantstreet/86c9e4d3-c4cb-4fc4-8704-527dcbf8f5e1) ⚡ [alt](https://jobs.lever.co/grantstreet/86c9e4d3-c4cb-4fc4-8704-527dcbf8f5e1?lever-source=Indeed) |
 | Equinix ⭐ | 🆕 Global Director, Global Systems Integrator (GSI) Partnerships | Director | 2 Locations |  | 2d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Global-Director--Global-Systems-Integrator--GSI--Partnerships_JR-165413) |
-| Revolut | 🆕 Executive Director, Portfolio Systems & Strategy Integration | ED | Redwood City, California, United States | $265K–$331K | 2d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8242798003) ⚡ |
 | Newsweek | 🆕 Director of Engineering | Director | Remote, United States | $180K–$200K | 3d | [Apply](https://job-boards.greenhouse.io/newsweek/jobs/4737868006) ⚡ |
 | Slihrms | 🆕 Nuclear Security Director | Director | CA.ON.Mississauga.2251 Speakman Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/CAONMississauga2251-Speakman-Drive/Nuclear-Security-Director_R-174191) |
 | Talentmanagementsolution | 🆕 Director of Engineering | Director | 2 Locations |  | 3d | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareCanada/job/Canada---Toronto---Ontario/Director-of-Engineering_R56027) |
@@ -847,7 +845,7 @@ _315 older roles in this section are in data/roles.json on the `data` branch._
 | EPAM Systems | 🆕 Data Analytics Principal/ Director | Director | New York, NY, USA | $135K–$230K | 1d | [Apply](https://careers.epam.com/en/vacancy/blt6inlsu5rl1bttgp0_en?city=New%20York&state=NY&country=USA&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta) |
 | City of New York | 🆕 Director of Data Engineering | Director | Queens, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619746-director-of-data-engineering) ⚡ |
 | Jobgether | 🆕 Director: Enterprise AI Enablement and AI Platform | Director | US · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/7eeffbcc-7a1a-4457-a775-b49798c03ff3) ⚡ |
-| OpenAI ⭐ | 🆕 Global Head of AI Transformation Academy | Head | San Francisco · Remote | $347K–$405K | 1d | [Apply](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) ⚡ |
+| OpenAI ⭐ | Global Head of AI Transformation Academy | Head | San Francisco · Remote | $347K–$405K | 1d | [Apply](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) ⚡ |
 | CVS Health ⭐ | 🆕 Lead Director - Artificial Intelligence (AI) Operations and Excellence | Director | CT - Work from home |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774) |
 | Humana ⭐ | 🆕 Director, Data & AI Engineering | Director | Frisco, TX +3 · Remote | $189K–$260K | 2d | [Apply](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Frisco-TX/Director--Data---AI-Engineering_R-437873) |
 | Crane Worldwide Logistics | 🆕 Director: Enterprise AI Enablement and AI Platform | Director | Houston, TX, USA |  | 2d | [Apply](https://recruiting2.ultipro.com/CRA1009CRWL/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=999b86e5-38cd-4221-bb8e-d32c728f2d65&postingId=5ec67d87-c486-4ada-bf0e-7aba7bc59250) |
@@ -1834,7 +1832,7 @@ _398 older roles in this section are in data/roles.json on the `data` branch._
 | GovCIO | 🆕 Vice President, Technical Solutions & Delivery | VP | Des Moines, Iowa |  | 2d | [Apply](https://veterans.usnlx.com/des-moines-ia/vice-president-technical-solutions-delivery/1F97E6562DB44AE3B7BE6DCB0D29DCED/job/) |
 | Abbott ⭐ | 🆕 Global Director, Digital Health Solutions Enterprise Accounts | Director | United States of America : Remote +1 |  | 2d | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States-of-America--Remote/Global-Director--Digital-Health-Solutions-Enterprise-Accounts_31170526-1) |
 | SAAB | 🆕 Head of Transformation, Business Area Aeronautics | Head | Linköping - Bröderna Ugglas Gata |  | 2d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Head-of-Transformation--Business-Area-Aeronautics_REQ_48850-1) |
-| Revolut | 🆕 Executive Director, Portfolio Systems & Strategy Integration | ED | Redwood City, California, United States | $265K–$331K | 2d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8242798003) ⚡ |
+| Revolut | Executive Director, Portfolio Systems & Strategy Integration | ED | Redwood City, California, United States | $265K–$331K | 2d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8242798003) ⚡ |
 | Children's Wisconsin | Executive Director of IT PMO and Technology Business Relationship Management | ED | Milwaukee, WI, USA |  | 2d | [Apply](https://cwi.wd1.myworkdayjobs.com/en-US/CW_Careers/job/Milwaukee-WI/Executive-Director-of-IT-PMO-and-Technology-Business-Relationship-Management_R17676-1) |
 | Worley | Director, Project Digital Execution | Director | Houston, TX, USA |  | 2d | [Apply](https://jobs.worley.com/careers/job/1133917718576) |
 | Abbott | Global Director, Digital Health Solutions Enterprise Accounts | Director | Abbott Park, Illinois, United States |  | 2d | [Apply](https://www.jobs.abbott/us/en/job/ABLAUS31170526ENUSEXTERNAL) |

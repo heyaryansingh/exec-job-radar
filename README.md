@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,253 open roles** at **2,488 companies** · **48 new in the last 24 hours** · 12,260 company career sites watched · updated hourly · last update Dec 25, 2026 09:51 AM ET
+**7,253 open roles** at **2,488 companies** · **47 new in the last 24 hours** · 12,260 company career sites watched · updated hourly · last update Dec 25, 2026 10:49 AM ET
 
 By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (48)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (47)](#new-in-the-last-24-hours)
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (568)](#security-risk-technology)
@@ -103,7 +103,6 @@ By level: Director 3935 · VP 1240 · Sr. Director 979 · Head 509 · C-level 19
 | Newsweek | 🆕 Director of Engineering | Director | Remote, United States | $180K–$200K | 3d | [Apply](https://job-boards.greenhouse.io/newsweek/jobs/4737868006) ⚡ |
 | Slihrms | 🆕 Nuclear Security Director | Director | CA.ON.Mississauga.2251 Speakman Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/CAONMississauga2251-Speakman-Drive/Nuclear-Security-Director_R-174191) |
 | Talentmanagementsolution | 🆕 Director of Engineering | Director | 2 Locations |  | 3d | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareCanada/job/Canada---Toronto---Ontario/Director-of-Engineering_R56027) |
-| USAA ⭐ | 🆕 Director, AI Risk Management & Oversight | Director | San Antonio Home Office I +3 | $143K–$274K | 3d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--AI-Risk-Management---Oversight_R0123327) |
 
 <a name="houston-area"></a>
 
@@ -857,7 +856,7 @@ _318 older roles in this section are in data/roles.json on the `data` branch._
 | Optum | Sr. Director of Product Management, AI and Product Office - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 2d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409636&lang=en) |
 | Scotiabank | Director, Data Engineering | Director | Dallas, TX, USA |  | 2d | [Apply](https://jobs.scotiabank.com/job/Dallas-Director%2C-Data-Engineering-TX-75219/609217717/) |
 | Envista | 🆕 Sr. Director, IT Data & Analytics | Sr. Director | United States of America,  California,  Br |  | 3d | [Apply](https://envista.wd1.myworkdayjobs.com/en-US/envistacareers/job/United-States-of-America--California--Brea/Sr-Director--IT-Data---Analytics_R5028076) |
-| USAA ⭐ | 🆕 Director, AI Risk Management & Oversight | Director | San Antonio Home Office I +3 | $143K–$274K | 3d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--AI-Risk-Management---Oversight_R0123327) |
+| USAA ⭐ | Director, AI Risk Management & Oversight | Director | San Antonio Home Office I +3 | $143K–$274K | 3d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--AI-Risk-Management---Oversight_R0123327) |
 | Fidelity ⭐ | Director AI Data Strategy (SAI) | Director | Boston, MA |  | 3d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director-AI-Data-Strategy--SAI-_2139115-1) |
 | CrowdStrike ⭐ | Vice President, AI Safety | VP | USA - Remote | $350K–$375K | 3d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/VP--AI-Safety_R31497) |
 | NVIDIA ⭐ | Director, AI Cybersecurity Policy and Strategy | Director | US, CA, Santa Clara +3 · Remote |  | 3d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--AI-Cybersecurity-Policy-and-Strategy_JR2032107) |

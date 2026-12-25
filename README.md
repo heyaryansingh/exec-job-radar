@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,257 open roles** at **2,490 companies** · **39 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 03:41 PM ET
+**7,258 open roles** at **2,490 companies** · **39 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 04:40 PM ET
 
-By level: Director 3939 · VP 1238 · Sr. Director 981 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
+By level: Director 3940 · VP 1238 · Sr. Director 981 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -41,13 +41,13 @@ By level: Director 3939 · VP 1238 · Sr. Director 981 · Head 509 · C-level 19
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (568)](#security-risk-technology)
 - [🧠 Data & AI (1761)](#data-ai)
-- [🚦 Reliability & Operations (518)](#reliability-operations)
+- [🚦 Reliability & Operations (519)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (649)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (904)](#transformation-delivery)
 - [🛠️ Engineering & Software (1955)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1256)](#recently-closed)
+- [🔒 Recently closed (1250)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3939 · VP 1238 · Sr. Director 981 · Head 509 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marvell ⭐ | 🆕 Director Test Hardware Production Engineering | Director | Hsinchu City |  | 0d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | Duck Creek Technologies | 🆕 Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 0d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
 | FINANCIAL INFO SVCS AGENCY | 🆕 Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 0d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
 | City of New York | 🆕 Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624296-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
@@ -77,7 +78,6 @@ By level: Director 3939 · VP 1238 · Sr. Director 981 · Head 509 · C-level 19
 | AtkinsRéalis | 🆕 Director, Estimating - Data Centers | Director | Raleigh, NC, USA | $180K–$240K | 1d | [Apply](https://careers.atkinsrealis.com/en/jobs/director-estimating-data-centers-r-174196) |
 | Mindgruve | 🆕 Chief Technology Officer | C-level | Denver, CO, USA |  | 1d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Bank of America ⭐ | 🆕 Vice President; Technology Manager | VP | Charlotte |  | 1d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Technology-Manager_26047139) |
-| Broadridge | 🆕 VP, Cyber Resiliency | VP | Newark, NJ | $280K–$300K | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/VP--Cyber-Resiliency_JR1088608) |
 | Employbridge | 🆕 Vice President, Product and Engineering | VP | Remote |  | 2d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
 | 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, TX |  | 2d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Ilitch | 🆕 Technical Director | Director | Lakeland |  | 2d | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/Detroit-Tigers/job/Lakeland/Technical-Director_R10011) |
@@ -551,7 +551,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | State Street ⭐ | 🆕 Security Content Engineer , Vice President | VP | 3 Locations |  | 1d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Dublin-2-Ireland/Security-Content-Engineer---Vice-President_R-799601) |
 | NewYork-Presbyterian Hospital | 🆕 Director - Security Department - NYP Queens - Full Time - Days | Director | Flushing, New York, United States of Ameri |  | 1d | [Apply](https://careers.nyp.org/us/en/job/NYPNYPUS00892672EXTERNALENUS) |
-| Broadridge | 🆕 VP, Cyber Resiliency | VP | Newark, NJ | $280K–$300K | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/VP--Cyber-Resiliency_JR1088608) |
+| Broadridge | VP, Cyber Resiliency | VP | Newark, NJ | $280K–$300K | 1d | [Apply](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/VP--Cyber-Resiliency_JR1088608) |
 | Frontline Education | Information Security Operations Director | Director | USA | $180K–$200K | 1d | [Apply](https://careers.frontlineeducation.com/jobs/18603288-information-security-operations-director?tm_job=618&tm_event=view&tm_company=94000) |
 | Jobgether | Director of Offensive Security | Director | US · Remote | $250K–$297K | 1d | [Apply](https://jobs.lever.co/jobgether/2a4abcb1-5530-4119-91c2-3c602640d5ee) ⚡ |
 | CVS Health ⭐ | 🆕 Executive Director, Exposure Management & Cyber Threat Intelligence | ED | RI - Woonsocket |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Executive-Director--Exposure-Management---Cyber-Threat-Intelligence_R1111409) |
@@ -1067,6 +1067,7 @@ _1511 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marvell ⭐ | 🆕 Director Test Hardware Production Engineering | Director | Hsinchu City |  | 0d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | FINANCIAL INFO SVCS AGENCY | 🆕 Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 0d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
 | City of New York | 🆕 Assistant Executive Director - Operations Support (Financial Systems) | ED | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624341-assistant-executive-director-operations-support-financial-systems-) ⚡ |
 | Amkor Technology, Inc. | 🆕 Senior Director, Quality and Reliability | Sr. Director | Phoenix, AZ, USA |  | 0d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=amkor&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=29197&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=RO2Va6rUCNeTAwDANiWFcIXVHe8uchqe1yRryX4Ysus%3d) |
@@ -1316,9 +1317,8 @@ _1511 older roles in this section are in data/roles.json on the `data` branch._
 | Tiverton Advisors | 🔁 Vice President, Portfolio Technology Operations | VP | Los Angeles, CA, us |  | 24d | [Apply](https://jobs.smartrecruiters.com/TivertonAdvisors/744000164650539-vice-president-portfolio-technology-operations) ⚡ |
 | Walmart | Senior Director, Technology Operations | Sr. Director | Bentonville, AR, USA | $130K–$260K | 24d | [Apply](https://click.appcast.io/t/nPtRYfNpE1_HeHXSgkMmPz3CrywrhrMEKKWZqB4Br94=) |
 | Walmart Global Tech ⭐ | Senior Director, Technology Operations | Sr. Director | (USA) Trust Building AR Bentonville Home O |  | 24d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Trust-Building-AR-Bentonville-Home-Office/Senior-Director--Technology-Operations_R-2711604) |
-| Cenlar | Director, Cloud Infrastructure and Engineering Operations | Director | Harrisburg, Pennsylvania |  | 24d | [Apply](https://www.recruit.net/job/director-cloud-infrastructure-engineering-operations-jobs/7713135DC9D85B88) |
 
-_268 older roles in this section are in data/roles.json on the `data` branch._
+_269 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 

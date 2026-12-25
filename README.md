@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,260 open roles** at **2,490 companies** · **38 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 05:38 PM ET
+**7,259 open roles** at **2,490 companies** · **38 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 06:33 PM ET
 
-By level: Director 3941 · VP 1239 · Sr. Director 981 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
+By level: Director 3940 · VP 1240 · Sr. Director 980 · Head 509 · C-level 195 · EVP/SVP 171 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,14 +40,14 @@ By level: Director 3941 · VP 1239 · Sr. Director 981 · Head 509 · C-level 19
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (569)](#security-risk-technology)
-- [🧠 Data & AI (1761)](#data-ai)
-- [🚦 Reliability & Operations (519)](#reliability-operations)
+- [🧠 Data & AI (1760)](#data-ai)
+- [🚦 Reliability & Operations (518)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (649)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
-- [🔄 Transformation & Delivery (905)](#transformation-delivery)
+- [🔄 Transformation & Delivery (906)](#transformation-delivery)
 - [🛠️ Engineering & Software (1955)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1247)](#recently-closed)
+- [🔒 Recently closed (1249)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1058,7 +1058,7 @@ _319 older roles in this section are in data/roles.json on the `data` branch._
 | State Street ⭐ | AI Orchestration Engineer, Vice President | VP | 8 Locations |  | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/AI-Orchestration-Engineer_R-794424) |
 | UnitedHealth Group ⭐ | Director, Medicaid Data (T-MSIS) and Payment Model Implementation - Remote | Director | Reston, Virginia, United States +1 · Remote | $135K–$231K | 9d | [Apply](https://careers.unitedhealthgroup.com/job/reston/director-medicaid-data-t-msis-and-payment-model-implementation-remote/34088/104698071920) |
 
-_1511 older roles in this section are in data/roles.json on the `data` branch._
+_1510 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1317,7 +1317,7 @@ _1511 older roles in this section are in data/roles.json on the `data` branch._
 | Walmart | Senior Director, Technology Operations | Sr. Director | Bentonville, AR, USA | $130K–$260K | 24d | [Apply](https://click.appcast.io/t/nPtRYfNpE1_HeHXSgkMmPz3CrywrhrMEKKWZqB4Br94=) |
 | Walmart Global Tech ⭐ | Senior Director, Technology Operations | Sr. Director | (USA) Trust Building AR Bentonville Home O |  | 24d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Trust-Building-AR-Bentonville-Home-Office/Senior-Director--Technology-Operations_R-2711604) |
 
-_269 older roles in this section are in data/roles.json on the `data` branch._
+_268 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2043,11 +2043,11 @@ _399 older roles in this section are in data/roles.json on the `data` branch._
 | Rehlko | Director, IT - PMO | Director | Milwaukee, WI |  | 16d | [Apply](https://rehlko.wd12.myworkdayjobs.com/Reh/job/Milwaukee-WI/Director--IT---PMO_R04992) |
 | Sage | Director, Technical Program Manager | Director | Atlanta, GA, USA |  | 16d | [Apply](https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44737) |
 | ATI | Sr. Director, Digital Technology - Specialty Materials (SM) | Sr. Director | Monroe, NC, USA |  | 16d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001241625606&c=1115641&d=ATICareersforLI&rb=INDEED&idUnique=5001241625606) |
+| Axos Bank | VP, Program Management | VP | HQ - San Diego, CA |  | 17d | [Apply](https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/VP--Program-Management_JR5639) |
 | Rsm | Director, Customer & Growth Business Transformation Lead | Director | 2 Locations |  | 17d | [Apply](https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Denver-Downtown/Director--Customer---Growth-Business-Transformation-Lead_JR122047-1) |
 | AAA Mountain West Group | Director of Insurance Transformation and Planning | Director | Phoenix, AZ |  | 17d | [Apply](https://ncnu.wd1.myworkdayjobs.com/en-US/AAA_NCNU_Careers/job/Phoenix-AZ/Director-of-Insurance-Transformation-and-Planning_J142644) |
-| Slalom | Sr Director, Mainframe Modernization | Sr. Director | Houston, Texas | $275K–$310K | 17d | [Apply](https://www.linkedin.com/jobs/view/sr-director-mainframe-modernization-at-slalom-4489422406) |
 
-_655 older roles in this section are in data/roles.json on the `data` branch._
+_656 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2575,6 +2575,8 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Mars | 🔒 Director Data Stewardship and Commercial Solutions | Director | USA-Illinois-Chicago |  | 38d | Closed |
+| Mars | 🔒 Senior Director - Finance Technology Service & Operations Delivery (MF015) | Sr. Director | USA-Virginia-McLean +1 |  | 32d | Closed |
 | Jobgether | 🔒 Director Capital Project Systems & Innovation | Director | US · Remote |  | 7d | Closed |
 | Jobgether | 🔒 Vice President, Head of Data Product | VP | US · Remote | $294K–$441K | 7d | Closed |
 | Jobgether | 🔒 VP, Product Design – AI Agency | VP | US · Remote |  | 7d | Closed |
@@ -2873,8 +2875,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Director of Engineering (vMetal) | Director | US · Remote | $210K–$250K | 9d | Closed |
 | Jobgether | 🔒 Director Product Management, GPU and Clusters | Director | US · Remote | $168K–$302K | 11d | Closed |
 | Jobgether | 🔒 Director, AI Operations | Director | US · Remote | $123K–$210K | 11d | Closed |
-| Jobgether | 🔒 Director Job Architecture | Director | US · Remote | $164K–$210K | 11d | Closed |
-| Jobgether | 🔒 Director - People Operations, Systems, and Insights | Director | US · Remote | $201K–$251K | 11d | Closed |
 
 </details>
 

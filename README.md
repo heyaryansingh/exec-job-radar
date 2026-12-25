@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,234 open roles** at **2,482 companies** · **62 new in the last 24 hours** · 12,257 company career sites watched · updated hourly · last update Dec 25, 2026 01:07 AM ET
+**7,233 open roles** at **2,482 companies** · **62 new in the last 24 hours** · 12,257 company career sites watched · updated hourly · last update Dec 25, 2026 01:28 AM ET
 
-By level: Director 3929 · VP 1233 · Sr. Director 977 · Head 507 · C-level 195 · EVP/SVP 171 · ED 148 · MD 73
+By level: Director 3928 · VP 1233 · Sr. Director 977 · Head 507 · C-level 195 · EVP/SVP 171 · ED 148 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,14 +40,14 @@ By level: Director 3929 · VP 1233 · Sr. Director 977 · Head 507 · C-level 19
 - [🤠 Houston area (229)](#houston-area)
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (566)](#security-risk-technology)
-- [🧠 Data & AI (1758)](#data-ai)
+- [🧠 Data & AI (1757)](#data-ai)
 - [🚦 Reliability & Operations (513)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (203)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1947)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1266)](#recently-closed)
+- [🔒 Recently closed (1267)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1081,7 +1081,7 @@ _316 older roles in this section are in data/roles.json on the `data` branch._
 | Optum | Director AI or ML Engineering - Remote | Director | Minnetonka, MN, USA | $177K–$303K | 9d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2399542&lang=en) |
 | Terros | Director of Data and Analytics | Director | Phoenix, AZ, USA |  | 9d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/6499B7A6E591611B9E0D8EA2196FA1CC/jobs/206732?source=Indeed) |
 
-_1508 older roles in this section are in data/roles.json on the `data` branch._
+_1507 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2596,6 +2596,7 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| American Express | 🔒 Director- Data & Experimentation | Director | New York, NY, United States |  | 15d | Closed |
 | Amazon ⭐ | 🔒 Head of Solutions Architecture, Energy, Health, Science | Head | Arlington, Virginia, USA |  | 31d | Closed |
 | Altria | 🔒 Director, End User Computing & IT Services Management | Director | Richmond, VA, USA | $139K–$244K | 31d | Closed |
 | American Airlines | 🔒 Director, Operations Data Strategy | Director | Fort Worth, TX, USA |  | 31d | Closed |
@@ -2895,7 +2896,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Sr. Director, Business Operations - Patient AI-Enabled Solutions | Sr. Director | US · Remote |  | 11d | Closed |
 | Jobgether | 🔒 Director, Compliance | Director | US · Remote |  | 11d | Closed |
 | Jobgether | 🔒 Sr. Director, Data Management - Evidence Development Operations | Sr. Director | US · Remote |  | 11d | Closed |
-| GRVTY | 🔒 Technical Director, Cyber Sector | Director | Dulles, VA | $270K–$300K | 8d | Closed |
 
 </details>
 

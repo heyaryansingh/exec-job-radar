@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-25T04:07:03+00:00 UTC, 1189s
-- Companies working: 488 of 699
-- New roles last run: 0; roles in feed: 1490
-- Universe (all other known career sites): 11556 boards, 6317 checked in the last hour, 443 errors; 0 employer names learned; 0 new employer sites found via job boards
-- Job boards and aggregators: {"senior titles from boards/aggregators": 0}
-- Companies with open roles: 2479
-- Skipped (backing off broken sites): 4907; ran out of time: 0
+- Last run: 2026-12-25T05:05:30+00:00 UTC, 1091s
+- Companies working: 558 of 699
+- New roles last run: 3; roles in feed: 1493
+- Universe (all other known career sites): 11556 boards, 6484 checked in the last hour, 239 errors; 0 employer names learned; 1 new employer sites found via job boards
+- Job boards and aggregators: {"board-indeed (raw)": 309, "senior titles from boards/aggregators": 123}
+- Companies with open roles: 2481
+- Skipped (backing off broken sites): 4938; ran out of time: 0
 
 ## Failing companies
 
@@ -14,23 +14,23 @@
 |---|---:|---|
 | Anyscale | 107 | 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/anyscale?mode=json |
 | MetLife | 86 | 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/metlife?mode=json |
-| Seismic | 78 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/seismic-change.co |
+| Seismic | 79 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/seismic-change.co |
 | Cedar | 73 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cedar?includeComp |
-| LendingClub | 69 | HTTP 429 for https://lendingclub.wd1.myworkdayjobs.com/wday/cxs/lendingclub/External/jobs |
+| LendingClub | 70 | HTTP 429 for https://lendingclub.wd1.myworkdayjobs.com/wday/cxs/lendingclub/External/jobs |
 | Thoughtworks | 64 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs |
 | Cursor | 52 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCom |
-| xAI | 51 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
-| Abnormal Security | 44 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/job |
-| Cribl | 38 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs |
-| Headspace | 35 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/j |
+| xAI | 52 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
+| Abnormal Security | 45 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/job |
+| Cribl | 39 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs |
+| Headspace | 36 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/j |
 | Associated Bank | 12 | HTTP 429 for https://associatedbank.wd1.myworkdayjobs.com/wday/cxs/associatedbank/external_careers/j |
 | Dimensional Fund Advisors | 10 | HTTP 429 for https://dimensional.wd5.myworkdayjobs.com/wday/cxs/dimensional/DFA_Careers/jobs |
 | Leidos Holdings | 10 | HTTP 429 for https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs |
 | Omnicom | 10 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/omnicomhealth/jobs |
+| Ovintiv | 10 | HTTP 429 for https://ovintiv.wd3.myworkdayjobs.com/wday/cxs/ovintiv/ovintivcareers/jobs |
+| Unilever | 10 | HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professio |
 | Air Liquide | 9 | HTTP 429 for https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCare |
-| Ovintiv | 9 | HTTP 429 for https://ovintiv.wd3.myworkdayjobs.com/wday/cxs/ovintiv/ovintivcareers/jobs |
 | Proofpoint | 9 | HTTP 429 for https://proofpoint.wd5.myworkdayjobs.com/wday/cxs/proofpoint/proofpointcareers/jobs |
-| Unilever | 9 | HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professio |
 | Coursera | 8 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coursera/jobs |
 | ERCOT | 8 | HTTP 429 for https://ercot.wd1.myworkdayjobs.com/wday/cxs/ercot/ercot_careers/jobs |
 | Invesco | 8 | HTTP 429 for https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs |
@@ -56,7 +56,6 @@
 | KBR | 7 | HTTP 429 for https://kbr.wd5.myworkdayjobs.com/wday/cxs/kbr/KBR_Careers/jobs |
 | LPL Financial | 7 | HTTP 429 for https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/External/jobs |
 | NVIDIA | 7 | HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs |
-| Nike | 7 | HTTP 429 for https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke2/jobs |
 | RTX | 7 | HTTP 429 for https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs |
 | Raymond James | 7 | HTTP 429 for https://raymondjames.wd1.myworkdayjobs.com/wday/cxs/raymondjames/RaymondJamesCareers/jo |
 | Stryker | 7 | HTTP 429 for https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs |
@@ -69,18 +68,14 @@
 | Brookfield | 6 | HTTP 429 for https://ensign.wd1.myworkdayjobs.com/wday/cxs/ensign/BrookfieldHealthcareCenterCareerSi |
 | CF Industries | 6 | HTTP 429 for https://cfindustries.wd1.myworkdayjobs.com/wday/cxs/cfindustries/careers/jobs |
 | Cerberus Capital Management | 6 | HTTP 429 for https://cerberus.wd1.myworkdayjobs.com/wday/cxs/cerberus/CerberusCareers/jobs |
-| Cityblock Health | 6 | HTTP 429 for https://cityblockhealth.wd1.myworkdayjobs.com/wday/cxs/cityblockhealth/CityblockExterna |
 | Conagra Brands | 6 | HTTP 429 for https://conagrabrands.wd1.myworkdayjobs.com/wday/cxs/conagrabrands/Careers_US/jobs |
 | ConocoPhillips | 6 | HTTP 429 for https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs |
-| Credit Acceptance | 6 | HTTP 429 for https://creditacceptance.wd5.myworkdayjobs.com/wday/cxs/creditacceptance/Credit_Accepta |
 | Dexcom | 6 | HTTP 429 for https://dexcom.wd1.myworkdayjobs.com/wday/cxs/dexcom/Dexcom/jobs |
 | Discover | 6 | HTTP 429 for https://ensign.wd1.myworkdayjobs.com/wday/cxs/ensign/DiscoveryCareerSite/jobs |
-| Dow | 6 | HTTP 429 for https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs |
 | Duck Creek Technologies | 6 | HTTP 429 for https://duckcreek.wd1.myworkdayjobs.com/wday/cxs/duckcreek/duckcreekcareers/jobs |
 | Duke Energy | 6 | HTTP 429 for https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs |
 | Ecolab | 6 | HTTP 429 for https://ecolab.wd1.myworkdayjobs.com/wday/cxs/ecolab/Ecolab_External/jobs |
 | Equinix | 6 | HTTP 429 for https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/external/jobs |
-| Fannie Mae | 6 | HTTP 429 for https://fanniemae.wd1.myworkdayjobs.com/wday/cxs/fanniemae/FannieMaeCareers/jobs |
 | Fiserv | 6 | HTTP 429 for https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs |
 | GSK | 6 | HTTP 429 for https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs |
 | General Mills | 6 | HTTP 429 for https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs |
@@ -112,5 +107,10 @@
 | R1 RCM | 6 | HTTP 429 for https://r1rcm.wd1.myworkdayjobs.com/wday/cxs/r1rcm/R1RCM/jobs |
 | RBC | 6 | HTTP 429 for https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/rbcearlytalent1/jobs |
 | Rackspace | 6 | HTTP 429 for https://rackspace.wd1.myworkdayjobs.com/wday/cxs/rackspace/External/jobs |
+| RingCentral | 6 | HTTP 429 for https://ringcentral.wd1.myworkdayjobs.com/wday/cxs/ringcentral/RingCentral_Careers/jobs |
+| Rockwell Automation | 6 | HTTP 429 for https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_R |
+| SailPoint | 6 | HTTP 429 for https://sailpoint.wd1.myworkdayjobs.com/wday/cxs/sailpoint/SailPoint/jobs |
+| SiFive | 6 | HTTP 429 for https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers/jobs |
+| Sixth Street | 6 | HTTP 429 for https://sixthstreet.wd1.myworkdayjobs.com/wday/cxs/sixthstreet/sixthstreetcareers/jobs |
 
 Fix an entry with tools/add_company.py, or add `disabled: true` to it in config/companies.yaml.

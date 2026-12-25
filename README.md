@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,229 open roles** at **2,479 companies** · **67 new in the last 24 hours** · 12,256 company career sites watched · updated hourly · last update Dec 24, 2026 10:17 PM ET
+**7,229 open roles** at **2,479 companies** · **66 new in the last 24 hours** · 12,256 company career sites watched · updated hourly · last update Dec 24, 2026 11:07 PM ET
 
 By level: Director 3928 · VP 1232 · Sr. Director 976 · Head 507 · C-level 193 · EVP/SVP 171 · ED 148 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3928 · VP 1232 · Sr. Director 976 · Head 507 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (67)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (66)](#new-in-the-last-24-hours)
 - [🤠 Houston area (229)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (566)](#security-risk-technology)
@@ -122,7 +122,6 @@ By level: Director 3928 · VP 1232 · Sr. Director 976 · Head 507 · C-level 19
 | Fidelity ⭐ | 🆕 Director AI Data Strategy (SAI) | Director | Boston, MA |  | 3d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director-AI-Data-Strategy--SAI-_2139115-1) |
 | SAAB | 🆕 Deputy Head of Security to Saab Surveillance | Head | 2 Locations |  | 3d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Deputy-Head-of-Security-to-Saab-BA-Surveillance_REQ_48753) |
 | SAAB | 🆕 Head of Operational Transformation | Head | 3 Locations |  | 3d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Head-of-Operational-Transformation_REQ_48367) |
-| Georgetown | 🆕 Lombardi CTO Data Team Manager | C-level | Washington DC |  | 3d | [Apply](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Washington-DC/Lombardi-CTO-Data-Team-Manager_JR28578) |
 
 <a name="houston-area"></a>
 
@@ -377,7 +376,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Optum | CIO, Health Systems | C-level | Eden Prairie, MN, USA | $200K–$344K | 2d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403833&lang=en) |
 | Abracadabra+ | 🆕 Chief AI Officer / Co-founder | C-level | Remote |  | 3d | [Apply](https://www.linkedin.com/jobs/view/chief-ai-officer-co-founder-at-abracadabra%2B-4505158899) |
 | Joliet Junior College | 🆕 Chief Information Officer | C-level | Main Campus, Joliet, IL | $139K–$209K | 3d | [Apply](https://jjc.wd1.myworkdayjobs.com/JJCHR/job/Main-Campus-Joliet-IL/Chief-Information-Officer_REQ-2689) |
-| Georgetown | 🆕 Lombardi CTO Data Team Manager | C-level | Washington DC |  | 3d | [Apply](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Washington-DC/Lombardi-CTO-Data-Team-Manager_JR28578) |
+| Georgetown | Lombardi CTO Data Team Manager | C-level | Washington DC |  | 3d | [Apply](https://georgetown.wd1.myworkdayjobs.com/en-US/Georgetown_Admin_Careers/job/Washington-DC/Lombardi-CTO-Data-Team-Manager_JR28578) |
 | US Supreme Court of the United States | Chief Technology Officer | C-level | Washington, DC, USA | $169K–$230K | 3d | [Apply](https://www.usajobs.gov:443/job/897606400) |
 | Hewlett Packard Enterprise / HPE | GMA Chief Technology Officer (CTO) | C-level | CA, USA | $215K–$495K | 3d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1219434EXTERNALENUS/GMA-Chief-Technology-Officer-CTO?utm_source=indeed&utm_medium=phenom-feeds) |
 | HPE | GMA Chief Technology Officer (CTO) | C-level | 3 Locations |  | 3d | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/All-California-United-States-of-America/GMA-Chief-Technology-Officer--CTO-_1219434-3) |

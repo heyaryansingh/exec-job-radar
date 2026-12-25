@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,239 open roles** at **2,482 companies** · **58 new in the last 24 hours** · 12,257 company career sites watched · updated hourly · last update Dec 25, 2026 03:57 AM ET
+**7,241 open roles** at **2,482 companies** · **57 new in the last 24 hours** · 12,257 company career sites watched · updated hourly · last update Dec 25, 2026 04:58 AM ET
 
-By level: Director 3930 · VP 1235 · Sr. Director 978 · Head 508 · C-level 195 · EVP/SVP 171 · ED 148 · MD 73
+By level: Director 3930 · VP 1236 · Sr. Director 979 · Head 508 · C-level 195 · EVP/SVP 171 · ED 148 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (58)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (57)](#new-in-the-last-24-hours)
 - [🤠 Houston area (229)](#houston-area)
 - [👑 Executive Technology Leadership (201)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (567)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (568)](#security-risk-technology)
 - [🧠 Data & AI (1758)](#data-ai)
-- [🚦 Reliability & Operations (513)](#reliability-operations)
+- [🚦 Reliability & Operations (514)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (649)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
@@ -101,9 +101,8 @@ By level: Director 3930 · VP 1235 · Sr. Director 978 · Head 508 · C-level 19
 | Bank of America ⭐ | 🆕 Vice President; Architect | VP | Charlotte |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Vice-President--Architect_26047013) |
 | Bank of America ⭐ | 🆕 Vice President; Software Engineer | VP | Pennington |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Vice-President--Software-Engineer_26047135) |
 | Bank of America ⭐ | 🆕 Vice President; Software Engineer | VP | Chicago |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Vice-President--Software-Engineer_26047137) |
-| Chubb Insurance | 🆕 Head of Application Security and Cyber Strategy | Head | Philadelphia, PA, USA |  | 2d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/39748) |
-| isolved | 🆕 Director, Network Program Management | Director | Charlotte, NC, USA |  | 2d | [Apply](https://isolved.isolvedhire.com/jobs/1927559-502667.html) |
-| Kelso Industries | 🆕 Director of Technology Innovation | Director | Salt Lake City, UT, USA |  | 2d | [Apply](https://grnh.se/xf3sgosg8us) |
+| Gehc | 🆕 VP, Digital Platform Operations | VP | IL03-01-Chicago-500 W Monroe St +1 |  | 3d | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IL03-01-Chicago-500-W-Monroe-St/VP--Digital-Platform-Operations_R4051494-1) |
+| HD Supply | 🆕 Senior Director, Information Security | Sr. Director | Atlanta-GA-US |  | 3d | [Apply](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Director--Information-Security_R26006541) |
 | Envista | 🆕 Sr. Director, IT Data & Analytics | Sr. Director | United States of America,  California,  Br |  | 3d | [Apply](https://envista.wd1.myworkdayjobs.com/en-US/envistacareers/job/United-States-of-America--California--Brea/Sr-Director--IT-Data---Analytics_R5028076) |
 | Newsweek | 🆕 Director of Engineering | Director | Remote, United States | $180K–$200K | 3d | [Apply](https://job-boards.greenhouse.io/newsweek/jobs/4737868006) ⚡ |
 | Slihrms | 🆕 Nuclear Security Director | Director | CA.ON.Mississauga.2251 Speakman Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/CAONMississauga2251-Speakman-Drive/Nuclear-Security-Director_R-174191) |
@@ -574,7 +573,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Jobgether | Director of Offensive Security | Director | US · Remote | $250K–$297K | 1d | [Apply](https://jobs.lever.co/jobgether/2a4abcb1-5530-4119-91c2-3c602640d5ee) ⚡ |
 | CVS Health ⭐ | 🆕 Executive Director, Exposure Management & Cyber Threat Intelligence | ED | RI - Woonsocket |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Executive-Director--Exposure-Management---Cyber-Threat-Intelligence_R1111409) |
 | Slalom | 🆕 Director, Cloud Security (US) | Director | Denver, Colorado |  | 2d | [Apply](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494747611) |
-| Chubb Insurance | 🆕 Head of Application Security and Cyber Strategy | Head | Philadelphia, PA, USA |  | 2d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/39748) |
+| Chubb Insurance | Head of Application Security and Cyber Strategy | Head | Philadelphia, PA, USA |  | 2d | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/39748) |
 | New Horizon Bank - National Association | Director of Information Security | Director | Richmond, VA, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754032/New-Horizon-BankNational-Association/Director-of-Information-Security?source=Indeed_Feed) |
 | Rady Children's Hospital | Research Technology & Security Director | Director | Orange, CA, USA | $134K–$221K | 2d | [Apply](https://jobs.rchsd.org/job/-/-/1717/104966133712) |
 | Ejfh | Assistant Director of Security -Palace | Director | Las Vegas, NV, United States |  | 2d | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StationCasinos/job/24127) |
@@ -589,6 +588,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | CENSYS | Director of Offensive Security | Director | Remote (US) |  | 2d | [Apply](https://job-boards.greenhouse.io/censys/jobs/8891490002) ⚡ |
 | Procter & Gamble | Vice President, Information Security – Identity & Access, Data Protection | VP | Cincinnati, OH, USA | $252K–$315K | 2d | [Apply](https://www.pgcareers.com/global/en/job/R000165224) |
 | University of Houston | Enterprise IT Security Director | Director | Houston, TX, USA |  | 2d | [Apply](https://careers.uh.edu/jobs/enterprise-it-security-director-houston-texas-united-states-cb4adebd-1dd8-453a-918b-3a15534c3ac6) |
+| HD Supply | 🆕 Senior Director, Information Security | Sr. Director | Atlanta-GA-US |  | 3d | [Apply](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Director--Information-Security_R26006541) |
 | Slihrms | 🆕 Nuclear Security Director | Director | CA.ON.Mississauga.2251 Speakman Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/CAONMississauga2251-Speakman-Drive/Nuclear-Security-Director_R-174191) |
 | SAAB | Deputy Head of Security to Saab Surveillance | Head | 2 Locations |  | 3d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Deputy-Head-of-Security-to-Saab-BA-Surveillance_REQ_48753) |
 | Four Seasons | Director of Security and Safety | Director | Denver, Colorado, United States of America |  | 3d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10401846EXTERNALENUS) |
@@ -816,9 +816,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Texas Tech University | Sr. Director of Research Information Security | Sr. Director | Lubbock, TX, USA |  | 21d | [Apply](https://sjobs.brassring.com/TGNewUI/Search/Home/Homewithpreload?partnerid=25898&siteid=5635&Pagetype=jobdetails&jobid=929473&codes=Indeed) |
 | PayPal ⭐ | Director, Platform and API Security | Director | Virginia, United States of America (Virtua +2 |  | 21d | [Apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Virginia-United-States-of-America-Virtual/Director--Platform-and-API-Security_R0139531) |
 | Capital One ⭐ | Director, Full- Stack Engineering (Security) | Director | McLean, VA +2 | $269K–$307K | 21d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Full--Stack-Engineering--Security-_R1006609-1) |
-| Thomson Reuters ⭐ | Managing Director, National Security | MD |  |  | 21d | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-McLean-Virginia/Managing-Director--National-Security_JREQ205686-1) |
 
-_317 older roles in this section are in data/roles.json on the `data` branch._
+_318 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -1100,6 +1099,7 @@ _1508 older roles in this section are in data/roles.json on the `data` branch._
 | Johnson Controls | Director - Quality & Reliability | Director | Burlington-Massachusetts-United States of  | $146K–$225K | 2d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Director---Quality---Reliability_WD30286166) |
 | City of New York | Director of Research & Evaluation Operations, Bureau of Equitable Health Systems | Director | Long Island City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017604026-director-of-research-evaluation-operations-bureau-of-equitable-health-systems) ⚡ |
 | Walmart Global Tech ⭐ | Director, Site Reliability Engineering | Director | Bentonville, AR |  | 2d | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Director--Site-Reliability-Engineering_R-2739699) |
+| Gehc | 🆕 VP, Digital Platform Operations | VP | IL03-01-Chicago-500 W Monroe St +1 |  | 3d | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IL03-01-Chicago-500-W-Monroe-St/VP--Digital-Platform-Operations_R4051494-1) |
 | Walmart Global Tech ⭐ | (USA) Director, Technology Operations (req R-2670000) | Director | (USA) Upstream Building AR Bentonville Hom |  | 3d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2670000-1) |
 | Starz | VP, Physical Production | VP | Los Angeles, CA (Santa Monica) |  | 3d | [Apply](https://starz.wd5.myworkdayjobs.com/en-US/Starz/job/Los-Angeles-CA-Santa-Monica/VP--Physical-Production_JR100481) |
 | AEG Worldwide | VP Technology Operations | VP | Los Angeles, CA |  | 3d | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8984564002) ⚡ |
@@ -1334,9 +1334,8 @@ _1508 older roles in this section are in data/roles.json on the `data` branch._
 | Confidential | Vice President of Technical Operations & Support | VP | San Antonio, Texas |  | 25d | [Apply](https://www.recruit.net/job/vice-president-technical-operations-support-jobs/141FA15F44BFEAE3) |
 | PVH | Sr. Director, Production - Calvin Klein | Sr. Director | New York, NY Calvin Klein Office |  | 25d | [Apply](https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/New-York-NY-Calvin-Klein-Office/Sr-Director--Production---Calvin-Klein_R66872) |
 | Western Alliance Bank | Senior Director of Site Reliability Engineering | Sr. Director | Phoenix, AZ +1 |  | 25d | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Senior-Director-of-Site-Reliability-Engineering_R14305) |
-| Revolution Medicines | Director, IT Operations | Director | Redwood City, CA, USA | $211K–$264K | 25d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8208905003) |
 
-_263 older roles in this section are in data/roles.json on the `data` branch._
+_264 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -1345,7 +1344,7 @@ _263 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Bank of Hawaii | 🆕 Director Cloud Architecture & Engineering | Director | Honolulu, HI, United States |  | 1d | [Apply](https://fa-enlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3003573) |
-| isolved | 🆕 Director, Network Program Management | Director | Charlotte, NC, USA |  | 2d | [Apply](https://isolved.isolvedhire.com/jobs/1927559-502667.html) |
+| isolved | Director, Network Program Management | Director | Charlotte, NC, USA |  | 2d | [Apply](https://isolved.isolvedhire.com/jobs/1927559-502667.html) |
 | Bain & Company | Vice President, TSG Platforms and Architecture | VP | Boston, MA, USA | $257K–$322K | 2d | [Apply](https://www.bain.com/careers/find-a-role/position/?jobid=113741) [alt](https://careers.bain.com/jobs/FolderDetail/Vice-President-TSG-Platforms-and-Architecture/113741) |
 | Bain & Company | Vice President, TSG Platforms and Architecture | VP | New York, NY, USA | $257K–$322K | 2d | [Apply](https://careers.bain.com/jobs/FolderDetail/Vice-President-TSG-Platforms-and-Architecture/113741) |
 | Bemis Manufacturing Company | 🔁 Director, IT Infrastructure & Cybersecurity | Director | Sheboygan Falls, WI, USA |  | 2d | [Apply](https://recruiting2.ultipro.com/BEM1000BMFC/JobBoard/365a548d-8297-465c-87b2-5b5bb31fa107/OpportunityDetail?opportunityId=7ddd3c5f-cf89-4701-9a4a-bd72fccd1fa3&postingId=c3a90049-2981-4f07-a6dc-c5140dd54068) |
@@ -2087,7 +2086,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | PAE | 🆕 Engineering Deputy Director - Design Engineering Services Manager | Director | US-VA-Hampton |  | 2d | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Hampton/Engineering-Deputy-Director---Design-Engineering-Services-Manager_R0179114) |
 | Bank of America ⭐ | 🆕 Vice President; Software Engineer | VP | Pennington |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Vice-President--Software-Engineer_26047135) |
 | Bank of America ⭐ | 🆕 Vice President; Software Engineer | VP | Chicago |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Vice-President--Software-Engineer_26047137) |
-| Kelso Industries | 🆕 Director of Technology Innovation | Director | Salt Lake City, UT, USA |  | 2d | [Apply](https://grnh.se/xf3sgosg8us) |
+| Kelso Industries | Director of Technology Innovation | Director | Salt Lake City, UT, USA |  | 2d | [Apply](https://grnh.se/xf3sgosg8us) |
 | BrightKey Inc. | Vice President of Information Technology | VP | Annapolis Junction, MD, USA | $160K–$210K | 2d | [Apply](https://brightkeyinc.applytojob.com/apply/uGaI3B9TFY/Vice-President-Of-Information-Technology?source=INDE&~) |
 | Palmetto | VP, Enterprise Technology and Cybersecurity | VP | Charlotte, NC, USA |  | 2d | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5519794008) |
 | Recruits Lab | VP of Engineering | VP | USA · Remote |  | 2d | [Apply](https://recruits-lab.app.loxo.co/job/NDEzOTUtemdxOWV5cTlhcWoyczdqZw==?source_type=indeed&t=1798074158) |

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,207 open roles** at **2,470 companies** · **17 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 02:29 AM ET
+**7,204 open roles** at **2,469 companies** · **17 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 03:26 AM ET
 
-By level: Director 3908 · VP 1229 · Sr. Director 975 · Head 508 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
+By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -39,15 +39,15 @@ By level: Director 3908 · VP 1229 · Sr. Director 975 · Head 508 · C-level 19
 - [🆕 New in the last 24 hours (17)](#new-in-the-last-24-hours)
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (563)](#security-risk-technology)
-- [🧠 Data & AI (1750)](#data-ai)
+- [🛡️ Security & Risk Technology (562)](#security-risk-technology)
+- [🧠 Data & AI (1748)](#data-ai)
 - [🚦 Reliability & Operations (509)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1942)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1235)](#recently-closed)
+- [🔒 Recently closed (1238)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -776,7 +776,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | NOBULL | Director, Information Security | Director | Boston, Massachusetts | $160K–$200K | 22d | [Apply](https://jobs.lever.co/nobullproject/e9d5f8fd-fbc0-4626-bf88-f4691dcec557) ⚡ [alt](https://jobs.lever.co/nobullproject/e9d5f8fd-fbc0-4626-bf88-f4691dcec557) |
 | Texas Tech University | Sr. Director of Research Information Security | Sr. Director | Lubbock, TX, USA |  | 22d | [Apply](https://sjobs.brassring.com/TGNewUI/Search/Home/Homewithpreload?partnerid=25898&siteid=5635&Pagetype=jobdetails&jobid=929473&codes=Indeed) |
 
-_313 older roles in this section are in data/roles.json on the `data` branch._
+_312 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -1035,7 +1035,7 @@ _313 older roles in this section are in data/roles.json on the `data` branch._
 | RIA Advisory | Senior Director, AI Engineering | Sr. Director | Remote, USA |  | 10d | [Apply](https://www.indeed.com/viewjob?jk=3b168ea62db54edf) [alt](https://riaadvisory.com/careers/senior-director-ai-engineering/) |
 | Revolut | Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 10d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
 
-_1500 older roles in this section are in data/roles.json on the `data` branch._
+_1498 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2551,6 +2551,9 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Euwp Saasfaprod1 | 🔒 Director - Enterprise Master Data & Semantic Intelligence | Director | Rochester, MN, United States |  | 37d | Closed |
+| FA Euwp Saasfaprod1 | 🔒 Director - Data & AI Enablement and Adoption | Director | Rochester, MN, United States |  | 37d | Closed |
+| American Express | 🔒 Director - Cybersecurity - Data Security Automation & AI Engineering | Director | Phoenix, AZ, United States |  | 22d | Closed |
 | Bank of America ⭐ | 🔒 Vice President; Feature Lead - Technology | VP | Pennington |  | 15d | Closed |
 | Bank of America ⭐ | 🔒 Vice President; Technology Services Lead | VP | Plano |  | 15d | Closed |
 | Amazon ⭐ | 🔒 Director, PXT - Amazon Leo Production Operations | Director | Bellevue, Washington, USA |  | 43d | Closed |
@@ -2848,9 +2851,6 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 | Compass | 🔒 Director, Security Engineering | Director | New York, NY, USA | $232K–$258K | 36d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | Madison, NJ, USA | $232K–$258K | 36d | Closed |
 | Cordoba Corporation | 🔒 Deputy Planning & Engineering Director | Director | Sacramento, CA, USA | $250K–$325K | 36d | Closed |
-| CoVolt | 🔒 Director of Business Transformation | Director | Houston, TX, USA |  | 35d | Closed |
-| Denali Therapeutics | 🔒 Director, GxP Computer Systems Validation | Director | South San Francisco, CA, USA |  | 35d | Closed |
-| Epsilon | 🔒 Director Infrastructure Partners Operations | Director | Irving, TX, USA | $128K–$238K | 35d | Closed |
 
 </details>
 

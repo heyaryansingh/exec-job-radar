@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,205 open roles** at **2,469 companies** · **18 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 05:07 AM ET
+**7,205 open roles** at **2,469 companies** · **19 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 06:09 AM ET
 
-By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 193 · EVP/SVP 170 · ED 151 · MD 73
+By level: Director 3904 · VP 1229 · Sr. Director 976 · Head 508 · C-level 193 · EVP/SVP 170 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (18)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (19)](#new-in-the-last-24-hours)
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (562)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 19
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1943)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1238)](#recently-closed)
+- [🔒 Recently closed (1239)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -69,6 +69,7 @@ By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 19
 | Vectra | 🆕 Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 2d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
 | Leidos Holdings | 🆕 Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | Optum | 🆕 Vice President, C&S AI/Technology Operations | VP | Remote | $159K–$273K | 2d | [Apply](https://jobgether.com/offer/6b2d3b0229a150d735a3525d-vice-president-c-s-ai-technology-operations---remote) |
+| Sierra Nevada Corporation | 🆕 Sr Director Engineering | Sr. Director | Plano, TX +1 |  | 3d | [Apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Plano-TX/Sr-Director-Engineering_R0031609) |
 | P&G | 🆕 Vice President, Information Security – Identity & Access, Data Protection | VP | CINCINNATI GENERAL OFFICES |  | 3d | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Vice-President--Information-Security---Identity---Access--Data-Protection_R000165224) |
 | Employbridge | 🆕 Vice President, Product and Engineering | VP | Remote |  | 3d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
 | 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, TX |  | 3d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
@@ -2042,6 +2043,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Hciq | Head of Technology Risk, Compliance and Quality Assurance | Head | United Arab Emirates |  | 2d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5058) |
 | Jobgether | Senior Director, Information Technology | Sr. Director | Chicago · Remote |  | 2d | [Apply](https://jobs.lever.co/jobgether/ea255667-3bd9-495e-aad2-2691e77a7564) ⚡ |
 | The KPM Group | Director of Engineering | Director | Seymour, CT, USA | $180K–$200K | 2d | [Apply](https://thekpmgroup.com/other-openings/#!/3072518a-8dfe-4b0e-99d3-0a04fcf9f58c/detail) |
+| Sierra Nevada Corporation | 🆕 Sr Director Engineering | Sr. Director | Plano, TX +1 |  | 3d | [Apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Plano-TX/Sr-Director-Engineering_R0031609) |
 | Employbridge | 🆕 Vice President, Product and Engineering | VP | Remote |  | 3d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
 | Ilitch | 🆕 Technical Director | Director | Lakeland |  | 3d | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/Detroit-Tigers/job/Lakeland/Technical-Director_R10011) |
 | Palmetto Clean Technology | VP, Enterprise Technology and Cybersecurity | VP | 1616 Camden Rd Charlotte, NC 28203 |  | 3d | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5519794008) ⚡ |
@@ -2281,7 +2283,6 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | WSP | Vice President, Structural Engineering | VP | Philadelphia, PA, United States |  | 9d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101498) |
 | Wells Fargo ⭐ | Technology Director (Operational & Enterprise Risk) | Director | CHARLOTTE, NC +1 |  | 9d | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Technology-Director--Operational---Enterprise-Risk-_R-591386) |
 | Fivetran | Director, Systems Engineering | Director | Oakland, California, United States, AMER | $205K–$257K | 9d | [Apply](https://www.fivetran.com/careers/job?gh_jid=8230282003) ⚡ |
-| Nextdoor | Vice President, Software Engineering - Monetization | VP | San Francisco, CA | $400K–$500K | 9d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497144) ⚡ |
 
 _1693 older roles in this section are in data/roles.json on the `data` branch._
 
@@ -2552,6 +2553,7 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health ⭐ | 🔒 Lead Director, Software Product Management | Director | Work At Home-Arizona · Remote |  | 85d | Closed |
 | FA Euwp Saasfaprod1 | 🔒 Director - Enterprise Master Data & Semantic Intelligence | Director | Rochester, MN, United States |  | 37d | Closed |
 | FA Euwp Saasfaprod1 | 🔒 Director - Data & AI Enablement and Adoption | Director | Rochester, MN, United States |  | 37d | Closed |
 | American Express | 🔒 Director - Cybersecurity - Data Security Automation & AI Engineering | Director | Phoenix, AZ, United States |  | 22d | Closed |
@@ -2851,7 +2853,6 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 | Compass | 🔒 Director, Security Engineering | Director | Boston, MA, USA | $232K–$258K | 36d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | New York, NY, USA | $232K–$258K | 36d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | Madison, NJ, USA | $232K–$258K | 36d | Closed |
-| Cordoba Corporation | 🔒 Deputy Planning & Engineering Director | Director | Sacramento, CA, USA | $250K–$325K | 36d | Closed |
 
 </details>
 

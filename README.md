@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,212 open roles** at **2,472 companies** · **15 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 02:50 PM ET
+**7,211 open roles** at **2,471 companies** · **14 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 03:48 PM ET
 
-By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3906 · VP 1231 · Sr. Director 975 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (14)](#new-in-the-last-24-hours)
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (563)](#security-risk-technology)
-- [🧠 Data & AI (1748)](#data-ai)
+- [🧠 Data & AI (1747)](#data-ai)
 - [🚦 Reliability & Operations (511)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1946)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1231)](#recently-closed)
+- [🔒 Recently closed (1232)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -61,7 +61,6 @@ By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 19
 | S&P Global ⭐ | 🆕 Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 1d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | Marvell ⭐ | 🆕 Director Test Hardware Production Engineering | Director | Hsinchu City |  | 1d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
-| Duck Creek Technologies | 🆕 Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 1d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
 | EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 2d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 2d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
 | Mavenir | 🆕 Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 2d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
@@ -902,7 +901,6 @@ _313 older roles in this section are in data/roles.json on the `data` branch._
 | Novartis ⭐ | Director, AI Foundations Engineering | Director | Maroussi |  | 6d | [Apply](https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Maroussi/Director--AI-Foundations-Engineering_REQ-10095208-1) |
 | JPMorgan Chase ⭐ | Data Strategy - Wholesale Credit Risk - Vice President | VP | Jersey City, NJ, United States |  | 6d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818126) |
 | Kingsmen Software | Director of Data | Director | Charlotte, NC, USA | $148K–$270K | 6d | [Apply](https://www.indeed.com/viewjob?jk=a445c9e7cabfa23f) |
-| Clera | 🔁 Director of Artificial Intelligence | Director | Pittsburgh · Remote | $225K–$300K | 6d | [Apply](https://jobs.ashbyhq.com/Clera/936aafda-42d2-49fc-bd4c-fe7fe97f78dc) ⚡ |
 | Molex | Director, Product Management – Strategic AI Customer Programs | Director | Lisle, IL, USA | $225K–$250K | 6d | [Apply](https://ars2.equest.com/?response_id=68d2bcf350d93aceb8f730b62236a709) |
 | Molex | Director, Product Management – Strategic AI Customer Programs | Director | Fremont, CA, USA | $225K–$250K | 6d | [Apply](https://ars2.equest.com/?response_id=a3a5ad38704ec80d5f2cfca937eb0730) |
 | IA | Head of Investment Engineering and Analytics, General Funds and Asset Allocation | Head | 3 Locations |  | 7d | [Apply](https://ia.wd3.myworkdayjobs.com/en-US/Professional/job/Toronto-Ontario/Head-of-Investment-Engineering-and-Analytics--General-Funds-and-Asset-Allocation_JR10028822) |
@@ -1034,8 +1032,9 @@ _313 older roles in this section are in data/roles.json on the `data` branch._
 | Travelers | Sr Director Intelligent Enterprise Solutions, Data Products, and Geospatial | Sr. Director | GA - Atlanta +3 |  | 10d | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Sr-Director-Intelligent-Enterprise-Solutions--Data-Products--and-Geospatial_R-53934) |
 | Two Six Technologies | Associate Research Director – Artificial Intelligence & Machine Learning | Director | Arlington, Virginia | $170K–$250K | 10d | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) ⚡ |
 | RIA Advisory | Senior Director, AI Engineering | Sr. Director | Remote, USA |  | 10d | [Apply](https://www.indeed.com/viewjob?jk=3b168ea62db54edf) [alt](https://riaadvisory.com/careers/senior-director-ai-engineering/) |
+| Revolut | Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 10d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
 
-_1498 older roles in this section are in data/roles.json on the `data` branch._
+_1497 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1561,7 +1560,7 @@ _396 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Duck Creek Technologies | 🆕 Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 1d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
+| Duck Creek Technologies | Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 1d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
 | Jobgether | Director, Solutions Architecture | Director | US · Remote | $153K–$261K | 2d | [Apply](https://jobs.lever.co/jobgether/d61f177a-21c2-49c7-b8fb-5801044c38c4) ⚡ |
 | Bose Corporation U.S.A | Sr. Director, Architect - Research Franchises | Sr. Director | US, MA - Framingham | $271K–$373K | 2d | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Sr-Director--Architect---Research-Franchises_R28872) |
 | Bank of America ⭐ | Vice President; Architect | VP | Charlotte |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Vice-President--Architect_26047013) |
@@ -2551,6 +2550,7 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Clera | 🔁 🔒 Director of Artificial Intelligence | Director | Pittsburgh · Remote | $225K–$300K | 6d | Closed |
 | Instead | 🔒 Senior Director of Data Analytics & Business Systems | Sr. Director | San Francisco |  | 32d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director, Software Product Management | Director | Work At Home-Arizona · Remote |  | 85d | Closed |
 | FA Euwp Saasfaprod1 | 🔒 Director - Enterprise Master Data & Semantic Intelligence | Director | Rochester, MN, United States |  | 37d | Closed |
@@ -2850,7 +2850,6 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 | Compass International Holdings | 🔒 Director, Security Engineering | Director | Boston, NY, USA | $232K–$258K | 35d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | Boca Raton, FL, USA | $232K–$258K | 36d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | Boston, MA, USA | $232K–$258K | 36d | Closed |
-| Compass | 🔒 Director, Security Engineering | Director | New York, NY, USA | $232K–$258K | 36d | Closed |
 
 </details>
 

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,212 open roles** at **2,472 companies** · **17 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 08:58 AM ET
+**7,213 open roles** at **2,473 companies** · **17 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 09:58 AM ET
 
-By level: Director 3907 · VP 1231 · Sr. Director 976 · Head 508 · C-level 194 · EVP/SVP 171 · ED 151 · MD 73
+By level: Director 3907 · VP 1231 · Sr. Director 976 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 3907 · VP 1231 · Sr. Director 976 · Head 508 · C-level 19
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
-- [🛠️ Engineering & Software (1945)](#engineering-software)
+- [🛠️ Engineering & Software (1946)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
 - [🔒 Recently closed (1235)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
@@ -56,21 +56,21 @@ By level: Director 3907 · VP 1231 · Sr. Director 976 · Head 508 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Isuzu North America Corporation | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
 | ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
 | S&P Global ⭐ | 🆕 Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 1d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | Marvell ⭐ | 🆕 Director Test Hardware Production Engineering | Director | Hsinchu City |  | 1d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | Duck Creek Technologies | 🆕 Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 1d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
-| FINANCIAL INFO SVCS AGENCY | 🆕 Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 1d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
-| Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 2d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
 | EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 2d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
+| Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 2d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
 | Mavenir | 🆕 Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 2d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
 | Baker Tilly Canada | 🆕 Director, DevSecOps and Security Operations | Director | 9 Locations |  | 2d | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Director--DevSecOps-and-Security-Operations_JR109581) |
 | Vectra | 🆕 Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 2d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
 | Leidos Holdings | 🆕 Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | GD Information Technology, Inc. | 🆕 VP, Defense Technology Growth | VP | Merrifield, Virginia | $260K–$345K | 3d | [Apply](https://us.trabajo.org/job-2283-9605a0e571b29aa9a750781c284cd6ce) |
-| Slalom | 🆕 Director, Cloud Security (US) | Director | Raleigh, North Carolina |  | 3d | [Apply](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494744789) |
 | Onslow County | 🆕 Chief Technology | C-level | Jacksonville, North Carolina |  | 3d | [Apply](https://us.trabajo.org/job-2283-2aa85f365a337ce4a352df02eda47787) |
+| Slalom | 🆕 Director, Cloud Security (US) | Director | Raleigh, North Carolina |  | 3d | [Apply](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494744789) |
 | Sierra Nevada Corporation | 🆕 Sr Director Engineering | Sr. Director | Plano, TX +1 |  | 3d | [Apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Plano-TX/Sr-Director-Engineering_R0031609) |
 | P&G | 🆕 Vice President, Information Security – Identity & Access, Data Protection | VP | CINCINNATI GENERAL OFFICES |  | 3d | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Vice-President--Information-Security---Identity---Access--Data-Protection_R000165224) |
 
@@ -1047,7 +1047,7 @@ _1499 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | S&P Global ⭐ | 🆕 Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Marvell ⭐ | 🆕 Director Test Hardware Production Engineering | Director | Hsinchu City |  | 1d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
-| FINANCIAL INFO SVCS AGENCY | 🆕 Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 1d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
+| FINANCIAL INFO SVCS AGENCY | Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 1d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
 | City of New York | Assistant Executive Director - Operations Support (Financial Systems) | ED | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624341-assistant-executive-director-operations-support-financial-systems-) ⚡ |
 | Amkor Technology, Inc. | Senior Director, Quality and Reliability | Sr. Director | Phoenix, AZ, USA |  | 1d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=amkor&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=29197&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=RO2Va6rUCNeTAwDANiWFcIXVHe8uchqe1yRryX4Ysus%3d) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 2d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
@@ -2033,6 +2033,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Isuzu North America Corporation | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
 | ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 1d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | GRAY MEDIA | ASSISTANT DIRECTOR OF TECHNOLOGY - WDRB+WAVE | Director | Louisville, KY, USA |  | 2d | [Apply](https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08643ac1-7403-4c33-969f-5e3723e41804&postingId=099d4ab5-d55d-4d92-bad3-8f88f09446f0) |
@@ -2282,9 +2283,8 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Plymouth Rock Assurance | Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 9d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
 | Bank of America ⭐ | Vice President; Software Engineer | VP | Charlotte |  | 9d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
 | Fiserv ⭐ | Director, Information Technology | Director | Omaha, Nebraska +1 |  | 9d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Senior-IT-Manager_R-10401842) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10401842EXTERNALENUS) |
-| WSP | Vice President, Structural Engineering | VP | Philadelphia, PA, United States |  | 9d | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101498) |
 
-_1695 older roles in this section are in data/roles.json on the `data` branch._
+_1696 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,204 open roles** at **2,469 companies** · **17 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 04:13 AM ET
+**7,205 open roles** at **2,469 companies** · **18 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 05:07 AM ET
 
-By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
+By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 193 · EVP/SVP 170 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (17)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (18)](#new-in-the-last-24-hours)
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (562)](#security-risk-technology)
@@ -45,7 +45,7 @@ By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 19
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
-- [🛠️ Engineering & Software (1942)](#engineering-software)
+- [🛠️ Engineering & Software (1943)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
 - [🔒 Recently closed (1238)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
@@ -56,6 +56,7 @@ By level: Director 3905 · VP 1229 · Sr. Director 975 · Head 508 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
 | S&P Global ⭐ | 🆕 Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 0d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Marvell ⭐ | 🆕 Director Test Hardware Production Engineering | Director | Hsinchu City |  | 1d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | Duck Creek Technologies | 🆕 Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 1d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
@@ -2031,6 +2032,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
 | GRAY MEDIA | ASSISTANT DIRECTOR OF TECHNOLOGY - WDRB+WAVE | Director | Louisville, KY, USA |  | 2d | [Apply](https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08643ac1-7403-4c33-969f-5e3723e41804&postingId=099d4ab5-d55d-4d92-bad3-8f88f09446f0) |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | Technical Director - Advanced Sensor Development (Onsite) | Director | McKinney, TX, USA | $157K–$299K | 2d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) |
 | Bank of America ⭐ | Vice President; Technology Manager | VP | Charlotte |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Technology-Manager_26047139) |
@@ -2280,9 +2282,8 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Wells Fargo ⭐ | Technology Director (Operational & Enterprise Risk) | Director | CHARLOTTE, NC +1 |  | 9d | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Technology-Director--Operational---Enterprise-Risk-_R-591386) |
 | Fivetran | Director, Systems Engineering | Director | Oakland, California, United States, AMER | $205K–$257K | 9d | [Apply](https://www.fivetran.com/careers/job?gh_jid=8230282003) ⚡ |
 | Nextdoor | Vice President, Software Engineering - Monetization | VP | San Francisco, CA | $400K–$500K | 9d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497144) ⚡ |
-| Nextdoor | Vice President, Software Engineering - Monetization | VP | US Remote | $400K–$500K | 9d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497161) ⚡ |
 
-_1692 older roles in this section are in data/roles.json on the `data` branch._
+_1693 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

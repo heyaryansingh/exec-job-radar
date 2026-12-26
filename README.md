@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,212 open roles** at **2,471 companies** · **13 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 05:47 PM ET
+**7,212 open roles** at **2,470 companies** · **13 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 06:37 PM ET
 
-By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3906 · VP 1232 · Sr. Director 975 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,9 +45,9 @@ By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 19
 - [☁️ Cloud & Infrastructure (647)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
-- [🛠️ Engineering & Software (1946)](#engineering-software)
-- [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1232)](#recently-closed)
+- [🛠️ Engineering & Software (1947)](#engineering-software)
+- [📌 Other Senior Roles (491)](#other-senior-roles)
+- [🔒 Recently closed (1233)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -2083,6 +2083,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Redwire Space | VP of Redwire Space Engineering (Vice President, Engineering) | VP | Denver, CO, USA | $215K–$275K | 3d | [Apply](https://careers.redwirespace.com/apply/?gnk=job&gni=8a78859ea2397f1201a29a4242a779ee&gns=Indeed+Free) |
 | Sportworks Global LLC | Director of Engineering | Director | Monroe, WA, USA | $175K–$200K | 3d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751991) |
 | TransWest | Senior Director, Technology & IT Solutions | Sr. Director | Seattle, WA, USA | $160K–$210K | 3d | [Apply](https://apply.workable.com/j/C25E3F57EB) |
+| Re:Build Manufacturing | VP of Engineering | VP | Kalamazoo, MI +1 · Remote | $180K–$260K | 4d | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4766522005) ⚡ |
 | Copeland | VP Engineering - Industrial | VP | Cudahy, WI, USA |  | 4d | [Apply](https://copeland.wd5.myworkdayjobs.com/en-US/Copeland_External_Careers_Page/job/Cudahy-WI-USA/VP-Engineering---Industrial_JR120293) |
 | Talentmanagementsolution | Director of Engineering (req R56026) | Director | 2 Locations |  | 4d | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareUSA/job/Philadelphia-PA--ProviderSoft/Director-of-Engineering_R56026-1) |
 | BrightKey, Inc | Vice President of Information Technology | VP | Annapolis, Maryland | $160K–$210K | 4d | [Apply](https://brightkeyinc.applytojob.com/apply/uGaI3B9TFY/Vice-President-Of-Information-Technology) |
@@ -2278,9 +2279,8 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Fiserv ⭐ | Director Information Technology I | Director | Alpharetta, Georgia +1 |  | 9d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Director-Information-Technology-I_R-10409038) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409038EXTERNALENUS) |
 | Plymouth Rock Assurance | Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 9d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
 | Bank of America ⭐ | Vice President; Software Engineer | VP | Charlotte |  | 9d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
-| Fiserv ⭐ | Director, Information Technology | Director | Omaha, Nebraska +1 |  | 9d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Senior-IT-Manager_R-10401842) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10401842EXTERNALENUS) |
 
-_1696 older roles in this section are in data/roles.json on the `data` branch._
+_1697 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2539,7 +2539,7 @@ _1696 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | Senior Lead Java Engineer Payments - Senior Vice President | EVP/SVP | Jersey City New Jersey United States |  | 33d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Senior-Lead-Java-Engineer-Payments---Senior-Vice-President_261010307) |
 | BNY ⭐ | Vice President, Full-Stack Engineer (req 83173) | VP | Pittsburgh, PA, United States |  | 33d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83173) |
 
-_242 older roles in this section are in data/roles.json on the `data` branch._
+_241 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2549,6 +2549,7 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| SentinelOne | 🔒 Director, Product Management | Director | United States - Remote | $206K–$309K | 59d | Closed |
 | Clera | 🔁 🔒 Director of Artificial Intelligence | Director | Pittsburgh · Remote | $225K–$300K | 6d | Closed |
 | Instead | 🔒 Senior Director of Data Analytics & Business Systems | Sr. Director | San Francisco |  | 32d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director, Software Product Management | Director | Work At Home-Arizona · Remote |  | 85d | Closed |
@@ -2848,7 +2849,6 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 | CommonSpirit Health | 🔒 System Director Formation Innovative Technology-Analytics | Director | Chicago, IL, USA | $159K–$236K | 35d | Closed |
 | Compass International Holdings | 🔒 Director, Security Engineering | Director | Boston, NY, USA | $232K–$258K | 35d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | Boca Raton, FL, USA | $232K–$258K | 36d | Closed |
-| Compass | 🔒 Director, Security Engineering | Director | Boston, MA, USA | $232K–$258K | 36d | Closed |
 
 </details>
 

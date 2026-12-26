@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,202 open roles** at **2,466 companies** · **24 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 08:35 PM ET
+**7,203 open roles** at **2,467 companies** · **20 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 09:33 PM ET
 
-By level: Director 3906 · VP 1228 · Sr. Director 974 · Head 507 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
+By level: Director 3907 · VP 1228 · Sr. Director 974 · Head 507 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (24)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (20)](#new-in-the-last-24-hours)
 - [🤠 Houston area (230)](#houston-area)
 - [👑 Executive Technology Leadership (199)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (562)](#security-risk-technology)
@@ -44,10 +44,10 @@ By level: Director 3906 · VP 1228 · Sr. Director 974 · Head 507 · C-level 19
 - [🚦 Reliability & Operations (507)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
-- [🔄 Transformation & Delivery (901)](#transformation-delivery)
+- [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1943)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1237)](#recently-closed)
+- [🔒 Recently closed (1234)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -71,10 +71,6 @@ By level: Director 3906 · VP 1228 · Sr. Director 974 · Head 507 · C-level 19
 | State Street ⭐ | 🆕 Security Content Engineer , Vice President | VP | 3 Locations |  | 2d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Dublin-2-Ireland/Security-Content-Engineer---Vice-President_R-799601) |
 | OPSWAT | 🆕 Chief Information Security Officer (CISO) | C-level | Tampa, Florida, United States |  | 2d | [Apply](https://www.opswat.com/jobs/4766973005?gh_jid=4766973005) ⚡ |
 | GRAY MEDIA | 🆕 ASSISTANT DIRECTOR OF TECHNOLOGY - WDRB+WAVE | Director | Louisville, KY, USA |  | 2d | [Apply](https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08643ac1-7403-4c33-969f-5e3723e41804&postingId=099d4ab5-d55d-4d92-bad3-8f88f09446f0) |
-| KIDDE-DEUGRA Brandschutzsysteme GmbH | 🆕 Technical Director - Advanced Sensor Development (Onsite) | Director | McKinney, TX, USA | $157K–$299K | 2d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) |
-| Mindgruve | 🆕 Chief Technology Officer | C-level | Charleston, SC, USA |  | 2d | [Apply](https://grnh.se/8qnc2scf7us) |
-| NewYork-Presbyterian Hospital | 🆕 Director - Security Department - NYP Queens - Full Time - Days | Director | Flushing, New York, United States of Ameri |  | 2d | [Apply](https://careers.nyp.org/us/en/job/NYPNYPUS00892672EXTERNALENUS) |
-| UnitedHealth Group ⭐ | 🆕 Director, AI/ML Engineering - Remote | Director | Minnetonka, Minnesota, United States +1 · Remote | $177K–$303K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/director-ai-ml-engineering-remote/34088/105025303248) |
 | Employbridge | 🆕 Vice President, Product and Engineering | VP | Remote |  | 3d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
 | 1000 Venture Global LNG Inc | 🆕 Director, Engineering Technology, Data Center | Director | Houston, TX |  | 3d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Ilitch | 🆕 Technical Director | Director | Lakeland |  | 3d | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/Detroit-Tigers/job/Lakeland/Technical-Director_R10011) |
@@ -328,7 +324,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | Agua Caliente Casinos | 🆕 Chief Information Officer (38210) | C-level | Rancho Mirage, CA, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/6D1353D45F206B1C1F44D6CCC28333BA/jobs/464012) |
 | OPSWAT | 🆕 Chief Information Security Officer (CISO) | C-level | Tampa, Florida, United States |  | 2d | [Apply](https://www.opswat.com/jobs/4766973005?gh_jid=4766973005) ⚡ |
-| Mindgruve | 🆕 Chief Technology Officer | C-level | Charleston, SC, USA |  | 2d | [Apply](https://grnh.se/8qnc2scf7us) |
+| Mindgruve | Chief Technology Officer | C-level | Charleston, SC, USA |  | 2d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Mindgruve | Chief Technology Officer | C-level | Denver, CO, USA |  | 2d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Mindgruve | Chief Technology Officer | C-level | Covington, KY, USA |  | 2d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Jobgether | 🔁 Chief Information Security Officer (CISO) | C-level | US · Remote |  | 2d | [Apply](https://jobs.lever.co/jobgether/f42271b4-477a-4eda-846a-be79c833612a) ⚡ |
@@ -534,7 +530,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | Baker Tilly Canada | 🆕 Director, DevSecOps and Security Operations | Director | 9 Locations |  | 2d | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Director--DevSecOps-and-Security-Operations_JR109581) |
 | State Street ⭐ | 🆕 Security Content Engineer , Vice President | VP | 3 Locations |  | 2d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Dublin-2-Ireland/Security-Content-Engineer---Vice-President_R-799601) |
-| NewYork-Presbyterian Hospital | 🆕 Director - Security Department - NYP Queens - Full Time - Days | Director | Flushing, New York, United States of Ameri |  | 2d | [Apply](https://careers.nyp.org/us/en/job/NYPNYPUS00892672EXTERNALENUS) |
+| NewYork-Presbyterian Hospital | Director - Security Department - NYP Queens - Full Time - Days | Director | Flushing, New York, United States of Ameri |  | 2d | [Apply](https://careers.nyp.org/us/en/job/NYPNYPUS00892672EXTERNALENUS) |
 | Broadridge | VP, Cyber Resiliency | VP | Newark, NJ | $280K–$300K | 2d | [Apply](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/VP--Cyber-Resiliency_JR1088608) |
 | Frontline Education | Information Security Operations Director | Director | USA | $180K–$200K | 2d | [Apply](https://careers.frontlineeducation.com/jobs/18603288-information-security-operations-director?tm_job=618&tm_event=view&tm_company=94000) |
 | Jobgether | Director of Offensive Security | Director | US · Remote | $250K–$297K | 2d | [Apply](https://jobs.lever.co/jobgether/2a4abcb1-5530-4119-91c2-3c602640d5ee) ⚡ |
@@ -794,7 +790,7 @@ _312 older roles in this section are in data/roles.json on the `data` branch._
 | City of New York | 🆕 Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624296-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
 | City of New York | 🆕 Director of Data Engineering (req 3743990017624306) | Director | Queens, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624306-director-of-data-engineering) ⚡ |
 | Optum | 🆕 Vice President, C&S AI/Technology Operations | VP | Remote | $159K–$273K | 2d | [Apply](https://jobgether.com/offer/6b2d3b0229a150d735a3525d-vice-president-c-s-ai-technology-operations---remote) |
-| UnitedHealth Group ⭐ | 🆕 Director, AI/ML Engineering - Remote | Director | Minnetonka, Minnesota, United States +1 · Remote | $177K–$303K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/director-ai-ml-engineering-remote/34088/105025303248) |
+| UnitedHealth Group ⭐ | Director, AI/ML Engineering - Remote | Director | Minnetonka, Minnesota, United States +1 · Remote | $177K–$303K | 2d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/director-ai-ml-engineering-remote/34088/105025303248) |
 | Arrow International, Inc. | VP, AI & Business Automation | VP | Cleveland, OH, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756009/Arrow-International-Inc/VP-AI-Business-Automation?source=Indeed_Feed) |
 | AtkinsRéalis | Director, Estimating - Data Centers | Director | Raleigh, NC, USA | $180K–$240K | 2d | [Apply](https://careers.atkinsrealis.com/en/jobs/director-estimating-data-centers-r-174196) |
 | Gastro Health | Director of Data Engineering | Director | Miami, FL, USA · Remote |  | 2d | [Apply](https://mygastrohr06.rec.pro.ukg.net/GAS1006GHHL/JobBoard/cc69ea87-2d39-4d97-81de-4caa27dfc71c/OpportunityDetail?opportunityId=3b4e0641-b515-487c-94ae-d36fc4c708d2&postingId=4b3fb199-901d-45b3-8117-8a5f44642536) |
@@ -1859,6 +1855,7 @@ _396 older roles in this section are in data/roles.json on the `data` branch._
 | Company 1 - The Manufacturers Life Insurance | Director, GHNW Strategy & Transformation | Director | 2 Locations |  | 8d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Singapore/Director--GHNW-Strategy---Transformation_JR26120222) |
 | Meta | Director, Technical Program Management — Meta Subscriptions & Paid Messaging | Director | Menlo Park, CA, USA | $245K–$309K | 8d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006o3lUAA&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F4300742433556946%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D7a764908-fa37-11f1-974a-45578c10adda%26rx_job%3Da1KiE0000006o3lUAA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T040410Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Information Technology Senior Management Forum | VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 8d | [Apply](https://jobs.itsmfleaders.org/job/bjubpb/vp-global-commercial-technology-transformation/franklin-lakes/nj) |
+| Kiongroup | Director Consulting and Digital Services | Director | Grand Rapids, MI, United States +3 | $153K–$224K | 9d | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/Director-Consulting-and-Digital-Services_JR-0098733-2) |
 | Gartner ⭐ | Director, Program Management Strategy & Insights | Director | Stamford, CT |  | 9d | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Director--Program-Management-Strategy---Insights--Global-Conferences_116522) |
 | Equinix ⭐ | Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 9d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
 | Ukgrantt | Finance Transformation  Director | Director | 5 Locations |  | 9d | [Apply](https://ukgrantt.wd3.myworkdayjobs.com/en-US/CareersGrantThornton/job/London/Finance-Transformation--Director_R1036556-1) |
@@ -2028,9 +2025,8 @@ _396 older roles in this section are in data/roles.json on the `data` branch._
 | ATI | Sr. Director, Digital Technology - Specialty Materials (SM) | Sr. Director | Monroe, NC, USA |  | 17d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001241625606&c=1115641&d=ATICareersforLI&rb=INDEED&idUnique=5001241625606) |
 | Axos Bank | VP, Program Management | VP | HQ - San Diego, CA |  | 18d | [Apply](https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/VP--Program-Management_JR5639) |
 | Rsm | Director, Customer & Growth Business Transformation Lead | Director | 2 Locations |  | 18d | [Apply](https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Denver-Downtown/Director--Customer---Growth-Business-Transformation-Lead_JR122047-1) |
-| AAA Mountain West Group | Director of Insurance Transformation and Planning | Director | Phoenix, AZ |  | 18d | [Apply](https://ncnu.wd1.myworkdayjobs.com/en-US/AAA_NCNU_Careers/job/Phoenix-AZ/Director-of-Insurance-Transformation-and-Planning_J142644) |
 
-_651 older roles in this section are in data/roles.json on the `data` branch._
+_652 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2039,7 +2035,7 @@ _651 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | GRAY MEDIA | 🆕 ASSISTANT DIRECTOR OF TECHNOLOGY - WDRB+WAVE | Director | Louisville, KY, USA |  | 2d | [Apply](https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08643ac1-7403-4c33-969f-5e3723e41804&postingId=099d4ab5-d55d-4d92-bad3-8f88f09446f0) |
-| KIDDE-DEUGRA Brandschutzsysteme GmbH | 🆕 Technical Director - Advanced Sensor Development (Onsite) | Director | McKinney, TX, USA | $157K–$299K | 2d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) |
+| KIDDE-DEUGRA Brandschutzsysteme GmbH | Technical Director - Advanced Sensor Development (Onsite) | Director | McKinney, TX, USA | $157K–$299K | 2d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) |
 | Bank of America ⭐ | Vice President; Technology Manager | VP | Charlotte |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Technology-Manager_26047139) |
 | DB E.C.O. North America | Technical Director (CBTC and Rail Automation) | Director | Toronto or Washington DC |  | 2d | [Apply](https://job-boards.greenhouse.io/dbeconorthamerica/jobs/5516026008) ⚡ |
 | Knobelsdorff (KE) | 🔁 Head of Mission Cirtical Engineering | Head | Saint Paul, MN, USA · Remote | $189K–$223K | 2d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/6523D734AA0B6FF624DF2EA2D34E9FCA/jobs/18659?source=Indeed) |

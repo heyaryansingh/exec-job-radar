@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,203 open roles** at **2,467 companies** · **20 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 09:33 PM ET
+**7,204 open roles** at **2,468 companies** · **20 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 25, 2026 10:36 PM ET
 
-By level: Director 3907 · VP 1228 · Sr. Director 974 · Head 507 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
+By level: Director 3907 · VP 1229 · Sr. Director 974 · Head 507 · C-level 193 · EVP/SVP 170 · ED 150 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,7 +45,7 @@ By level: Director 3907 · VP 1228 · Sr. Director 974 · Head 507 · C-level 19
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
-- [🛠️ Engineering & Software (1943)](#engineering-software)
+- [🛠️ Engineering & Software (1944)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
 - [🔒 Recently closed (1234)](#recently-closed)
 - Daily digests: [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md) · [12-19](data/daily/2026-12-19.md)
@@ -2083,6 +2083,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Redwire Space | VP of Redwire Space Engineering (Vice President, Engineering) | VP | Denver, CO, USA | $215K–$275K | 3d | [Apply](https://careers.redwirespace.com/apply/?gnk=job&gni=8a78859ea2397f1201a29a4242a779ee&gns=Indeed+Free) |
 | Sportworks Global LLC | Director of Engineering | Director | Monroe, WA, USA | $175K–$200K | 3d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751991) |
 | TransWest | Senior Director, Technology & IT Solutions | Sr. Director | Seattle, WA, USA | $160K–$210K | 3d | [Apply](https://apply.workable.com/j/C25E3F57EB) |
+| Copeland | VP Engineering - Industrial | VP | Cudahy, WI, USA |  | 4d | [Apply](https://copeland.wd5.myworkdayjobs.com/en-US/Copeland_External_Careers_Page/job/Cudahy-WI-USA/VP-Engineering---Industrial_JR120293) |
 | Talentmanagementsolution | Director of Engineering (req R56026) | Director | 2 Locations |  | 4d | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareUSA/job/Philadelphia-PA--ProviderSoft/Director-of-Engineering_R56026-1) |
 | BrightKey, Inc | Vice President of Information Technology | VP | Annapolis, Maryland | $160K–$210K | 4d | [Apply](https://brightkeyinc.applytojob.com/apply/uGaI3B9TFY/Vice-President-Of-Information-Technology) |
 | BrightKey, Inc | Vice President of Information Technology | VP | Columbia, Maryland | $160K–$210K | 4d | [Apply](https://us.trabajo.org/job-4111-6f7a2eaf7c80a9c5a587435d2ab944c0) |
@@ -2283,9 +2284,8 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Fivetran | Director, Systems Engineering | Director | Oakland, California, United States, AMER | $205K–$257K | 9d | [Apply](https://www.fivetran.com/careers/job?gh_jid=8230282003) ⚡ |
 | Nextdoor | Vice President, Software Engineering - Monetization | VP | San Francisco, CA | $400K–$500K | 9d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497144) ⚡ |
 | Nextdoor | Vice President, Software Engineering - Monetization | VP | US Remote | $400K–$500K | 9d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8497161) ⚡ |
-| Ejov | Technical Director (Water / Wastewater) | Director | HARRISBURG, PA, United States |  | 9d | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29837) |
 
-_1693 older roles in this section are in data/roles.json on the `data` branch._
+_1694 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

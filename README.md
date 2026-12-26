@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,212 open roles** at **2,472 companies** · **16 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 11:57 AM ET
+**7,212 open roles** at **2,472 companies** · **15 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 12:58 PM ET
 
 By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (16)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (563)](#security-risk-technology)
@@ -66,7 +66,6 @@ By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 19
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 2d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
 | Mavenir | 🆕 Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 2d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
 | Baker Tilly Canada | 🆕 Director, DevSecOps and Security Operations | Director | 9 Locations |  | 2d | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Director--DevSecOps-and-Security-Operations_JR109581) |
-| Vectra | 🆕 Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 2d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
 | GD Information Technology, Inc. | 🆕 VP, Defense Technology Growth | VP | Merrifield, Virginia | $260K–$345K | 3d | [Apply](https://us.trabajo.org/job-2283-9605a0e571b29aa9a750781c284cd6ce) |
 | Onslow County | 🆕 Chief Technology | C-level | Jacksonville, North Carolina |  | 3d | [Apply](https://us.trabajo.org/job-2283-2aa85f365a337ce4a352df02eda47787) |
 | Slalom | 🆕 Director, Cloud Security (US) | Director | Raleigh, North Carolina |  | 3d | [Apply](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494744789) |
@@ -1050,7 +1049,7 @@ _1498 older roles in this section are in data/roles.json on the `data` branch._
 | City of New York | Assistant Executive Director - Operations Support (Financial Systems) | ED | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624341-assistant-executive-director-operations-support-financial-systems-) ⚡ |
 | Amkor Technology, Inc. | Senior Director, Quality and Reliability | Sr. Director | Phoenix, AZ, USA |  | 1d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=amkor&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=29197&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=RO2Va6rUCNeTAwDANiWFcIXVHe8uchqe1yRryX4Ysus%3d) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 2d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
-| Vectra | 🆕 Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 2d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
+| Vectra | Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 2d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | Production Control and Logistics Director | Director | Tucson, AZ, USA | $186K–$354K | 2d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Production-Control-and-Logistics-Director_01893241) |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | Director, ESSM Production | Director | Tucson, AZ, USA | $186K–$354K | 2d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Director--ESSM-Production_01894319) |
 | Jobgether | Director, Operations IT | Director | US · Remote | $215K–$286K | 2d | [Apply](https://jobs.lever.co/jobgether/253eddd7-0f3c-4c6d-9f8b-83f6e029aaa9) ⚡ |

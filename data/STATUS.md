@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-26T17:58:42+00:00 UTC, 1143s
-- Companies working: 496 of 699
+- Last run: 2026-12-26T18:28:18+00:00 UTC, 1133s
+- Companies working: 523 of 699
 - New roles last run: 0; roles in feed: 1342
-- Universe (all other known career sites): 11561 boards, 5936 checked in the last hour, 349 errors; 0 employer names learned; 0 new employer sites found via job boards
+- Universe (all other known career sites): 11561 boards, 5755 checked in the last hour, 381 errors; 0 employer names learned; 0 new employer sites found via job boards
 - Job boards and aggregators: {"senior titles from boards/aggregators": 0}
 - Companies with open roles: 2472
-- Skipped (backing off broken sites): 5378; ran out of time: 0
+- Skipped (backing off broken sites): 5525; ran out of time: 0
 
 ## Failing companies
 
@@ -14,17 +14,16 @@
 |---|---:|---|
 | Anyscale | 110 | 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/anyscale?mode=json |
 | MetLife | 89 | 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/metlife?mode=json |
-| Seismic | 81 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/seismic-change.co |
+| Seismic | 82 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/seismic-change.co |
 | Cedar | 76 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cedar?includeComp |
-| LendingClub | 72 | HTTP 429 for https://lendingclub.wd1.myworkdayjobs.com/wday/cxs/lendingclub/External/jobs |
+| LendingClub | 73 | 422 Client Error: Unprocessable Entity for url: https://lendingclub.wd1.myworkdayjobs.com/wday/cxs/l |
 | Thoughtworks | 67 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs |
 | Cursor | 55 | 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCom |
-| xAI | 54 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
-| Abnormal Security | 47 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/job |
-| Cribl | 41 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs |
-| Headspace | 38 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/j |
+| xAI | 55 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs |
+| Abnormal Security | 48 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/job |
+| Cribl | 42 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs |
+| Headspace | 39 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/j |
 | Omnicom | 13 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/omnicomhealth/jobs |
-| Ovintiv | 12 | HTTP 429 for https://ovintiv.wd3.myworkdayjobs.com/wday/cxs/ovintiv/ovintivcareers/jobs |
 | Coursera | 11 | 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coursera/jobs |
 | JPMorgan Chase | 10 | Expecting value: line 1 column 1 (char 0) |
 | Conagra Brands | 9 | HTTP 429 for https://conagrabrands.wd1.myworkdayjobs.com/wday/cxs/conagrabrands/Careers_US/jobs |
@@ -42,6 +41,7 @@
 | LSEG | 7 | HTTP 429 for https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs |
 | Nasdaq | 7 | HTTP 429 for https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs |
 | RBC | 7 | HTTP 429 for https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/rbcearlytalent1/jobs |
+| Santander | 7 | HTTP 429 for https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs |
 | Unilever | 7 | HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professio |
 | AIG | 6 | HTTP 429 for https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs |
 | Agilent | 6 | HTTP 429 for https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Student_Careers/jobs |
@@ -86,6 +86,7 @@
 | Grubhub | 6 | HTTP 429 for https://wonder.wd1.myworkdayjobs.com/wday/cxs/wonder/Grubhub_Careers/jobs |
 | HP | 6 | HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs |
 | Health Care Service Corporation | 6 | HTTP 429 for https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs |
+| Humana | 6 | HTTP 429 for https://humana.wd5.myworkdayjobs.com/wday/cxs/humana/Humana_External_Career_Site/jobs |
 | Intuit | 6 | HTTP 429 for https://intuitive.wd1.myworkdayjobs.com/wday/cxs/intuitive/irtc_careers/jobs |
 | Loews | 6 | HTTP 429 for https://loewscorp.wd1.myworkdayjobs.com/wday/cxs/loewscorp/loewscorp/jobs |
 | Marvell | 6 | HTTP 429 for https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs |
@@ -99,6 +100,7 @@
 | ONEOK | 6 | HTTP 429 for https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs |
 | Oaktree Capital | 6 | HTTP 429 for https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs |
 | Old Dominion Freight Line | 6 | HTTP 429 for https://odfl.wd1.myworkdayjobs.com/wday/cxs/odfl/ODFL_Careers/jobs |
+| PIMCO | 6 | HTTP 429 for https://pimco.wd1.myworkdayjobs.com/wday/cxs/pimco/pimco-careers/jobs |
 | PNC | 6 | HTTP 429 for https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs |
 | Peak6 | 6 | HTTP 429 for https://peak6group.wd1.myworkdayjobs.com/wday/cxs/peak6group/apexfintechsolutions/jobs |
 | Pfizer | 6 | HTTP 429 for https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs |
@@ -110,7 +112,5 @@
 | Rackspace | 6 | HTTP 429 for https://rackspace.wd1.myworkdayjobs.com/wday/cxs/rackspace/External/jobs |
 | Rockwell Automation | 6 | HTTP 429 for https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_R |
 | SBA Communications | 6 | HTTP 429 for https://sbasite.wd5.myworkdayjobs.com/wday/cxs/sbasite/sba_communications_careers/jobs |
-| SailPoint | 6 | HTTP 429 for https://sailpoint.wd1.myworkdayjobs.com/wday/cxs/sailpoint/SailPoint/jobs |
-| Santander | 6 | HTTP 429 for https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs |
 
 Fix an entry with tools/add_company.py, or add `disabled: true` to it in config/companies.yaml.

@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-26T13:31:58+00:00 UTC, 1110s
-- Companies working: 483 of 699
-- New roles last run: 0; roles in feed: 1335
-- Universe (all other known career sites): 11561 boards, 5901 checked in the last hour, 267 errors; 0 employer names learned; 0 new employer sites found via job boards
-- Job boards and aggregators: {"senior titles from boards/aggregators": 0}
-- Companies with open roles: 2469
-- Skipped (backing off broken sites): 5491; ran out of time: 0
+- Last run: 2026-12-26T13:58:06+00:00 UTC, 1111s
+- Companies working: 489 of 699
+- New roles last run: 6; roles in feed: 1341
+- Universe (all other known career sites): 11561 boards, 5816 checked in the last hour, 345 errors; 0 employer names learned; 0 new employer sites found via job boards
+- Job boards and aggregators: {"jsearch": 25, "senior titles from boards/aggregators": 25}
+- Companies with open roles: 2472
+- Skipped (backing off broken sites): 5499; ran out of time: 0
 
 ## Failing companies
 
@@ -111,6 +111,6 @@
 | Unilever | 6 | HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professio |
 | Zendesk | 6 | HTTP 429 for https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs |
 | Zoetis | 6 | HTTP 429 for https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs |
-| GE Vernova | 4 | HTTP 429 for https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs |
+| Goodyear | 5 | HTTP 429 for https://goodyear.wd1.myworkdayjobs.com/wday/cxs/goodyear/GoodyearCareers/jobs |
 
 Fix an entry with tools/add_company.py, or add `disabled: true` to it in config/companies.yaml.

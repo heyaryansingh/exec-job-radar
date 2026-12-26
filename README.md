@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,213 open roles** at **2,473 companies** · **17 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 10:57 AM ET
+**7,212 open roles** at **2,472 companies** · **16 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 11:57 AM ET
 
-By level: Director 3907 · VP 1231 · Sr. Director 976 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3907 · VP 1231 · Sr. Director 975 · Head 508 · C-level 194 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (17)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (16)](#new-in-the-last-24-hours)
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (200)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (563)](#security-risk-technology)
-- [🧠 Data & AI (1749)](#data-ai)
+- [🧠 Data & AI (1748)](#data-ai)
 - [🚦 Reliability & Operations (511)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
 - [🛠️ Engineering & Software (1946)](#engineering-software)
 - [📌 Other Senior Roles (492)](#other-senior-roles)
-- [🔒 Recently closed (1231)](#recently-closed)
+- [🔒 Recently closed (1232)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -67,7 +67,6 @@ By level: Director 3907 · VP 1231 · Sr. Director 976 · Head 508 · C-level 19
 | Mavenir | 🆕 Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 2d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
 | Baker Tilly Canada | 🆕 Director, DevSecOps and Security Operations | Director | 9 Locations |  | 2d | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Director--DevSecOps-and-Security-Operations_JR109581) |
 | Vectra | 🆕 Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 2d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
-| Leidos Holdings | 🆕 Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | GD Information Technology, Inc. | 🆕 VP, Defense Technology Growth | VP | Merrifield, Virginia | $260K–$345K | 3d | [Apply](https://us.trabajo.org/job-2283-9605a0e571b29aa9a750781c284cd6ce) |
 | Onslow County | 🆕 Chief Technology | C-level | Jacksonville, North Carolina |  | 3d | [Apply](https://us.trabajo.org/job-2283-2aa85f365a337ce4a352df02eda47787) |
 | Slalom | 🆕 Director, Cloud Security (US) | Director | Raleigh, North Carolina |  | 3d | [Apply](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494744789) |
@@ -1037,7 +1036,7 @@ _313 older roles in this section are in data/roles.json on the `data` branch._
 | Two Six Technologies | Associate Research Director – Artificial Intelligence & Machine Learning | Director | Arlington, Virginia | $170K–$250K | 10d | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) ⚡ |
 | RIA Advisory | Senior Director, AI Engineering | Sr. Director | Remote, USA |  | 10d | [Apply](https://www.indeed.com/viewjob?jk=3b168ea62db54edf) [alt](https://riaadvisory.com/careers/senior-director-ai-engineering/) |
 
-_1499 older roles in this section are in data/roles.json on the `data` branch._
+_1498 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1774,7 +1773,7 @@ _396 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Leidos Holdings | 🆕 Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
+| Leidos Holdings | Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | Sutter Health | Senior Director, Enterprise Workforce Policy, Governance & Transformation | Sr. Director | Sacramento |  | 2d | [Apply](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Senior-Director--Enterprise-Workforce-Policy--Governance---Transformation_R-150812) [alt](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR150812EXTERNALENUS) |
 | City of New York | Program Director, Office of Performance and Program Management (OPPM) | Director | Corona, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619196-program-director-office-of-performance-and-program-management-oppm-) ⚡ |
 | Hciq | Head of Technology Transformation & Portfolio Management | Head | United Arab Emirates |  | 2d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5059) |
@@ -2553,6 +2552,7 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Instead | 🔒 Senior Director of Data Analytics & Business Systems | Sr. Director | San Francisco |  | 32d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director, Software Product Management | Director | Work At Home-Arizona · Remote |  | 85d | Closed |
 | FA Euwp Saasfaprod1 | 🔒 Director - Enterprise Master Data & Semantic Intelligence | Director | Rochester, MN, United States |  | 37d | Closed |
 | FA Euwp Saasfaprod1 | 🔒 Director - Data & AI Enablement and Adoption | Director | Rochester, MN, United States |  | 37d | Closed |
@@ -2852,7 +2852,6 @@ _242 older roles in this section are in data/roles.json on the `data` branch._
 | Compass | 🔒 Director, Security Engineering | Director | Boca Raton, FL, USA | $232K–$258K | 36d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | Boston, MA, USA | $232K–$258K | 36d | Closed |
 | Compass | 🔒 Director, Security Engineering | Director | New York, NY, USA | $232K–$258K | 36d | Closed |
-| Compass | 🔒 Director, Security Engineering | Director | Madison, NJ, USA | $232K–$258K | 36d | Closed |
 
 </details>
 

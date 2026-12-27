@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,178 open roles** at **2,455 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 03:28 AM ET
+**7,180 open roles** at **2,455 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 04:11 AM ET
 
-By level: Director 3892 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 170 · ED 151 · MD 73
+By level: Director 3893 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 171 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,8 +44,8 @@ By level: Director 3892 · VP 1223 · Sr. Director 972 · Head 505 · C-level 19
 - [🚦 Reliability & Operations (509)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (903)](#transformation-delivery)
-- [🛠️ Engineering & Software (1936)](#engineering-software)
+- [🔄 Transformation & Delivery (904)](#transformation-delivery)
+- [🛠️ Engineering & Software (1937)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
 - [🔒 Recently closed (1194)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
@@ -1777,6 +1777,7 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Alkami Technology | VP Customer Strategy & Transformation | VP | Remote, USA | $225K–$250K | 4d | [Apply](https://alkami.wd12.myworkdayjobs.com/en-US/alkami/job/US-Remote/VP-Customer-Strategy---Transformation_JR-000983) |
 | Celestica | Customer Program Management Director 1 | Director | Richardson, TX, USA |  | 4d | [Apply](https://careers.celestica.com/job/Richardson-Customer-Program-Management-Director-1-TX-75080/1468802033/) |
 | Sggovterp | Assistant Director (Digital Transformation Office) | Director | PAS-Peoples Association Headquarters |  | 4d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/PAS-Peoples-Association-Headquarters/Assistant-Director--Digital-Transformation-Office-_JR-10000058612) |
+| Djeholdings | SVP, Health Digital | EVP/SVP | New York, New York, USA +2 | $150K–$215K | 5d | [Apply](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/New-York-New-York-USA/SVP--Health-Digital_JR103554) |
 | Pennsylvania State University | Assistant Director - Employer and Digital Programs, Penn State Alumni Career Services | Director | Penn State University Park |  | 5d | [Apply](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Assistant-Director---Employer-and-Digital-Programs--Penn-State-Alumni-Career-Services_REQ_0000084660-2) |
 | Vaxcyte | Director, Project Management, Digital Enablement | Director | San Carlos, California, United States | $235K–$275K | 5d | [Apply](https://boards.greenhouse.io/vaxcyte/jobs/5517215008?gh_jid=5517215008) ⚡ |
 | Energy Transfer | Director of Enterprise Transformation | Director | Houston, TX, USA |  | 5d | [Apply](https://energytransfer.wd503.myworkdayjobs.com/alljobs/job/Dallas-Texas/Director-of-Enterprise-Transformation_JR101346-2) |
@@ -2006,9 +2007,8 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Rehlko | Director, IT - PMO | Director | Milwaukee, WI |  | 18d | [Apply](https://rehlko.wd12.myworkdayjobs.com/Reh/job/Milwaukee-WI/Director--IT---PMO_R04992) |
 | Sage | Director, Technical Program Manager | Director | Atlanta, GA, USA |  | 18d | [Apply](https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44737) |
 | ATI | Sr. Director, Digital Technology - Specialty Materials (SM) | Sr. Director | Monroe, NC, USA |  | 18d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001241625606&c=1115641&d=ATICareersforLI&rb=INDEED&idUnique=5001241625606) |
-| Axos Bank | VP, Program Management | VP | HQ - San Diego, CA |  | 19d | [Apply](https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/VP--Program-Management_JR5639) |
 
-_653 older roles in this section are in data/roles.json on the `data` branch._
+_654 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2188,6 +2188,7 @@ _653 older roles in this section are in data/roles.json on the `data` branch._
 | American Express | Director, Software Engineering - Financial Crimes | Director | Chennai, TN, India |  | 8d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017874) |
 | Vecna Robotics | VP of Software Engineering | VP | Waltham, MA, USA | $285K–$350K | 8d | [Apply](https://vecnarobotics.com/company/careers/#open-positions?gnk=job&gni=8a78839ea2397fdc01a2571fa88b73e8&gns=Indeed+Free) |
 | Ejta | Senior Director, Information Technology | Sr. Director | United States · Remote |  | 8d | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11611) |
+| Florida Atlantic University | Director of Advancement, College of Engineering & Computer Science | Director | Boca Raton |  | 9d | [Apply](https://fau.wd1.myworkdayjobs.com/en-US/FAU/job/Boca-Raton/Director-of-Advancement--College-of-Engineering---Computer-Science_REQ23293) |
 | GEA | Senior Director of Engineering - Industrial Refrigeration Exp Required | Sr. Director | York : 3475 Board Road |  | 9d | [Apply](https://gea.wd3.myworkdayjobs.com/GEACareers/job/York--3475-Board-Road/Director-of-Engineering_JR-0040813) |
 | Sony Pictures Ent | Director, Sourcing - Enterprise Technology | Director | Culver City, California |  | 9d | [Apply](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Director--Sourcing---Enterprise-Technology_JR113921) |
 | Bridgestone Americas | BSAM Engineering Area 2 Director | Director | Bridgestone Tower |  | 9d | [Apply](https://bridgestone.wd5.myworkdayjobs.com/External/job/Bridgestone-Tower/BSAM-Engineering-Area-2-Director_2026_12714-1) |
@@ -2265,9 +2266,8 @@ _653 older roles in this section are in data/roles.json on the `data` branch._
 | Emory University | Director of IT and Enterprise Solutions - Task Force for Global Health | Director | Decatur, GA, USA |  | 10d | [Apply](https://staff-emory.icims.com/jobs/238470/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Exodigo | Director of Engineering | Director | Remote, USA | $200K–$280K | 10d | [Apply](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) [alt](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-8C.40E?coref=1.11.pEC_3E14) |
 | Fiserv ⭐ | Director Information Technology I | Director | Alpharetta, Georgia +1 |  | 10d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Director-Information-Technology-I_R-10409038) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409038EXTERNALENUS) |
-| Plymouth Rock Assurance | Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 10d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
 
-_1686 older roles in this section are in data/roles.json on the `data` branch._
+_1687 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

@@ -94,6 +94,7 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 88 | 37 | Mavenir | [Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d)](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) | 6 Locations |  | account |  |
 | 89 | 34 | Pennsylvania State University | [Assistant Director - Employer and Digital Programs, Penn State Alumni Career Services](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Assistant-Director---Employer-and-Digital-Programs--Penn-State-Alumni-Career-Services_REQ_0000084660-2) | Penn State University Park |  | account |  |
 | 90 | 34 | Company 1 - The Manufacturers Life Insurance | [Director, Digital Product Management](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Toronto-Ontario/Director--Digital-Product-Management_JR26110641-1) | 2 Locations |  | account |  |
+| 91 | 34 | Company 1 - The Manufacturers Life Insurance | [Director, Asia AI Model Validation and Governance](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Hong-Kong/Director--Asia-AI-Model-Validation-and-Governance_JR26121124-1) | 2 Locations |  | account |  |
 
 ## Houston area (5)
 

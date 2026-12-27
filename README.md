@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,199 open roles** at **2,467 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 11:09 AM ET
+**7,200 open roles** at **2,467 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 11:34 AM ET
 
-By level: Director 3899 · VP 1226 · Sr. Director 974 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
+By level: Director 3900 · VP 1226 · Sr. Director 974 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,7 +40,7 @@ By level: Director 3899 · VP 1226 · Sr. Director 974 · Head 505 · C-level 19
 - [🤠 Houston area (234)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (559)](#security-risk-technology)
-- [🧠 Data & AI (1739)](#data-ai)
+- [🧠 Data & AI (1740)](#data-ai)
 - [🚦 Reliability & Operations (511)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
@@ -832,6 +832,7 @@ _309 older roles in this section are in data/roles.json on the `data` branch._
 | Modexus Solutions | Service Operations Director - Data Centers | Director | Remote, USA | $170K–$250K | 4d | [Apply](https://careers.modine.com/job/Remote-Service-Operations-Director-Data-Centers/1460821100/?feedId=407100&utm_source=Indeed&utm_campaign=Modine_Indeed) |
 | Optum | Sr. Director of Product Management, AI and Product Office - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 4d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409636&lang=en) |
 | Scotiabank | Director, Data Engineering | Director | Dallas, TX, USA |  | 4d | [Apply](https://jobs.scotiabank.com/job/Dallas-Director%2C-Data-Engineering-TX-75219/609217717/) |
+| Company 1 - The Manufacturers Life Insurance | Director, Asia AI Model Validation and Governance | Director | 2 Locations |  | 5d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Hong-Kong/Director--Asia-AI-Model-Validation-and-Governance_JR26121124-1) |
 | Equifax | Sr. Director, Mortgage Data Analytics | Sr. Director | 2 Locations |  | 5d | [Apply](https://equifax.wd5.myworkdayjobs.com/en-US/external/job/USA---Georgia---Alpharetta---30005/Sr-Director--Mortgage-Data-Analytics_J00180941) |
 | Envista | Sr. Director, IT Data & Analytics | Sr. Director | United States of America,  California,  Br |  | 5d | [Apply](https://envista.wd1.myworkdayjobs.com/en-US/envistacareers/job/United-States-of-America--California--Brea/Sr-Director--IT-Data---Analytics_R5028076) |
 | USAA ⭐ | Director, AI Risk Management & Oversight | Director | San Antonio Home Office I +3 | $143K–$274K | 5d | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Director--AI-Risk-Management---Oversight_R0123327) |
@@ -1040,9 +1041,8 @@ _309 older roles in this section are in data/roles.json on the `data` branch._
 | Two Six Technologies | Associate Research Director – Artificial Intelligence & Machine Learning | Director | Arlington, Virginia | $170K–$250K | 11d | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) ⚡ |
 | RIA Advisory | Senior Director, AI Engineering | Sr. Director | Remote, USA |  | 11d | [Apply](https://www.indeed.com/viewjob?jk=3b168ea62db54edf) [alt](https://riaadvisory.com/careers/senior-director-ai-engineering/) |
 | Revolut | Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 11d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
-| State Street ⭐ | AI Orchestration Engineer, Vice President | VP | 8 Locations |  | 11d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/AI-Orchestration-Engineer_R-794424) |
 
-_1489 older roles in this section are in data/roles.json on the `data` branch._
+_1490 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

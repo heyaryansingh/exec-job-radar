@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,178 open roles** at **2,455 companies** · **8 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 10:39 PM ET
+**7,177 open roles** at **2,455 companies** · **7 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 11:29 PM ET
 
-By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 191 · EVP/SVP 170 · ED 152 · MD 73
+By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 191 · EVP/SVP 170 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (8)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (7)](#new-in-the-last-24-hours)
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (197)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 19
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (902)](#transformation-delivery)
-- [🛠️ Engineering & Software (1937)](#engineering-software)
+- [🛠️ Engineering & Software (1936)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
-- [🔒 Recently closed (1192)](#recently-closed)
+- [🔒 Recently closed (1193)](#recently-closed)
 - Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -63,7 +63,6 @@ By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 19
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 2d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 3d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
-| Mavenir | 🆕 Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 3d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
 
 <a name="houston-area"></a>
 
@@ -777,7 +776,7 @@ _308 older roles in this section are in data/roles.json on the `data` branch._
 | City of New York | Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics | Director | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624296-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
 | City of New York | Director of Data Engineering (req 3743990017624306) | Director | Queens, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624306-director-of-data-engineering) ⚡ |
 | EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
-| Mavenir | 🆕 Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 3d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
+| Mavenir | Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI (m/f/d) | Director | 6 Locations |  | 3d | [Apply](https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Richardson-TX/Director--Commercial-Strategy---Pricing--NeoCloud---Sovereign-AI_R0016760-1) |
 | Optum | Vice President, C&S AI/Technology Operations | VP | Remote | $159K–$273K | 3d | [Apply](https://jobgether.com/offer/6b2d3b0229a150d735a3525d-vice-president-c-s-ai-technology-operations---remote) |
 | UnitedHealth Group ⭐ | Director, AI/ML Engineering - Remote | Director | Minnetonka, Minnesota, United States +1 · Remote | $177K–$303K | 3d | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/director-ai-ml-engineering-remote/34088/105025303248) |
 | Arrow International, Inc. | VP, AI & Business Automation | VP | Cleveland, OH, USA |  | 3d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756009/Arrow-International-Inc/VP-AI-Business-Automation?source=Indeed_Feed) |
@@ -2269,7 +2268,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Plymouth Rock Assurance | Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 10d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
 | Bank of America ⭐ | Vice President; Software Engineer | VP | Charlotte |  | 10d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
 
-_1687 older roles in this section are in data/roles.json on the `data` branch._
+_1686 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2538,6 +2537,7 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health ⭐ | 🔒 Executive Director, Software Engineering | ED | CA - Work from home · Remote |  | 12d | Closed |
 | Amazon Web Services | 🔒 Director, Software Development, Builder Operations, Amazon SW Builder Experience | Director | Herndon, VA, USA | $264K–$350K | 31d | Closed |
 | Aon | 🔒 Senior Director, Enterprise Architecture | Sr. Director | Bloomington, MN, USA | $175K–$200K | 31d | Closed |
 | Darwinbox | 🔒 Head of Technology, Fresh Divison | Head | Remote, USA | $200K–$225K | 32d | Closed |
@@ -2837,7 +2837,6 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Director, Data & Analytics | Director | US · Remote | $185K–$220K | 12d | Closed |
 | Jobgether | 🔒 Director, Site Reliability Engineering | Director | US · Remote | $220K–$240K | 12d | Closed |
 | Actian Corporation | 🔒 Director of Platform Engineering [gn] Data Intelligence Platform | Director | US-Remote |  | 47d | Closed [alt](https://jobs.lever.co/actian/4e180b28-4497-4530-928a-43992a6a5cb4?lever-source=Indeed) |
-| Grant Thornton | 🔒 Operations Transformation Director (opening #2) | Director | New York, NY, United States |  | 9d | Closed |
 
 </details>
 

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,201 open roles** at **2,468 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 03:00 PM ET
+**7,202 open roles** at **2,468 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 03:59 PM ET
 
-By level: Director 3900 · VP 1226 · Sr. Director 975 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
+By level: Director 3900 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,7 +44,7 @@ By level: Director 3900 · VP 1226 · Sr. Director 975 · Head 505 · C-level 19
 - [🚦 Reliability & Operations (511)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (908)](#transformation-delivery)
+- [🔄 Transformation & Delivery (909)](#transformation-delivery)
 - [🛠️ Engineering & Software (1944)](#engineering-software)
 - [📌 Other Senior Roles (491)](#other-senior-roles)
 - [🔒 Recently closed (1195)](#recently-closed)
@@ -1886,6 +1886,7 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Collins Aerospace | Director, ERP Transformation - Plan to Deliver | Director | Des Moines, IA, USA | $186K–$354K | 10d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894565&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894565%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2f161ef6-f980-11f1-bc23-9322dccbe3b4%26rx_job%3D01894565%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T060406Z%26rx_vp%3Dcpc) |
 | Southern Sports Medicine Partners | VP of Technology & Business Transformation | VP | Tampa, FL, USA |  | 10d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/87383D1CD86E8359C61A03B6ADF6CC3B/jobs/210612?source=Indeed) |
 | United Site Services | VP Enterprise Strategy & Transformation | VP | Meridian, ID, USA · Remote | $219K–$361K | 10d | [Apply](https://careers.unitedsiteservices.com/jobs/25045/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
+| Ankura | Director/Senior Director, Office of the CFO Finance Transformation (req R105213) | Sr. Director | Chicago, IL +1 | $110K–$200K | 11d | [Apply](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/Director-Senior-Director--Office-of-the-CFO-Finance-Transformation_R105213) |
 | Philips | Director, Program Management- Ultrasound New Product Development (Bothell, WA or Cambridge, MA) | Director | Bothell, Washington, United States +1 | $184K–$292K | 11d | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Director--Program-Management--Ultrasound-New-Product-Development--Bothell--WA-or-Cambridge--MA-_596257) |
 | Astrazeneca | Head of Enterprise Digital Engineering | Head | US - Gaithersburg - MD |  | 11d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Head-of-Enterprise-Digital-Engineering_R-261080) |
 | Axiom Solutions International, Inc. | Director, Technical Program Management | Director | USA, CA, Milpitas |  | 11d | [Apply](https://flextronics.wd1.myworkdayjobs.com/AXIOM_Careers/job/USA-CA-Milpitas/Director--Technical-Program-Management_WD234158) |
@@ -2025,9 +2026,8 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Veeam Software | Senior Director, Digital Advertising | Sr. Director | Alpharetta, GA, USA · Remote | $343K–$712K | 18d | [Apply](https://grnh.se/6d1gkag2teu) |
 | Aligned Data Centers | SVP, Technical Transformation | EVP/SVP | DFW01_02 |  | 18d | [Apply](https://aligneddc.wd12.myworkdayjobs.com/aligneddc/job/DFW01_02/SVP--Technical-Transformation_JR101520) |
 | Holiday Inn Club Vacations | Senior Director, Technology Portfolio Management | Sr. Director | Orlando, FL, USA |  | 18d | [Apply](https://recruiting.ultipro.com/ORA1000OLCC/JobBoard/17560d62-b19a-4c09-9909-fe2b9c713df3/OpportunityDetail?opportunityId=22f29762-b524-4ae1-be0e-f61ba3688d4d&postingId=59cc9ca0-c622-44ea-9127-d18880362d8f) |
-| Fidelity ⭐ | Director, Product Managemer - Digital Assets | Director | Boston, MA |  | 18d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--Product-Managemer---Digital-Assets_2138485) |
 
-_658 older roles in this section are in data/roles.json on the `data` branch._
+_659 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 

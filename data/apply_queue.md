@@ -55,8 +55,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 49 | 55 | Raytheon | [Technology Director, Advanced Defense Systems](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) | Houston, Texas |  | via job board |  |
 | 50 | 54 | AtkinsRéalis | [Director, Estimating - Data Centers](https://careers.atkinsrealis.com/en/jobs/director-estimating-data-centers-r-174196) | Raleigh, NC, USA | $240,000 | via job board |  |
 | 51 | 54 | KIDDE-DEUGRA Brandschutzsysteme GmbH | [Technical Director - Advanced Sensor Development (Onsite)](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) | McKinney, TX, USA | $298,800 | via job board |  |
-| 52 | 54 | Elgin Community College | [Chief Technology](https://us.trabajo.org/job-2283-ea01957e9e6710e1d2576d5adbaed36f) | Elgin, Illinois |  | via job board |  |
-| 53 | 54 | ArcelorMittal | [Group CTO Reliability Expert](https://walnutridge.us.expertini.com/job/group-cto-reliability-expert-walnut-ridge-arcelormittal-649496755926996667/) | Walnut Ridge, Arkansas |  | via job board |  |
+| 52 | 54 | ArcelorMittal | [Group CTO Reliability Expert](https://walnutridge.us.expertini.com/job/group-cto-reliability-expert-walnut-ridge-arcelormittal-649496755926996667/) | Walnut Ridge, Arkansas |  | via job board |  |
+| 53 | 54 | Elgin Community College | [Chief Technology](https://us.trabajo.org/job-2283-ea01957e9e6710e1d2576d5adbaed36f) | Elgin, Illinois |  | via job board |  |
 | 54 | 53 | Fair Isaac | [Senior Director - Product Management – Customer Management - Decisioning](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Senior-Director---Product-Management---Customer-Management---Decisioning_32494) | Work from Home, United States | $258,500 | account |  |
 | 55 | 53 | Employbridge | [Vice President, Product and Engineering](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |  |  | via job board |  |
 | 56 | 53 | Metoxinternationalinc | [VP, Superconducting Technology](https://us.trabajo.org/job-2283-95b5be5e9326b5e192e7916753fa533c) | Houston, Texas |  | via job board |  |
@@ -66,10 +66,10 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 60 | 52 | Arrow International, Inc. | [VP, AI & Business Automation](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756009/Arrow-International-Inc/VP-AI-Business-Automation?source=Indeed_Feed) | Cleveland, OH, USA |  | via job board |  |
 | 61 | 52 | Onslow County | [Chief Technology](https://us.trabajo.org/job-2283-2aa85f365a337ce4a352df02eda47787) | Jacksonville, North Carolina |  | via job board |  |
 | 62 | 52 | Slalom | [Director, Cloud Security (US)](https://www.linkedin.com/jobs/view/director-cloud-security-us-at-slalom-4494744789) | Raleigh, North Carolina |  | via job board |  |
-| 63 | 52 | Maryland Food Bank | [SVP, Technology](https://us.trabajo.org/job-2283-728d9813fbe11fea3212db3b56772257) | Maryland |  | via job board |  |
+| 63 | 52 | AAFCPAs | [Chief Technology](https://us.trabajo.org/job-2283-3490d00df90e935edbbb9aee5a116ae0) | Boston, Massachusetts |  | via job board |  |
 | 64 | 52 | ICMA | [Chief Technology Officer, Public-Sector Innovation](https://us.trabajo.org/job-2283-1d616efa0d104aac2c14b680d60ef920) | Wisconsin |  | via job board |  |
-| 65 | 52 | Mindgruve | [Chief Technology](https://us.trabajo.org/job-2283-417a87f38f5e3541c1e85c5a41ba95ac) | Covington, Kentucky |  | via job board |  |
-| 66 | 52 | AAFCPAs | [Chief Technology](https://us.trabajo.org/job-2283-3490d00df90e935edbbb9aee5a116ae0) | Boston, Massachusetts |  | via job board |  |
+| 65 | 52 | Maryland Food Bank | [SVP, Technology](https://us.trabajo.org/job-2283-728d9813fbe11fea3212db3b56772257) | Maryland |  | via job board |  |
+| 66 | 52 | Mindgruve | [Chief Technology](https://us.trabajo.org/job-2283-417a87f38f5e3541c1e85c5a41ba95ac) | Covington, Kentucky |  | via job board |  |
 | 67 | 51 | Palmetto Clean Technology | [VP, Enterprise Technology and Cybersecurity](https://job-boards.greenhouse.io/palmettocleantech/jobs/5519794008) | 1616 Camden Rd Charlotte, NC 28203 |  | ⚡ quick form | 8 |
 | 68 | 50 | City of New York | [Director of Data Engineering](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624306-director-of-data-engineering) | Queens, NY, us |  | ⚡ quick form |  |
 | 69 | 50 | Frontline Education | [Information Security Operations Director](https://careers.frontlineeducation.com/jobs/18603288-information-security-operations-director?tm_job=618&tm_event=view&tm_company=94000) | USA | $200,000 | via job board |  |

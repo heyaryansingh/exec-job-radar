@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,197 open roles** at **2,466 companies** · **16 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 09:11 AM ET
+**7,198 open roles** at **2,466 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 09:29 AM ET
 
-By level: Director 3899 · VP 1226 · Sr. Director 972 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
+By level: Director 3899 · VP 1226 · Sr. Director 973 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,7 +44,7 @@ By level: Director 3899 · VP 1226 · Sr. Director 972 · Head 505 · C-level 19
 - [🚦 Reliability & Operations (511)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (907)](#transformation-delivery)
+- [🔄 Transformation & Delivery (908)](#transformation-delivery)
 - [🛠️ Engineering & Software (1943)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
 - [🔒 Recently closed (1195)](#recently-closed)
@@ -58,19 +58,19 @@ By level: Director 3899 · VP 1226 · Sr. Director 972 · Head 505 · C-level 19
 |---|---|---|---|---|---:|---|
 | ADP | 🆕 Director of Infrastructure Engineering | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/HpmX1peGxoYZN5Mf8qrdH6taOP8hBbawSbNtvwHWl4s=) |
 | Isuzu North America Corporation | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
-| Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 2d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
 | Bank of America ATM | 🆕 Vice President, Technology Manager | VP | Pennington, New Jersey |  | 2d | [Apply](https://jooble.org/jdp/-271880078600851947) |
-| Rich Products Corporation | 🆕 VP, Science, Technology & Digital | VP | New York, New York |  | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-science-technology-digital-at-rich-products-corporation-4488247823) |
+| Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 2d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
 | North Highland | 🆕 Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 2d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
-| Maryland Food Bank | 🆕 SVP, Technology | EVP/SVP | Maryland |  | 3d | [Apply](https://us.trabajo.org/job-2283-728d9813fbe11fea3212db3b56772257) |
-| Slalom Consulting | 🆕 Director, Cloud Security (US) | Director | Austin, Texas | $215K–$290K | 3d | [Apply](https://jooble.org/jdp/-4902433376415755246) |
-| ICMA | 🆕 Chief Technology Officer, Public-Sector Innovation | C-level | Wisconsin |  | 3d | [Apply](https://us.trabajo.org/job-2283-1d616efa0d104aac2c14b680d60ef920) |
-| Mindgruve | 🆕 Chief Technology | C-level | Covington, Kentucky |  | 3d | [Apply](https://us.trabajo.org/job-2283-417a87f38f5e3541c1e85c5a41ba95ac) |
+| Rich Products Corporation | 🆕 VP, Science, Technology & Digital | VP | New York, New York |  | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-science-technology-digital-at-rich-products-corporation-4488247823) |
 | AAFCPAs | 🆕 Chief Technology | C-level | Boston, Massachusetts |  | 3d | [Apply](https://us.trabajo.org/job-2283-3490d00df90e935edbbb9aee5a116ae0) |
-| Elgin Community College | 🆕 Chief Technology | C-level | Elgin, Illinois |  | 3d | [Apply](https://us.trabajo.org/job-2283-ea01957e9e6710e1d2576d5adbaed36f) |
 | ArcelorMittal | 🆕 Group CTO Reliability Expert | C-level | Walnut Ridge, Arkansas |  | 3d | [Apply](https://walnutridge.us.expertini.com/job/group-cto-reliability-expert-walnut-ridge-arcelormittal-649496755926996667/) |
-| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
+| Elgin Community College | 🆕 Chief Technology | C-level | Elgin, Illinois |  | 3d | [Apply](https://us.trabajo.org/job-2283-ea01957e9e6710e1d2576d5adbaed36f) |
+| ICMA | 🆕 Chief Technology Officer, Public-Sector Innovation | C-level | Wisconsin |  | 3d | [Apply](https://us.trabajo.org/job-2283-1d616efa0d104aac2c14b680d60ef920) |
+| Maryland Food Bank | 🆕 SVP, Technology | EVP/SVP | Maryland |  | 3d | [Apply](https://us.trabajo.org/job-2283-728d9813fbe11fea3212db3b56772257) |
 | Metoxinternationalinc | 🆕 VP, Superconducting Technology | VP | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-95b5be5e9326b5e192e7916753fa533c) |
+| Mindgruve | 🆕 Chief Technology | C-level | Covington, Kentucky |  | 3d | [Apply](https://us.trabajo.org/job-2283-417a87f38f5e3541c1e85c5a41ba95ac) |
+| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
+| Slalom Consulting | 🆕 Director, Cloud Security (US) | Director | Austin, Texas | $215K–$290K | 3d | [Apply](https://jooble.org/jdp/-4902433376415755246) |
 | JPMorgan Chase ⭐ | 🆕 Digital Asset Intelligence Operations Manager - Vice President | VP | San Antonio, TX, United States |  | 3d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819913) |
 
 <a name="houston-area"></a>
@@ -82,8 +82,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | North Highland | 🆕 Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 2d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
-| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
 | Metoxinternationalinc | 🆕 VP, Superconducting Technology | VP | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-95b5be5e9326b5e192e7916753fa533c) |
+| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
 | EY | Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
 | 1000 Venture Global LNG Inc | Director, Engineering Technology, Data Center | Director | Houston, TX |  | 4d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Crane Worldwide Logistics | Director: Enterprise AI Enablement and AI Platform | Director | Houston, TX, USA |  | 4d | [Apply](https://recruiting2.ultipro.com/CRA1009CRWL/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=999b86e5-38cd-4221-bb8e-d32c728f2d65&postingId=5ec67d87-c486-4ada-bf0e-7aba7bc59250) |
@@ -324,11 +324,11 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 |---|---|---|---|---|---:|---|
 | Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 2d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
 | Agua Caliente Casinos | Chief Information Officer (38210) | C-level | Rancho Mirage, CA, USA |  | 2d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/6D1353D45F206B1C1F44D6CCC28333BA/jobs/464012) |
+| AAFCPAs | 🆕 Chief Technology | C-level | Boston, Massachusetts |  | 3d | [Apply](https://us.trabajo.org/job-2283-3490d00df90e935edbbb9aee5a116ae0) |
+| ArcelorMittal | 🆕 Group CTO Reliability Expert | C-level | Walnut Ridge, Arkansas |  | 3d | [Apply](https://walnutridge.us.expertini.com/job/group-cto-reliability-expert-walnut-ridge-arcelormittal-649496755926996667/) |
+| Elgin Community College | 🆕 Chief Technology | C-level | Elgin, Illinois |  | 3d | [Apply](https://us.trabajo.org/job-2283-ea01957e9e6710e1d2576d5adbaed36f) |
 | ICMA | 🆕 Chief Technology Officer, Public-Sector Innovation | C-level | Wisconsin |  | 3d | [Apply](https://us.trabajo.org/job-2283-1d616efa0d104aac2c14b680d60ef920) |
 | Mindgruve | 🆕 Chief Technology | C-level | Covington, Kentucky |  | 3d | [Apply](https://us.trabajo.org/job-2283-417a87f38f5e3541c1e85c5a41ba95ac) |
-| AAFCPAs | 🆕 Chief Technology | C-level | Boston, Massachusetts |  | 3d | [Apply](https://us.trabajo.org/job-2283-3490d00df90e935edbbb9aee5a116ae0) |
-| Elgin Community College | 🆕 Chief Technology | C-level | Elgin, Illinois |  | 3d | [Apply](https://us.trabajo.org/job-2283-ea01957e9e6710e1d2576d5adbaed36f) |
-| ArcelorMittal | 🆕 Group CTO Reliability Expert | C-level | Walnut Ridge, Arkansas |  | 3d | [Apply](https://walnutridge.us.expertini.com/job/group-cto-reliability-expert-walnut-ridge-arcelormittal-649496755926996667/) |
 | OPSWAT | Chief Information Security Officer (CISO) | C-level | Tampa, Florida, United States |  | 3d | [Apply](https://www.opswat.com/jobs/4766973005?gh_jid=4766973005) ⚡ |
 | Mindgruve | Chief Technology Officer | C-level | Charleston, SC, USA |  | 3d | [Apply](https://grnh.se/8qnc2scf7us) |
 | Mindgruve | Chief Technology Officer | C-level | Denver, CO, USA |  | 3d | [Apply](https://grnh.se/8qnc2scf7us) |
@@ -1776,8 +1776,8 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Rich Products Corporation | 🆕 VP, Science, Technology & Digital | VP | New York, New York |  | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-science-technology-digital-at-rich-products-corporation-4488247823) |
 | North Highland | 🆕 Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 2d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
+| Rich Products Corporation | 🆕 VP, Science, Technology & Digital | VP | New York, New York |  | 2d | [Apply](https://www.linkedin.com/jobs/view/vp-science-technology-digital-at-rich-products-corporation-4488247823) |
 | Leidos Holdings | Strategic Growth Director, Enterprise Civil and Transportation - Digital Sector | Director | Reston, VA |  | 3d | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reston-VA/Strategic-Growth-Director--Enterprise-Civil-and-Transportation---Digital-Sector_R-00199894) |
 | Sutter Health | Senior Director, Enterprise Workforce Policy, Governance & Transformation | Sr. Director | Sacramento |  | 3d | [Apply](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Senior-Director--Enterprise-Workforce-Policy--Governance---Transformation_R-150812) [alt](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR150812EXTERNALENUS) |
 | City of New York | Program Director, Office of Performance and Program Management (OPPM) | Director | Corona, NY, us |  | 3d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619196-program-director-office-of-performance-and-program-management-oppm-) ⚡ |
@@ -1861,6 +1861,7 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Company 1 - The Manufacturers Life Insurance | Director, GHNW Strategy & Transformation | Director | 2 Locations |  | 9d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Singapore/Director--GHNW-Strategy---Transformation_JR26120222) |
 | Meta | Director, Technical Program Management — Meta Subscriptions & Paid Messaging | Director | Menlo Park, CA, USA | $245K–$309K | 9d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006o3lUAA&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F4300742433556946%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D7a764908-fa37-11f1-974a-45578c10adda%26rx_job%3Da1KiE0000006o3lUAA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T040410Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Information Technology Senior Management Forum | VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 9d | [Apply](https://jobs.itsmfleaders.org/job/bjubpb/vp-global-commercial-technology-transformation/franklin-lakes/nj) |
+| Company 1 - The Manufacturers Life Insurance | Senior Director Audit Transformation Office, Audit and Advisory Services | Sr. Director | Toronto, Ontario +2 | $129K–$223K | 10d | [Apply](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Senior-Director-Audit-Transformation-Office--Audit-and-Advisory-Services_JR26120356) |
 | Kiongroup | Director Consulting and Digital Services | Director | Grand Rapids, MI, United States +3 | $153K–$224K | 10d | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/Director-Consulting-and-Digital-Services_JR-0098733-2) |
 | Gartner ⭐ | Director, Program Management Strategy & Insights | Director | Stamford, CT |  | 10d | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Director--Program-Management-Strategy---Insights--Global-Conferences_116522) |
 | Equinix ⭐ | Director, Program Management & Process Excellence | Director | Dallas Infomart Office DAI |  | 10d | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/external/job/Dallas-Infomart-Office-DAI/Director--Program-Management---Process-Excellence_JR-165103-1) |
@@ -2025,9 +2026,8 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Aligned Data Centers | SVP, Technical Transformation | EVP/SVP | DFW01_02 |  | 18d | [Apply](https://aligneddc.wd12.myworkdayjobs.com/aligneddc/job/DFW01_02/SVP--Technical-Transformation_JR101520) |
 | Holiday Inn Club Vacations | Senior Director, Technology Portfolio Management | Sr. Director | Orlando, FL, USA |  | 18d | [Apply](https://recruiting.ultipro.com/ORA1000OLCC/JobBoard/17560d62-b19a-4c09-9909-fe2b9c713df3/OpportunityDetail?opportunityId=22f29762-b524-4ae1-be0e-f61ba3688d4d&postingId=59cc9ca0-c622-44ea-9127-d18880362d8f) |
 | Fidelity ⭐ | Director, Product Managemer - Digital Assets | Director | Boston, MA |  | 18d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--Product-Managemer---Digital-Assets_2138485) |
-| National Basketball Association | Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, USA | $245K–$280K | 18d | [Apply](https://nba.wd108.myworkdayjobs.com/nbacareers/job/Secaucus-USA/Vice-President--Enterprise-Technology-Portfolio---Partnerships_JR001191) |
 
-_657 older roles in this section are in data/roles.json on the `data` branch._
+_658 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2040,8 +2040,8 @@ _657 older roles in this section are in data/roles.json on the `data` branch._
 | Bank of America ATM | 🆕 Vice President, Technology Manager | VP | Pennington, New Jersey |  | 2d | [Apply](https://jooble.org/jdp/-271880078600851947) |
 | Willis-Knighton Health System | Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 2d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | Maryland Food Bank | 🆕 SVP, Technology | EVP/SVP | Maryland |  | 3d | [Apply](https://us.trabajo.org/job-2283-728d9813fbe11fea3212db3b56772257) |
-| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
 | Metoxinternationalinc | 🆕 VP, Superconducting Technology | VP | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-95b5be5e9326b5e192e7916753fa533c) |
+| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
 | GRAY MEDIA | ASSISTANT DIRECTOR OF TECHNOLOGY - WDRB+WAVE | Director | Louisville, KY, USA |  | 3d | [Apply](https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08643ac1-7403-4c33-969f-5e3723e41804&postingId=099d4ab5-d55d-4d92-bad3-8f88f09446f0) |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | Technical Director - Advanced Sensor Development (Onsite) | Director | McKinney, TX, USA | $157K–$299K | 3d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) |
 | Bank of America ⭐ | Vice President; Technology Manager | VP | Charlotte |  | 3d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Technology-Manager_26047139) |

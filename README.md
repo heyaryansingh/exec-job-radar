@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,200 open roles** at **2,467 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 11:34 AM ET
+**7,201 open roles** at **2,468 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 12:08 PM ET
 
-By level: Director 3900 · VP 1226 · Sr. Director 974 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
+By level: Director 3900 · VP 1226 · Sr. Director 975 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -46,7 +46,7 @@ By level: Director 3900 · VP 1226 · Sr. Director 974 · Head 505 · C-level 19
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (908)](#transformation-delivery)
 - [🛠️ Engineering & Software (1944)](#engineering-software)
-- [📌 Other Senior Roles (490)](#other-senior-roles)
+- [📌 Other Senior Roles (491)](#other-senior-roles)
 - [🔒 Recently closed (1195)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
@@ -2387,6 +2387,7 @@ _1694 older roles in this section are in data/roles.json on the `data` branch._
 | CenterPoint Energy | Director Enterprise Products and Operational Intelligence | Director | Houston, TX, USA |  | 12d | [Apply](https://careers.centerpointenergy.com/job/Houston-Director-Enterprise-Products-and-Operational-Intelligence-TX-77002/1458354900/) |
 | DDN | Senior Director, Competitive Intelligence | Sr. Director | Santa Clara Office +1 · Remote | $315K–$346K | 12d | [Apply](https://jobs.ashbyhq.com/ddn/40305c8b-cf1a-4e67-840e-4a207bb591fd) ⚡ |
 | Slalom Consulting | Databricks Partner Solution Lead, Senior Principal or Director | Director | Atlanta, GA, USA | $158K–$285K | 12d | [Apply](https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4463) |
+| Trimble | Senior Director of Product, Agentic Business Systems & Surfaces | Sr. Director | 5 Locations |  | 13d | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Senior-Director-of-Product--Agentic-Business-Systems---Surfaces_R58580) |
 | Natera | Director, Cybersecurity Governance Risk and Compliance | Director | Austin, TX | $184K–$229K | 13d | [Apply](https://job-boards.greenhouse.io/natera/jobs/6291300004) ⚡ |
 | Golden Five | Director, Systems and Programming | Director | Tallahassee, FL, USA |  | 13d | [Apply](https://www.goldenfiveconsulting.com/careers) |
 | Harbinger Motors Inc. | Director of Business Systems | Director | Garden Grove, CA | $170K–$230K | 13d | [Apply](https://job-boards.greenhouse.io/harbingermotors/jobs/5326821007) ⚡ |
@@ -2543,9 +2544,8 @@ _1694 older roles in this section are in data/roles.json on the `data` branch._
 | Philips | Director, Quality Systems- Processes & Capabilities | Director | 4 Locations |  | 34d | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Plymouth-Minnesota-United-States/End-to-End-Quality---Regulatory-Director_592479) |
 | Citi ⭐ | Senior Lead Java Engineer Payments - Senior Vice President | EVP/SVP | Jersey City New Jersey United States |  | 34d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Senior-Lead-Java-Engineer-Payments---Senior-Vice-President_261010307) |
 | BNY ⭐ | Vice President, Full-Stack Engineer (req 83173) | VP | Pittsburgh, PA, United States |  | 34d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83173) |
-| BNY ⭐ | Vice President, Database Engineer | VP | New York, NY, United States |  | 34d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83175) |
 
-_240 older roles in this section are in data/roles.json on the `data` branch._
+_241 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 

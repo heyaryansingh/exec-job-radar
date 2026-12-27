@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,201 open roles** at **2,468 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 04:18 PM ET
+**7,201 open roles** at **2,468 companies** · **15 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 05:02 PM ET
 
 By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (16)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
 - [🤠 Houston area (234)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (559)](#security-risk-technology)
@@ -57,7 +57,6 @@ By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | WEX Inc. | 🆕 Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 0d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
-| ADP | 🆕 Director of Infrastructure Engineering | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/HpmX1peGxoYZN5Mf8qrdH6taOP8hBbawSbNtvwHWl4s=) |
 | Bank of America ATM | 🆕 Vice President, Technology Manager | VP | Pennington, New Jersey |  | 2d | [Apply](https://jooble.org/jdp/-271880078600851947) |
 | Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 2d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
 | North Highland | 🆕 Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 2d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
@@ -1309,7 +1308,7 @@ _261 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| ADP | 🆕 Director of Infrastructure Engineering | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/HpmX1peGxoYZN5Mf8qrdH6taOP8hBbawSbNtvwHWl4s=) |
+| ADP | Director of Infrastructure Engineering | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/HpmX1peGxoYZN5Mf8qrdH6taOP8hBbawSbNtvwHWl4s=) |
 | Bank of Hawaii | Director Cloud Architecture & Engineering | Director | Honolulu, HI, United States |  | 3d | [Apply](https://fa-enlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3003573) |
 | isolved | Director, Network Program Management | Director | Charlotte, NC, USA |  | 4d | [Apply](https://isolved.isolvedhire.com/jobs/1927559-502667.html) |
 | Bain & Company | Vice President, TSG Platforms and Architecture | VP | Boston, MA, USA | $257K–$322K | 4d | [Apply](https://www.bain.com/careers/find-a-role/position/?jobid=113741) [alt](https://careers.bain.com/jobs/FolderDetail/Vice-President-TSG-Platforms-and-Architecture/113741) |

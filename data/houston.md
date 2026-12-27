@@ -1,10 +1,13 @@
 # 🤠 Senior technology roles in the Houston area
 
-231 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+234 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
+| North Highland | 🆕 Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 2d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
+| Raytheon | 🆕 Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
+| Metoxinternationalinc | 🆕 VP, Superconducting Technology | VP | Houston, Texas |  | 3d | [Apply](https://us.trabajo.org/job-2283-95b5be5e9326b5e192e7916753fa533c) |
+| EY | Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
 | 1000 Venture Global LNG Inc | Director, Engineering Technology, Data Center | Director | Houston, TX |  | 4d | [Apply](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Houston-TX/Director--Engineering-Technology--Data-Center_JR1243) [alt](https://venturegloballng.wd108.myworkdayjobs.com/en-US/External_Careers/job/Director--Engineering-Technology--Data-Center_JR1243) |
 | Crane Worldwide Logistics | Director: Enterprise AI Enablement and AI Platform | Director | Houston, TX, USA |  | 4d | [Apply](https://recruiting2.ultipro.com/CRA1009CRWL/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=999b86e5-38cd-4221-bb8e-d32c728f2d65&postingId=5ec67d87-c486-4ada-bf0e-7aba7bc59250) |
 | Worley | Director, Project Digital Execution | Director | Houston, TX, USA |  | 4d | [Apply](https://jobs.worley.com/careers/job/1133917718576) |

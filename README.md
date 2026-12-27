@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,177 open roles** at **2,455 companies** · **7 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 26, 2026 11:29 PM ET
+**7,177 open roles** at **2,455 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 12:28 AM ET
 
 By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 191 · EVP/SVP 170 · ED 151 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (7)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (6)](#new-in-the-last-24-hours)
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (197)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
@@ -48,7 +48,7 @@ By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 19
 - [🛠️ Engineering & Software (1936)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
 - [🔒 Recently closed (1193)](#recently-closed)
-- Daily digests: [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md) · [12-20](data/daily/2026-12-20.md)
+- Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -59,7 +59,6 @@ By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 19
 | ADP | 🆕 Director of Infrastructure Engineering | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/HpmX1peGxoYZN5Mf8qrdH6taOP8hBbawSbNtvwHWl4s=) |
 | Isuzu North America Corporation | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
 | ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
-| S&P Global ⭐ | 🆕 Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 2d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 3d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
@@ -1032,7 +1031,7 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| S&P Global ⭐ | 🆕 Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
+| S&P Global ⭐ | Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Marvell ⭐ | Director Test Hardware Production Engineering | Director | Hsinchu City |  | 2d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | FINANCIAL INFO SVCS AGENCY | Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 2d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
 | City of New York | Assistant Executive Director - Operations Support (Financial Systems) | ED | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624341-assistant-executive-director-operations-support-financial-systems-) ⚡ |

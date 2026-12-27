@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,180 open roles** at **2,455 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 04:29 AM ET
+**7,181 open roles** at **2,456 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 05:20 AM ET
 
-By level: Director 3893 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 171 · ED 151 · MD 73
+By level: Director 3894 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 171 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -40,14 +40,14 @@ By level: Director 3893 · VP 1223 · Sr. Director 972 · Head 505 · C-level 19
 - [🤠 Houston area (231)](#houston-area)
 - [👑 Executive Technology Leadership (197)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
-- [🧠 Data & AI (1740)](#data-ai)
-- [🚦 Reliability & Operations (509)](#reliability-operations)
+- [🧠 Data & AI (1739)](#data-ai)
+- [🚦 Reliability & Operations (510)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (904)](#transformation-delivery)
-- [🛠️ Engineering & Software (1937)](#engineering-software)
+- [🛠️ Engineering & Software (1938)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
-- [🔒 Recently closed (1194)](#recently-closed)
+- [🔒 Recently closed (1195)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -58,8 +58,8 @@ By level: Director 3893 · VP 1223 · Sr. Director 972 · Head 505 · C-level 19
 |---|---|---|---|---|---:|---|
 | ADP | 🆕 Director of Infrastructure Engineering | Director | Roseland, NJ, USA | $123K–$304K | 1d | [Apply](https://click.appcast.io/t/HpmX1peGxoYZN5Mf8qrdH6taOP8hBbawSbNtvwHWl4s=) |
 | Isuzu North America Corporation | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
-| ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 2d | [Apply](https://www.talent.com/view?id=604845579832797597) |
+| JPMorgan Chase ⭐ | 🆕 Digital Asset Intelligence Operations Manager - Vice President | VP | San Antonio, TX, United States |  | 3d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819913) |
 | EY | 🆕 Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 3d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 3d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
 
@@ -917,7 +917,6 @@ _308 older roles in this section are in data/roles.json on the `data` branch._
 | Barrywehmiller | Project Director, Data Center | Director | Dallas, TX |  | 9d | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Dallas-TX/Project-Director--Data-Center_R023885) |
 | Citi ⭐ | Test Data Mgmt / Sr App Development Engineer - VP | VP | 14000 CITI CARDS WAY BUILDING C JACKSONVIL +1 |  | 9d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/14000-CITI-CARDS-WAY-BUILDING-C-JACKSONVILLE/Test-Data-Mgmt---Sr-App-Development-Engineer---VP_26972544) |
 | BOELTER | Director of Data & AI | Director | Pewaukee, WI, USA |  | 9d | [Apply](https://jobs.dayforcehcm.com/en-US/boelter/CANDIDATEPORTAL/jobs/4903) |
-| JPMorgan Chase ⭐ | Vice President - GenAI & Agentic Product Manager | VP | Jersey City, NJ, United States |  | 9d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818422) |
 | JPMorgan Chase ⭐ | Data Owner Lead - VP | VP | Plano, TX, United States |  | 9d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818774) |
 | Selby Jennings | VP, AI Transformation | VP | Charlotte, North Carolina |  | 9d | [Apply](https://www.selbyjennings.com/job/vp-ai-transformation-pr623589_1797621602) |
 | Prove | Director, Enterprise AI Transformation | Director | New York, NY | $200K–$230K | 9d | [Apply](https://job-boards.greenhouse.io/prove/jobs/6297499004) ⚡ |
@@ -1022,8 +1021,9 @@ _308 older roles in this section are in data/roles.json on the `data` branch._
 | Two Six Technologies | Associate Research Director – Artificial Intelligence & Machine Learning | Director | Arlington, Virginia | $170K–$250K | 11d | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) ⚡ |
 | RIA Advisory | Senior Director, AI Engineering | Sr. Director | Remote, USA |  | 11d | [Apply](https://www.indeed.com/viewjob?jk=3b168ea62db54edf) [alt](https://riaadvisory.com/careers/senior-director-ai-engineering/) |
 | Revolut | Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 11d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
+| State Street ⭐ | AI Orchestration Engineer, Vice President | VP | 8 Locations |  | 11d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/AI-Orchestration-Engineer_R-794424) |
 
-_1490 older roles in this section are in data/roles.json on the `data` branch._
+_1489 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1036,6 +1036,7 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 | FINANCIAL INFO SVCS AGENCY | Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 2d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
 | City of New York | Assistant Executive Director - Operations Support (Financial Systems) | ED | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624341-assistant-executive-director-operations-support-financial-systems-) ⚡ |
 | Amkor Technology, Inc. | Senior Director, Quality and Reliability | Sr. Director | Phoenix, AZ, USA |  | 2d | [Apply](https://career8.successfactors.com/career?career%5fns=job%5flisting&company=amkor&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=29197&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=RO2Va6rUCNeTAwDANiWFcIXVHe8uchqe1yRryX4Ysus%3d) |
+| JPMorgan Chase ⭐ | 🆕 Digital Asset Intelligence Operations Manager - Vice President | VP | San Antonio, TX, United States |  | 3d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819913) |
 | Travere Therapeutics | 🆕 Vice President, Technology and Operations | VP | Bixby, Oklahoma | $285K–$385K | 3d | [Apply](https://www.learn4good.com/jobs/bixby/oklahoma/info_technology/5744227808/e/) |
 | Vectra | Director of Engineering — Multi-Cloud Observability | Director | Austin, Texas |  | 3d | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8512915) ⚡ |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | Production Control and Logistics Director | Director | Tucson, AZ, USA | $186K–$354K | 3d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Production-Control-and-Logistics-Director_01893241) |
@@ -1280,9 +1281,8 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 | CVS Health (Phenom) ⭐ | Lead Director, Broker Operations Transformation | Director | 1021 Reams Fleming Boulevard, Franklin, Te |  | 26d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1094532EXTERNALENUS) |
 | Meta | Production Engineering Director, Network | Director | Menlo Park, CA, USA | $271K–$347K | 26d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005ZzdUAE&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1207919841899804%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D12fdfe61-eda4-11f1-8233-7b29eb8fd05b%26rx_job%3Da1KiE0000005ZzdUAE%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261201T220407Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | SentriLock | Director of Operations & Engineering | Director | West Chester, OH, USA |  | 26d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693581/Sentrilock-LLC/Director-of-Operations-Engineering?source=Indeed_Feed) |
-| Live Nation | Head of Digital Operations & Strategy - Music | Head | New York, NY, USA |  | 26d | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Head-of-Digital-Operations---Strategy---Music_JR-94628-1) |
 
-_259 older roles in this section are in data/roles.json on the `data` branch._
+_260 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2017,7 +2017,7 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Isuzu North America Corporation | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
-| ISUZU | 🆕 the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
+| ISUZU | the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
 | Willis-Knighton Health System | 🆕 Senior Vice President of Information Technology | EVP/SVP | Shreveport, Louisiana |  | 2d | [Apply](https://www.talent.com/view?id=604845579832797597) |
 | GRAY MEDIA | ASSISTANT DIRECTOR OF TECHNOLOGY - WDRB+WAVE | Director | Louisville, KY, USA |  | 3d | [Apply](https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08643ac1-7403-4c33-969f-5e3723e41804&postingId=099d4ab5-d55d-4d92-bad3-8f88f09446f0) |
 | KIDDE-DEUGRA Brandschutzsysteme GmbH | Technical Director - Advanced Sensor Development (Onsite) | Director | McKinney, TX, USA | $157K–$299K | 3d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Technical-Director---Advanced-Sensor-Development--Onsite-_01894791) |
@@ -2267,7 +2267,7 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | Exodigo | Director of Engineering | Director | Remote, USA | $200K–$280K | 10d | [Apply](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) [alt](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-8C.40E?coref=1.11.pEC_3E14) |
 | Fiserv ⭐ | Director Information Technology I | Director | Alpharetta, Georgia +1 |  | 10d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Director-Information-Technology-I_R-10409038) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409038EXTERNALENUS) |
 
-_1687 older roles in this section are in data/roles.json on the `data` branch._
+_1688 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2536,6 +2536,7 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🔒 Vice President - GenAI & Agentic Product Manager | VP | Jersey City, NJ, United States |  | 9d | Closed |
 | Hilton ⭐ | 🔒 Director of Engineering - Hilton McLean | Director | McLean, VA, United States |  | 48d | Closed |
 | CVS Health ⭐ | 🔒 Executive Director, Software Engineering | ED | CA - Work from home · Remote |  | 12d | Closed |
 | Amazon Web Services | 🔒 Director, Software Development, Builder Operations, Amazon SW Builder Experience | Director | Herndon, VA, USA | $264K–$350K | 31d | Closed |
@@ -2835,7 +2836,6 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Director, Data & AI Product Management | Director | US · Remote |  | 12d | Closed |
 | Jobgether | 🔒 Head of Data & AI | Head | US · Remote |  | 12d | Closed |
 | Jobgether | 🔒 Director, Data & Analytics | Director | US · Remote | $185K–$220K | 12d | Closed |
-| Jobgether | 🔒 Director, Site Reliability Engineering | Director | US · Remote | $220K–$240K | 12d | Closed |
 
 </details>
 

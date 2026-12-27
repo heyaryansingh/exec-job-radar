@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,177 open roles** at **2,455 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 12:28 AM ET
+**7,178 open roles** at **2,455 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 01:28 AM ET
 
-By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 191 · EVP/SVP 170 · ED 151 · MD 73
+By level: Director 3892 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 170 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,10 +44,10 @@ By level: Director 3892 · VP 1223 · Sr. Director 971 · Head 505 · C-level 19
 - [🚦 Reliability & Operations (509)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (902)](#transformation-delivery)
+- [🔄 Transformation & Delivery (903)](#transformation-delivery)
 - [🛠️ Engineering & Software (1936)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
-- [🔒 Recently closed (1193)](#recently-closed)
+- [🔒 Recently closed (1194)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1777,6 +1777,7 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Alkami Technology | VP Customer Strategy & Transformation | VP | Remote, USA | $225K–$250K | 4d | [Apply](https://alkami.wd12.myworkdayjobs.com/en-US/alkami/job/US-Remote/VP-Customer-Strategy---Transformation_JR-000983) |
 | Celestica | Customer Program Management Director 1 | Director | Richardson, TX, USA |  | 4d | [Apply](https://careers.celestica.com/job/Richardson-Customer-Program-Management-Director-1-TX-75080/1468802033/) |
 | Sggovterp | Assistant Director (Digital Transformation Office) | Director | PAS-Peoples Association Headquarters |  | 4d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/PAS-Peoples-Association-Headquarters/Assistant-Director--Digital-Transformation-Office-_JR-10000058612) |
+| Pennsylvania State University | Assistant Director - Employer and Digital Programs, Penn State Alumni Career Services | Director | Penn State University Park |  | 5d | [Apply](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Penn-State-University-Park/Assistant-Director---Employer-and-Digital-Programs--Penn-State-Alumni-Career-Services_REQ_0000084660-2) |
 | Vaxcyte | Director, Project Management, Digital Enablement | Director | San Carlos, California, United States | $235K–$275K | 5d | [Apply](https://boards.greenhouse.io/vaxcyte/jobs/5517215008?gh_jid=5517215008) ⚡ |
 | Energy Transfer | Director of Enterprise Transformation | Director | Houston, TX, USA |  | 5d | [Apply](https://energytransfer.wd503.myworkdayjobs.com/alljobs/job/Dallas-Texas/Director-of-Enterprise-Transformation_JR101346-2) |
 | SAAB | Head of Operational Transformation | Head | 3 Locations |  | 5d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Head-of-Operational-Transformation_REQ_48367) |
@@ -2006,9 +2007,8 @@ _394 older roles in this section are in data/roles.json on the `data` branch._
 | Sage | Director, Technical Program Manager | Director | Atlanta, GA, USA |  | 18d | [Apply](https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44737) |
 | ATI | Sr. Director, Digital Technology - Specialty Materials (SM) | Sr. Director | Monroe, NC, USA |  | 18d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001241625606&c=1115641&d=ATICareersforLI&rb=INDEED&idUnique=5001241625606) |
 | Axos Bank | VP, Program Management | VP | HQ - San Diego, CA |  | 19d | [Apply](https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/VP--Program-Management_JR5639) |
-| Rsm | Director, Customer & Growth Business Transformation Lead | Director | 2 Locations |  | 19d | [Apply](https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Denver-Downtown/Director--Customer---Growth-Business-Transformation-Lead_JR122047-1) |
 
-_652 older roles in this section are in data/roles.json on the `data` branch._
+_653 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2028,6 +2028,7 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Hciq | Head of Technology Risk, Compliance and Quality Assurance | Head | United Arab Emirates |  | 3d | [Apply](https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5058) |
 | Jobgether | Senior Director, Information Technology | Sr. Director | Chicago · Remote |  | 3d | [Apply](https://jobs.lever.co/jobgether/ea255667-3bd9-495e-aad2-2691e77a7564) ⚡ |
 | The KPM Group | Director of Engineering | Director | Seymour, CT, USA | $180K–$200K | 3d | [Apply](https://thekpmgroup.com/other-openings/#!/3072518a-8dfe-4b0e-99d3-0a04fcf9f58c/detail) |
+| Pennsylvania State University | Senior Director of Development, College of Engineering | Sr. Director | Penn State University Park |  | 4d | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Senior-Director-of-Development--College-of-Engineering_REQ_0000084812-1) |
 | GD Information Technology, Inc. | VP, Defense Technology Growth | VP | Merrifield, Virginia | $260K–$345K | 4d | [Apply](https://us.trabajo.org/job-2283-9605a0e571b29aa9a750781c284cd6ce) |
 | Sierra Nevada Corporation | Sr Director Engineering | Sr. Director | Plano, TX +1 |  | 4d | [Apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Plano-TX/Sr-Director-Engineering_R0031609) |
 | Employbridge | Vice President, Product and Engineering | VP | Remote |  | 4d | [Apply](https://jobgether.com/offer/6b2b870b29a150d7359b5e41-vice-president-product-and-engineering) |
@@ -2265,7 +2266,6 @@ _652 older roles in this section are in data/roles.json on the `data` branch._
 | Exodigo | Director of Engineering | Director | Remote, USA | $200K–$280K | 10d | [Apply](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) [alt](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-8C.40E?coref=1.11.pEC_3E14) |
 | Fiserv ⭐ | Director Information Technology I | Director | Alpharetta, Georgia +1 |  | 10d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Director-Information-Technology-I_R-10409038) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409038EXTERNALENUS) |
 | Plymouth Rock Assurance | Director, Technology Experience and Service Management | Director | Woodbridge, NJ, USA | $165K–$220K | 10d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243931206&c=2200539&d=External&rb=INDEED&idUnique=5001243931206) |
-| Bank of America ⭐ | Vice President; Software Engineer | VP | Charlotte |  | 10d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Vice-President--Software-Engineer_26046376) |
 
 _1686 older roles in this section are in data/roles.json on the `data` branch._
 
@@ -2536,6 +2536,7 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hilton ⭐ | 🔒 Director of Engineering - Hilton McLean | Director | McLean, VA, United States |  | 48d | Closed |
 | CVS Health ⭐ | 🔒 Executive Director, Software Engineering | ED | CA - Work from home · Remote |  | 12d | Closed |
 | Amazon Web Services | 🔒 Director, Software Development, Builder Operations, Amazon SW Builder Experience | Director | Herndon, VA, USA | $264K–$350K | 31d | Closed |
 | Aon | 🔒 Senior Director, Enterprise Architecture | Sr. Director | Bloomington, MN, USA | $175K–$200K | 31d | Closed |
@@ -2835,7 +2836,6 @@ _240 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Head of Data & AI | Head | US · Remote |  | 12d | Closed |
 | Jobgether | 🔒 Director, Data & Analytics | Director | US · Remote | $185K–$220K | 12d | Closed |
 | Jobgether | 🔒 Director, Site Reliability Engineering | Director | US · Remote | $220K–$240K | 12d | Closed |
-| Actian Corporation | 🔒 Director of Platform Engineering [gn] Data Intelligence Platform | Director | US-Remote |  | 47d | Closed [alt](https://jobs.lever.co/actian/4e180b28-4497-4530-928a-43992a6a5cb4?lever-source=Indeed) |
 
 </details>
 

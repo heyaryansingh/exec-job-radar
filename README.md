@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,205 open roles** at **2,470 companies** · **19 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 06:01 PM ET
+**7,205 open roles** at **2,470 companies** · **19 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 06:52 PM ET
 
 By level: Director 3901 · VP 1228 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
@@ -56,10 +56,10 @@ By level: Director 3901 · VP 1228 · Sr. Director 976 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 0d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
+| Elite Equipment Rental | 🆕 Director, Technology Operations & Business Systems | Director | Fort Worth, TX, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=0e376fe21f6af22f) |
 | Fidelity Investments | 🆕 VP, Autonomous Operations | VP | Durham, NC, USA |  | 0d | [Apply](https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/) |
 | HDR | 🆕 North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 0d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
-| Elite Equipment Rental | 🆕 Director, Technology Operations & Business Systems | Director | Fort Worth, TX, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=0e376fe21f6af22f) |
+| AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 0d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
 | WEX Inc. | 🆕 Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 0d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
 | Bank of America ATM | 🆕 Vice President, Technology Manager | VP | Pennington, New Jersey |  | 2d | [Apply](https://jooble.org/jdp/-271880078600851947) |
 | Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 2d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
@@ -1053,8 +1053,8 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Fidelity Investments | 🆕 VP, Autonomous Operations | VP | Durham, NC, USA |  | 0d | [Apply](https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/) |
 | Elite Equipment Rental | 🆕 Director, Technology Operations & Business Systems | Director | Fort Worth, TX, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=0e376fe21f6af22f) |
+| Fidelity Investments | 🆕 VP, Autonomous Operations | VP | Durham, NC, USA |  | 0d | [Apply](https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/) |
 | S&P Global ⭐ | Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Marvell ⭐ | Director Test Hardware Production Engineering | Director | Hsinchu City |  | 2d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | FINANCIAL INFO SVCS AGENCY | Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 2d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
@@ -2038,8 +2038,8 @@ _659 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 0d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
 | HDR | 🆕 North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 0d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
+| AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 0d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
 | WEX Inc. | 🆕 Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 0d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
 | Isuzu North America Corporation | the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
 | ISUZU | the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,202 open roles** at **2,468 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 03:59 PM ET
+**7,201 open roles** at **2,468 companies** · **16 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 04:18 PM ET
 
-By level: Director 3900 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
+By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,9 +45,9 @@ By level: Director 3900 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (909)](#transformation-delivery)
-- [🛠️ Engineering & Software (1944)](#engineering-software)
+- [🛠️ Engineering & Software (1943)](#engineering-software)
 - [📌 Other Senior Roles (491)](#other-senior-roles)
-- [🔒 Recently closed (1195)](#recently-closed)
+- [🔒 Recently closed (1196)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -2142,7 +2142,6 @@ _659 older roles in this section are in data/roles.json on the `data` branch._
 | Michael Baker International | Director, MEP Engineering - Washington | Director | WA, United States | $200K–$275K | 5d | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310338) |
 | Michael Baker International | Director, Civil Engineering - California | Director | CA, United States | $210K–$290K | 5d | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310339) |
 | Michael Baker International | Director, Engineering - Connecticut | Director | CT, United States | $160K–$220K | 5d | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310340) |
-| Jobgether | Technical Director, Exchange Traded Funds | Director | Ohio · Remote | $142K–$249K | 5d | [Apply](https://jobs.lever.co/jobgether/ea1a55fa-3825-4e49-a88f-aaead64d1748) ⚡ |
 | FA Eqto Saasfaprod1 | Director Engineering (Wastewater) | Director | Chattanooga, TN, United States |  | 5d | [Apply](https://fa-eqto-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/260890) |
 | St. David's HealthCare | Associate IT Director | Director | Austin, TX, USA |  | 5d | [Apply](https://careers.hcahealthcare.com/en/jobs/18597204-associate-it-director?tm_job=1-INFOR-5251467&tm_event=view&tm_company=2537) |
 | Nebula Technologies Inc. | Director of Process Engineering, PVD | Director | Carlsbad, CA, USA | $180K–$250K | 5d | [Apply](https://apply.appone.com:443/job/6b29d7372a37b1734340f954?utm_source=INDEED) |
@@ -2285,8 +2284,9 @@ _659 older roles in this section are in data/roles.json on the `data` branch._
 | Citadel Aviation | Director of Engineering – VIP Cabin Programs | Director | Savannah, GA, USA |  | 10d | [Apply](https://ats.rippling.com/citadel-aviation/jobs/c57c4f6d-b4e1-4e89-9687-45da1590ac46?jobSite=Indeed) |
 | DÔEN | VP of Technology | VP | Van Nuys, CA, USA | $285K–$315K | 10d | [Apply](https://ats.rippling.com/shopdoen/jobs/ecd41490-4bad-4ee6-8cfc-b4d2746f947c?jobSite=Indeed) |
 | Rose Capital Ventures | Director of Technology Risk | Director | Financial District, CA, USA | $190K–$235K | 10d | [Apply](https://www.indeed.com/viewjob?jk=cd2da45ee38eaa37) |
+| American Express | Director, Software Engineering - Financial Crimes Technology | Director | Charlotte, NC, United States |  | 10d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017872) |
 
-_1694 older roles in this section are in data/roles.json on the `data` branch._
+_1693 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2555,6 +2555,7 @@ _241 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🔒 Technical Director, Exchange Traded Funds | Director | Ohio · Remote | $142K–$249K | 5d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Vice President - GenAI & Agentic Product Manager | VP | Jersey City, NJ, United States |  | 9d | Closed |
 | Hilton ⭐ | 🔒 Director of Engineering - Hilton McLean | Director | McLean, VA, United States |  | 48d | Closed |
 | CVS Health ⭐ | 🔒 Executive Director, Software Engineering | ED | CA - Work from home · Remote |  | 12d | Closed |
@@ -2854,7 +2855,6 @@ _241 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Vice President, Enterprise Data and Financial Operations | VP | US · Remote |  | 12d | Closed |
 | Jobgether | 🔒 Director, Data & AI Product Management | Director | US · Remote |  | 12d | Closed |
 | Jobgether | 🔒 Head of Data & AI | Head | US · Remote |  | 12d | Closed |
-| Jobgether | 🔒 Director, Data & Analytics | Director | US · Remote | $185K–$220K | 12d | Closed |
 
 </details>
 

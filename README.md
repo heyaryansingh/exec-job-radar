@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,181 open roles** at **2,456 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 05:20 AM ET
+**7,183 open roles** at **2,456 companies** · **6 new in the last 24 hours** · 12,261 company career sites watched · updated hourly · last update Dec 27, 2026 06:20 AM ET
 
-By level: Director 3894 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 171 · ED 151 · MD 73
+By level: Director 3895 · VP 1223 · Sr. Director 972 · Head 505 · C-level 191 · EVP/SVP 172 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -41,11 +41,11 @@ By level: Director 3894 · VP 1223 · Sr. Director 972 · Head 505 · C-level 19
 - [👑 Executive Technology Leadership (197)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
 - [🧠 Data & AI (1739)](#data-ai)
-- [🚦 Reliability & Operations (510)](#reliability-operations)
+- [🚦 Reliability & Operations (511)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (904)](#transformation-delivery)
-- [🛠️ Engineering & Software (1938)](#engineering-software)
+- [🛠️ Engineering & Software (1939)](#engineering-software)
 - [📌 Other Senior Roles (490)](#other-senior-roles)
 - [🔒 Recently closed (1195)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
@@ -1081,6 +1081,7 @@ _1489 older roles in this section are in data/roles.json on the `data` branch._
 | Georgia-Pacific | Director, IT Operations | Director | Atlanta, GA, USA |  | 8d | [Apply](https://ars2.equest.com/?response_id=06ee3d0a54323b84a5aa95a1cc8b85fd) |
 | Georgia-Pacific | Director, IT Reliability Engineering | Director | Atlanta, GA, USA |  | 8d | [Apply](https://ars2.equest.com/?response_id=4fe64b438ec321ef0afcae91f6efd427) |
 | Information Technology Senior Management Forum | Staff Engineer (Director IC) - Site Reliability Engineering | Director | McLean, VA, USA | $245K–$335K | 8d | [Apply](https://jobs.itsmfleaders.org/job/zm7krn/staff-engineer-(director-ic)-site-reliability-engineering/mclean/va) |
+| Altera | Director, Cloud Operations | Director | San Jose, California, United States | $187K–$299K | 9d | [Apply](https://altera.wd1.myworkdayjobs.com/Altera/job/San-Jose-California-United-States/Director--Cloud-Operations_R03575) |
 | Blue Cross and Blue Shield of North Carolina | VP, Operations & Technology | VP | Hybrid Flex - Durham |  | 9d | [Apply](https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC/job/Hybrid-Flex---Durham/VP--Business-Operations---Technology-CuraCor-Group_RQ0019963) |
 | Regeneron | VP Digital Strategy Engagement & Operations | VP | SLEEPY HOLLOW |  | 9d | [Apply](https://regeneron.wd1.myworkdayjobs.com/Careers/job/SLEEPY-HOLLOW/VP-Digital-Strategy-Engagement---Operations_R53971) |
 | Citi ⭐ | Global Procure to Pay Systems Operations Lead -Senior Vice President | EVP/SVP | Tampa Florida United States |  | 9d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Global-Procure-to-Pay-Systems-Operations-Lead--Senior-Vice-President_261016271) |
@@ -1280,9 +1281,8 @@ _1489 older roles in this section are in data/roles.json on the `data` branch._
 | Messer | Southwest Director, Area Production | Director | McGregor, TX, USA |  | 26d | [Apply](https://recruiting.ultipro.com/MES1005MESR/JobBoard/fa3fc0aa-75f1-4eac-9152-b4e8b8cbe849/OpportunityDetail?opportunityId=cf0c48fb-17e9-461d-a562-a642d2ed0c6b&postingId=db377246-8cc4-446a-b61b-820b25ebfaba) |
 | CVS Health (Phenom) ⭐ | Lead Director, Broker Operations Transformation | Director | 1021 Reams Fleming Boulevard, Franklin, Te |  | 26d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1094532EXTERNALENUS) |
 | Meta | Production Engineering Director, Network | Director | Menlo Park, CA, USA | $271K–$347K | 26d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005ZzdUAE&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1207919841899804%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D12fdfe61-eda4-11f1-8233-7b29eb8fd05b%26rx_job%3Da1KiE0000005ZzdUAE%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261201T220407Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
-| SentriLock | Director of Operations & Engineering | Director | West Chester, OH, USA |  | 26d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693581/Sentrilock-LLC/Director-of-Operations-Engineering?source=Indeed_Feed) |
 
-_260 older roles in this section are in data/roles.json on the `data` branch._
+_261 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2071,6 +2071,7 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | Redwire Space | VP of Redwire Space Engineering (Vice President, Engineering) | VP | Denver, CO, USA | $215K–$275K | 4d | [Apply](https://careers.redwirespace.com/apply/?gnk=job&gni=8a78859ea2397f1201a29a4242a779ee&gns=Indeed+Free) |
 | Sportworks Global LLC | Director of Engineering | Director | Monroe, WA, USA | $175K–$200K | 4d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751991) |
 | TransWest | Senior Director, Technology & IT Solutions | Sr. Director | Seattle, WA, USA | $160K–$210K | 4d | [Apply](https://apply.workable.com/j/C25E3F57EB) |
+| Hkex | Senior Vice President - Post-Trade Systems - Applications – IT | EVP/SVP | HK-TKO 5/F |  | 5d | [Apply](https://hkex.wd3.myworkdayjobs.com/en-US/HKEXCareerPage/job/HK-TKO-5F/Senior-Vice-President---Post-Trade-Systems---Applications---IT_R004476) |
 | Re:Build Manufacturing | VP of Engineering | VP | Kalamazoo, MI +1 · Remote | $180K–$260K | 5d | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4766522005) ⚡ |
 | Copeland | VP Engineering - Industrial | VP | Cudahy, WI, USA |  | 5d | [Apply](https://copeland.wd5.myworkdayjobs.com/en-US/Copeland_External_Careers_Page/job/Cudahy-WI-USA/VP-Engineering---Industrial_JR120293) |
 | Talentmanagementsolution | Director of Engineering (req R56026) | Director | 2 Locations |  | 5d | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareUSA/job/Philadelphia-PA--ProviderSoft/Director-of-Engineering_R56026-1) |
@@ -2265,9 +2266,8 @@ _654 older roles in this section are in data/roles.json on the `data` branch._
 | MERCOR | Head of Fraud Engineering | Head | New York City | $250K–$520K | 10d | [Apply](https://jobs.ashbyhq.com/mercor/76a155d1-bd69-49a0-9928-c42dc8764f2d) ⚡ |
 | Emory University | Director of IT and Enterprise Solutions - Task Force for Global Health | Director | Decatur, GA, USA |  | 10d | [Apply](https://staff-emory.icims.com/jobs/238470/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Exodigo | Director of Engineering | Director | Remote, USA | $200K–$280K | 10d | [Apply](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-0C.60E?coref=1.11.pDC_3E1E) [alt](https://www.comeet.com/jobs/exodigo/89.005/director-of-engineering/61.774-8C.40E?coref=1.11.pEC_3E14) |
-| Fiserv ⭐ | Director Information Technology I | Director | Alpharetta, Georgia +1 |  | 10d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Director-Information-Technology-I_R-10409038) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409038EXTERNALENUS) |
 
-_1688 older roles in this section are in data/roles.json on the `data` branch._
+_1689 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

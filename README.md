@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,201 open roles** at **2,468 companies** · **15 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 05:02 PM ET
+**7,205 open roles** at **2,470 companies** · **19 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 06:01 PM ET
 
-By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
+By level: Director 3901 · VP 1228 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 173 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (19)](#new-in-the-last-24-hours)
 - [🤠 Houston area (234)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (559)](#security-risk-technology)
 - [🧠 Data & AI (1740)](#data-ai)
-- [🚦 Reliability & Operations (511)](#reliability-operations)
+- [🚦 Reliability & Operations (513)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (644)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (909)](#transformation-delivery)
-- [🛠️ Engineering & Software (1943)](#engineering-software)
+- [🛠️ Engineering & Software (1945)](#engineering-software)
 - [📌 Other Senior Roles (491)](#other-senior-roles)
-- [🔒 Recently closed (1196)](#recently-closed)
+- [🔒 Recently closed (1195)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,10 @@ By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 0d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
+| Fidelity Investments | 🆕 VP, Autonomous Operations | VP | Durham, NC, USA |  | 0d | [Apply](https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/) |
+| HDR | 🆕 North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 0d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
+| Elite Equipment Rental | 🆕 Director, Technology Operations & Business Systems | Director | Fort Worth, TX, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=0e376fe21f6af22f) |
 | WEX Inc. | 🆕 Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 0d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
 | Bank of America ATM | 🆕 Vice President, Technology Manager | VP | Pennington, New Jersey |  | 2d | [Apply](https://jooble.org/jdp/-271880078600851947) |
 | Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 2d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
@@ -1049,6 +1053,8 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fidelity Investments | 🆕 VP, Autonomous Operations | VP | Durham, NC, USA |  | 0d | [Apply](https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/) |
+| Elite Equipment Rental | 🆕 Director, Technology Operations & Business Systems | Director | Fort Worth, TX, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=0e376fe21f6af22f) |
 | S&P Global ⭐ | Head of Index Operations & Transformation | Head | New York, NY | $177K–$310K | 1d | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Index-Operations---Transformation_333748-1) |
 | Marvell ⭐ | Director Test Hardware Production Engineering | Director | Hsinchu City |  | 2d | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hsinchu-City/Director-Test-Hardware-Production-Engineering_2605744) |
 | FINANCIAL INFO SVCS AGENCY | Assistant Executive Director - Operations Support (Financial Systems) | ED | Manhattan, NY, USA | $170K–$204K | 2d | [Apply](https://cityjobs.nyc.gov/job/assistant-executive-director-operations-support-financial-systems-in-manhattan-jid-50683) |
@@ -1297,10 +1303,8 @@ _1490 older roles in this section are in data/roles.json on the `data` branch._
 | Paul Hastings LLP | Director, Finance and Operations Systems | Director | 3 Locations |  | 26d | [Apply](https://paulhastings.wd1.myworkdayjobs.com/en-US/PH-Staff/job/New-York/Director--Finance-and-Operations-Systems_R4628) |
 | Hkex | Vice President, Cloud Operations | VP | HK-DTH 9/F |  | 26d | [Apply](https://hkex.wd3.myworkdayjobs.com/en-US/HKEXCareerPage/job/HK-DTH-9F/Vice-President--Cloud-Operations_R004615) |
 | Messer | Southwest Director, Area Production | Director | McGregor, TX, USA |  | 26d | [Apply](https://recruiting.ultipro.com/MES1005MESR/JobBoard/fa3fc0aa-75f1-4eac-9152-b4e8b8cbe849/OpportunityDetail?opportunityId=cf0c48fb-17e9-461d-a562-a642d2ed0c6b&postingId=db377246-8cc4-446a-b61b-820b25ebfaba) |
-| CVS Health (Phenom) ⭐ | Lead Director, Broker Operations Transformation | Director | 1021 Reams Fleming Boulevard, Franklin, Te |  | 26d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1094532EXTERNALENUS) |
-| Meta | Production Engineering Director, Network | Director | Menlo Park, CA, USA | $271K–$347K | 26d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000005ZzdUAE&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1207919841899804%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D12fdfe61-eda4-11f1-8233-7b29eb8fd05b%26rx_job%3Da1KiE0000005ZzdUAE%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261201T220407Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 
-_261 older roles in this section are in data/roles.json on the `data` branch._
+_263 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2034,6 +2038,8 @@ _659 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 0d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
+| HDR | 🆕 North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 0d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | WEX Inc. | 🆕 Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 0d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
 | Isuzu North America Corporation | the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/182E6A5132E016130EED8330AF913870/jobs/309718?source=Indeed) |
 | ISUZU | the Executive Director, Information Technology | ED | Piedmont, SC, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/F0C262EE53966C5DB93987B5993685E6/jobs/309718) |
@@ -2282,10 +2288,8 @@ _659 older roles in this section are in data/roles.json on the `data` branch._
 | Best Veterinary Solutions, Inc. | Director of Information Technology | Director | Ellsworth, IA, USA |  | 10d | [Apply](https://www.indeed.com/viewjob?jk=134b20030c65c789) [alt](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742985) |
 | Citadel Aviation | Director of Engineering – VIP Cabin Programs | Director | Savannah, GA, USA |  | 10d | [Apply](https://ats.rippling.com/citadel-aviation/jobs/c57c4f6d-b4e1-4e89-9687-45da1590ac46?jobSite=Indeed) |
 | DÔEN | VP of Technology | VP | Van Nuys, CA, USA | $285K–$315K | 10d | [Apply](https://ats.rippling.com/shopdoen/jobs/ecd41490-4bad-4ee6-8cfc-b4d2746f947c?jobSite=Indeed) |
-| Rose Capital Ventures | Director of Technology Risk | Director | Financial District, CA, USA | $190K–$235K | 10d | [Apply](https://www.indeed.com/viewjob?jk=cd2da45ee38eaa37) |
-| American Express | Director, Software Engineering - Financial Crimes Technology | Director | Charlotte, NC, United States |  | 10d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017872) |
 
-_1693 older roles in this section are in data/roles.json on the `data` branch._
+_1695 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

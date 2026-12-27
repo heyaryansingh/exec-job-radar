@@ -1505,7 +1505,11 @@
    "site": "ExternalCareers"
   },
   "Highspot": null,
-  "Avalara": null,
+  "Avalara": {
+   "ats": "workday",
+   "host": "avalara.wd1.myworkdayjobs.com",
+   "site": "avalara_careers"
+  },
   "Workday Inc": {
    "duplicate_of": "workday||workday.wd5.myworkdayjobs.com|workday"
   },
@@ -3345,7 +3349,9 @@
    "host": "ejwl.fa.us2.oraclecloud.com",
    "site": "CX"
   },
-  "Walt Disney Company": null,
+  "Walt Disney Company": {
+   "duplicate_of": "workday||disney.wd5.myworkdayjobs.com|disneycareer"
+  },
   "Royal Caribbean": null,
   "MITRE": null,
   "U.S. Digital Service": {

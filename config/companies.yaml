@@ -734,3 +734,4 @@
 - {name: "Palo Alto Networks", ats: "workday", host: "paloaltonetworks.wd5.myworkdayjobs.com", site: "panwexternalcareers", tier: 1, sector: "security"}
 - {name: "Check Point", ats: "smartrecruiters", slug: "CheckPointSoftwareTechnologies2", tier: 2, sector: "security"}
 - {name: "Gartner", ats: "workday", host: "gartner.wd5.myworkdayjobs.com", site: "EXT", tier: 1, sector: "consulting"}
+- {name: "Avalara", ats: "workday", host: "avalara.wd1.myworkdayjobs.com", site: "avalara_careers", tier: 3, sector: "tech"}

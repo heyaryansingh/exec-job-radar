@@ -1,10 +1,13 @@
 # 🤠 Senior technology roles in the Houston area
 
-234 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+237 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| North Highland | 🆕 Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 3d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
+| Honeywell Technologies | 🆕 Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 1d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |
+| Computationaldesign | 🆕 Regional Design Technology Director | Director | Houston, Texas | $190K–$240K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5760134818/e/) |
+| Foundever® | 🆕 Global IT Tower Director | Director | Houston, Texas | $150K–$210K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5753752696/e/) |
+| North Highland | Director, Technology Transformation Growth — Oil | Director | Houston, Texas | $155K–$200K | 3d | [Apply](https://us.trabajo.org/job-2283-6c21c80a8271cae08a7668b8eb7223a8) |
 | Metoxinternationalinc | VP, Superconducting Technology | VP | Houston, Texas |  | 4d | [Apply](https://us.trabajo.org/job-2283-95b5be5e9326b5e192e7916753fa533c) |
 | Raytheon | Technology Director, Advanced Defense Systems | Director | Houston, Texas |  | 4d | [Apply](https://us.trabajo.org/job-2283-bf1013434cdf2bd42d08e5d877960167) |
 | EY | Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 4d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |

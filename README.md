@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,245 open roles** at **2,483 companies** · **46 new in the last 24 hours** · 12,267 company career sites watched · updated hourly · last update Dec 28, 2026 01:22 PM ET
+**7,247 open roles** at **2,483 companies** · **50 new in the last 24 hours** · 12,269 company career sites watched · updated hourly · last update Dec 28, 2026 02:11 PM ET
 
-By level: Director 3926 · VP 1234 · Sr. Director 982 · Head 505 · C-level 200 · EVP/SVP 172 · ED 152 · MD 73
+By level: Director 3924 · VP 1235 · Sr. Director 985 · Head 505 · C-level 200 · EVP/SVP 172 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (46)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (50)](#new-in-the-last-24-hours)
 - [🤠 Houston area (238)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (561)](#security-risk-technology)
-- [🧠 Data & AI (1753)](#data-ai)
+- [🧠 Data & AI (1756)](#data-ai)
 - [🚦 Reliability & Operations (517)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (645)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (910)](#transformation-delivery)
-- [🛠️ Engineering & Software (1956)](#engineering-software)
+- [🛠️ Engineering & Software (1955)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1108)](#recently-closed)
+- [🔒 Recently closed (1103)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,15 +56,19 @@ By level: Director 3926 · VP 1234 · Sr. Director 982 · Head 505 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Entrata | 🆕 Director of Engineering, Payments | Director | Lehi, Utah | $175K–$286K | 0d | [Apply](https://jobs.lever.co/entrata/6c73febf-f93b-40b4-b147-51f84120f107) ⚡ |
-| Webull Financial | 🆕 Director of Crypto Infrastructure Engineering | Director | New York, NY, USA | $200K–$280K | 0d | [Apply](https://ats.rippling.com/webull/jobs/fce7c862-4339-4639-a504-291707c642fc?jobSite=Indeed) |
+| UnitedHealth Group ⭐ | 🆕 Senior Director, AI/ML Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $203K–$348K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-ai-ml-engineering-remote/34088/105170608176) |
+| UnitedHealth Group ⭐ | 🆕 🔁 Senior Director Software Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-software-engineering-remote/34088/105170607904) |
+| MUFG | 🆕 Data Engineering & AI Solutions Lead, Vice President | VP | Jersey City, NJ | $150K–$205K | 0d | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Jersey-City-NJ/Data-Engineering---AI-Solutions-Lead--Vice-President_10080829-WD) |
+| Visa | 🆕 Sr. Director (Java/Python, Cloud Platform Engineering, Reliability, GenAI - 18+ years ' experience) | Sr. Director | IN - Bengaluru, India |  | 0d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W) |
 | Optum | 🆕 Senior Director Software Engineering - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381850&lang=en) |
 | The Redicool Company | 🆕 Director of Engineering | Director | Remote, USA | $152K–$203K | 0d | [Apply](https://www.indeed.com/viewjob?jk=2598dd27bee4e279) |
-| CVS Health (Phenom) ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home, Providence, Rhode Island,Uni |  | 0d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1122708EXTERNALENUS) |
-| Fiserv ⭐ | 🆕 🔁 Director, Software Engineering | Director | Berkeley Heights, New Jersey |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Senior-Engineering-Manager_R-10403185-1) |
+| Webull Financial | 🆕 Director of Crypto Infrastructure Engineering | Director | New York, NY, USA | $200K–$280K | 0d | [Apply](https://ats.rippling.com/webull/jobs/fce7c862-4339-4639-a504-291707c642fc?jobSite=Indeed) |
+| Entrata | 🆕 Director of Engineering, Payments | Director | Lehi, Utah | $175K–$286K | 0d | [Apply](https://jobs.lever.co/entrata/6c73febf-f93b-40b4-b147-51f84120f107) ⚡ |
 | Restaurant365 | 🆕 Senior Director, US Engineering | Sr. Director | Irvine, CA, Austin, TX, San Francisco Bay  | $250K–$300K | 0d | [Apply](https://jobs.lever.co/restaurant365/1bd333da-8e2f-4cfb-a98b-6db3ca302eb7) ⚡ |
-| Novartis ⭐ | 🆕 Head of Production, Indianapolis (Director level) | Head | Indianapolis |  | 0d | [Apply](https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Indianapolis/Head-of-Production--Indianapolis--Director-level-_REQ-10095365-1) |
+| CVS Health (Phenom) ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home, Providence, Rhode Island,Uni |  | 0d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1122708EXTERNALENUS) |
 | Trinzic | 🆕 Digital Transformation Director | Director | Houston, Texas, United States of America |  | 0d | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002563EXTERNALENUS) |
+| Fiserv ⭐ | 🆕 🔁 Director, Software Engineering | Director | Berkeley Heights, New Jersey |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Senior-Engineering-Manager_R-10403185-1) |
+| Novartis ⭐ | 🆕 Head of Production, Indianapolis (Director level) | Head | Indianapolis |  | 0d | [Apply](https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Indianapolis/Head-of-Production--Indianapolis--Director-level-_REQ-10095365-1) |
 | Flagship Pioneering, Inc. | 🆕 Director, Data and Technology | Director | Somerville, MA USA | $192K–$253K | 0d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8998867002?gh_jid=8998867002) ⚡ |
 | Hilton ⭐ | 🆕 Director of Security - Hilton Hawaiian Village Waikiki Beach Resort | Director | Honolulu, HI, United States |  | 0d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236182) |
 | Marriott International ⭐ | 🆕 Senior Director, Digital Strategy | Sr. Director | Bethesda, MD, United States |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160105) |
@@ -828,6 +832,9 @@ _311 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| UnitedHealth Group ⭐ | 🆕 Senior Director, AI/ML Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $203K–$348K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-ai-ml-engineering-remote/34088/105170608176) |
+| MUFG | 🆕 Data Engineering & AI Solutions Lead, Vice President | VP | Jersey City, NJ | $150K–$205K | 0d | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Jersey-City-NJ/Data-Engineering---AI-Solutions-Lead--Vice-President_10080829-WD) |
+| Visa | 🆕 Sr. Director (Java/Python, Cloud Platform Engineering, Reliability, GenAI - 18+ years ' experience) | Sr. Director | IN - Bengaluru, India |  | 0d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W) |
 | Flagship Pioneering, Inc. | 🆕 Director, Data and Technology | Director | Somerville, MA USA | $192K–$253K | 0d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8998867002?gh_jid=8998867002) ⚡ |
 | CBH | 🆕 Director, Enterprise Apps and Data Management | Director | Remote - United States +2 | $240K–$275K | 0d | [Apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Remote---United-States/Director--Enterprise-Apps-and-Data-Management_JR101527-1) |
 | Telus Digital | 🆕 Vice President, Engineering - Digital CX AI | VP | Charlottesville, VA +3 · Remote | $246K–$416K | 0d | [Apply](https://jobs.ashbyhq.com/telus-digital/b2af00bc-b706-40d7-b804-afb6e5d9dbe2) ⚡ |
@@ -1075,11 +1082,8 @@ _311 older roles in this section are in data/roles.json on the `data` branch._
 | U.S. Bank | Senior Director, Gateway Consolidation & AI/Automation Delivery | Sr. Director | 2 Locations |  | 11d | [Apply](https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Atlanta-GA/Senior-Director--Gateway-Consolidation---AI-Automation-Delivery_2026-0038703-1) |
 | City of New York | Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017504926) | Director | East Elmhurst, NY, us |  | 11d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504926-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
 | CrowdStrike ⭐ | Sr. Director, Technical Program Management - AI Systems (Remote) | Sr. Director | USA - Remote | $210K–$310K | 11d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Director--Technical-Program-Management---AI-Systems--Remote-_R31341) |
-| Citi (jobs.citi.com) ⭐ | AI and DevOps Platform Support Lead - Vice President | VP | Pune, MH, IN |  | 11d | [Apply](https://jobs.citi.com/job/pune/ai-and-devops-platform-support-lead-vice-president/287/104712471008) |
-| Citi (jobs.citi.com) ⭐ | AI and DevOps Site Reliability Engineer - Vice President | VP | Pune, MH, IN |  | 11d | [Apply](https://jobs.citi.com/job/pune/ai-and-devops-site-reliability-engineer-vice-president/287/104712471040) |
-| Citi (jobs.citi.com) ⭐ | Generative AI and DevOps Platform Lead - Senior Vice President | EVP/SVP | Pune, MH, IN |  | 11d | [Apply](https://jobs.citi.com/job/pune/generative-ai-and-devops-platform-lead-senior-vice-president/287/104712471200) |
 
-_1503 older roles in this section are in data/roles.json on the `data` branch._
+_1506 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2072,11 +2076,12 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Entrata | 🆕 Director of Engineering, Payments | Director | Lehi, Utah | $175K–$286K | 0d | [Apply](https://jobs.lever.co/entrata/6c73febf-f93b-40b4-b147-51f84120f107) ⚡ |
+| UnitedHealth Group ⭐ | 🆕 🔁 Senior Director Software Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-software-engineering-remote/34088/105170607904) |
 | Optum | 🆕 Senior Director Software Engineering - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381850&lang=en) |
 | The Redicool Company | 🆕 Director of Engineering | Director | Remote, USA | $152K–$203K | 0d | [Apply](https://www.indeed.com/viewjob?jk=2598dd27bee4e279) |
-| Fiserv ⭐ | 🆕 🔁 Director, Software Engineering | Director | Berkeley Heights, New Jersey |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Senior-Engineering-Manager_R-10403185-1) |
+| Entrata | 🆕 Director of Engineering, Payments | Director | Lehi, Utah | $175K–$286K | 0d | [Apply](https://jobs.lever.co/entrata/6c73febf-f93b-40b4-b147-51f84120f107) ⚡ |
 | Restaurant365 | 🆕 Senior Director, US Engineering | Sr. Director | Irvine, CA, Austin, TX, San Francisco Bay  | $250K–$300K | 0d | [Apply](https://jobs.lever.co/restaurant365/1bd333da-8e2f-4cfb-a98b-6db3ca302eb7) ⚡ |
+| Fiserv ⭐ | 🆕 🔁 Director, Software Engineering | Director | Berkeley Heights, New Jersey |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Senior-Engineering-Manager_R-10403185-1) |
 | Johnson Controls | 🆕 Director of Water Cooled Centrifugal Chiller Engineering | Director | New Freedom-Pennsylvania-United States of  |  | 0d | [Apply](https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Director-of-Water-Cooled-Centrifugal-Chiller-Engineering_WD30288944) |
 | EmpiRx Health | 🆕 Director, Quality Engineering and Automation | Director | Remote |  | 0d | [Apply](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9) ⚡ [alt](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9?utm_source=p1n2njddzD) |
 | Any Lab Test Now | 🆕 Vice President of Information Technology | VP | Atlanta, GA, USA | $150K–$200K | 0d | [Apply](https://anylabtestnow-corporate.careerplug.com/j/038nd6j) |
@@ -2262,7 +2267,6 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 | Obsidian Entertainment | IT Director | Director | Irvine, CA, USA | $200K–$260K | 9d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
 | Synapse ITS | Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 9d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
 | Fluke Health Solutions | Senior Director, Information Technology | Sr. Director | Glenwood, IL, USA · Remote | $136K–$253K | 9d | [Apply](https://fortive.eightfold.ai/careers/job/893399301306?domain=fortive.com) |
-| American Express | Director, Software Engineering - Financial Crimes | Director | Chennai, TN, India |  | 9d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017874) |
 | Vecna Robotics | VP of Software Engineering | VP | Waltham, MA, USA | $285K–$350K | 9d | [Apply](https://vecnarobotics.com/company/careers/#open-positions?gnk=job&gni=8a78839ea2397fdc01a2571fa88b73e8&gns=Indeed+Free) |
 | Ejta | Senior Director, Information Technology | Sr. Director | United States · Remote |  | 9d | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11611) |
 | Florida Atlantic University | Director of Advancement, College of Engineering & Computer Science | Director | Boca Raton |  | 10d | [Apply](https://fau.wd1.myworkdayjobs.com/en-US/FAU/job/Boca-Raton/Director-of-Advancement--College-of-Engineering---Computer-Science_REQ23293) |
@@ -2323,7 +2327,7 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 | The Hartford | Director, Technical Product Owner | Director | Charlotte, NC +3 | $137K–$205K | 11d | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Charlotte-NC/Director--Technical-Product-Owner_R2628168) |
 | Happer Harrison | Vice President Engineering | VP | Virginia | $400K–$624K | 11d | [Apply](https://www.harperharrison.com/jobs/336216-Vice-President-Engineering/) |
 
-_1706 older roles in this section are in data/roles.json on the `data` branch._
+_1705 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2592,6 +2596,8 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Marriott International ⭐ | 🔒 Assistant Director of Engineering | Director | Detroit, MI, United States |  | 35d | Closed |
+| American Express | 🔒 Director, Software Engineering - Financial Crimes | Director | Chennai, TN, India |  | 9d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Data Scientist Lead - Business Banking Lending - Vice President | VP | Columbus, OH, United States |  | 59d | Closed |
 | Develop Health | 🔒 Head of Engineering | Head | San Francisco Bay Area · Remote | $250K–$300K | 49d | Closed |
 | Marriott International ⭐ | 🔁 🔒 Director of Engineering | Director | Denver, CO, United States |  | 5d | Closed |
@@ -2890,8 +2896,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Gravie | 🔒 Director, Claims Platform Strategy | Director | Remote | $151K–$202K | 38d | Closed |
 | Oracle | 🔒 Senior Director, Core Infrastructure Engineering | Sr. Director | United States | $194K–$414K | 53d | Closed |
 | Oracle | 🔒 Senior Director, Data Center Operations | Sr. Director | Abilene, TX, United States | $170K–$355K | 80d | Closed |
-| Eeho | 🔒 Director, Data Center Infrastructure Delivery | Director | VA, United States |  | 26d | Closed |
-| Oracle | 🔒 Director, Data Center Infrastructure Delivery (opening #2) | Director | VA, United States |  | 26d | Closed |
 
 </details>
 

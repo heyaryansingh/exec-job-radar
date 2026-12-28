@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,220 open roles** at **2,472 companies** · **23 new in the last 24 hours** · 12,264 company career sites watched · updated hourly · last update Dec 28, 2026 07:32 AM ET
+**7,222 open roles** at **2,472 companies** · **25 new in the last 24 hours** · 12,264 company career sites watched · updated hourly · last update Dec 28, 2026 08:33 AM ET
 
-By level: Director 3915 · VP 1227 · Sr. Director 978 · Head 505 · C-level 198 · EVP/SVP 172 · ED 151 · MD 73
+By level: Director 3915 · VP 1229 · Sr. Director 978 · Head 505 · C-level 198 · EVP/SVP 172 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (23)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (25)](#new-in-the-last-24-hours)
 - [🤠 Houston area (234)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (559)](#security-risk-technology)
-- [🧠 Data & AI (1746)](#data-ai)
+- [🧠 Data & AI (1748)](#data-ai)
 - [🚦 Reliability & Operations (515)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (643)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (906)](#transformation-delivery)
 - [🛠️ Engineering & Software (1950)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1112)](#recently-closed)
+- [🔒 Recently closed (1111)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3915 · VP 1227 · Sr. Director 978 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🆕 Personalization Product Manager - Machine Learning Platform - Vice President | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) |
+| JPMorgan Chase ⭐ | 🆕 Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President | VP | Jersey City, NJ, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
 | Visa | 🆕 Director, Cyber Risk Practice India and South Asia | Director | IN - Mumbai, India |  | 0d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Director--Cyber-Risk-Practice-India-and-South-Asia_REF092060W) |
 | Jobgether | 🆕 Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
@@ -799,6 +801,8 @@ _309 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🆕 Personalization Product Manager - Machine Learning Platform - Vice President | VP | New York, NY, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) |
+| JPMorgan Chase ⭐ | 🆕 Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President | VP | Jersey City, NJ, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 0d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
 | Sggovterp | 🆕 Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
 | Sggovterp | 🆕 Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
@@ -1047,10 +1051,8 @@ _309 older roles in this section are in data/roles.json on the `data` branch._
 | Optum | Advisory Services Director - Databricks & Agentic AI Solution Architect - Remote | Director | Eden Prairie, MN, USA | $135K–$231K | 11d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401320&lang=en) |
 | Fitch Group | Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 11d | [Apply](https://careers.fitch.group/job/Chicago-Director%2C-AI-Native-Engineering-IL-60290/1467010533/) |
 | FitchGroup | Director, AI - Native Engineering | Director | Chicago, IL, USA | $180K–$200K | 11d | [Apply](https://careers.hearst.com/jobs/director-ai-native-engineering-chicago-il-51097-jobs--information-technology--) |
-| Astrazeneca | Head of AI for IT | Head | US - Gaithersburg - MD |  | 12d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Head-of-AI-for-IT_R-261565) |
-| Quince | Director of Data Science - Storefront | Director | Palo Alto, California, United States | $291K–$333K | 12d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5238950008) ⚡ |
 
-_1496 older roles in this section are in data/roles.json on the `data` branch._
+_1498 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

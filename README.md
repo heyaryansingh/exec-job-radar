@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,200 open roles** at **2,468 companies** · **9 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 08:33 PM ET
+**7,199 open roles** at **2,468 companies** · **9 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 08:54 PM ET
 
-By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 172 · ED 151 · MD 73
+By level: Director 3899 · VP 1225 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 172 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -41,13 +41,13 @@ By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
 - [🧠 Data & AI (1739)](#data-ai)
-- [🚦 Reliability & Operations (513)](#reliability-operations)
+- [🚦 Reliability & Operations (512)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (643)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (908)](#transformation-delivery)
 - [🛠️ Engineering & Software (1944)](#engineering-software)
 - [📌 Other Senior Roles (491)](#other-senior-roles)
-- [🔒 Recently closed (1112)](#recently-closed)
+- [🔒 Recently closed (1113)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1293,7 +1293,7 @@ _1489 older roles in this section are in data/roles.json on the `data` branch._
 | Hkex | Vice President, Cloud Operations | VP | HK-DTH 9/F |  | 27d | [Apply](https://hkex.wd3.myworkdayjobs.com/en-US/HKEXCareerPage/job/HK-DTH-9F/Vice-President--Cloud-Operations_R004615) |
 | Messer | Southwest Director, Area Production | Director | McGregor, TX, USA |  | 27d | [Apply](https://recruiting.ultipro.com/MES1005MESR/JobBoard/fa3fc0aa-75f1-4eac-9152-b4e8b8cbe849/OpportunityDetail?opportunityId=cf0c48fb-17e9-461d-a562-a642d2ed0c6b&postingId=db377246-8cc4-446a-b61b-820b25ebfaba) |
 
-_263 older roles in this section are in data/roles.json on the `data` branch._
+_262 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2547,6 +2547,7 @@ _241 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| OneMain Financial | 🔒 VP/MD, Technology Business Operations | VP | Baltimore, MD | $240K–$275K | 54d | Closed |
 | Ezee Fiber | 🔒 Director, IT Systems | Director | Houston, TX, USA |  | 31d | Closed |
 | LevelBlue | 🔒 Cyber Technical Director, Testing | Director | USA | $190K–$250K | 32d | Closed |
 | Citi (jobs.citi.com) ⭐ | 🔒 Engineering Group Manager (Infrastructure & Virtualization) - SVP | EVP/SVP | Irving, TX, US |  | 32d | Closed |
@@ -2846,7 +2847,6 @@ _241 older roles in this section are in data/roles.json on the `data` branch._
 | ASAPP | 🔒 Senior Director, FP&A & Finance Engineering | Sr. Director | New York | $240K–$250K | 46d | Closed |
 | BNY ⭐ | 🔒 Senior Director, Information Security Manager (Cyber GRC Frameworks/Policies/Controls) | Sr. Director | New York, NY, United States |  | 66d | Closed |
 | Marriott International ⭐ | 🔒 Director of Security and Safety | Director | Newark, NJ, United States |  | 41d | Closed |
-| Electra | 🔒 Director - Airspace and Airport Integration | Director | Manassas, VA | $199K–$249K | 19d | Closed |
 
 </details>
 

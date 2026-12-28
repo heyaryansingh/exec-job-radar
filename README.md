@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,200 open roles** at **2,468 companies** · **9 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 07:52 PM ET
+**7,200 open roles** at **2,468 companies** · **9 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 08:33 PM ET
 
 By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 172 · ED 151 · MD 73
 
@@ -47,7 +47,7 @@ By level: Director 3899 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 - [🔄 Transformation & Delivery (908)](#transformation-delivery)
 - [🛠️ Engineering & Software (1944)](#engineering-software)
 - [📌 Other Senior Roles (491)](#other-senior-roles)
-- [🔒 Recently closed (1116)](#recently-closed)
+- [🔒 Recently closed (1112)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
 
 <a name="new-in-the-last-24-hours"></a>

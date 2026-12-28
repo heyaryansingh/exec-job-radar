@@ -28,17 +28,17 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,210 open roles** at **2,471 companies** · **19 new in the last 24 hours** · 12,263 company career sites watched · updated hourly · last update Dec 28, 2026 03:53 AM ET
+**7,212 open roles** at **2,471 companies** · **21 new in the last 24 hours** · 12,264 company career sites watched · updated hourly · last update Dec 28, 2026 04:30 AM ET
 
-By level: Director 3909 · VP 1226 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 172 · ED 151 · MD 73
+By level: Director 3910 · VP 1226 · Sr. Director 976 · Head 505 · C-level 198 · EVP/SVP 172 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (19)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (21)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
-- [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
 - [🧠 Data & AI (1743)](#data-ai)
 - [🚦 Reliability & Operations (513)](#reliability-operations)
@@ -46,7 +46,7 @@ By level: Director 3909 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (907)](#transformation-delivery)
 - [🛠️ Engineering & Software (1948)](#engineering-software)
-- [📌 Other Senior Roles (494)](#other-senior-roles)
+- [📌 Other Senior Roles (495)](#other-senior-roles)
 - [🔒 Recently closed (1111)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
@@ -56,6 +56,8 @@ By level: Director 3909 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
+| Jobgether | 🆕 Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 0d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
 | EmpiRx Health | 🆕 Director, Quality Engineering and Automation | Director | Remote |  | 0d | [Apply](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9) ⚡ [alt](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9?utm_source=p1n2njddzD) |
 | Any Lab Test Now | 🆕 Vice President of Information Technology | VP | Atlanta, GA, USA | $150K–$200K | 0d | [Apply](https://anylabtestnow-corporate.careerplug.com/j/038nd6j) |
 | FNBO - First National Bank of Omaha | 🆕 Director, Site Reliability Engineering | Director | Omaha - FN Tower |  | 0d | [Apply](https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Director--Site-Reliability-Engineering_R-20262265) |
@@ -324,6 +326,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
 | Diversified Search Group | 🆕 Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 3d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
 | Agua Caliente Casinos | Chief Information Officer (38210) | C-level | Rancho Mirage, CA, USA |  | 3d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/6D1353D45F206B1C1F44D6CCC28333BA/jobs/464012) |
 | AAFCPAs | Chief Technology | C-level | Boston, Massachusetts |  | 4d | [Apply](https://us.trabajo.org/job-2283-3490d00df90e935edbbb9aee5a116ae0) |
@@ -2296,6 +2299,7 @@ _1698 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 0d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
 | Live Nation | 🆕 LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 0d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |
 | Point Digital Finance, Inc. | Director of Total Rewards and Systems | Director | United States | $237K–$261K | 4d | [Apply](https://point.com/hiring?gh_jid=8990017002) ⚡ |
 | Citi (jobs.citi.com) ⭐ | Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 4d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
@@ -2545,9 +2549,8 @@ _1698 older roles in this section are in data/roles.json on the `data` branch._
 | Capital One ⭐ | Director, Staff Engineer (req R1006447) | Director | McLean, VA +3 | $294K–$335K | 34d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Staff-Engineer_R1006447) |
 | Capital One ⭐ | Director, Staff Engineer (req R1006455) | Director | McLean, VA +4 | $294K–$335K | 34d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Staff-Engineer_R1006455-1) |
 | BlackRock ⭐ | Full Stack Engineer, Vice President - Aladdin Trading | VP | New York, NY |  | 34d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Full-Stack-Engineer--Vice-President---Aladdin-Trading_R267318) |
-| BlackRock ⭐ | Java Back End Engineer, Vice President - Aladdin Trading | VP | New York, NY |  | 34d | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Java-Back-End-Engineer--Vice-President---Aladdin-Trading_R267319) |
 
-_244 older roles in this section are in data/roles.json on the `data` branch._
+_245 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 

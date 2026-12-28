@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,212 open roles** at **2,471 companies** · **21 new in the last 24 hours** · 12,264 company career sites watched · updated hourly · last update Dec 28, 2026 04:30 AM ET
+**7,212 open roles** at **2,471 companies** · **21 new in the last 24 hours** · 12,264 company career sites watched · updated hourly · last update Dec 28, 2026 05:31 AM ET
 
 By level: Director 3910 · VP 1226 · Sr. Director 976 · Head 505 · C-level 198 · EVP/SVP 172 · ED 151 · MD 73
 
@@ -37,17 +37,17 @@ By level: Director 3910 · VP 1226 · Sr. Director 976 · Head 505 · C-level 19
 ## Contents
 
 - [🆕 New in the last 24 hours (21)](#new-in-the-last-24-hours)
-- [🤠 Houston area (233)](#houston-area)
+- [🤠 Houston area (234)](#houston-area)
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
 - [🧠 Data & AI (1743)](#data-ai)
 - [🚦 Reliability & Operations (513)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (643)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
-- [🔄 Transformation & Delivery (907)](#transformation-delivery)
-- [🛠️ Engineering & Software (1948)](#engineering-software)
+- [🔄 Transformation & Delivery (906)](#transformation-delivery)
+- [🛠️ Engineering & Software (1949)](#engineering-software)
 - [📌 Other Senior Roles (495)](#other-senior-roles)
-- [🔒 Recently closed (1111)](#recently-closed)
+- [🔒 Recently closed (1112)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -106,6 +106,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Axiom Space | Director, Program Management | Director | Houston |  | 6d | [Apply](https://axiomspace.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Houston/Director--Program-Management_JR101003) |
 | Primoris Services Corporation | Director of Technical Services - Primoris Energy Services | Director | Pearland, TX |  | 6d | [Apply](https://prim.wd108.myworkdayjobs.com/Primoris/job/Pearland-TX/Director-of-Technical-Services---Primoris-Energy-Services_) |
 | Hewlett Packard Enterprise / HPE | Director, End-to-End Deal Finance Management | Director | Spring, TX, USA | $146K–$353K | 6d | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220637EXTERNALENUS/Director-End-to-End-Deal-Finance-Management?utm_source=indeed&utm_medium=phenom-feeds) |
+| Alcon | Director, General Engineering | Director | Houston, Texas |  | 7d | [Apply](https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Houston-Texas/Director--General-Engineering_R-2026-51464-1) |
 | AMSYS Talent | 🔁 Senior Director - IT Activation Services | Sr. Director | Houston, Texas |  | 7d | [Apply](https://www.ziprecruiter.com/c/amsys-talent/Job/Senior-Director-IT-Activation-Services/-in-Houston,TX?jid=c20d9d5e2514b9d2) |
 | Trans.eu | Hybrid Cloud Services Sale Director (Oil and Gas) | Director | Houston, Texas |  | 7d | [Apply](https://www.talent.com/view?id=642582005639421766) |
 | City of Sugar Land, TX | Assistant Director of Utilities | Director | Sugar Land, TX, USA |  | 7d | [Apply](https://www.governmentjobs.com/careers/sugarlandtx/jobs/5587184/assistant-director-of-utilities) |
@@ -2012,7 +2013,6 @@ _393 older roles in this section are in data/roles.json on the `data` branch._
 | Hcyc | Sr. Director, RA/QA Strategy & Business Integration | Sr. Director | Boston, MA, United States | $231K–$288K | 18d | [Apply](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/103762) |
 | Humana ⭐ | Director - Journey Transformation and Service Design | Director | Remote Nationwide | $150K–$206K | 18d | [Apply](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Director---Journey-Transformation-and-Service-Design_R-434914-1) |
 | Tokio Marine HCC | Director, Digital Transformation and Intelligent Automation | Director | Texas - Houston (Corporate Office) +8 |  | 18d | [Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/Director--Digital-Transformation-and-Intelligent-Automation_2026-608) |
-| Workday ⭐ | Global Director, Digital Value Management | Director | 6 Locations |  | 18d | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-IL-Chicago/Global-Director--Digital-Value-Management_JR-0110134) |
 | Citi (jobs.citi.com) ⭐ | VP- Technology Enabled Portfolio Governance Lead -Investor Services | VP | Pune, MH, IN |  | 18d | [Apply](https://jobs.citi.com/job/pune/vp-technology-enabled-portfolio-governance-lead-investor-services/287/104417265216) |
 | Hanwha Energy USA | Fluidstack JV Development Director – Portfolio & Partner Coordination | Director | Houston, TX, USA | $245K–$270K | 18d | [Apply](https://grnh.se/ivs62k859us) |
 | Qualifacts | Business Transformation Program Director (cross-functional internal program management) | Director | Tampa +1 |  | 19d | [Apply](https://qualifacts.wd5.myworkdayjobs.com/Qualifacts_External_Careers/job/Tampa/Business-Transformation-Program-Director--cross-functional-internal-program-management-_R-102879) |
@@ -2031,8 +2031,9 @@ _393 older roles in this section are in data/roles.json on the `data` branch._
 | Aligned Data Centers | SVP, Technical Transformation | EVP/SVP | DFW01_02 |  | 19d | [Apply](https://aligneddc.wd12.myworkdayjobs.com/aligneddc/job/DFW01_02/SVP--Technical-Transformation_JR101520) |
 | Holiday Inn Club Vacations | Senior Director, Technology Portfolio Management | Sr. Director | Orlando, FL, USA |  | 19d | [Apply](https://recruiting.ultipro.com/ORA1000OLCC/JobBoard/17560d62-b19a-4c09-9909-fe2b9c713df3/OpportunityDetail?opportunityId=22f29762-b524-4ae1-be0e-f61ba3688d4d&postingId=59cc9ca0-c622-44ea-9127-d18880362d8f) |
 | Fidelity ⭐ | Director, Product Managemer - Digital Assets | Director | Boston, MA |  | 19d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--Product-Managemer---Digital-Assets_2138485) |
+| National Basketball Association | Vice President, Enterprise Technology Portfolio & Partnerships | VP | Secaucus, USA | $245K–$280K | 19d | [Apply](https://nba.wd108.myworkdayjobs.com/nbacareers/job/Secaucus-USA/Vice-President--Enterprise-Technology-Portfolio---Partnerships_JR001191) |
 
-_657 older roles in this section are in data/roles.json on the `data` branch._
+_656 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2162,6 +2163,7 @@ _657 older roles in this section are in data/roles.json on the `data` branch._
 | Treasure Coast Hospice | Vice President of Information Technology | VP | Stuart, FL, USA |  | 6d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a2744ee1-31d2-4121-aabe-e53d14e5b4bc&ccId=19000101_000001&jobId=664569&source=IN&lang=en_US) |
 | BlackRock ⭐ | Engineering Team Lead - Aladdin Trader, Director | Director | New York, NY |  | 6d | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/Engineering-Team-Lead---Aladdin-Trader--Director_R267316) |
 | CVS Health ⭐ | Lead Director - Software Development Engineering | Director | 5 Locations |  | 6d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Lead-Director---Software-Development-Engineering_R1130356) |
+| Alcon | Director, General Engineering | Director | Houston, Texas |  | 7d | [Apply](https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Houston-Texas/Director--General-Engineering_R-2026-51464-1) |
 | The Aerospace Corporation | Director - Microelectronics Technology Department | Director | El Segundo, CA |  | 7d | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Director---Microelectronics-Technology-Department_R017552) |
 | AMSYS Talent | 🔁 Senior Director - IT Activation Services | Sr. Director | Houston, Texas |  | 7d | [Apply](https://www.ziprecruiter.com/c/amsys-talent/Job/Senior-Director-IT-Activation-Services/-in-Houston,TX?jid=c20d9d5e2514b9d2) |
 | Maxar | VP, Technology & Innovation, US Government Solutions | VP | Herndon, VA |  | 7d | [Apply](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Herndon-VA/VP--Technology---Innovation--US-Government-Solutions_R25027) |
@@ -2289,9 +2291,8 @@ _657 older roles in this section are in data/roles.json on the `data` branch._
 | Roche | Director, Quality Engineering Validation | Director | Hillsboro | $142K–$263K | 11d | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/Hillsboro/Director--Quality-Engineering-Validation_202612-132658-2) |
 | Super Micro Computer, Inc. | Sr. Director, IT Employee Services | Sr. Director | San Jose, CA, USA | $175K–$205K | 11d | [Apply](https://jobs.supermicro.com/job/San-Jose-Sr_-Director%2C-IT-Employee-Services-Cali/1458876600/) |
 | Hdpc | GBM - Public Dept-New York-Vice President-Software Engineering | VP | New York, NY, United States |  | 11d | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191542) |
-| Woolpert | Ohio Transportation Engineering Sale Director | Director | Cincinnati, OH +3 | $165K–$247K | 11d | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4519168009) ⚡ |
 
-_1698 older roles in this section are in data/roles.json on the `data` branch._
+_1699 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2560,6 +2561,7 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Workday ⭐ | 🔒 Global Director, Digital Value Management | Director | 6 Locations |  | 18d | Closed |
 | City and County of San Francisco | 🔒 Power BI and City Data Project IT Director, MADI (1070-Technology Product Director)–DPH-166752 | Director | San Francisco, CA, us | $171K–$215K | 38d | Closed |
 | American Express | 🔁 🔒 Director-Digital Product Management | Director | New York, NY, United States |  | 10d | Closed |
 | OneMain Financial | 🔒 VP/MD, Technology Business Operations | VP | Baltimore, MD | $240K–$275K | 54d | Closed |
@@ -2859,7 +2861,6 @@ _245 older roles in this section are in data/roles.json on the `data` branch._
 | Steampunk | 🔒 Director of Software Modernization | Director | McLean, VA, USA | $180K–$200K | 36d | Closed |
 | Steampunk | 🔒 Director of Platform Engineering (Cloud and DevOps) | Director | McLean, VA, USA | $180K–$200K | 36d | Closed |
 | Iaxmqy | 🔒 Vice President, Digital | VP | Dallas, TX, United States |  | 19d | Closed |
-| ASAPP | 🔒 Senior Director, FP&A & Finance Engineering | Sr. Director | New York | $240K–$250K | 46d | Closed |
 
 </details>
 

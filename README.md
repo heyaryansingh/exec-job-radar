@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,247 open roles** at **2,483 companies** · **50 new in the last 24 hours** · 12,269 company career sites watched · updated hourly · last update Dec 28, 2026 02:11 PM ET
+**7,246 open roles** at **2,483 companies** · **50 new in the last 24 hours** · 12,269 company career sites watched · updated hourly · last update Dec 28, 2026 02:31 PM ET
 
-By level: Director 3924 · VP 1235 · Sr. Director 985 · Head 505 · C-level 200 · EVP/SVP 172 · ED 152 · MD 73
+By level: Director 3924 · VP 1234 · Sr. Director 985 · Head 505 · C-level 200 · EVP/SVP 172 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -46,8 +46,8 @@ By level: Director 3924 · VP 1235 · Sr. Director 985 · Head 505 · C-level 20
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (910)](#transformation-delivery)
 - [🛠️ Engineering & Software (1955)](#engineering-software)
-- [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1103)](#recently-closed)
+- [📌 Other Senior Roles (495)](#other-senior-roles)
+- [🔒 Recently closed (1099)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,8 +56,8 @@ By level: Director 3924 · VP 1235 · Sr. Director 985 · Head 505 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| UnitedHealth Group ⭐ | 🆕 Senior Director, AI/ML Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $203K–$348K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-ai-ml-engineering-remote/34088/105170608176) |
 | UnitedHealth Group ⭐ | 🆕 🔁 Senior Director Software Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $159K–$273K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-software-engineering-remote/34088/105170607904) |
+| UnitedHealth Group ⭐ | 🆕 Senior Director, AI/ML Engineering - Remote | Sr. Director | Eden Prairie, Minnesota, United States +1 · Remote | $203K–$348K | 0d | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-ai-ml-engineering-remote/34088/105170608176) |
 | MUFG | 🆕 Data Engineering & AI Solutions Lead, Vice President | VP | Jersey City, NJ | $150K–$205K | 0d | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Jersey-City-NJ/Data-Engineering---AI-Solutions-Lead--Vice-President_10080829-WD) |
 | Visa | 🆕 Sr. Director (Java/Python, Cloud Platform Engineering, Reliability, GenAI - 18+ years ' experience) | Sr. Director | IN - Bengaluru, India |  | 0d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W) |
 | Optum | 🆕 Senior Director Software Engineering - Remote | Sr. Director | Eden Prairie, MN, USA | $159K–$273K | 0d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381850&lang=en) |
@@ -2586,7 +2586,7 @@ _1705 older roles in this section are in data/roles.json on the `data` branch._
 | Capital One ⭐ | Director, Staff Engineer (req R1006447) | Director | McLean, VA +3 | $294K–$335K | 34d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Staff-Engineer_R1006447) |
 | Capital One ⭐ | Director, Staff Engineer (req R1006455) | Director | McLean, VA +4 | $294K–$335K | 34d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Staff-Engineer_R1006455-1) |
 
-_246 older roles in this section are in data/roles.json on the `data` branch._
+_245 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2596,6 +2596,7 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| BNY ⭐ | 🔒 Vice President, Full-Stack Engineer (opening #6) | VP | Pittsburgh, PA, United States |  | 35d | Closed |
 | Marriott International ⭐ | 🔒 Assistant Director of Engineering | Director | Detroit, MI, United States |  | 35d | Closed |
 | American Express | 🔒 Director, Software Engineering - Financial Crimes | Director | Chennai, TN, India |  | 9d | Closed |
 | JPMorgan Chase ⭐ | 🔒 Data Scientist Lead - Business Banking Lending - Vice President | VP | Columbus, OH, United States |  | 59d | Closed |
@@ -2895,7 +2896,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Motive | 🔒 Director, Customer Engineering | Director | United States - Remote | $231K–$317K | 48d | Closed |
 | Gravie | 🔒 Director, Claims Platform Strategy | Director | Remote | $151K–$202K | 38d | Closed |
 | Oracle | 🔒 Senior Director, Core Infrastructure Engineering | Sr. Director | United States | $194K–$414K | 53d | Closed |
-| Oracle | 🔒 Senior Director, Data Center Operations | Sr. Director | Abilene, TX, United States | $170K–$355K | 80d | Closed |
 
 </details>
 

@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,199 open roles** at **2,468 companies** · **9 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 09:53 PM ET
+**7,205 open roles** at **2,469 companies** · **15 new in the last 24 hours** · 12,262 company career sites watched · updated hourly · last update Dec 27, 2026 10:52 PM ET
 
-By level: Director 3899 · VP 1225 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 172 · ED 151 · MD 73
+By level: Director 3905 · VP 1225 · Sr. Director 976 · Head 505 · C-level 197 · EVP/SVP 172 · ED 151 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (9)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (15)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (203)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (558)](#security-risk-technology)
-- [🧠 Data & AI (1739)](#data-ai)
+- [🧠 Data & AI (1744)](#data-ai)
 - [🚦 Reliability & Operations (512)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (643)](#cloud-infrastructure)
 - [🏛️ Architecture (201)](#architecture)
 - [🔄 Transformation & Delivery (908)](#transformation-delivery)
-- [🛠️ Engineering & Software (1944)](#engineering-software)
+- [🛠️ Engineering & Software (1945)](#engineering-software)
 - [📌 Other Senior Roles (491)](#other-senior-roles)
 - [🔒 Recently closed (1113)](#recently-closed)
 - Daily digests: [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md) · [12-21](data/daily/2026-12-21.md)
@@ -56,6 +56,12 @@ By level: Director 3899 · VP 1225 · Sr. Director 976 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Engagement & Partnerships) (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Engagement---Partnerships---Contract-_JR-10000055517) |
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Data Strategy) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Data-Strategy---3-year-Contract-_JR-10000055520) |
+| Sggovterp | 🆕 Deputy Director, AI Development (Tech Strategy & Architecture) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--AI-Development--Tech-Strategy---Architecture---3-year-Contract-_JR-10000055514) |
+| 1X | 🆕 Director - Strategic Sourcing and Engineering | Director | San Carlos, CA | $107K–$253K | 0d | [Apply](https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194) ⚡ |
 | Elite Equipment Rental | 🆕 Director, Technology Operations & Business Systems | Director | Fort Worth, TX, USA |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=0e376fe21f6af22f) |
 | Fidelity Investments | 🆕 VP, Autonomous Operations | VP | Durham, NC, USA |  | 1d | [Apply](https://jobs.fidelity.com/en/jobs/2137803/vp-autonomous-operations/) |
 | HDR | 🆕 North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 1d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
@@ -783,6 +789,11 @@ _308 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Engagement & Partnerships) (Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Engagement---Partnerships---Contract-_JR-10000055517) |
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
+| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Data Strategy) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Data-Strategy---3-year-Contract-_JR-10000055520) |
+| Sggovterp | 🆕 Deputy Director, AI Development (Tech Strategy & Architecture) (3-year Contract) | Director | MAS: MAS Building |  | 0d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--AI-Development--Tech-Strategy---Architecture---3-year-Contract-_JR-10000055514) |
 | City of New York | Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics | Director | New York City, NY, us |  | 3d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624296-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
 | City of New York | Director of Data Engineering (req 3743990017624306) | Director | Queens, NY, us |  | 3d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624306-director-of-data-engineering) ⚡ |
 | EY | Director, Enterprise AI Transformation & Alliance Growth | Director | Houston, Texas | $256K–$620K | 4d | [Apply](https://www.jobleads.com/us/job/director-enterprise-ai-transformation-alliance-growth--houston--e108dd32c14eb9b6f6dc63c1c2ff008b0) |
@@ -1028,13 +1039,8 @@ _308 older roles in this section are in data/roles.json on the `data` branch._
 | Astrazeneca | Head of AI for IT | Head | US - Gaithersburg - MD |  | 12d | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Head-of-AI-for-IT_R-261565) |
 | Quince | Director of Data Science - Storefront | Director | Palo Alto, California, United States | $291K–$333K | 12d | [Apply](https://job-boards.greenhouse.io/quince/jobs/5238950008) ⚡ |
 | Mastercard ⭐ | Vice President, Product Management, Data and Analytics | VP | 3 Locations |  | 12d | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Vice-President--Product-Management_R-282392) |
-| Labcorp | Global Sr. Director, AI Native Operations | Sr. Director | 2 Locations |  | 12d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---NC---Durham---10-Moore-Drive/Global-Sr-Director--AI-Native-Operations_2641789-1) |
-| Travelers | Sr Director Intelligent Enterprise Solutions, Data Products, and Geospatial | Sr. Director | GA - Atlanta +3 |  | 12d | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Sr-Director-Intelligent-Enterprise-Solutions--Data-Products--and-Geospatial_R-53934) |
-| Two Six Technologies | Associate Research Director – Artificial Intelligence & Machine Learning | Director | Arlington, Virginia | $170K–$250K | 12d | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6293509004) ⚡ |
-| RIA Advisory | Senior Director, AI Engineering | Sr. Director | Remote, USA |  | 12d | [Apply](https://www.indeed.com/viewjob?jk=3b168ea62db54edf) [alt](https://riaadvisory.com/careers/senior-director-ai-engineering/) |
-| Revolut | Vice President, Head of Data Product | VP | Redwood City, California, United States | $294K–$441K | 12d | [Apply](https://www.revmed.com/careers-list/?gh_jid=8237489003) ⚡ |
 
-_1489 older roles in this section are in data/roles.json on the `data` branch._
+_1494 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -2027,6 +2033,7 @@ _658 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| 1X | 🆕 Director - Strategic Sourcing and Engineering | Director | San Carlos, CA | $107K–$253K | 0d | [Apply](https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194) ⚡ |
 | HDR | 🆕 North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 1d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | AAON | 🆕 VP Engineering | VP | Tulsa, OK |  | 1d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
 | WEX Inc. | 🆕 Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 1d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
@@ -2276,9 +2283,8 @@ _658 older roles in this section are in data/roles.json on the `data` branch._
 | American Chemistry Coun | Senior Director, Information Technology | Sr. Director | Washington, DC, USA | $186K–$223K | 11d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fe95c0ee-352f-4f35-9bab-10a1d951ac6d&ccId=1586553104138789_2931&jobId=677244&source=IN&lang=en_US) |
 | Best Veterinary Solutions, Inc. | Director of Information Technology | Director | Ellsworth, IA, USA |  | 11d | [Apply](https://www.indeed.com/viewjob?jk=134b20030c65c789) [alt](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742985) |
 | Citadel Aviation | Director of Engineering – VIP Cabin Programs | Director | Savannah, GA, USA |  | 11d | [Apply](https://ats.rippling.com/citadel-aviation/jobs/c57c4f6d-b4e1-4e89-9687-45da1590ac46?jobSite=Indeed) |
-| DÔEN | VP of Technology | VP | Van Nuys, CA, USA | $285K–$315K | 11d | [Apply](https://ats.rippling.com/shopdoen/jobs/ecd41490-4bad-4ee6-8cfc-b4d2746f947c?jobSite=Indeed) |
 
-_1694 older roles in this section are in data/roles.json on the `data` branch._
+_1695 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

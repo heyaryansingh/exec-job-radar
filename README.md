@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,309 open roles** at **2,508 companies** · **84 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 02:14 PM ET
+**7,311 open roles** at **2,508 companies** · **86 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 02:34 PM ET
 
-By level: Director 3955 · VP 1255 · Sr. Director 993 · Head 505 · C-level 201 · EVP/SVP 172 · ED 154 · MD 73
+By level: Director 3956 · VP 1255 · Sr. Director 993 · Head 505 · C-level 201 · EVP/SVP 173 · ED 154 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (84)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (86)](#new-in-the-last-24-hours)
 - [🤠 Houston area (237)](#houston-area)
 - [👑 Executive Technology Leadership (207)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (571)](#security-risk-technology)
-- [🧠 Data & AI (1761)](#data-ai)
+- [🧠 Data & AI (1762)](#data-ai)
 - [🚦 Reliability & Operations (523)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (651)](#cloud-infrastructure)
-- [🏛️ Architecture (205)](#architecture)
-- [🔄 Transformation & Delivery (916)](#transformation-delivery)
+- [🏛️ Architecture (207)](#architecture)
+- [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1973)](#engineering-software)
 - [📌 Other Senior Roles (502)](#other-senior-roles)
-- [🔒 Recently closed (1046)](#recently-closed)
+- [🔒 Recently closed (1047)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3955 · VP 1255 · Sr. Director 993 · Head 505 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CoreWeave ⭐ | 🆕 Regional Director, US South Central, Data Center Operations | Director | Plano, TX | $180K–$240K | 0d | [Apply](https://coreweave.com/careers/job?4739141006&board=coreweave&gh_jid=4739141006) ⚡ |
+| Bank of America ⭐ | 🆕 Senior Vice President; Senior Architect | EVP/SVP | Hialeah |  | 0d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Hialeah/Senior-Vice-President--Senior-Architect_26047365) |
 | Tia | 🆕 Director, Data | Director | Remote | $173K–$224K | 0d | [Apply](https://job-boards.greenhouse.io/tia/jobs/8244950003) ⚡ |
 | Ebwb | 🆕 Director, Enterprise AI Strategy and Value | Director | United States | $157K–$278K | 0d | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/13112) |
 | EXL Service | 🆕 Vice President, Applied AI Growth – Healthcare Markets | VP | United States | $275K–$300K | 0d | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/24173) |
@@ -866,6 +868,7 @@ _321 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CoreWeave ⭐ | 🆕 Regional Director, US South Central, Data Center Operations | Director | Plano, TX | $180K–$240K | 0d | [Apply](https://coreweave.com/careers/job?4739141006&board=coreweave&gh_jid=4739141006) ⚡ |
 | Tia | 🆕 Director, Data | Director | Remote | $173K–$224K | 0d | [Apply](https://job-boards.greenhouse.io/tia/jobs/8244950003) ⚡ |
 | Ebwb | 🆕 Director, Enterprise AI Strategy and Value | Director | United States | $157K–$278K | 0d | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/13112) |
 | EXL Service | 🆕 Vice President, Applied AI Growth – Healthcare Markets | VP | United States | $275K–$300K | 0d | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/24173) |
@@ -1115,9 +1118,8 @@ _321 older roles in this section are in data/roles.json on the `data` branch._
 | Optum | Sr. Director of Product Management, AI & Product Office - Remote in Southern California | Sr. Director | Los Angeles, CA, USA · Remote | $159K–$273K | 12d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408254&lang=en) |
 | Thatch | Head of Data | Head | Austin, Texas, United States +3 · Remote | $230K–$290K | 12d | [Apply](https://thatch.com/jobs/5505549008?gh_jid=5505549008) ⚡ |
 | Citi (jobs.citi.com) ⭐ | Customer Master Data Management Dev Lead - VP | VP | Irving, TX, US |  | 12d | [Apply](https://jobs.citi.com/job/irving/customer-master-data-management-dev-lead-vp/287/104728368592) |
-| American Express | Director, Cybersecurity Research – AI, Applied Cryptography & Emerging Technologies | Director | Sunrise, FL, United States |  | 12d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018180) |
 
-_1511 older roles in this section are in data/roles.json on the `data` branch._
+_1512 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1643,6 +1645,7 @@ _401 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Bank of America ⭐ | 🆕 Senior Vice President; Senior Architect | EVP/SVP | Hialeah |  | 0d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Hialeah/Senior-Vice-President--Senior-Architect_26047365) |
 | University of Maryland Global Campus | 🆕 🔁 Director, Enterprise Architecture | Director | Adelphi, MD, USA | $200K–$220K | 0d | [Apply](https://umgc.wd1.myworkdayjobs.com/en-US/UMGC_Careers/job/North-America-Adelphi-MD/Director--Enterprise-Architecture_10026576) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
@@ -1657,6 +1660,7 @@ _401 older roles in this section are in data/roles.json on the `data` branch._
 | NorthMark | VP, Finance Applications & Architecture | VP | Dallas TX |  | 7d | [Apply](https://northmark.wd108.myworkdayjobs.com/NMS/job/Dallas-TX/VP--Finance-Applications---Architecture_R13543) |
 | Booz Allen Hamilton | Federal Mission Technology Solution Architecture Director | Director | McLean, VA, USA | $186K–$345K | 7d | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Federal-Mission-Technology-Solution-Architecture-Director_R0255757) |
 | Gama-1 Technologies | VP of Technology Strategy and Architecture | VP | Remote, USA |  | 7d | [Apply](https://secure.entertimeonline.com/ta/PayServ214003.careers?ShowJob=554028101) |
+| BAH | Federal Mission Technology Solution Architecture Director | Director | McLean, VA |  | 8d | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Federal-Mission-Technology-Solution-Architecture-Director_R0255757) |
 | DaVita | Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 8d | [Apply](https://davita.wd1.myworkdayjobs.com/en-US/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1) |
 | JPMorgan Chase ⭐ | Client Solutions Architect-Payments-Vice President | VP | Atlanta, GA, United States |  | 8d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814518) |
 | Harvard University | 🔁 Managing Director, Technology Strategy & IT Architecture | MD | Boston, MA, us | $217K–$222K | 8d | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017557986-managing-director-technology-strategy-it-architecture) ⚡ |
@@ -2634,6 +2638,7 @@ _252 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| 3Cloud | 🔒 Delivery Director - Project Delivery | Director | Remote - US | $148K–$212K | 78d | Closed |
 | Efuq | 🔒 Asst Director Engineering | Director | Kitty Hawk, NC, United States |  | 15d | Closed |
 | City of Philadelphia, PA | 🔒 AI Director | Director | Philadelphia, PA, us |  | 0d | Closed |
 | Texas Children's Hospital | 🔒 Director of Accounts Payable | Director | Bellaire, TX, United States |  | 63d | Closed |
@@ -2933,7 +2938,6 @@ _252 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | 🔒 Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Vice President | VP | Mississauga, ON, CA |  | 36d | Closed |
 | UnitedHealth Group ⭐ | 🔒 VP of Product, Innovation- AI & Product Office - Remote in Boston, Houston, Indianapolis, Minneapolis or So Cal | VP | Boston, Massachusetts, United States +5 · Remote | $200K–$344K | 36d | Closed |
 | Efuq | 🔒 Director Engineering | Director | Celebration, FL, United States |  | 40d | Closed |
-| ATOMS Careers page | 🔒 Senior Director - Mining Autonomous Platform (AV Platform Engineering) | Sr. Director | San Francisco, CA | $255K–$322K | 15d | Closed |
 
 </details>
 

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,269 open roles** at **2,497 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 02:43 AM ET
+**7,269 open roles** at **2,497 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 03:06 AM ET
 
 By level: Director 3941 · VP 1241 · Sr. Director 984 · Head 506 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
 
@@ -47,7 +47,7 @@ By level: Director 3941 · VP 1241 · Sr. Director 984 · Head 506 · C-level 19
 - [🔄 Transformation & Delivery (910)](#transformation-delivery)
 - [🛠️ Engineering & Software (1965)](#engineering-software)
 - [📌 Other Senior Roles (500)](#other-senior-roles)
-- [🔒 Recently closed (1059)](#recently-closed)
+- [🔒 Recently closed (1057)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,13 +56,13 @@ By level: Director 3941 · VP 1241 · Sr. Director 984 · Head 506 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
-| Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
-| Fanatics Betting & Gaming | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571050009) ⚡ |
-| Jobgether | 🆕 Head of Business Systems and Revenue Operations | Head | Arizona · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/1e2270d5-9c1a-4de6-aca7-ab9e73bae9d4) ⚡ |
-| Prime Controls | 🆕 Director of Engineering | Director | Lewisville, TX, USA |  | 0d | [Apply](https://primecontrols.applytojob.com/apply/aN0cx3d7Ln/Director-Of-Engineering?source=INDE&~) |
-| Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
 | Account Recovery Specialists, Inc. | 🆕 Director of IT | Director | Wichita, KS, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758678/ARSIDefault/Director-of-IT?source=Indeed_Feed) |
+| Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
+| Prime Controls | 🆕 Director of Engineering | Director | Lewisville, TX, USA |  | 0d | [Apply](https://primecontrols.applytojob.com/apply/aN0cx3d7Ln/Director-Of-Engineering?source=INDE&~) |
+| Fanatics Betting & Gaming | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571050009) ⚡ |
+| Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
+| Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
+| Jobgether | 🆕 Head of Business Systems and Revenue Operations | Head | Arizona · Remote |  | 0d | [Apply](https://jobs.lever.co/jobgether/1e2270d5-9c1a-4de6-aca7-ab9e73bae9d4) ⚡ |
 | JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 0d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
@@ -592,9 +592,9 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
-| Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
 | Fanatics Betting & Gaming | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571050009) ⚡ |
+| Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
+| Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
 | CVS Health ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home-Rhode Island · Remote |  | 1d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) |
 | Zeta Global | 🆕 Director, Security Operations | Director | Remote - United States | $250K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/zetaglobal/jobs/6307435004) ⚡ |
 | CVS Health (Phenom) ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home, Providence, Rhode Island,Uni |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1122708EXTERNALENUS) |
@@ -2098,9 +2098,9 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Prime Controls | 🆕 Director of Engineering | Director | Lewisville, TX, USA |  | 0d | [Apply](https://primecontrols.applytojob.com/apply/aN0cx3d7Ln/Director-Of-Engineering?source=INDE&~) |
-| Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
 | Account Recovery Specialists, Inc. | 🆕 Director of IT | Director | Wichita, KS, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758678/ARSIDefault/Director-of-IT?source=Indeed_Feed) |
+| Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
+| Prime Controls | 🆕 Director of Engineering | Director | Lewisville, TX, USA |  | 0d | [Apply](https://primecontrols.applytojob.com/apply/aN0cx3d7Ln/Director-Of-Engineering?source=INDE&~) |
 | Robert Half | 🆕 Branch Director (Technology) Washington DC | Director | WASHINGTON DC |  | 0d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/WASHINGTON-DC/Branch-Director--Marketing---Creative--Washington-DC_JR-260761) |
 | Oklahoma Chiller Corporation | 🆕 Director of Information Technology | Director | Tulsa, OK, USA |  | 1d | [Apply](https://apply.workable.com/j/3213C4273B) |
 | Hearst | 🆕 Director of Engineering | Director | Winter Park, FL, United States |  | 1d | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4470894009) ⚡ |

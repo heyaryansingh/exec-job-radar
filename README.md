@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,259 open roles** at **2,493 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 09:48 PM ET
+**7,258 open roles** at **2,493 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 10:11 PM ET
 
-By level: Director 3936 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3935 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -44,7 +44,7 @@ By level: Director 3936 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 - [🚦 Reliability & Operations (519)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
-- [🔄 Transformation & Delivery (911)](#transformation-delivery)
+- [🔄 Transformation & Delivery (910)](#transformation-delivery)
 - [🛠️ Engineering & Software (1962)](#engineering-software)
 - [📌 Other Senior Roles (498)](#other-senior-roles)
 - [🔒 Recently closed (1060)](#recently-closed)
@@ -2014,7 +2014,6 @@ _398 older roles in this section are in data/roles.json on the `data` branch._
 | RTX ⭐ | Technology Director Specter and Defensive Systems Portfolio | Director | US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLD |  | 14d | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Technology-Director-Specter-and-Defensive-Systems-Portfolio_01894737-1) |
 | CVS Health ⭐ | Lead Director Digital Product for Aetna | Director | FL - Jacksonville |  | 14d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Jacksonville/Lead-Director-Digital-Product-for-Aetna_R1117369) |
 | Transamerica | Senior Director, Strategic Program Management – Retirement & Employee Benefits | Sr. Director | Cedar Rapids, Iowa +2 | $226K–$299K | 15d | [Apply](https://transamerica.wd5.myworkdayjobs.com/US/job/Cedar-Rapids-Iowa/Senior-Director--Strategic-Program-Management---Retirement---Employee-Benefits_R20063442) |
-| Gehc | Director Program Management - HCA (Nashville) | Director | Remote |  | 15d | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Director-Program-Management---HCA--Nashville-_R4049966) |
 | Universal Music Group | Head of West Coast Label Services, Digital Creative | Head | Santa Monica, California |  | 15d | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/Santa-Monica-California/Head-of-West-Coast-Label-Services--Digital-Creative_UMG-28423) |
 | Publicis Sapient | Senior Director, Growth & Digital Transformation | Sr. Director | Houston, Texas | $150K–$240K | 15d | [Apply](https://www.jobleads.com/us/job/senior-director-growth-digital-transformation--houston--ece2771d5bb06693844712b6aa1a089ff) |
 | MUFG | Vice President – Credit Underwriting and Portfolio Management - Technology, Media, & Telecom (TMT) | VP | San Francisco, CA | $170K–$200K | 15d | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/San-Francisco-CA/Vice-President---Credit-Underwriting-and-Portfolio-Management---Technology--Media----Telecom--TMT-_10081169-WD) |
@@ -2089,8 +2088,9 @@ _398 older roles in this section are in data/roles.json on the `data` branch._
 | Ironclad Powered by Mersino | Digital Strategy Director | Director | Houston, TX, USA |  | 20d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/4406E63FCAB140F4154EDAA4978E29F4/jobs/100197?source=Indeed) |
 | Capital One ⭐ | Senior Director, Technical Program Management - FS Tech | Sr. Director | Plano, TX | $245K–$280K | 20d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Senior-Director--Technical-Program-Management---FS-Tech_R1007368-1) |
 | Fiserv ⭐ | Senior Director, Implementations Transformation | Sr. Director | Alpharetta, Georgia |  | 20d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Director-Project-Management-II_R-10408540) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10408540EXTERNALENUS) |
+| Veeam Software | Senior Director, Digital Advertising | Sr. Director | Alpharetta, GA, USA · Remote | $343K–$712K | 20d | [Apply](https://grnh.se/6d1gkag2teu) |
 
-_661 older roles in this section are in data/roles.json on the `data` branch._
+_660 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2618,6 +2618,7 @@ _248 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Gehc | 🔒 Director Program Management - HCA (Nashville) | Director | Remote |  | 15d | Closed |
 | Hcqq | 🔒 Director, Creative Production | Director | Corte Madera, CA, United States |  | 26d | Closed |
 | Pathward, N.A. | 🔒 Director, Technology Governance, Risk & Compliance (GRC) | Director | Remote |  | 49d | Closed |
 | AffirmedRx, PBC | 🔒 Director, AI Enablement | Director | Remote |  | 41d | Closed |
@@ -2917,7 +2918,6 @@ _248 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 Director, IT Service Management | Director | US · Remote |  | 13d | Closed |
 | Jobgether | 🔁 🔒 Senior Director - Client Data Solutions | Sr. Director | US · Remote |  | 13d | Closed |
 | Jobgether | 🔒 Chief Information Officer (CIO) | C-level | US · Remote | $225K–$325K | 13d | Closed |
-| Jobgether | 🔒 VP, Head of Security | VP | US · Remote | $256K–$375K | 13d | Closed |
 
 </details>
 

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,279 open roles** at **2,501 companies** · **75 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 06:52 AM ET
+**7,279 open roles** at **2,501 companies** · **75 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 07:46 AM ET
 
 By level: Director 3946 · VP 1243 · Sr. Director 986 · Head 507 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
 
@@ -56,9 +56,9 @@ By level: Director 3946 · VP 1243 · Sr. Director 986 · Head 507 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| City of New York | 🆕 Deputy Director of Professional Staff /  Deputy Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644426-deputy-director-of-professional-staff-deputy-director-of-security) ⚡ |
-| City of New York | 🆕 Director of Data Engineering (req 3743990017644331) | Director | Queens, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644331-director-of-data-engineering) ⚡ |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Washington, DC, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
+| City of New York | 🆕 Director of Data Engineering (req 3743990017644331) | Director | Queens, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644331-director-of-data-engineering) ⚡ |
+| City of New York | 🆕 Deputy Director of Professional Staff /  Deputy Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644426-deputy-director-of-professional-staff-deputy-director-of-security) ⚡ |
 | Concora Credit | 🆕 Director, Corporate Technology | Director | Akron, OH, USA |  | 0d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/22BC71EA7BE8EE62EB19C3F5AA85AB83/jobs/4531?source=Indeed) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
@@ -597,8 +597,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| City of New York | 🆕 Deputy Director of Professional Staff /  Deputy Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644426-deputy-director-of-professional-staff-deputy-director-of-security) ⚡ |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Washington, DC, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
+| City of New York | 🆕 Deputy Director of Professional Staff /  Deputy Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644426-deputy-director-of-professional-staff-deputy-director-of-security) ⚡ |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |

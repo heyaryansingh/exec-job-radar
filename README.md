@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,260 open roles** at **2,493 companies** · **65 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 11:04 PM ET
+**7,261 open roles** at **2,493 companies** · **65 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 11:55 PM ET
 
-By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -39,7 +39,7 @@ By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 - [🆕 New in the last 24 hours (65)](#new-in-the-last-24-hours)
 - [🤠 Houston area (238)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (560)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (561)](#security-risk-technology)
 - [🧠 Data & AI (1753)](#data-ai)
 - [🚦 Reliability & Operations (519)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
@@ -64,6 +64,7 @@ By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 | Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
 | CrowdStrike ⭐ | 🆕 Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 0d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
 | Robert Half | 🆕 Branch Director (Technology) Washington DC | Director | WASHINGTON DC |  | 0d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/WASHINGTON-DC/Branch-Director--Marketing---Creative--Washington-DC_JR-260761) |
+| CVS Health ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home-Rhode Island · Remote |  | 1d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA · Remote |  | 1d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98) ⚡ [alt](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
@@ -117,7 +118,6 @@ By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 | EmpiRx Health | 🆕 Director, Quality Engineering and Automation | Director | Remote |  | 1d | [Apply](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9) ⚡ [alt](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9?utm_source=p1n2njddzD) |
 | Any Lab Test Now | 🆕 Vice President of Information Technology | VP | Atlanta, GA, USA | $150K–$200K | 1d | [Apply](https://anylabtestnow-corporate.careerplug.com/j/038nd6j) |
 | FNBO - First National Bank of Omaha | 🆕 Director, Site Reliability Engineering | Director | Omaha - FN Tower |  | 1d | [Apply](https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Director--Site-Reliability-Engineering_R-20262265) |
-| Live Nation | 🆕 LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 1d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |
 | Honeywell Technologies | 🆕 Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |
 | Coldwater Creek | 🆕 Director of Cybersecurity & Cloud Infrastructure | Director | Florissant, Missouri | $150K–$210K | 3d | [Apply](https://www.learn4good.com/jobs/florissant/missouri/info_technology/5760165493/e/) |
 | Computationaldesign | 🆕 Regional Design Technology Director | Director | Houston, Texas | $190K–$240K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5760134818/e/) |
@@ -587,6 +587,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CVS Health ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home-Rhode Island · Remote |  | 1d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) |
 | Zeta Global | 🆕 Director, Security Operations | Director | Remote - United States | $250K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/zetaglobal/jobs/6307435004) ⚡ |
 | CVS Health (Phenom) ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home, Providence, Rhode Island,Uni |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1122708EXTERNALENUS) |
 | Hilton ⭐ | 🆕 Director of Security - Hilton Hawaiian Village Waikiki Beach Resort | Director | Honolulu, HI, United States |  | 1d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236182) |
@@ -836,9 +837,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Cargill | Director, SAP Security & Governance | Director | Atlanta, GA, USA | $175K–$215K | 24d | [Apply](https://careers.cargill.com/en/job/-/-/23251/104190636992) |
 | Sony Pictures Entertainment | Executive Director, Information Security - Incident Response & Threat Management | ED | Culver City, CA, USA | $220K–$276K | 24d | [Apply](https://www.sonypicturesjobs.com/job/culver-city/executive-director-information-security-incident-response-and-threat-management/22978/104200646064) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Eden Valley, Minnesota |  | 24d | [Apply](https://bebee.com/us/jobs/program-director-cloud-infrastructure-security-services-pb-consulting-eden-valley--lensa-19327_5e3804017f2be054e8737f7878617bdcad07113902f07ef7344999e7dcbf5dd7) |
-| Palo Alto Networks ⭐ | Director of Product Management (AI Security Platform) (req JR-025402) | Director | Santa Clara, United States of America |  | 25d | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Director-of-Product-Management--AI-Security-Platform-_JR-025402) |
 
-_310 older roles in this section are in data/roles.json on the `data` branch._
+_311 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -2357,7 +2357,7 @@ _1712 older roles in this section are in data/roles.json on the `data` branch._
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Jobgether | 🆕 Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 1d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
-| Live Nation | 🆕 LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 1d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |
+| Live Nation | LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 1d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |
 | Point Digital Finance, Inc. | Director of Total Rewards and Systems | Director | United States | $237K–$261K | 5d | [Apply](https://point.com/hiring?gh_jid=8990017002) ⚡ |
 | Citi (jobs.citi.com) ⭐ | Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 5d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |
 | Citi ⭐ | Java Lead Engineer - Vice President | VP | Jersey City New Jersey United States |  | 5d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Java-Lead-Engineer---Vice-President_261017961) |

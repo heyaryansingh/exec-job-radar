@@ -28,19 +28,19 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,276 open roles** at **2,501 companies** · **74 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 06:30 AM ET
+**7,279 open roles** at **2,501 companies** · **75 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 06:52 AM ET
 
-By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
+By level: Director 3946 · VP 1243 · Sr. Director 986 · Head 507 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (74)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (75)](#new-in-the-last-24-hours)
 - [🤠 Houston area (238)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (567)](#security-risk-technology)
-- [🧠 Data & AI (1754)](#data-ai)
+- [🛡️ Security & Risk Technology (569)](#security-risk-technology)
+- [🧠 Data & AI (1755)](#data-ai)
 - [🚦 Reliability & Operations (520)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
@@ -56,6 +56,9 @@ By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City of New York | 🆕 Deputy Director of Professional Staff /  Deputy Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644426-deputy-director-of-professional-staff-deputy-director-of-security) ⚡ |
+| City of New York | 🆕 Director of Data Engineering (req 3743990017644331) | Director | Queens, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644331-director-of-data-engineering) ⚡ |
+| Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Washington, DC, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
 | Concora Credit | 🆕 Director, Corporate Technology | Director | Akron, OH, USA |  | 0d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/22BC71EA7BE8EE62EB19C3F5AA85AB83/jobs/4531?source=Indeed) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
@@ -125,8 +128,6 @@ By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 19
 | Hcex | 🆕 Director, Information Technology - Global Operations | Director | Carmel, IN, United States |  | 1d | [Apply](https://hcex.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Robotics/job/602) |
 | JPMorgan Chase ⭐ | 🆕 Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President | VP | Jersey City, NJ, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) |
 | JPMorgan Chase ⭐ | 🆕 Personalization Product Manager - Machine Learning Platform - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
-| Visa | 🆕 Director, Cyber Risk Practice India and South Asia | Director | IN - Mumbai, India |  | 1d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Director--Cyber-Risk-Practice-India-and-South-Asia_REF092060W) |
 | Honeywell Technologies | 🆕 Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |
 | Coldwater Creek | 🆕 Director of Cybersecurity & Cloud Infrastructure | Director | Florissant, Missouri | $150K–$210K | 3d | [Apply](https://www.learn4good.com/jobs/florissant/missouri/info_technology/5760165493/e/) |
 | Computationaldesign | 🆕 Regional Design Technology Director | Director | Houston, Texas | $190K–$240K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5760134818/e/) |
@@ -596,6 +597,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City of New York | 🆕 Deputy Director of Professional Staff /  Deputy Director of Security | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644426-deputy-director-of-professional-staff-deputy-director-of-security) ⚡ |
+| Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Washington, DC, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
@@ -606,7 +609,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Zeta Global | 🆕 Director, Security Operations | Director | Remote - United States | $250K–$300K | 1d | [Apply](https://job-boards.greenhouse.io/zetaglobal/jobs/6307435004) ⚡ |
 | CVS Health (Phenom) ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home, Providence, Rhode Island,Uni |  | 1d | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1122708EXTERNALENUS) |
 | Hilton ⭐ | 🆕 Director of Security - Hilton Hawaiian Village Waikiki Beach Resort | Director | Honolulu, HI, United States |  | 1d | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236182) |
-| Visa | 🆕 Director, Cyber Risk Practice India and South Asia | Director | IN - Mumbai, India |  | 1d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Director--Cyber-Risk-Practice-India-and-South-Asia_REF092060W) |
+| Visa | Director, Cyber Risk Practice India and South Asia | Director | IN - Mumbai, India |  | 1d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Director--Cyber-Risk-Practice-India-and-South-Asia_REF092060W) |
 | Slalom Consulting | Director, Cloud Security (US) | Director | Austin, Texas | $215K–$290K | 5d | [Apply](https://jooble.org/jdp/-4902433376415755246) |
 | Baker Tilly Canada | Director, DevSecOps and Security Operations | Director | 9 Locations |  | 5d | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Director--DevSecOps-and-Security-Operations_JR109581) |
 | State Street ⭐ | Security Content Engineer , Vice President | VP | 3 Locations |  | 5d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Dublin-2-Ireland/Security-Content-Engineer---Vice-President_R-799601) |
@@ -844,10 +847,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | BNY ⭐ | Senior Vice President, Enterprise Security Architect | EVP/SVP | Pittsburgh, PA, United States |  | 22d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82758) |
 | Fidelity ⭐ | Director, Security Operations | Director | Boston, MA |  | 22d | [Apply](https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Boston-MA/Director--Security-Operations_2138892-1) |
 | Slalom | Director Cloud Security US | Director | Detroit, Michigan |  | 22d | [Apply](https://us.experteer.com/career/view-jobs/director-cloud-security-us-detroit-mi-usa-60808558) |
-| Slalom | Director Cloud Security US | Director | Austin, Texas |  | 22d | [Apply](https://us.experteer.com/career/view-jobs/director-cloud-security-us-austin-tx-usa-60760556) |
-| Slalom Consulting | Director, Cloud Security (US) | Director |  |  | 23d | [Apply](https://jooble.org/jdp/2362203326927029216) |
 
-_317 older roles in this section are in data/roles.json on the `data` branch._
+_319 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -855,6 +856,7 @@ _317 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| City of New York | 🆕 Director of Data Engineering (req 3743990017644331) | Director | Queens, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644331-director-of-data-engineering) ⚡ |
 | Armada | 🆕 Director, Product Management, AI Factory | Director | United States (Remote) | $164K–$205K | 0d | [Apply](https://job-boards.greenhouse.io/armada/jobs/5518624008) ⚡ |
 | HDR | 🆕 Director of Data Management | Director | Omaha, NE, USA | $175K–$300K | 1d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=199071&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | Metaphore Biotechnologies, Inc. | 🆕 Director, Data and Technology | Director | Somerville, MA, USA | $192K–$253K | 1d | [Apply](https://grnh.se/4m2hjy7g2us) |
@@ -867,7 +869,7 @@ _317 older roles in this section are in data/roles.json on the `data` branch._
 | Optum | 🆕 Senior Director, AI/ML Engineering - Remote | Sr. Director | Eden Prairie, MN, USA | $203K–$348K | 1d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408844&lang=en) |
 | JPMorgan Chase ⭐ | 🆕 Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President | VP | Jersey City, NJ, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) |
 | JPMorgan Chase ⭐ | 🆕 Personalization Product Manager - Machine Learning Platform - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
+| Citi (jobs.citi.com) ⭐ | Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
 | Sggovterp | Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
 | Sggovterp | Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
 | Sggovterp | Deputy Director, AI Development (Tech Strategy & Architecture) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--AI-Development--Tech-Strategy---Architecture---3-year-Contract-_JR-10000055514) |
@@ -1104,9 +1106,8 @@ _317 older roles in this section are in data/roles.json on the `data` branch._
 | State Street ⭐ | Agentic AI Engineer, Vice President (req R-799082) | VP | Quincy, Massachusetts +3 | $120K–$218K | 12d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799082-2) |
 | State Street ⭐ | CDAIO AI Governance, Vice President | VP | 3 Locations |  | 12d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/CDAIO-AI-Governance--Vice-President_R-801999-1) |
 | Artefact | Director, AI Applied Engineer | Director | Stationsplein 32, 3511 ED Utrecht |  | 12d | [Apply](https://job-boards.greenhouse.io/artefact/jobs/8990401002) ⚡ |
-| U.S. Bank | Senior Director, Gateway Consolidation & AI/Automation Delivery | Sr. Director | 2 Locations |  | 12d | [Apply](https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Atlanta-GA/Senior-Director--Gateway-Consolidation---AI-Automation-Delivery_2026-0038703-1) |
 
-_1504 older roles in this section are in data/roles.json on the `data` branch._
+_1505 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,276 open roles** at **2,501 companies** · **74 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 04:49 AM ET
+**7,276 open roles** at **2,501 companies** · **74 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 05:46 AM ET
 
 By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
 
@@ -47,7 +47,7 @@ By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 19
 - [🔄 Transformation & Delivery (911)](#transformation-delivery)
 - [🛠️ Engineering & Software (1967)](#engineering-software)
 - [📌 Other Senior Roles (500)](#other-senior-roles)
-- [🔒 Recently closed (1057)](#recently-closed)
+- [🔒 Recently closed (1056)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,10 +56,10 @@ By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Concora Credit | 🆕 Director, Corporate Technology | Director | Akron, OH, USA |  | 0d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/22BC71EA7BE8EE62EB19C3F5AA85AB83/jobs/4531?source=Indeed) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
+| Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Armada | 🆕 Director, Product Management, AI Factory | Director | United States (Remote) | $164K–$205K | 0d | [Apply](https://job-boards.greenhouse.io/armada/jobs/5518624008) ⚡ |
 | Account Recovery Specialists, Inc. | 🆕 Director of IT | Director | Wichita, KS, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758678/ARSIDefault/Director-of-IT?source=Indeed_Feed) |
 | Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
@@ -596,9 +596,9 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
+| Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
 | Fanatics Betting & Gaming | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571050009) ⚡ |
 | Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
 | Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |

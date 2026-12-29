@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,260 open roles** at **2,494 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 09:07 PM ET
+**7,259 open roles** at **2,493 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 09:48 PM ET
 
-By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3936 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -41,13 +41,13 @@ By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (559)](#security-risk-technology)
 - [🧠 Data & AI (1753)](#data-ai)
-- [🚦 Reliability & Operations (520)](#reliability-operations)
+- [🚦 Reliability & Operations (519)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (911)](#transformation-delivery)
 - [🛠️ Engineering & Software (1962)](#engineering-software)
 - [📌 Other Senior Roles (498)](#other-senior-roles)
-- [🔒 Recently closed (1061)](#recently-closed)
+- [🔒 Recently closed (1060)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,15 +56,15 @@ By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
+| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
 | HIA Health | 🆕 VP of Transformation & Performance | VP | Fargo, ND, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/C362C00B219E21790672967B465F8FF3/jobs/761560?source=Indeed) |
-| Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA, USA · Remote |  | 0d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
-| Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
 | JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 0d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
+| Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
 | CrowdStrike ⭐ | 🆕 Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 0d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
 | Robert Half | 🆕 Branch Director (Technology) Washington DC | Director | WASHINGTON DC |  | 0d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/WASHINGTON-DC/Branch-Director--Marketing---Creative--Washington-DC_JR-260761) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
+| Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA · Remote |  | 1d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98) ⚡ [alt](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | HDR | 🆕 Director of Data Management | Director | Omaha, NE, USA | $175K–$300K | 1d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=199071&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | Oklahoma Chiller Corporation | 🆕 Director of Information Technology | Director | Tulsa, OK, USA |  | 1d | [Apply](https://apply.workable.com/j/3213C4273B) |
@@ -1110,8 +1110,8 @@ _1503 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA, USA · Remote |  | 0d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
 | Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
+| Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA · Remote |  | 1d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98) ⚡ [alt](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
 | LPL Financial | 🆕 Vice President -  Recovery and Problem Manager – Production Services | VP | Fort Mill/Charlotte +1 |  | 1d | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/Vice-President----Recovery-and-Problem-Manager---Production-Services_R-055644-1) |
 | Novartis ⭐ | 🆕 Head of Production, Indianapolis (Director level) | Head | Indianapolis |  | 1d | [Apply](https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Indianapolis/Head-of-Production--Indianapolis--Director-level-_REQ-10095365-1) |
 | Telamon | 🆕 Director, Information Technology - Global Operations | Director | Carmel, IN, USA |  | 1d | [Apply](https://hcex.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/602) |
@@ -1343,7 +1343,6 @@ _1503 older roles in this section are in data/roles.json on the `data` branch._
 | Tailscale | Director of People Operations, Systems & Governance | Director | Remote (United States) | $166K–$231K | 26d | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4760473005) ⚡ |
 | UiPath | Senior Director of Engineering, SRE | Sr. Director | Bellevue | $300K–$360K | 26d | [Apply](https://jobs.ashbyhq.com/uipath/5bcb660f-696d-4649-a3fd-e91b3addcdea) ⚡ |
 | Enchanted Rock | Director, Revenue Operations | Director | Houston, TX, USA |  | 26d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706392/Enchanted-Rock-Management-LLC/Director-Revenue-Operations?source=Indeed_Feed) |
-| Hcqq | Director, Creative Production | Director | Corte Madera, CA, United States |  | 26d | [Apply](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42172) |
 | NetApp | Sr Director, Strategy & Operations | Sr. Director | San Jose, CA, USA | $266K–$396K | 26d | [Apply](https://careers.netapp.com/job/san-jose/sr-director-strategy-and-operations/27600/104094564768) |
 | International Justice Mission | Vice President, IT Operations and Cybersecurity | VP | United States - Remote |  | 27d | [Apply](https://ijm.wd5.myworkdayjobs.com/en-US/careers-ijm/job/United-States---Remote/Vice-President--IT-Operations-and-Cybersecurity_R-02759) |
 | Walmart Global Tech ⭐ | Senior Director, Technical Program Management - Partnerships Strategy and Operations | Sr. Director | (USA) San Bruno - 850 Cherry CA San Bruno  |  | 27d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-San-Bruno---850-Cherry-CA-San-Bruno-Home-Office/Senior-Director--Technical-Program-Management---Partnerships-Strategy-and-Operations_R-2701135) |
@@ -1360,8 +1359,9 @@ _1503 older roles in this section are in data/roles.json on the `data` branch._
 | Walmart Global Tech ⭐ | (USA) Director, Technology Operations (req R-2707725) | Director | (USA) Upstream Building AR Bentonville Hom +1 |  | 27d | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Director--Technology-Operations_R-2707725-1) |
 | NewAmsterdam Pharma | Director, Commercial Drug Substance Technical Operations | Director | Remote - USA |  | 27d | [Apply](https://newamsterdampharma.wd108.myworkdayjobs.com/en-US/New_Amsterdam_External_Career_Site/job/Remote---USA/Director--Commercial-Drug-Substance-Technical-Operations_R-100131) |
 | Barings | Director, Hybrid Cloud SRE | Director | Charlotte,  NC, United States |  | 27d | [Apply](https://barings.wd1.myworkdayjobs.com/en-US/Barings/job/Charlotte--NC-United-States/Director--Hybrid-Cloud-SRE_JR_006797) |
+| Washington University in St. Louis | Senior Director IT End User Experience & DCIO Operations (Hybrid) - WashU IT | Sr. Director | St. Louis, MO, USA | $130K–$228K | 27d | [Apply](https://wustl.wd1.myworkdayjobs.com/en-US/External/job/Washington-University-Medical-Campus/Senior-Director-IT-End-User-Experience---DCIO-Operations--Hybrid----WashU-IT_JR98846) |
 
-_270 older roles in this section are in data/roles.json on the `data` branch._
+_269 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -1628,8 +1628,8 @@ _398 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
+| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
 | Bank of America ⭐ | 🆕 Vice President; Architect | VP | Addison |  | 1d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Addison/Vice-President--Architect_26047292) |
 | Duck Creek Technologies | Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 4d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
 | Jobgether | Director, Solutions Architecture | Director | US · Remote | $153K–$261K | 5d | [Apply](https://jobs.lever.co/jobgether/d61f177a-21c2-49c7-b8fb-5801044c38c4) ⚡ |
@@ -2618,6 +2618,7 @@ _248 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hcqq | 🔒 Director, Creative Production | Director | Corte Madera, CA, United States |  | 26d | Closed |
 | Pathward, N.A. | 🔒 Director, Technology Governance, Risk & Compliance (GRC) | Director | Remote |  | 49d | Closed |
 | AffirmedRx, PBC | 🔒 Director, AI Enablement | Director | Remote |  | 41d | Closed |
 | ADP | 🔒 Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 31d | Closed |
@@ -2917,7 +2918,6 @@ _248 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔁 🔒 Senior Director - Client Data Solutions | Sr. Director | US · Remote |  | 13d | Closed |
 | Jobgether | 🔒 Chief Information Officer (CIO) | C-level | US · Remote | $225K–$325K | 13d | Closed |
 | Jobgether | 🔒 VP, Head of Security | VP | US · Remote | $256K–$375K | 13d | Closed |
-| Jobgether | 🔁 🔒 Vice President of Engineering (opening #2) | VP | US · Remote | $171K–$285K | 13d | Closed |
 
 </details>
 

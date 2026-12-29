@@ -28,25 +28,25 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,258 open roles** at **2,493 companies** · **70 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 10:11 PM ET
+**7,260 open roles** at **2,493 companies** · **65 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 11:04 PM ET
 
-By level: Director 3935 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3937 · VP 1239 · Sr. Director 983 · Head 505 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (70)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (65)](#new-in-the-last-24-hours)
 - [🤠 Houston area (238)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (559)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (560)](#security-risk-technology)
 - [🧠 Data & AI (1753)](#data-ai)
 - [🚦 Reliability & Operations (519)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (910)](#transformation-delivery)
 - [🛠️ Engineering & Software (1962)](#engineering-software)
-- [📌 Other Senior Roles (498)](#other-senior-roles)
+- [📌 Other Senior Roles (499)](#other-senior-roles)
 - [🔒 Recently closed (1060)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
@@ -56,6 +56,7 @@ By level: Director 3935 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 0d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
 | Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 0d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
 | HIA Health | 🆕 VP of Transformation & Performance | VP | Fargo, ND, USA |  | 0d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/C362C00B219E21790672967B465F8FF3/jobs/761560?source=Indeed) |
@@ -117,12 +118,6 @@ By level: Director 3935 · VP 1239 · Sr. Director 983 · Head 505 · C-level 19
 | Any Lab Test Now | 🆕 Vice President of Information Technology | VP | Atlanta, GA, USA | $150K–$200K | 1d | [Apply](https://anylabtestnow-corporate.careerplug.com/j/038nd6j) |
 | FNBO - First National Bank of Omaha | 🆕 Director, Site Reliability Engineering | Director | Omaha - FN Tower |  | 1d | [Apply](https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Director--Site-Reliability-Engineering_R-20262265) |
 | Live Nation | 🆕 LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 1d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |
-| 1X | 🆕 Director - Strategic Sourcing and Engineering | Director | San Carlos, CA | $107K–$253K | 1d | [Apply](https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194) ⚡ |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
-| Sggovterp | 🆕 Deputy Director, AI Development (Tech Strategy & Architecture) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--AI-Development--Tech-Strategy---Architecture---3-year-Contract-_JR-10000055514) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Engagement & Partnerships) (Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Engagement---Partnerships---Contract-_JR-10000055517) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Data Strategy) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Data-Strategy---3-year-Contract-_JR-10000055520) |
 | Honeywell Technologies | 🆕 Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |
 | Coldwater Creek | 🆕 Director of Cybersecurity & Cloud Infrastructure | Director | Florissant, Missouri | $150K–$210K | 3d | [Apply](https://www.learn4good.com/jobs/florissant/missouri/info_technology/5760165493/e/) |
 | Computationaldesign | 🆕 Regional Design Technology Director | Director | Houston, Texas | $190K–$240K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5760134818/e/) |
@@ -621,6 +616,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | CENSYS | Director of Offensive Security | Director | Remote (US) |  | 6d | [Apply](https://job-boards.greenhouse.io/censys/jobs/8891490002) ⚡ |
 | Procter & Gamble | Vice President, Information Security – Identity & Access, Data Protection | VP | Cincinnati, OH, USA | $252K–$315K | 6d | [Apply](https://www.pgcareers.com/global/en/job/R000165224) |
 | University of Houston | Enterprise IT Security Director | Director | Houston, TX, USA |  | 6d | [Apply](https://careers.uh.edu/jobs/enterprise-it-security-director-houston-texas-united-states-cb4adebd-1dd8-453a-918b-3a15534c3ac6) |
+| Saia LTL Freight | Director, Infrastructure Security & Resiliency | Director | US - GA - Johns Creek |  | 7d | [Apply](https://saia.wd1.myworkdayjobs.com/SaiaCareers/job/US---GA---Johns-Creek/Director--Infrastructure-Security---Resiliency_JR8112-2026) |
 | HD Supply | Senior Director, Information Security | Sr. Director | Atlanta-GA-US |  | 7d | [Apply](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Director--Information-Security_R26006541) |
 | Slihrms | Nuclear Security Director | Director | CA.ON.Mississauga.2251 Speakman Drive |  | 7d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/CAONMississauga2251-Speakman-Drive/Nuclear-Security-Director_R-174191) |
 | SAAB | Deputy Head of Security to Saab Surveillance | Head | 2 Locations |  | 7d | [Apply](https://saabgroup.wd116.myworkdayjobs.com/en-US/Saab_careers/job/Stockholm---Solna/Deputy-Head-of-Security-to-Saab-BA-Surveillance_REQ_48753) |
@@ -841,9 +837,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Sony Pictures Entertainment | Executive Director, Information Security - Incident Response & Threat Management | ED | Culver City, CA, USA | $220K–$276K | 24d | [Apply](https://www.sonypicturesjobs.com/job/culver-city/executive-director-information-security-incident-response-and-threat-management/22978/104200646064) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Eden Valley, Minnesota |  | 24d | [Apply](https://bebee.com/us/jobs/program-director-cloud-infrastructure-security-services-pb-consulting-eden-valley--lensa-19327_5e3804017f2be054e8737f7878617bdcad07113902f07ef7344999e7dcbf5dd7) |
 | Palo Alto Networks ⭐ | Director of Product Management (AI Security Platform) (req JR-025402) | Director | Santa Clara, United States of America |  | 25d | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Director-of-Product-Management--AI-Security-Platform-_JR-025402) |
-| Paloaltonetworks | Director of Product Management (AI Security Platform) (req JR-025402) | Director | Santa Clara, United States of America |  | 25d | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Director-of-Product-Management--AI-Security-Platform-_JR-025402) |
 
-_309 older roles in this section are in data/roles.json on the `data` branch._
+_310 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -863,11 +858,11 @@ _309 older roles in this section are in data/roles.json on the `data` branch._
 | JPMorgan Chase ⭐ | 🆕 Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President | VP | Jersey City, NJ, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) |
 | JPMorgan Chase ⭐ | 🆕 Personalization Product Manager - Machine Learning Platform - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
-| Sggovterp | 🆕 Deputy Director, AI Development (Tech Strategy & Architecture) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--AI-Development--Tech-Strategy---Architecture---3-year-Contract-_JR-10000055514) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Engagement & Partnerships) (Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Engagement---Partnerships---Contract-_JR-10000055517) |
-| Sggovterp | 🆕 Deputy/Assistant Director, AI Development (Data Strategy) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Data-Strategy---3-year-Contract-_JR-10000055520) |
+| Sggovterp | Deputy/Assistant Director, AI Development (NAIC Secretariat) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--NAIC-Secretariat---3-year-Contract-_JR-10000055506-1) |
+| Sggovterp | Deputy/Assistant Director, AI Capability Development (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Capability-Development--3-year-Contract-_JR-10000055511) |
+| Sggovterp | Deputy Director, AI Development (Tech Strategy & Architecture) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Director--AI-Development--Tech-Strategy---Architecture---3-year-Contract-_JR-10000055514) |
+| Sggovterp | Deputy/Assistant Director, AI Development (Engagement & Partnerships) (Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Engagement---Partnerships---Contract-_JR-10000055517) |
+| Sggovterp | Deputy/Assistant Director, AI Development (Data Strategy) (3-year Contract) | Director | MAS: MAS Building |  | 1d | [Apply](https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MAS-MAS-Building/Deputy-Assistant-Director--AI-Development--Data-Strategy---3-year-Contract-_JR-10000055520) |
 | Honeywell Technologies | 🆕 Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |
 | City of New York | Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics | Director | New York City, NY, us |  | 4d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624296-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
 | City of New York | Director of Data Engineering (req 3743990017624306) | Director | Queens, NY, us |  | 4d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624306-director-of-data-engineering) ⚡ |
@@ -2118,7 +2113,7 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 | Johnson Controls | 🆕 Director of Water Cooled Centrifugal Chiller Engineering | Director | New Freedom-Pennsylvania-United States of  |  | 1d | [Apply](https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Director-of-Water-Cooled-Centrifugal-Chiller-Engineering_WD30288944) |
 | EmpiRx Health | 🆕 Director, Quality Engineering and Automation | Director | Remote |  | 1d | [Apply](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9) ⚡ [alt](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9?utm_source=p1n2njddzD) |
 | Any Lab Test Now | 🆕 Vice President of Information Technology | VP | Atlanta, GA, USA | $150K–$200K | 1d | [Apply](https://anylabtestnow-corporate.careerplug.com/j/038nd6j) |
-| 1X | 🆕 Director - Strategic Sourcing and Engineering | Director | San Carlos, CA | $107K–$253K | 1d | [Apply](https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194) ⚡ |
+| 1X | Director - Strategic Sourcing and Engineering | Director | San Carlos, CA | $107K–$253K | 1d | [Apply](https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194) ⚡ |
 | HDR | North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 2d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | AAON | VP Engineering | VP | Tulsa, OK |  | 2d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
 | WEX Inc. | Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 2d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
@@ -2357,6 +2352,7 @@ _1712 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 0d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 0d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
@@ -2606,9 +2602,8 @@ _1712 older roles in this section are in data/roles.json on the `data` branch._
 | Valmont Industries | Director, Enterprise Cybersecurity | Director | Omaha NE +1 |  | 34d | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Director--Enterprise-Cybersecurity_R28923) |
 | Flutterbe | Head of Systems, Risks & Controls | Head | 3 Locations |  | 35d | [Apply](https://flutterbe.wd3.myworkdayjobs.com/en-US/Group_External/job/Dublin-Ireland/Head-of-Systems--Risks---Controls_JR141018-2) |
 | Prime Therapeutics | Director of Enterprise Integration - Remote | Director | Home |  | 35d | [Apply](https://primetherapeutics.wd1.myworkdayjobs.com/en-US/PrimeTherapeuticsCareers/job/Home/Director-of-Enterprise-Integration---Remote_R-17481) |
-| The Aerospace Corporation | Systems Director - ODNI Policy & Capabilities Directorate | Director | Tysons Corner, VA |  | 35d | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Tysons-Corner-VA/Systems-Director---ODNI-Policy---Capabilities-Directorate_R017315-1) |
 
-_248 older roles in this section are in data/roles.json on the `data` branch._
+_249 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 

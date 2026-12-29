@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,272 open roles** at **2,500 companies** · **72 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 03:57 AM ET
+**7,276 open roles** at **2,501 companies** · **74 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 29, 2026 04:49 AM ET
 
-By level: Director 3943 · VP 1241 · Sr. Director 984 · Head 507 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
+By level: Director 3944 · VP 1243 · Sr. Director 985 · Head 507 · C-level 199 · EVP/SVP 171 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (72)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (74)](#new-in-the-last-24-hours)
 - [🤠 Houston area (238)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (564)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (567)](#security-risk-technology)
 - [🧠 Data & AI (1754)](#data-ai)
 - [🚦 Reliability & Operations (520)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (204)](#architecture)
 - [🔄 Transformation & Delivery (911)](#transformation-delivery)
-- [🛠️ Engineering & Software (1966)](#engineering-software)
+- [🛠️ Engineering & Software (1967)](#engineering-software)
 - [📌 Other Senior Roles (500)](#other-senior-roles)
 - [🔒 Recently closed (1057)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
@@ -56,6 +56,10 @@ By level: Director 3943 · VP 1241 · Sr. Director 984 · Head 507 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
+| Concora Credit | 🆕 Director, Corporate Technology | Director | Akron, OH, USA |  | 0d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/22BC71EA7BE8EE62EB19C3F5AA85AB83/jobs/4531?source=Indeed) |
+| Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
+| Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
 | Armada | 🆕 Director, Product Management, AI Factory | Director | United States (Remote) | $164K–$205K | 0d | [Apply](https://job-boards.greenhouse.io/armada/jobs/5518624008) ⚡ |
 | Account Recovery Specialists, Inc. | 🆕 Director of IT | Director | Wichita, KS, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758678/ARSIDefault/Director-of-IT?source=Indeed_Feed) |
 | Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
@@ -123,8 +127,6 @@ By level: Director 3943 · VP 1241 · Sr. Director 984 · Head 507 · C-level 19
 | JPMorgan Chase ⭐ | 🆕 Personalization Product Manager - Machine Learning Platform - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Data AI Lead Engineer - Vice President | VP | Pune, MH, IN |  | 1d | [Apply](https://jobs.citi.com/job/pune/senior-data-ai-lead-engineer-vice-president/287/105157432320) |
 | Visa | 🆕 Director, Cyber Risk Practice India and South Asia | Director | IN - Mumbai, India |  | 1d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Director--Cyber-Risk-Practice-India-and-South-Asia_REF092060W) |
-| Jobgether | 🆕 Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
-| Jobgether | 🆕 Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 1d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
 | Honeywell Technologies | 🆕 Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 2d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |
 | Coldwater Creek | 🆕 Director of Cybersecurity & Cloud Infrastructure | Director | Florissant, Missouri | $150K–$210K | 3d | [Apply](https://www.learn4good.com/jobs/florissant/missouri/info_technology/5760165493/e/) |
 | Computationaldesign | 🆕 Regional Design Technology Director | Director | Houston, Texas | $190K–$240K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/design_and_multimedia/5760134818/e/) |
@@ -383,7 +385,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Dmvgirl | 🆕 Chief Technology Officer, Federal Systems & Security | C-level | Washington | $169K–$230K | 1d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-federal-systems-security--washington--e5c369be3f9d504137d60d0fe65fb3216) |
-| Jobgether | 🆕 Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
+| Jobgether | Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
 | Gregorio | Remote Chief Technology & AI Transformation Executive | C-level | Remote | $243K–$322K | 4d | [Apply](https://www.jobleads.com/us/job/remote-chief-technology-ai-transformation-executive--united-states--eef4d53973b2c5b75dbe9e1444cd45681) |
 | Diversified Search Group | Vice President for Information Technology and Chief Information Officer | C-level | Lillington, North Carolina |  | 4d | [Apply](https://us.trabajo.org/job-28646-3a92fa05acdf5f758ea975d3ed709ab5) |
 | Agua Caliente Casinos | Chief Information Officer (38210) | C-level | Rancho Mirage, CA, USA |  | 4d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/6D1353D45F206B1C1F44D6CCC28333BA/jobs/464012) |
@@ -594,6 +596,9 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fanatics | 🆕 Vice President, Security Engineering | VP | Washington, DC, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
+| Fanatics | 🆕 Vice President, Security Engineering | VP | New York, NY, USA · Remote | $272K–$358K | 0d | [Apply](https://grnh.se/4byhy05o9us) |
+| Fanatics | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | Philadelphia, PA, USA · Remote | $206K–$271K | 0d | [Apply](https://grnh.se/y6q41udf9us) |
 | Fanatics Betting & Gaming | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571050009) ⚡ |
 | Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
 | Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 0d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
@@ -841,11 +846,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Slalom | Director Cloud Security US | Director | Detroit, Michigan |  | 22d | [Apply](https://us.experteer.com/career/view-jobs/director-cloud-security-us-detroit-mi-usa-60808558) |
 | Slalom | Director Cloud Security US | Director | Austin, Texas |  | 22d | [Apply](https://us.experteer.com/career/view-jobs/director-cloud-security-us-austin-tx-usa-60760556) |
 | Slalom Consulting | Director, Cloud Security (US) | Director |  |  | 23d | [Apply](https://jooble.org/jdp/2362203326927029216) |
-| Healthcare Realty | Director of Security and Audit | Director | Nashville, TN |  | 23d | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) [alt](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Nashville-TN/Director-of-Security-and-Audit_JR101129) |
-| Sony Pictures Ent | Executive Director, Information Security - Incident Response & Threat Management | ED | Culver City, California |  | 24d | [Apply](https://spe.wd1.myworkdayjobs.com/en-US/SonyPicturesEntertainment/job/Culver-City-California/Executive-Director--Information-Security---Incident-Response---Threat-Management_JR115360-1) |
-| Rapid Ratings International | Head of Information Security | Head | New York, NY, USA | $175K–$225K | 24d | [Apply](https://ats.rippling.com/rapidratings/jobs/63ac647e-5aa5-447b-a6f7-f0deffb7a8e7?jobSite=Indeed) |
 
-_314 older roles in this section are in data/roles.json on the `data` branch._
+_317 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -2100,6 +2102,7 @@ _661 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Concora Credit | 🆕 Director, Corporate Technology | Director | Akron, OH, USA |  | 0d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/22BC71EA7BE8EE62EB19C3F5AA85AB83/jobs/4531?source=Indeed) |
 | Account Recovery Specialists, Inc. | 🆕 Director of IT | Director | Wichita, KS, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758678/ARSIDefault/Director-of-IT?source=Indeed_Feed) |
 | Mills Automotive Group | 🆕 IT Director | Director | Brainerd, MN, USA |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758896/Mills-Automotive-Group/IT-Director?source=Indeed_Feed) |
 | Prime Controls | 🆕 Director of Engineering | Director | Lewisville, TX, USA |  | 0d | [Apply](https://primecontrols.applytojob.com/apply/aN0cx3d7Ln/Director-Of-Engineering?source=INDE&~) |
@@ -2349,9 +2352,8 @@ _661 older roles in this section are in data/roles.json on the `data` branch._
 | L3Harris | Director, Engineering Management | Director | Fort Wayne, IN, USA |  | 11d | [Apply](https://careers.harris.com/job/-/-/4832/104753210880) |
 | Tyler Technologies | Vice President, Engineering | VP | Overland Park, KS, USA |  | 11d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CTf9YfwZ&s=Indeed) |
 | Citi (jobs.citi.com) ⭐ | Full Stack Java and React Software Engineer - Vice President | VP | Pune, MH, IN |  | 11d | [Apply](https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904) |
-| Tyler Technologies | Vice President, Engineering | VP | Troy, MI, USA |  | 11d | [Apply](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4tTAfwK&loc=CPH9Xfwm&s=Indeed) |
 
-_1716 older roles in this section are in data/roles.json on the `data` branch._
+_1717 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2364,7 +2366,7 @@ _1716 older roles in this section are in data/roles.json on the `data` branch._
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Newnan, GA, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
-| Jobgether | 🆕 Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 1d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
+| Jobgether | Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 1d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
 | Live Nation | LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 1d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |
 | Point Digital Finance, Inc. | Director of Total Rewards and Systems | Director | United States | $237K–$261K | 5d | [Apply](https://point.com/hiring?gh_jid=8990017002) ⚡ |
 | Citi (jobs.citi.com) ⭐ | Java Lead Engineer - Vice President | VP | Jersey City, NJ, US |  | 5d | [Apply](https://jobs.citi.com/job/jersey-city/java-lead-engineer-vice-president/287/105009416400) |

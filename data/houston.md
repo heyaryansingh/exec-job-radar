@@ -1,6 +1,6 @@
 # 🤠 Senior technology roles in the Houston area
 
-240 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+237 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
@@ -45,8 +45,6 @@
 | AVEVA | VP, Technical Solutions | VP | London Cannon Street +1 |  | 12d | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/London-Cannon-Street/VP--Solutions-Engineering_R016190-1) |
 | Slihrms | Director, Estimating - Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive +8 | $180K–$240K | 12d | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director--Estimating---Data-Centers_R-174196) |
 | STP | IT Director | Director | Houston, TX, USA | $160K–$200K | 12d | [Apply](https://www.indeed.com/viewjob?jk=28925845814b69aa) [alt](https://www.simplyhired.com/job/Ps4VcemY-W99U8a2M-dbyiL_BGL3jjSGEaO_sSXtVZuvO_dP24mhdw) |
-| Eohh | Director of Security Services I- Community | Director | Houston, TX, United States |  | 12d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429516) |
-| Texas Children's Hospital | Director of Security Services I- Community | Director | Houston, TX, United States |  | 12d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/429516) |
 | ENFRA | VP, Information Security | VP | Houston, TX, USA | $118K–$237K | 12d | [Apply](https://careers-enfra.icims.com/jobs/13892/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) [alt](https://careers-enfra.icims.com/jobs/14124/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | Butcher Power Products | Information Technology Director | Director | Pearland, Texas |  | 13d | [Apply](https://talents.vaia.com/companies/butcher-power-products/pearland/information-technology-director-283318797/) |
 | Live Nation Worldwide, Inc. | Senior Director – Finance Technology (RTR, PTP, Reporting & Compliance) | Sr. Director | Houston, Texas |  | 13d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Senior-Manager--Technical-Service-Delivery_JR-83938) |
@@ -218,7 +216,6 @@
 | ASM | Assistant Director of Safety & Security | Director | Houston, TX |  | 62d | [Apply](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Houston-TX/Assistant-Director-of-Safety---Security_R100126312) |
 | Environmental Resources Management | Technical Consulting Director, Cultural Heritage (req R00031190) | Director | Houston, Texas +5 |  | 62d | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Houston-Texas/Technical-Consulting-Director--Cultural-Heritage_R00031190-1) |
 | HP | Director - Agentic AI Computing Foundation | Director | Spring, Texas, United States of America +1 |  | 62d | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Director---Agentic-AI-Computing-Foundation_3168691-1) |
-| Texas Children's Hospital | Director of Accounts Payable | Director | Bellaire, TX, United States |  | 63d | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/427247) |
 | Accenture ⭐ | Enterprise AI Architecture Director | Director | Chicago, Accenture Tower, Corp +42 | $132K–$338K | 63d | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Enterprise-AI-Architecture-Director_R00365625) |
 | JLL ⭐ | Head of Cyber Customer Trust & Assurance (REMOTE) | Head | Houston, TX |  | 65d | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Houston-TX/Head-of-Cyber-Customer-Trust---Assurance_REQ522535) |
 | Huntington Bank | Director, Portfolio Manager - Project Finance and Infrastructure | Director | Cleveland, OH +13 | $93K–$217K | 67d | [Apply](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Cleveland-OH/Director--Portfolio-Manager---Project-Finance-and-Infrastructure_R0075187) |

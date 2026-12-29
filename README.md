@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,253 open roles** at **2,491 companies** · **61 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 07:03 PM ET
+**7,254 open roles** at **2,490 companies** · **63 new in the last 24 hours** · 12,271 company career sites watched · updated hourly · last update Dec 28, 2026 08:03 PM ET
 
-By level: Director 3932 · VP 1238 · Sr. Director 983 · Head 504 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
+By level: Director 3933 · VP 1238 · Sr. Director 983 · Head 504 · C-level 199 · EVP/SVP 171 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (61)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (63)](#new-in-the-last-24-hours)
 - [🤠 Houston area (238)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (559)](#security-risk-technology)
-- [🧠 Data & AI (1754)](#data-ai)
+- [🧠 Data & AI (1753)](#data-ai)
 - [🚦 Reliability & Operations (518)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (647)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (648)](#cloud-infrastructure)
 - [🏛️ Architecture (202)](#architecture)
 - [🔄 Transformation & Delivery (910)](#transformation-delivery)
-- [🛠️ Engineering & Software (1962)](#engineering-software)
+- [🛠️ Engineering & Software (1963)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (1098)](#recently-closed)
+- [🔒 Recently closed (1062)](#recently-closed)
 - Daily digests: [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md) · [12-22](data/daily/2026-12-22.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,8 @@ By level: Director 3932 · VP 1238 · Sr. Director 983 · Head 504 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CrowdStrike ⭐ | 🆕 Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 0d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
+| Robert Half | 🆕 Branch Director (Technology) Washington DC | Director | WASHINGTON DC |  | 0d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/WASHINGTON-DC/Branch-Director--Marketing---Creative--Washington-DC_JR-260761) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | HDR | 🆕 Director of Data Management | Director | Omaha, NE, USA | $175K–$300K | 1d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=199071&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | Oklahoma Chiller Corporation | 🆕 Director of Information Technology | Director | Tulsa, OK, USA |  | 1d | [Apply](https://apply.workable.com/j/3213C4273B) |
@@ -1093,7 +1095,7 @@ _309 older roles in this section are in data/roles.json on the `data` branch._
 | U.S. Bank | Senior Director, Gateway Consolidation & AI/Automation Delivery | Sr. Director | 2 Locations |  | 12d | [Apply](https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Atlanta-GA/Senior-Director--Gateway-Consolidation---AI-Automation-Delivery_2026-0038703-1) |
 | City of New York | Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017504926) | Director | East Elmhurst, NY, us |  | 12d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504926-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
 
-_1504 older roles in this section are in data/roles.json on the `data` branch._
+_1503 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1360,6 +1362,7 @@ _268 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CrowdStrike ⭐ | 🆕 Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 0d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
 | Applause | 🆕 Director, DevOps & Infrastructure | Director | Boston, MA · Remote | $150K–$200K | 1d | [Apply](https://jobs.ashbyhq.com/applausejobs/463d3a2e-9f13-412c-aa11-c11efe7542c4) ⚡ |
 | Applause | 🆕 Director, DevOps & Infrastructure | Director | Framingham, MA, USA · Remote | $150K–$200K | 1d | [Apply](https://jobs.ashbyhq.com/applausejobs/463d3a2e-9f13-412c-aa11-c11efe7542c4?utm_source=OnenBA1XP5) |
 | Webull Financial | 🆕 Director of Crypto Infrastructure Engineering | Director | New York, NY, USA | $200K–$280K | 1d | [Apply](https://ats.rippling.com/webull/jobs/fce7c862-4339-4639-a504-291707c642fc?jobSite=Indeed) |
@@ -1609,9 +1612,8 @@ _268 older roles in this section are in data/roles.json on the `data` branch._
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Miami, FL, USA | $230K–$260K | 24d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | New Orleans, LA, USA | $230K–$260K | 24d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Philadelphia, PA, USA | $230K–$260K | 24d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
-| CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Houston, TX, USA | $230K–$260K | 24d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 
-_397 older roles in this section are in data/roles.json on the `data` branch._
+_398 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 
@@ -2087,6 +2089,7 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Robert Half | 🆕 Branch Director (Technology) Washington DC | Director | WASHINGTON DC |  | 0d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/WASHINGTON-DC/Branch-Director--Marketing---Creative--Washington-DC_JR-260761) |
 | Oklahoma Chiller Corporation | 🆕 Director of Information Technology | Director | Tulsa, OK, USA |  | 1d | [Apply](https://apply.workable.com/j/3213C4273B) |
 | Hearst | 🆕 Director of Engineering | Director | Winter Park, FL, United States |  | 1d | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4470894009) ⚡ |
 | Vuori | 🆕 Director, Global Distribution Engineering | Director | Carlsbad, CA, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/VuoriInc/744000169175464-director-global-distribution-engineering) ⚡ |
@@ -2336,9 +2339,8 @@ _660 older roles in this section are in data/roles.json on the `data` branch._
 | Fourseasons | Director of Engineering - Four Seasons Hotel Luxor, Egypt | Director | Four Seasons Luxor |  | 12d | [Apply](https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Luxor/Director-of-Engineering---Four-Seasons-Hotel-Luxor--Egypt_REQ10397372) |
 | Trumpf | Head of process engineering team (k/m) | Head | Zielonka +1 |  | 12d | [Apply](https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Graduates_and_Professionals/job/Zielonka/Head-of-process-engineering-team--k-m-_R00042518-1) |
 | AVEVA | VP, Technical Solutions | VP | London Cannon Street +1 |  | 12d | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/London-Cannon-Street/VP--Solutions-Engineering_R016190-1) |
-| Vantage | Senior Director, Development Integration, NA | Sr. Director | 2 Locations |  | 12d | [Apply](https://vantagedc.wd1.myworkdayjobs.com/en-US/Vantage/job/Denver-Colorado/Senior-Director--Delivery-Integration--NA_R25855) |
 
-_1712 older roles in this section are in data/roles.json on the `data` branch._
+_1713 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2607,6 +2609,7 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| AffirmedRx, PBC | 🔒 Director, AI Enablement | Director | Remote |  | 41d | Closed |
 | ADP | 🔒 Director, Enterprise Performance Management (EPM) & Data & AI Solutions | Director | Roseland, NJ, USA | $123K–$304K | 31d | Closed |
 | AMD | 🔒 Director, Data Center Availability Engineering | Director | Austin, TX, USA |  | 31d | Closed |
 | Darwinbox | 🔒 Head of Security | Head | Remote, USA | $250K–$275K | 32d | Closed |
@@ -2906,7 +2909,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🔒 VP, Head of Security | VP | US · Remote | $256K–$375K | 13d | Closed |
 | Jobgether | 🔁 🔒 Vice President of Engineering (opening #2) | VP | US · Remote | $171K–$285K | 13d | Closed |
 | CoreWeave ⭐ | 🔒 Regional Director - U.S. Midwest Data Center Operations | Director | Caledonia, MI / Cincinnati, OH / Columbus, | $180K–$240K | 70d | Closed |
-| JPMorgan Chase ⭐ | 🔒 J.P. Morgan Wealth Management – Executive Director, Reporting & Data Analytics | ED | Chicago, IL, United States |  | 11d | Closed |
 
 </details>
 

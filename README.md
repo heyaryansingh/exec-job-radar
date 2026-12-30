@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,327 open roles** at **2,514 companies** · **67 new in the last 24 hours** · 12,276 company career sites watched · updated hourly · last update Dec 30, 2026 06:54 AM ET
+**7,328 open roles** at **2,514 companies** · **67 new in the last 24 hours** · 12,276 company career sites watched · updated hourly · last update Dec 30, 2026 07:52 AM ET
 
-By level: Director 3964 · VP 1255 · Sr. Director 998 · Head 507 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
+By level: Director 3964 · VP 1255 · Sr. Director 999 · Head 507 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -42,12 +42,12 @@ By level: Director 3964 · VP 1255 · Sr. Director 998 · Head 507 · C-level 20
 - [🛡️ Security & Risk Technology (577)](#security-risk-technology)
 - [🧠 Data & AI (1766)](#data-ai)
 - [🚦 Reliability & Operations (524)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (652)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (653)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1976)](#engineering-software)
 - [📌 Other Senior Roles (501)](#other-senior-roles)
-- [🔒 Recently closed (1021)](#recently-closed)
+- [🔒 Recently closed (1020)](#recently-closed)
 - Daily digests: [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -1472,6 +1472,7 @@ _274 older roles in this section are in data/roles.json on the `data` branch._
 | Citi (jobs.citi.com) ⭐ | Senior IAM Infrastructure Engineer - Vice President | VP | Chennai, TN, IN |  | 14d | [Apply](https://jobs.citi.com/job/chennai/senior-iam-infrastructure-engineer-vice-president/287/104681036928) |
 | City of New York | Director, IT Infrastructure (req 3743990017477006) | Director | New York City, NY, us |  | 14d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477006-director-it-infrastructure) ⚡ |
 | Municipal Credit Union | Vice President, IT Infrastructure & Tech. | VP | New York, NY, USA | $158K–$251K | 14d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e42f39d-de20-4d17-962a-020eabf942fe&ccId=19000101_000001&jobId=569256&source=IN&lang=en_US) |
+| JJ | Senior Director, Global Development Business Platforms | Sr. Director | Raritan, New Jersey, United States of Amer +5 |  | 15d | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Senior-Director--Global-Development-Business-Platforms_R-114859-1) |
 | West Shore Home | Director of IT Platform and Services | Director | Boston, MA, USA |  | 15d | [Apply](https://jobs.dayforcehcm.com/en-US/westshorehome/CANDIDATEPORTAL/jobs/30293) |
 | PwC | Sustainability - Capital Project and Infrastructure - Director | Director | GA-Atlanta |  | 15d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS780058WDEXTERNALENUS) |
 | PwC | Senior Director, Platforms & Activation | Sr. Director | NY-New York |  | 15d | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS780331WDEXTERNALENUS) |
@@ -1616,9 +1617,8 @@ _274 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | 🔁 Director, Core Infrastructure Engineering (req 353067) | Director | Seattle, WA, United States | $170K–$355K | 25d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353067) |
 | Oracle | Senior Director, Core Infrastructure Engineering (req 353070) | Sr. Director | Seattle, WA, United States | $194K–$414K | 25d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353070) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Jacksonville, FL, USA | $230K–$260K | 25d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
-| First Citizens Bank | Senior Director Digital Product Management - Mosaic Platform (Remote, NC) | Sr. Director | Raleigh, NC, USA · Remote |  | 25d | [Apply](https://jobs.firstcitizens.com/jobs/39694/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 
-_402 older roles in this section are in data/roles.json on the `data` branch._
+_403 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,311 open roles** at **2,512 companies** · **77 new in the last 24 hours** · 12,272 company career sites watched · updated hourly · last update Dec 29, 2026 08:20 PM ET
+**7,311 open roles** at **2,512 companies** · **70 new in the last 24 hours** · 12,274 company career sites watched · updated hourly · last update Dec 29, 2026 09:18 PM ET
 
 By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 202 · EVP/SVP 172 · ED 154 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (77)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (70)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
 - [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (574)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 20
 - [🔄 Transformation & Delivery (916)](#transformation-delivery)
 - [🛠️ Engineering & Software (1971)](#engineering-software)
 - [📌 Other Senior Roles (500)](#other-senior-roles)
-- [🔒 Recently closed (1025)](#recently-closed)
+- [🔒 Recently closed (1023)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -117,11 +117,6 @@ By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 20
 | Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 1d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
 | Jobgether | 🆕 Head of Business Systems and Revenue Operations | Head | Arizona · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/1e2270d5-9c1a-4de6-aca7-ab9e73bae9d4) ⚡ |
 | JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
-| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
-| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
-| HIA Health | 🆕 VP of Transformation & Performance | VP | Fargo, ND, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/C362C00B219E21790672967B465F8FF3/jobs/761560?source=Indeed) |
-| JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
-| Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Tampa, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Webull Financial | 🆕 Director of Crypto Infrastructure Engineering | Director | Saint Petersburg, FL, USA | $200K–$280K | 2d | [Apply](https://ats.rippling.com/webull/jobs/fce7c862-4339-4639-a504-291707c642fc?jobSite=Indeed) |
 | HDR | 🆕 Director of Data Management | Director | Reno, Nevada | $175K–$300K | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-data-management-at-hdr-4505598847) |
@@ -130,8 +125,6 @@ By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 20
 | Alfa Laval | 🆕 Head of Technology markets | Head | Lund |  | 2d | [Apply](https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Lund/Head-of-Technology-markets_JR0050461) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Newnan, GA, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | CVS Health ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home-Rhode Island · Remote |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) |
-| Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
-| Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA · Remote |  | 2d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98) ⚡ [alt](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
 | Sisu | 🆕 Chief Technology Officer (CTO) — Venture Studio Role | C-level | US | $180K–$300K | 3d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-cto-venture-studio-role--united-states--ec29b9cd4c0e3a65caba608d2e55b7def) |
 
 <a name="houston-area"></a>
@@ -1121,8 +1114,8 @@ _1511 older roles in this section are in data/roles.json on the `data` branch._
 | Curia | 🆕 Director, Production Operations | Director | Springfield, MO, United States |  | 1d | [Apply](https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004966) |
 | STERIS | 🆕 Vice President, Digital Operations | VP | Mentor, Ohio, United States |  | 1d | [Apply](https://careers.steris.com/us/en/job/SCZSCCUS56523EXTERNALENUS) |
 | Jobgether | 🆕 Head of Business Systems and Revenue Operations | Head | Arizona · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/1e2270d5-9c1a-4de6-aca7-ab9e73bae9d4) ⚡ |
-| Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
-| Cin7 | 🆕 Head of Global People Operations and Technology | Head | Atlanta, GA · Remote |  | 2d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98) ⚡ [alt](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
+| Margaritaville at Sea | Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
+| Cin7 | Head of Global People Operations and Technology | Head | Atlanta, GA · Remote |  | 2d | [Apply](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98) ⚡ [alt](https://jobs.lever.co/cin7/dd766566-97d2-412c-94d2-8c57df151c98?lever-source=Indeed) |
 | LPL Financial | Vice President -  Recovery and Problem Manager – Production Services | VP | Fort Mill/Charlotte +1 |  | 2d | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/Vice-President----Recovery-and-Problem-Manager---Production-Services_R-055644-1) |
 | Novartis ⭐ | Head of Production, Indianapolis (Director level) | Head | Indianapolis |  | 2d | [Apply](https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Indianapolis/Head-of-Production--Indianapolis--Director-level-_REQ-10095365-1) |
 | Telamon | Director, Information Technology - Global Operations | Director | Carmel, IN, USA |  | 2d | [Apply](https://hcex.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/602) |
@@ -1637,8 +1630,8 @@ _401 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Bank of America ⭐ | 🆕 Senior Vice President; Senior Architect | EVP/SVP | Hialeah |  | 1d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Hialeah/Senior-Vice-President--Senior-Architect_26047365) |
 | University of Maryland Global Campus | 🆕 🔁 Director, Enterprise Architecture | Director | Adelphi, MD, USA | $200K–$220K | 1d | [Apply](https://umgc.wd1.myworkdayjobs.com/en-US/UMGC_Careers/job/North-America-Adelphi-MD/Director--Enterprise-Architecture_10026576) |
-| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
-| Great West, An Old Republic Company | 🆕 Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
+| Great West, An Old Republic Company | Director, Enterprise Architecture (Digital & Integration) | Director | South Sioux City, NE, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646706&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646706) |
+| Great West, An Old Republic Company | Director, Enterprise Architecture (IT Engineering) | Director | South Sioux City, NE, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243646806&c=1111841&d=GWCC_Careers&rb=INDEED&idUnique=5001243646806) |
 | Bank of America ⭐ | Vice President; Architect | VP | Addison |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Addison/Vice-President--Architect_26047292) |
 | Duck Creek Technologies | Senior Director, Software Architecture | Sr. Director | Bay Area, CA |  | 5d | [Apply](https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID55309-1) |
 | Jobgether | Director, Solutions Architecture | Director | US · Remote | $153K–$261K | 6d | [Apply](https://jobs.lever.co/jobgether/d61f177a-21c2-49c7-b8fb-5801044c38c4) ⚡ |
@@ -1856,7 +1849,7 @@ _401 older roles in this section are in data/roles.json on the `data` branch._
 | Caris MPI | 🆕 Vice President - Digital Pathology | VP | Phoenix, AZ - 85040 |  | 1d | [Apply](https://wd12.myworkdaysite.com/recruiting/carislifesciences/CLS/job/Phoenix-AZ---85040/Vice-President---Digital-Pathology_JR105439) |
 | Sevita | 🆕 Program Management Program Director | Director | Los Angeles, CA, US |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS815577EXTERNALENUS) |
 | Empower | 🆕 VP Project Portfolio Management | VP | Nationwide Remote |  | 1d | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/VP-Project-Portfolio-Management_R0064073-1) |
-| HIA Health | 🆕 VP of Transformation & Performance | VP | Fargo, ND, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/C362C00B219E21790672967B465F8FF3/jobs/761560?source=Indeed) |
+| HIA Health | VP of Transformation & Performance | VP | Fargo, ND, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/C362C00B219E21790672967B465F8FF3/jobs/761560?source=Indeed) |
 | Trinzic | Digital Transformation Director | Director | Houston, Texas, United States of America |  | 2d | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002563EXTERNALENUS) |
 | Marriott International ⭐ | Senior Director, Digital Strategy | Sr. Director | Bethesda, MD, United States |  | 2d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160105) |
 | JPMorgan Chase ⭐ | Digital Enablement Product Delivery Director | Director | Jersey City, NJ, United States |  | 2d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819500) |
@@ -2371,10 +2364,10 @@ _1721 older roles in this section are in data/roles.json on the `data` branch._
 | BEUMER Group | 🆕 Director, Systems & Solutions, Logistic Systems  (Material Handling) | Director | Somerset, New Jersey, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000169267388-director-systems-solutions-logistic-systems-material-handling-) ⚡ |
 | FA Euxc Saasfaprod1 | 🆕 Senior Vice President, Client Integration - Investran | EVP/SVP | Guernsey |  | 1d | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21834) |
 | JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
-| JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
+| JetBlue | Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Tampa, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Newnan, GA, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
-| Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
+| Chromalloy | Director, Epicor ERP Systems | Director | Palm Beach Gardens, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | Director, Epicor ERP Systems | Director | Orangeburg, NY, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Jobgether | Lead Director – Solution Design, SAP S/4HANA | Director | Chicago · Remote | $144K–$288K | 2d | [Apply](https://jobs.lever.co/jobgether/b6872807-17fa-44ad-aba2-2b90b2069fc6) ⚡ |
 | Live Nation | LN Venues, Director of Special Events Salesforce and Systems | Director | Work From Home - Florida |  | 2d | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Florida/LN-Venues--Director-of-Special-Events-Salesforce-and-Systems_JR-95156-1) |

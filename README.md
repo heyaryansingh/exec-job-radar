@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,311 open roles** at **2,512 companies** · **70 new in the last 24 hours** · 12,274 company career sites watched · updated hourly · last update Dec 29, 2026 09:18 PM ET
+**7,315 open roles** at **2,514 companies** · **74 new in the last 24 hours** · 12,274 company career sites watched · updated hourly · last update Dec 29, 2026 10:18 PM ET
 
-By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 202 · EVP/SVP 172 · ED 154 · MD 73
+By level: Director 3961 · VP 1252 · Sr. Director 994 · Head 505 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (70)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (74)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
-- [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (574)](#security-risk-technology)
+- [👑 Executive Technology Leadership (209)](#executive-technology-leadership)
+- [🛡️ Security & Risk Technology (575)](#security-risk-technology)
 - [🧠 Data & AI (1761)](#data-ai)
 - [🚦 Reliability & Operations (523)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (651)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (916)](#transformation-delivery)
-- [🛠️ Engineering & Software (1971)](#engineering-software)
+- [🛠️ Engineering & Software (1973)](#engineering-software)
 - [📌 Other Senior Roles (500)](#other-senior-roles)
-- [🔒 Recently closed (1023)](#recently-closed)
+- [🔒 Recently closed (1022)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,9 @@ By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CentralSquare Technologies | 🆕 VP, Quality and Engineering Excellence | VP | USA |  | 0d | [Apply](http://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=613139&cid=7724&locvalue=1108) |
+| Motor Row | 🆕 Chief Technology Officer | C-level | Dallas, TX, USA | $150K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=e16d01027fb7e599) |
+| Fanatics | 🆕 Vice President, Security Engineering | VP | Chicago, IL, USA · Remote | $272K–$358K | 1d | [Apply](https://grnh.se/4byhy05o9us) |
 | CrowdStrike ⭐ | 🆕 Sr. Director, Product Management – Falcon Observe, Agentic Observability (Hybrid) | Sr. Director | USA - Sunnyvale, CA +3 | $250K–$370K | 1d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Director--Product-Management---Falcon-Observe--Agentic-Observability--Hybrid-_R31312) |
 | Bluebird Fiber | 🆕 🔁 Director, IT Security | Director | Kansas City, MO, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759959/Bluebird-Fiber/Director-IT-Security?source=Indeed_Feed) |
 | Jama Software | 🆕 Vice President, Information Security & CISO | C-level | Remote, USA |  | 1d | [Apply](https://grnh.se/qzmvil151us) |
@@ -125,6 +128,7 @@ By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 20
 | Alfa Laval | 🆕 Head of Technology markets | Head | Lund |  | 2d | [Apply](https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Lund/Head-of-Technology-markets_JR0050461) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Newnan, GA, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | CVS Health ⭐ | 🆕 Executive Director, Cyber Performance and Insights | ED | Work At Home-Rhode Island · Remote |  | 2d | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) |
+| WEX | 🆕 Sr. Director Benefits Engineering | Sr. Director | Global Headquarters |  | 3d | [Apply](https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Global-Headquarters/Sr-Director-Benefits-Engineering_R23645) |
 | Sisu | 🆕 Chief Technology Officer (CTO) — Venture Studio Role | C-level | US | $180K–$300K | 3d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-cto-venture-studio-role--united-states--ec29b9cd4c0e3a65caba608d2e55b7def) |
 
 <a name="houston-area"></a>
@@ -377,6 +381,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Motor Row | 🆕 Chief Technology Officer | C-level | Dallas, TX, USA | $150K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=e16d01027fb7e599) |
 | Jama Software | 🆕 Vice President, Information Security & CISO | C-level | Remote, USA |  | 1d | [Apply](https://grnh.se/qzmvil151us) |
 | Dmvgirl | Chief Technology Officer, Federal Systems & Security | C-level | Washington | $169K–$230K | 2d | [Apply](https://www.jobleads.com/us/job/chief-technology-officer-federal-systems-security--washington--e5c369be3f9d504137d60d0fe65fb3216) |
 | Jobgether | Chief Technology Officer | C-level | San Francisco Bay Area · Remote |  | 2d | [Apply](https://jobs.lever.co/jobgether/adf1e24b-732f-49d7-b9b3-05c9d24ce71c) ⚡ |
@@ -592,6 +597,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Fanatics | 🆕 Vice President, Security Engineering | VP | Chicago, IL, USA · Remote | $272K–$358K | 1d | [Apply](https://grnh.se/4byhy05o9us) |
 | Bluebird Fiber | 🆕 🔁 Director, IT Security | Director | Kansas City, MO, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759959/Bluebird-Fiber/Director-IT-Security?source=Indeed_Feed) |
 | Assembled | 🆕 Head of Security | Head | San Francisco, CA +1 | $250K–$325K | 1d | [Apply](https://jobs.ashbyhq.com/assembledhq/ecea1409-efbe-4dbf-b5ea-ca623ca5bd2d) ⚡ |
 | Acadia | 🆕 Director, GRC & Security Architecture | Director | Franklin, TN, USA |  | 1d | [Apply](https://www.acadiacareers.com/us/en/job/ACXACAUS121651EXTERNALENUS/Director-GRC-Security-Architecture?utm_source=indeed&utm_medium=phenom-feeds) [alt](https://www.acadiacareers.com/us/en/job/ACXACAUS121651EXTERNALENUS) |
@@ -841,9 +847,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | AIR Communities | Director, Identity Management and Endpoint Infrastructure (req 744000165846649) | Director | Denver, CO, us | $180K–$210K | 23d | [Apply](https://jobs.smartrecruiters.com/AIRCommunities/744000165846649-director-identity-management-and-endpoint-infrastructure-) ⚡ |
 | Empower | Director Security  Infrastructure & Engineering | Director | Nationwide Remote |  | 23d | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Dir-Security--Infrastructure---Engineering_R0063144) |
 | Vanderbilt University | Director, Safety and Security - Campus | Director | Nashville, TN, United States |  | 23d | [Apply](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009210) |
-| AIR Communities | Director, Infrastructure & Security Platform Engineering | Director | Denver, CO, us | $190K–$225K | 23d | [Apply](https://jobs.smartrecruiters.com/AIRCommunities/744000165844389-director-infrastructure-security-platform-engineering-) ⚡ |
 
-_324 older roles in this section are in data/roles.json on the `data` branch._
+_325 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -2101,6 +2106,7 @@ _666 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| CentralSquare Technologies | 🆕 VP, Quality and Engineering Excellence | VP | USA |  | 0d | [Apply](http://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=613139&cid=7724&locvalue=1108) |
 | Baccarat Hotel | 🆕 Senior Assistant Director of Engineering | Director | 1 Hotel South Beach |  | 1d | [Apply](https://shhotelsandresorts.wd12.myworkdayjobs.com/SHG/job/1-Hotel-South-Beach/Senior-Assistant-Director-of-Engineering_JR106751) |
 | Comcast (CC) of Willow Grove | 🆕 Sr. Director, Software Engineering (Multiple Openings)-7471 | Sr. Director | Reston, VA, USA | $236K–$275K | 1d | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Sr-Director--Software-Engineering--Multiple-Openings--7471_R450996-1) |
 | Modivcare | 🆕 Vice President of Engineering | VP | Denver, CO, USA | $275K–$330K | 1d | [Apply](https://modivcare.wd1.myworkdayjobs.com/careers/job/Remote/Vice-President-of-Engineering_JR104144) |
@@ -2136,6 +2142,7 @@ _666 older roles in this section are in data/roles.json on the `data` branch._
 | EmpiRx Health | Director, Quality Engineering and Automation | Director | Remote |  | 2d | [Apply](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9) ⚡ [alt](https://jobs.ashbyhq.com/empirx-health/9bca67a8-5a30-4ee7-8046-9ee2dcaae4d9?utm_source=p1n2njddzD) |
 | Any Lab Test Now | Vice President of Information Technology | VP | Atlanta, GA, USA | $150K–$200K | 2d | [Apply](https://anylabtestnow-corporate.careerplug.com/j/038nd6j) |
 | 1X | Director - Strategic Sourcing and Engineering | Director | San Carlos, CA | $107K–$253K | 2d | [Apply](https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194) ⚡ |
+| WEX | 🆕 Sr. Director Benefits Engineering | Sr. Director | Global Headquarters |  | 3d | [Apply](https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Global-Headquarters/Sr-Director-Benefits-Engineering_R23645) |
 | HDR | North America Building Engineering Services Application Development Director | Director | Omaha, NE, USA | $175K–$240K | 3d | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198726&tz=GMT-06%3A00&tzname=America%2FChicago) |
 | AAON | VP Engineering | VP | Tulsa, OK |  | 3d | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/VP-Engineering_JR104397) |
 | WEX Inc. | Sr. Director Benefits Engineering | Sr. Director | Portland, Maine, United States of America |  | 3d | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23645EXTERNALENUS) |
@@ -2349,10 +2356,8 @@ _666 older roles in this section are in data/roles.json on the `data` branch._
 | Zillow | Director, Engineering – Monetization (Agent & Broker) | Director | Remote-USA |  | 12d | [Apply](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Engineering---Monetization--Agent---Broker-_P752295-1) |
 | Speak | Head of Enterprise Engineering | Head | San Francisco · Remote | $230K–$320K | 12d | [Apply](https://jobs.ashbyhq.com/speak/00c76b50-dd23-45cb-9efe-79794c6b2a86) ⚡ |
 | Beyond Space | Director of Information Technology | Director | Los Angeles, CA, USA | $180K–$260K | 12d | [Apply](https://www.indeed.com/viewjob?jk=c96c96825f120ffa) |
-| Blocknative | Vice President of Engineering | VP | San Francisco, CA, USA | $250K–$320K | 12d | [Apply](https://www.indeed.com/viewjob?jk=09550aa0afd6bee7) |
-| Sony Music Global | Senior Director of Engineering, Abacus - PDEGO | Sr. Director | United States, New York, New York | $245K–$270K | 12d | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8989920002) ⚡ |
 
-_1721 older roles in this section are in data/roles.json on the `data` branch._
+_1723 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

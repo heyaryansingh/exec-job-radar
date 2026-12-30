@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,313 open roles** at **2,512 companies** · **79 new in the last 24 hours** · 12,272 company career sites watched · updated hourly · last update Dec 29, 2026 08:02 PM ET
+**7,311 open roles** at **2,512 companies** · **77 new in the last 24 hours** · 12,272 company career sites watched · updated hourly · last update Dec 29, 2026 08:20 PM ET
 
-By level: Director 3961 · VP 1251 · Sr. Director 993 · Head 505 · C-level 202 · EVP/SVP 173 · ED 154 · MD 73
+By level: Director 3961 · VP 1250 · Sr. Director 993 · Head 505 · C-level 202 · EVP/SVP 172 · ED 154 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (79)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (77)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
 - [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (574)](#security-risk-technology)
 - [🧠 Data & AI (1761)](#data-ai)
-- [🚦 Reliability & Operations (524)](#reliability-operations)
+- [🚦 Reliability & Operations (523)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (651)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
-- [🔄 Transformation & Delivery (917)](#transformation-delivery)
+- [🔄 Transformation & Delivery (916)](#transformation-delivery)
 - [🛠️ Engineering & Software (1971)](#engineering-software)
 - [📌 Other Senior Roles (500)](#other-senior-roles)
-- [🔒 Recently closed (1023)](#recently-closed)
+- [🔒 Recently closed (1025)](#recently-closed)
 - Daily digests: [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md) · [12-23](data/daily/2026-12-23.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -122,8 +122,6 @@ By level: Director 3961 · VP 1251 · Sr. Director 993 · Head 505 · C-level 20
 | HIA Health | 🆕 VP of Transformation & Performance | VP | Fargo, ND, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/C362C00B219E21790672967B465F8FF3/jobs/761560?source=Indeed) |
 | JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Margaritaville at Sea | 🆕 Director, Entertainment Technical Operations | Director | Orlando, FL, USA |  | 1d | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) |
-| CrowdStrike ⭐ | Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 1d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
-| Robert Half | Branch Director (Technology) Washington DC | Director | WASHINGTON DC |  | 1d | [Apply](https://roberthalf.wd1.myworkdayjobs.com/en-US/RobertHalfStaffingCareers/job/WASHINGTON-DC/Branch-Director--Marketing---Creative--Washington-DC_JR-260761) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Tampa, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Webull Financial | 🆕 Director of Crypto Infrastructure Engineering | Director | Saint Petersburg, FL, USA | $200K–$280K | 2d | [Apply](https://ats.rippling.com/webull/jobs/fce7c862-4339-4639-a504-291707c642fc?jobSite=Indeed) |
 | HDR | 🆕 Director of Data Management | Director | Reno, Nevada | $175K–$300K | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-data-management-at-hdr-4505598847) |
@@ -1370,7 +1368,7 @@ _1511 older roles in this section are in data/roles.json on the `data` branch._
 | Catalent Pharma Solutions | Director, Production Operations | Director | Greenville, North Carolina, United States  |  | 28d | [Apply](https://careers.catalent.com/us/en/job/CATAUS0098302EXTERNALENUS) |
 | Overwatch | Vice President, IT Operations & Cybersecurity | VP | Austin, TX, USA |  | 28d | [Apply](https://grnh.se/0yijvoiq9us) |
 
-_274 older roles in this section are in data/roles.json on the `data` branch._
+_273 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2102,7 +2100,7 @@ _401 older roles in this section are in data/roles.json on the `data` branch._
 | JJ | Group Product Director, Omnichannel Digital Strategy, Bladder Cancer Portfolio | Director | Horsham, Pennsylvania, United States of Am |  | 21d | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Group-Product-Director--Omnichannel-Digital-Strategy--Bladder-Cancer-Portfolio_R-109035-1) |
 | Learfield | Senior Director, Portfolio & Program Management | Sr. Director | Irvine, CA | $172K–$215K | 21d | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Irvine-CA/Senior-Director--Portfolio---Program-Management_R101343-1) |
 
-_667 older roles in this section are in data/roles.json on the `data` branch._
+_666 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2630,6 +2628,8 @@ _250 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Hcld | 🔒 Vice President - Transformation & Automation.Injaz - Foreign Trade Center.Operations Group | VP | United Arab Emirates |  | 40d | Closed |
+| Hcld | 🔒 SVP - MarTech.RBG - Digital Squad - Engagement & Content.Retail Banking Group | EVP/SVP | United Arab Emirates |  | 33d | Closed |
 | Acuren | 🔒 Director Technical Excellence – Remote and Robotics Inspection | Director | Houston, TX, USA |  | 31d | Closed |
 | ClickHouse | 🔒 Head of Developer Relations | Head | United States +16 · Remote | $196K–$300K | 54d | Closed |
 | Hdpc | 🔒 Human Capital Management - Salt Lake City - Vice President, Data Analytics & Reporting - 9932447 | VP | Salt Lake City, UT, United States |  | 36d | Closed |
@@ -2928,8 +2928,6 @@ _250 older roles in this section are in data/roles.json on the `data` branch._
 | Smurfit Westrock | 🔒 Director, Product Management | Director | Atlanta, GA, USA |  | 37d | Closed |
 | Texas Health and Human Services Commission | 🔒 Director I - Application Engineering - 100% Remote | Director | Austin, TX, USA · Remote |  | 37d | Closed |
 | Truly Free | 🔒 Chief Technology Officer | C-level | Williamsburg, MI, USA |  | 37d | Closed |
-| University of Nevada, Las Vegas | 🔒 Executive Director of Information Security & Chief Information Security Officer [R0154430] | C-level | Las Vegas, NV, USA |  | 37d | Closed |
-| Walgreens | 🔒 Senior Director, Enterprise Architecture | Sr. Director | Deerfield, IL, USA | $175K–$284K | 37d | Closed |
 
 </details>
 

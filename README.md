@@ -28,21 +28,21 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,324 open roles** at **2,515 companies** · **66 new in the last 24 hours** · 12,276 company career sites watched · updated hourly · last update Dec 30, 2026 04:53 AM ET
+**7,325 open roles** at **2,515 companies** · **67 new in the last 24 hours** · 12,276 company career sites watched · updated hourly · last update Dec 30, 2026 05:54 AM ET
 
-By level: Director 3963 · VP 1254 · Sr. Director 997 · Head 507 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
+By level: Director 3963 · VP 1254 · Sr. Director 998 · Head 507 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (66)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (67)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
 - [👑 Executive Technology Leadership (209)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (576)](#security-risk-technology)
 - [🧠 Data & AI (1766)](#data-ai)
 - [🚦 Reliability & Operations (524)](#reliability-operations)
-- [☁️ Cloud & Infrastructure (651)](#cloud-infrastructure)
+- [☁️ Cloud & Infrastructure (652)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1975)](#engineering-software)
@@ -56,6 +56,7 @@ By level: Director 3963 · VP 1254 · Sr. Director 997 · Head 507 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ADP | 🆕 Senior Director, Platform Development | Sr. Director | Parsippany-Troy Hills, NJ, USA | $142K–$350K | 0d | [Apply](https://click.appcast.io/t/9P3IcwadymEhnp2GIrdjKTedxj-gPcVnEFDqPaEkLUQ=) |
 | Jobgether | 🆕 Vice President, Applied AI Growth – Healthcare Markets | VP | Texas · Remote | $275K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/adb25a89-ad35-43b1-ba7d-491aef880ea3) ⚡ |
 | Logitech | 🆕 Head of Gaming Headset, Hardware Engineering | Head | 2 Locations |  | 0d | [Apply](https://logitech.wd5.myworkdayjobs.com/en-US/Logitech/job/Suzhou-China/Head-of-iCafe-Headset--Hardware-Development_147352-2) |
 | Jobgether | 🆕 Vice President, Digital Operations | VP | Ohio · Remote | $225K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/e267d5c2-532d-400b-b144-3edf4ac8a2e2) ⚡ |
@@ -1366,6 +1367,7 @@ _274 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ADP | 🆕 Senior Director, Platform Development | Sr. Director | Parsippany-Troy Hills, NJ, USA | $142K–$350K | 0d | [Apply](https://click.appcast.io/t/9P3IcwadymEhnp2GIrdjKTedxj-gPcVnEFDqPaEkLUQ=) |
 | BNY ⭐ | 🆕 Vice President, Quantum Architecture and Platform Lead | VP | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84911) |
 | BNY ⭐ | 🆕 Vice President, Infrastructure Solution Engineer | VP | New York, NY, United States |  | 1d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84918) |
 | CrowdStrike ⭐ | Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 1d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
@@ -1615,9 +1617,8 @@ _274 older roles in this section are in data/roles.json on the `data` branch._
 | Oracle | Senior Director, Core Infrastructure Engineering (req 353070) | Sr. Director | Seattle, WA, United States | $194K–$414K | 25d | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353070) |
 | CBRE | D&T Sr. Director, Platform Engineering, CIS | Sr. Director | Jacksonville, FL, USA | $230K–$260K | 25d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305768&source=Indeed) |
 | First Citizens Bank | Senior Director Digital Product Management - Mosaic Platform (Remote, NC) | Sr. Director | Raleigh, NC, USA · Remote |  | 25d | [Apply](https://jobs.firstcitizens.com/jobs/39694/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| GNC | Senior Director and Head of Infrastructure & Technology Services | Head |  |  | 25d | [Apply](https://www.linkedin.com/jobs/view/senior-director-and-head-of-infrastructure-technology-services-at-gnc-4464021184) |
 
-_401 older roles in this section are in data/roles.json on the `data` branch._
+_402 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="architecture"></a>
 

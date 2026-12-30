@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,319 open roles** at **2,515 companies** · **68 new in the last 24 hours** · 12,275 company career sites watched · updated hourly · last update Dec 30, 2026 03:02 AM ET
+**7,321 open roles** at **2,515 companies** · **70 new in the last 24 hours** · 12,276 company career sites watched · updated hourly · last update Dec 30, 2026 03:20 AM ET
 
-By level: Director 3962 · VP 1252 · Sr. Director 996 · Head 506 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
+By level: Director 3963 · VP 1253 · Sr. Director 996 · Head 506 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (68)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (70)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
 - [👑 Executive Technology Leadership (209)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (576)](#security-risk-technology)
-- [🧠 Data & AI (1762)](#data-ai)
-- [🚦 Reliability & Operations (523)](#reliability-operations)
+- [🧠 Data & AI (1763)](#data-ai)
+- [🚦 Reliability & Operations (524)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (651)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (916)](#transformation-delivery)
@@ -56,12 +56,14 @@ By level: Director 3962 · VP 1252 · Sr. Director 996 · Head 506 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Genpact | 🆕 Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 0d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
+| Jobgether | 🆕 Vice President, Digital Operations | VP | Ohio · Remote | $225K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/e267d5c2-532d-400b-b144-3edf4ac8a2e2) ⚡ |
 | Jobgether | 🆕 Director, Product Management, AI Factory | Director | US · Remote | $164K–$205K | 0d | [Apply](https://jobs.lever.co/jobgether/649ceee3-8ec8-4ee2-864c-ba29a0e575fc) ⚡ |
 | Jobgether | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY · Remote | $206K–$271K | 0d | [Apply](https://jobs.lever.co/jobgether/a1ecd8e0-7524-4176-87f0-6e05c615a51e) ⚡ |
+| Genpact | 🆕 Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 0d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
 | DOXA Insurance | 🆕 Head of Engineering | Head | USA · Remote |  | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761698/DOXA/Head-of-Engineering?source=Indeed_Feed) |
 | CentralSquare Technologies | 🆕 VP, Quality and Engineering Excellence | VP | USA |  | 0d | [Apply](http://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=613139&cid=7724&locvalue=1108) |
 | Motor Row | 🆕 Chief Technology Officer | C-level | Dallas, TX, USA | $150K–$250K | 0d | [Apply](https://www.indeed.com/viewjob?jk=e16d01027fb7e599) |
+| NVIDIA ⭐ | 🆕 Director, Field Technology - Enterprise AI Factory | Director | US, CA, Santa Clara |  | 1d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Field-Technology---Enterprise-AI-Factory_JR2032420) |
 | Fanatics | 🆕 Vice President, Security Engineering | VP | Chicago, IL, USA · Remote | $272K–$358K | 1d | [Apply](https://grnh.se/4byhy05o9us) |
 | CrowdStrike ⭐ | 🆕 Sr. Director, Product Management – Falcon Observe, Agentic Observability (Hybrid) | Sr. Director | USA - Sunnyvale, CA +3 | $250K–$370K | 1d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Director--Product-Management---Falcon-Observe--Agentic-Observability--Hybrid-_R31312) |
 | Bluebird Fiber | 🆕 🔁 Director, IT Security | Director | Kansas City, MO, USA |  | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759959/Bluebird-Fiber/Director-IT-Security?source=Indeed_Feed) |
@@ -851,6 +853,7 @@ _326 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Jobgether | 🆕 Director, Product Management, AI Factory | Director | US · Remote | $164K–$205K | 0d | [Apply](https://jobs.lever.co/jobgether/649ceee3-8ec8-4ee2-864c-ba29a0e575fc) ⚡ |
+| NVIDIA ⭐ | 🆕 Director, Field Technology - Enterprise AI Factory | Director | US, CA, Santa Clara |  | 1d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Field-Technology---Enterprise-AI-Factory_JR2032420) |
 | Acadia | 🆕 Senior Director, AI Product Engineering | Sr. Director | USA · Remote | $200K–$275K | 1d | [Apply](https://www.acadiacareers.com/us/en/job/ACXACAUS121366EXTERNALENUS/Senior-Director-AI-Product-Engineering?utm_source=indeed&utm_medium=phenom-feeds) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Agentic AI Engineer (VP) | VP | Irving, TX, US +1 |  | 1d | [Apply](https://jobs.citi.com/job/irving/senior-agentic-ai-engineer-vp/287/105212315776) [alt](https://jobs.citi.com/job/irving/senior-agentic-ai-engineer-vp/287/105212303696) |
 | American Express | 🆕 🔁 Director-Digital Product Management - Enterprise AI Platforms | Director | Sunnyvale, CA, United States |  | 1d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015752) |
@@ -1099,9 +1102,8 @@ _326 older roles in this section are in data/roles.json on the `data` branch._
 | EVERSANA | VP, Product Design – AI Agency | VP | Chicago, IL, us · Remote |  | 13d | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000167741029-vp-product-design-ai-agency) ⚡ |
 | Optum | Sr. Director of Product Management, AI & Product Office - Remote in Southern California | Sr. Director | Los Angeles, CA, USA · Remote | $159K–$273K | 13d | [Apply](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408254&lang=en) |
 | Thatch | Head of Data | Head | Austin, Texas, United States +3 · Remote | $230K–$290K | 13d | [Apply](https://thatch.com/jobs/5505549008?gh_jid=5505549008) ⚡ |
-| Citi (jobs.citi.com) ⭐ | Customer Master Data Management Dev Lead - VP | VP | Irving, TX, US |  | 13d | [Apply](https://jobs.citi.com/job/irving/customer-master-data-management-dev-lead-vp/287/104728368592) |
 
-_1512 older roles in this section are in data/roles.json on the `data` branch._
+_1513 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1109,6 +1111,7 @@ _1512 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Jobgether | 🆕 Vice President, Digital Operations | VP | Ohio · Remote | $225K–$300K | 0d | [Apply](https://jobs.lever.co/jobgether/e267d5c2-532d-400b-b144-3edf4ac8a2e2) ⚡ |
 | CrowdStrike ⭐ | 🆕 Sr. Director, Product Management – Falcon Observe, Agentic Observability (Hybrid) | Sr. Director | USA - Sunnyvale, CA +3 | $250K–$370K | 1d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Director--Product-Management---Falcon-Observe--Agentic-Observability--Hybrid-_R31312) |
 | Curia | 🆕 Director, Production Operations | Director | Springfield, MO, United States |  | 1d | [Apply](https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004966) |
 | STERIS | 🆕 Vice President, Digital Operations | VP | Mentor, Ohio, United States |  | 1d | [Apply](https://careers.steris.com/us/en/job/SCZSCCUS56523EXTERNALENUS) |
@@ -1358,9 +1361,8 @@ _1512 older roles in this section are in data/roles.json on the `data` branch._
 | Regeneron | Director, Commercial Business Operations and Systems | Director | SLEEPY HOLLOW |  | 28d | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/SLEEPY-HOLLOW/Director--Commercial-Business-Operations-and-Systems_R53242) |
 | Mbda | Head of Electronic Engineering UK Governance & Operations | Head | 3 Locations |  | 28d | [Apply](https://mbda.wd3.myworkdayjobs.com/en-US/MBDA-UK/job/Stevenage/Head-of-Electronic-Engineering-UK-Governance---Operations_R41082) |
 | Catalent Pharma Solutions | Director, Production Operations | Director | Greenville, North Carolina, United States  |  | 28d | [Apply](https://careers.catalent.com/us/en/job/CATAUS0098302EXTERNALENUS) |
-| Overwatch | Vice President, IT Operations & Cybersecurity | VP | Austin, TX, USA |  | 28d | [Apply](https://grnh.se/0yijvoiq9us) |
 
-_273 older roles in this section are in data/roles.json on the `data` branch._
+_274 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 

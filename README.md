@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,315 open roles** at **2,514 companies** · **74 new in the last 24 hours** · 12,274 company career sites watched · updated hourly · last update Dec 29, 2026 10:18 PM ET
+**7,315 open roles** at **2,514 companies** · **73 new in the last 24 hours** · 12,274 company career sites watched · updated hourly · last update Dec 29, 2026 11:12 PM ET
 
 By level: Director 3961 · VP 1252 · Sr. Director 994 · Head 505 · C-level 203 · EVP/SVP 172 · ED 154 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3961 · VP 1252 · Sr. Director 994 · Head 505 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (74)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (73)](#new-in-the-last-24-hours)
 - [🤠 Houston area (235)](#houston-area)
 - [👑 Executive Technology Leadership (209)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (575)](#security-risk-technology)
@@ -119,7 +119,6 @@ By level: Director 3961 · VP 1252 · Sr. Director 994 · Head 505 · C-level 20
 | Fanatics Betting & Gaming | 🆕 Vice President, Security Engineering | VP | New York, NY, United States | $272K–$358K | 1d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571054009) ⚡ |
 | Fanatics Betting & Gaming | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY, United States | $206K–$271K | 1d | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4571058009) ⚡ |
 | Jobgether | 🆕 Head of Business Systems and Revenue Operations | Head | Arizona · Remote |  | 1d | [Apply](https://jobs.lever.co/jobgether/1e2270d5-9c1a-4de6-aca7-ab9e73bae9d4) ⚡ |
-| JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Tampa, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Webull Financial | 🆕 Director of Crypto Infrastructure Engineering | Director | Saint Petersburg, FL, USA | $200K–$280K | 2d | [Apply](https://ats.rippling.com/webull/jobs/fce7c862-4339-4639-a504-291707c642fc?jobSite=Indeed) |
 | HDR | 🆕 Director of Data Management | Director | Reno, Nevada | $175K–$300K | 2d | [Apply](https://www.linkedin.com/jobs/view/director-of-data-management-at-hdr-4505598847) |
@@ -2368,7 +2367,7 @@ _1723 older roles in this section are in data/roles.json on the `data` branch._
 | Red River | 🆕 Director, Strategic Programs | Director | Chantilly, VA, USA | $180K–$220K | 1d | [Apply](https://redriver.rec.pro.ukg.net/RED1507RDRIV/JobBoard/66584047-1f18-48fb-b1b7-b5760ba35dfd/OpportunityDetail?opportunityId=2330c8eb-1d5c-4a7e-b11e-5d59bf5bb5e5&postingId=875d8d08-3cf3-4b96-867f-419bc2f28cae) |
 | BEUMER Group | 🆕 Director, Systems & Solutions, Logistic Systems  (Material Handling) | Director | Somerset, New Jersey, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000169267388-director-systems-solutions-logistic-systems-material-handling-) ⚡ |
 | FA Euxc Saasfaprod1 | 🆕 Senior Vice President, Client Integration - Investran | EVP/SVP | Guernsey |  | 1d | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21834) |
-| JetBlue | 🆕 Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
+| JetBlue | Director CS Transf & Cont Improvement | Director | Orlando, FL, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | JetBlue | Director CS Transf & Cont Improvement | Director | Long Island City, NY, USA | $153K–$263K | 1d | [Apply](https://career8.sapsf.com/career?company=jetblueair&career_ns=job_listing&career_job_req_id=59088&lang=en_US&jobPipeline=Indeed) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Tampa, FL, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |
 | Chromalloy | 🆕 Director, Epicor ERP Systems | Director | Newnan, GA, USA · Remote | $203K–$266K | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43585) |

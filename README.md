@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,352 open roles** at **2,521 companies** · **56 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 12:55 PM ET
+**7,352 open roles** at **2,521 companies** · **53 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 01:56 PM ET
 
-By level: Director 3976 · VP 1264 · Sr. Director 1006 · Head 501 · C-level 206 · EVP/SVP 172 · ED 153 · MD 73
+By level: Director 3975 · VP 1265 · Sr. Director 1006 · Head 501 · C-level 206 · EVP/SVP 172 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (56)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (53)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (583)](#security-risk-technology)
-- [🧠 Data & AI (1768)](#data-ai)
-- [🚦 Reliability & Operations (524)](#reliability-operations)
+- [🧠 Data & AI (1769)](#data-ai)
+- [🚦 Reliability & Operations (523)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (653)](#cloud-infrastructure)
 - [🏛️ Architecture (209)](#architecture)
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1984)](#engineering-software)
 - [📌 Other Senior Roles (504)](#other-senior-roles)
-- [🔒 Recently closed (972)](#recently-closed)
+- [🔒 Recently closed (967)](#recently-closed)
 - Daily digests: [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,11 +56,12 @@ By level: Director 3976 · VP 1264 · Sr. Director 1006 · Head 501 · C-level 2
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Marriott International ⭐ | 🆕 Director of Engineering | Director | Miami Beach, FL, United States |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26169346) |
+| JPMorgan Chase ⭐ | 🆕 Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Karman Space & Defense | 🆕 Director, Enterprise & Industrial Security | Director | Gulfport, MS, USA | $150K–$245K | 0d | [Apply](https://grnh.se/d8z66iap9us) |
-| Fiserv | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey, United State |  | 0d | [Apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
+| Marriott International ⭐ | 🆕 Director of Engineering | Director | Miami Beach, FL, United States |  | 0d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26169346) |
 | Citi (jobs.citi.com) ⭐ | 🆕 🔁 Applications Development Group Manager - Senior Vice President | EVP/SVP | Tampa, FL, US |  | 0d | [Apply](https://jobs.citi.com/job/tampa/applications-development-group-manager-senior-vice-president/287/105284957616) |
+| Fiserv ⭐ | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
 | Jobgether | 🆕 Director, Data | Director | San Francisco Bay Area · Remote | $173K–$224K | 0d | [Apply](https://jobs.lever.co/jobgether/d0d38e59-e367-487f-bec6-380be01932f3) ⚡ |
 | Jobgether | 🆕 Senior Managing Director, Risk Advisory, Forensics Data & Analytics | MD | New York, NY · Remote | $6K–$5.00M | 0d | [Apply](https://jobs.lever.co/jobgether/0684ce96-f126-43a4-978f-11d3738477bc) ⚡ |
 | Jobgether | 🆕 🔁 Vice President of Engineering | VP | US · Remote | $275K–$330K | 0d | [Apply](https://jobs.lever.co/jobgether/3b46312a-c98c-4c2e-b674-0c81b5a546a3) ⚡ |
@@ -104,10 +105,6 @@ By level: Director 3976 · VP 1264 · Sr. Director 1006 · Head 501 · C-level 2
 | Ibphjb | 🆕 🔁 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/gwinnett/job/1000274) |
 | Sevita | 🆕 Program Management Program Director | Director | Bedford, IN, US |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) |
 | Tyson Foods | 🆕 Director Technical Services | Director | Cobb Vantress Corporate - Siloam Springs,  |  | 1d | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Cobb-Vantress-Corporate---Siloam-Springs-Arkansas/Director-Technical-Services_R0503442-2) |
-| Talkiatry | 🆕 Director, People Systems and Processes | Director | Remote | $175K–$200K | 1d | [Apply](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) ⚡ |
-| Ekaw | 🆕 Assistant Mall Security Director | Director | Buford, GA, United States |  | 1d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178672) |
-| JPMorgan Chase ⭐ | 🆕 Risk Management - Business Operational and Technology Resiliency Risk Manager - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816749) |
-| Select Milk Producers (SMP) | 🆕 Director of IT ERP | Director | Dallas, TX |  | 1d | [Apply](https://selectmilk.wd12.myworkdayjobs.com/SelectMilkProducers/job/Dallas-TX/Director-of-IT-ERP_JR102328) |
 | Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 2d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
 | Mgmresorts | 🆕 Director of Security Ops - Luxor | Director | Property - Luxor |  | 2d | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) |
 | Labcorp | 🆕 Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 2d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
@@ -585,7 +582,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Zillow | 🆕 Director, Application Security | Director | Remote-USA |  | 1d | [Apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Director--Application-Security_P751400-1) |
 | Installation Made Easy, Inc | 🆕 Director - Information Security | Director | Remote, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98301773-e68b-4e39-a97b-745c0460efd9&ccId=19000101_000001&jobId=580151&source=IN&lang=en_US) |
 | Metropolitan Transportation Authority | 🆕 Cybersecurity Director, Cyber Architecture | Director | New York, NY, USA | $172K–$216K | 1d | [Apply](https://careers.mta.org/jobs/18612033-cybersecurity-director-cyber-architecture) |
-| Ekaw | 🆕 Assistant Mall Security Director | Director | Buford, GA, United States |  | 1d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178672) |
+| Ekaw | Assistant Mall Security Director | Director | Buford, GA, United States |  | 1d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178672) |
 | AnswerNet | Director of IT Infrastructure and Security | Director | El Paso, TX, USA · Remote | $260K–$312K | 1d | [Apply](https://answernet.rec.pro.ukg.net/ANS1005ANSW/JobBoard/9a4f95ca-3b66-42fb-ae31-72c089787962/OpportunityDetail?opportunityId=122325a0-8a30-40b0-88ef-0cfd6d1dfcee&postingId=b0fa0215-010b-47ab-bbe9-831225d5ad6c) |
 | WSB | Director, Information Security | Director | Minneapolis, MN, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245799506&c=2217839&d=ExternalCareerSite&rb=INDEED&idUnique=5001245799506) |
 | Jobgether | Vice President, Security GRC & Regulatory | VP | New York, NY · Remote | $272K–$358K | 1d | [Apply](https://jobs.lever.co/jobgether/8a788f4c-cf6f-4494-8637-f97f8bb178dc) ⚡ |
@@ -839,8 +836,9 @@ _333 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| JPMorgan Chase ⭐ | 🆕 Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
-| Fiserv | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey, United State |  | 0d | [Apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
+| Fiserv ⭐ | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
 | Jobgether | 🆕 Director, Data | Director | San Francisco Bay Area · Remote | $173K–$224K | 0d | [Apply](https://jobs.lever.co/jobgether/d0d38e59-e367-487f-bec6-380be01932f3) ⚡ |
 | Jobgether | 🆕 Senior Managing Director, Risk Advisory, Forensics Data & Analytics | MD | New York, NY · Remote | $6K–$5.00M | 0d | [Apply](https://jobs.lever.co/jobgether/0684ce96-f126-43a4-978f-11d3738477bc) ⚡ |
 | City of New York | 🆕 Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics (req 3743990017675346) | Director | New York City, NY, us |  | 0d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675346-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
@@ -1088,9 +1086,8 @@ _333 older roles in this section are in data/roles.json on the `data` branch._
 | Revance Therapeutics | Director, Data Engineering | Director | Atlanta, GA, USA · Remote |  | 14d | [Apply](https://grnh.se/drnp0m8l2us) |
 | Citi (jobs.citi.com) ⭐ | Lead Java Software Engineer, Workflow Management AI-Native Delivery _ Vice President | VP | Irving, TX, US |  | 14d | [Apply](https://jobs.citi.com/job/irving/lead-java-software-engineer-workflow-management-ai-native-delivery-vice-president/287/104741408272) |
 | Citi (jobs.citi.com) ⭐ | Head of Data Architecture, Quality & Controls | Head | Jersey City, NJ, US |  | 14d | [Apply](https://jobs.citi.com/job/jersey-city/head-of-data-architecture-quality-and-controls/287/104741435568) |
-| Samsara | Head of Machine Learning - Perception and Detections | Head | Remote - SF Bay Area | $200K–$358K | 14d | [Apply](https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945) ⚡ |
 
-_1518 older roles in this section are in data/roles.json on the `data` branch._
+_1519 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1163,7 +1160,6 @@ _1518 older roles in this section are in data/roles.json on the `data` branch._
 | Baylor College of Medicine | Investments Operations Director | Director | Houston, TX, USA | $175K–$300K | 10d | [Apply](https://jobs.bcm.edu/job/Houston-Investments-Operations-Director-TX-77001/1460286100/?feedId=424300&utm_source=Indeed&utm_campaign=Baylor_Indeed) |
 | US Deputy Assistant Secretary for Information and Technology | Executive Director Infrastructure Operations | ED | Washington, DC, USA | $152K–$220K | 10d | [Apply](https://www.usajobs.gov:443/job/897442500) |
 | Rio Tinto | Plant Director / Strathcona Production Plant | Director | Strathcona |  | 10d | [Apply](https://wd3.myworkdaysite.com/recruiting/riotinto/RioTinto_Careers/job/Strathcona/Plant-Director---Strathcona-Production-Plant_R72612) |
-| American Express | Director - Tech Operations | Director | Chennai, TN, India |  | 11d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015076) |
 | Starbucks | Director, Technology Strategy & Program Operations (Seattle, WA) | Director | Seattle, WA, USA | $177K–$295K | 12d | [Apply](https://click.appcast.io/t/h7AHSQM7pvO4xO_w8X9Tw9y7QrvMXiZUrpuVoYLRYY0=) |
 | Georgia-Pacific | Director, IT Operations | Director | Atlanta, GA, USA |  | 12d | [Apply](https://ars2.equest.com/?response_id=06ee3d0a54323b84a5aa95a1cc8b85fd) |
 | Georgia-Pacific | Director, IT Reliability Engineering | Director | Atlanta, GA, USA |  | 12d | [Apply](https://ars2.equest.com/?response_id=4fe64b438ec321ef0afcae91f6efd427) |
@@ -1348,8 +1344,9 @@ _1518 older roles in this section are in data/roles.json on the `data` branch._
 | McKesson | Sr. Director, Infrastructure Operations | Sr. Director | CAN, ON, Mississauga | $151K–$202K | 29d | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Sr-Director--Infrastructure-Operations_JR0148134) |
 | Edwards Lifesciences | Senior Director, Plant Operations Engineering | Sr. Director | USA - California – Irvine | $191K–$271K | 29d | [Apply](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Director--Plant-Operations-Engineering_Req-52374) |
 | Catalent | Director, Production Operations | Director | Greenville, NC |  | 29d | [Apply](https://catalent.wd1.myworkdayjobs.com/en-US/External/job/Greenville-NC/Director--Production-Operations_0098302) |
+| RE Build | Director of Production Operations | Director | Avon, OH, USA |  | 29d | [Apply](https://grnh.se/jai8mgqj5us) |
 
-_274 older roles in this section are in data/roles.json on the `data` branch._
+_273 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2107,8 +2104,8 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 | Astrana Health | 🆕 Director - IT | Director | USA · Remote | $200K–$240K | 1d | [Apply](https://careers.astranahealth.com/postings/aca1e27a-108f-4b6c-b7ab-abf4634b2f7c?utm_medium=job_board&utm_source=indeed) |
 | Hornets Basketball LLC | 🆕 Vice President of IT | VP | Charlotte, NC, USA |  | 1d | [Apply](https://recruiting.ultipro.com/HOR1011HORNT/JobBoard/5b257d2d-0813-4167-b64c-95fb001e0d96/OpportunityDetail?opportunityId=bb6819c2-8fe5-4ac7-8704-963ca36a5aab&postingId=c2b2efa6-4d85-4c24-8084-32d7921e255c) |
 | Tyson Foods | 🆕 Director Technical Services | Director | Cobb Vantress Corporate - Siloam Springs,  |  | 1d | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Cobb-Vantress-Corporate---Siloam-Springs-Arkansas/Director-Technical-Services_R0503442-2) |
-| JPMorgan Chase ⭐ | 🆕 Risk Management - Business Operational and Technology Resiliency Risk Manager - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816749) |
-| Select Milk Producers (SMP) | 🆕 Director of IT ERP | Director | Dallas, TX |  | 1d | [Apply](https://selectmilk.wd12.myworkdayjobs.com/SelectMilkProducers/job/Dallas-TX/Director-of-IT-ERP_JR102328) |
+| JPMorgan Chase ⭐ | Risk Management - Business Operational and Technology Resiliency Risk Manager - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816749) |
+| Select Milk Producers (SMP) | Director of IT ERP | Director | Dallas, TX |  | 1d | [Apply](https://selectmilk.wd12.myworkdayjobs.com/SelectMilkProducers/job/Dallas-TX/Director-of-IT-ERP_JR102328) |
 | John Roberts | Director of Business Systems & Technology | Director | Minneapolis, MN, USA |  | 1d | [Apply](https://www.johnroberts.com/director-of-business-systems-technology) |
 | Four Seasons | Assistant Director of Engineering | Director | Atlanta, Georgia, United States of America |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10383133EXTERNALENUS) |
 | Siemens | Technical Solution Director | Director | Santa Clara, OR, USA | $180K–$325K | 1d | [Apply](https://jobs.siemens.com/externaljobs/JobDetail/533981?source=Indeed) |
@@ -2352,7 +2349,7 @@ _1734 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Crux AI | 🆕 Director, Networking | Director | Palo Alto |  | 1d | [Apply](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) ⚡ |
 | Johnson Controls | 🆕 Lean Director, Business Systems (Parts) | Director | Milwaukee-Wisconsin-United States of Ameri |  | 1d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Lean-Director--Business-Systems--Parts-_WD30287261-1) |
-| Talkiatry | 🆕 Director, People Systems and Processes | Director | Remote | $175K–$200K | 1d | [Apply](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) ⚡ |
+| Talkiatry | Director, People Systems and Processes | Director | Remote | $175K–$200K | 1d | [Apply](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) ⚡ |
 | Genpact | Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 1d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
 | Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 2d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
 | Labcorp | 🆕 Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 2d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
@@ -2611,6 +2608,7 @@ _254 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| American Express | 🔒 Director - Tech Operations | Director | Chennai, TN, India |  | 11d | Closed |
 | Hilton ⭐ | 🔒 Assistant Director of Engineering - Franchise | Director | Indianapolis, IN, United States |  | 58d | Closed |
 | Eihu | 🔒 Vice President, Operations – Production & Integration | VP | United States |  | 17d | Closed |
 | Hilton ⭐ | 🔒 Director of Security - Hilton Hawaiian Village Waikiki Beach Resort | Director | Honolulu, HI, United States |  | 3d | Closed |
@@ -2910,7 +2908,6 @@ _254 older roles in this section are in data/roles.json on the `data` branch._
 | University of Virginia | 🔒 Director, Data Integrity/Master Data Management (MDM) | Director | Charlottesville, Virginia, United States o |  | 38d | Closed [alt](https://jobs.virginia.edu/us/en/job/UOVUOVUSR0084698EXTERNALENUS) |
 | University of Virginia | 🔒 Director of Research Operations and Transformation, School of Data Science | Director | Charlottesville, Virginia, United States o |  | 37d | Closed [alt](https://jobs.virginia.edu/us/en/job/UOVUOVUSR0089468EXTERNALENUS) |
 | Citi (jobs.citi.com) ⭐ | 🔒 Principal Java Engineer Senior Vice President | EVP/SVP | Jersey City, NJ, US |  | 38d | Closed |
-| Citi (jobs.citi.com) ⭐ | 🔒 Senior Data Engineer - Vice President | VP | Pune, MH, IN |  | 37d | Closed [alt](https://jobs.citi.com/job/pune/senior-data-engineer-vice-president/287/103767780496) |
 
 </details>
 

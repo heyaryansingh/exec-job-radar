@@ -205,9 +205,10 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 199 | 40 | Baccarat Hotel | [Senior Assistant Director of Engineering](https://shhotelsandresorts.wd12.myworkdayjobs.com/SHG/job/1-Hotel-South-Beach/Senior-Assistant-Director-of-Engineering_JR106751) | 1 Hotel South Beach |  | account |  |
 | 200 | 40 | Four Seasons | [Assistant Director of Engineering](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10383133EXTERNALENUS) | Atlanta, Georgia, United States of Ameri |  | account |  |
 | 201 | 40 | Sevita | [Program Management Program Director](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) | Bedford, IN, US |  | account |  |
-| 202 | 40 | Margaritaville at Sea | [Director, Entertainment Technical Operations](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) | Orlando, FL, USA |  | via job board |  |
-| 203 | 40 | WSB | [Director, Information Security](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245799506&c=2217839&d=ExternalCareerSite&rb=INDEED&idUnique=5001245799506) | Minneapolis, MN, USA |  | via job board |  |
-| 204 | 38 | Crux AI | [Director, Networking](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) | Palo Alto |  | ⚡ quick form |  |
+| 202 | 40 | Ekaw | [Assistant Security Director](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178690) | Anchorage, AK, United States |  | account |  |
+| 203 | 40 | Margaritaville at Sea | [Director, Entertainment Technical Operations](https://www.paycomonline.net/v4/ats/web.php/portal/DFC0D1FE26EE801DD0BC2C3CBF37CD08/jobs/244556?source=Indeed) | Orlando, FL, USA |  | via job board |  |
+| 204 | 40 | WSB | [Director, Information Security](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245799506&c=2217839&d=ExternalCareerSite&rb=INDEED&idUnique=5001245799506) | Minneapolis, MN, USA |  | via job board |  |
+| 205 | 38 | Crux AI | [Director, Networking](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) | Palo Alto |  | ⚡ quick form |  |
 
 ## Houston area (5)
 

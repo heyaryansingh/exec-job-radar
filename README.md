@@ -28,18 +28,18 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,328 open roles** at **2,519 companies** · **60 new in the last 24 hours** · 12,280 company career sites watched · updated hourly · last update Dec 30, 2026 08:23 PM ET
+**7,328 open roles** at **2,518 companies** · **61 new in the last 24 hours** · 12,283 company career sites watched · updated hourly · last update Dec 30, 2026 09:24 PM ET
 
-By level: Director 3966 · VP 1259 · Sr. Director 1000 · Head 501 · C-level 206 · EVP/SVP 170 · ED 153 · MD 72
+By level: Director 3967 · VP 1259 · Sr. Director 1000 · Head 501 · C-level 205 · EVP/SVP 170 · ED 153 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (60)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (61)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
-- [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (580)](#security-risk-technology)
+- [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
+- [🛡️ Security & Risk Technology (581)](#security-risk-technology)
 - [🧠 Data & AI (1763)](#data-ai)
 - [🚦 Reliability & Operations (522)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (654)](#cloud-infrastructure)
@@ -56,6 +56,7 @@ By level: Director 3966 · VP 1259 · Sr. Director 1000 · Head 501 · C-level 2
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Ekaw | 🆕 Assistant Security Director | Director | Anchorage, AK, United States |  | 0d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178690) |
 | Bosch | 🆕 Director, Autonomous Driving Technology & AI Development | Director | Sunnyvale, CA, us | $290K–$400K | 1d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169451979-director-autonomous-driving-technology-ai-development) ⚡ |
 | CACI International | 🆕 Engineering Director - Oracle HCM | Director | San Antonio, TX, USA | $137K–$302K | 1d | [Apply](https://searchcareers.caci.com/careers/job/1443155470364) |
 | Installation Made Easy, Inc | 🆕 Director - Information Security | Director | Remote, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98301773-e68b-4e39-a97b-745c0460efd9&ccId=19000101_000001&jobId=580151&source=IN&lang=en_US) |
@@ -541,7 +542,6 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Hitachi Vantara | Director, CIO Project Management Office | C-level | Remote - Texas, United States |  | 51d | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Remote---Texas-United-States/Director--CIO-Project-Management-Office_R0150968-1) |
 | Hitachi Vantara | Director, Executive Content Development - Office of the CIO | C-level | Remote - Texas, United States |  | 51d | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Remote---Texas-United-States/Director--Executive-Content-Development---Office-of-the-CIO_R0150995) |
 | Extreme Networks | Innovation Lead - Office of the CTO / AI | C-level | PACIFICNW United States |  | 52d | [Apply](https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks/job/PACIFICNW-United-States/Innovation-Lead---Office-of-the-CTO---AI_JR100212) |
-| MNTN | Chief Information Officer | C-level | United States |  | 52d | [Apply](https://job-boards.greenhouse.io/mntn/jobs/8357103) ⚡ |
 | Securian Financial | Head of Cybersecurity & Chief Information Security Officer (CISO) (Hybrid) | C-level | Saint Paul, MN Campus | $225K–$295K | 55d | [Apply](https://hq.wd12.myworkdayjobs.com/Securian_External/job/Saint-Paul-MN-Campus/Head-of-Cybersecurity---Chief-Information-Security-Officer--CISO---Hybrid-_R-011002-1) [alt](https://hq.wd12.myworkdayjobs.com/en-US/Securian_External/job/Saint-Paul-MN-Campus/Head-of-Cybersecurity---Chief-Information-Security-Officer--CISO---Hybrid-_R-011002-1) |
 | Neurocrine Biosciences | Vice President, Chief Information Security Officer (CISO) | C-level | US CA San Diego |  | 55d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Vice-President--Chief-Information-Security-Officer--CISO-_R7426) |
 | Nextdoor | Chief Information & Security Officer | C-level | Dallas, TX | $260K–$340K | 56d | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8356430) ⚡ |
@@ -584,6 +584,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Ekaw | 🆕 Assistant Security Director | Director | Anchorage, AK, United States |  | 0d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178690) |
 | Installation Made Easy, Inc | 🆕 Director - Information Security | Director | Remote, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98301773-e68b-4e39-a97b-745c0460efd9&ccId=19000101_000001&jobId=580151&source=IN&lang=en_US) |
 | Metropolitan Transportation Authority | 🆕 Cybersecurity Director, Cyber Architecture | Director | New York, NY, USA | $172K–$216K | 1d | [Apply](https://careers.mta.org/jobs/18612033-cybersecurity-director-cyber-architecture) |
 | Ekaw | 🆕 Assistant Mall Security Director | Director | Buford, GA, United States |  | 1d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178672) |
@@ -833,9 +834,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Cokato, Minnesota |  | 24d | [Apply](https://www.talent.com/view?id=648508190023882427) |
 | Visa | Sr. Director, Acceptance Risk & Security Solutions Management, North America | Sr. Director | US - San Francisco, CA +3 | $201K–$414K | 24d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Sr-Director--Acceptance-Risk---Security-Solutions-Management--North-America_REF090681W) |
 | State Street ⭐ | Security Guardian -VP | VP | Quincy, Massachusetts +3 | $120K–$218K | 24d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Security-Guardian--VP_R-796300) |
-| Pacific Life | Director, Security Engineering | Director | Newport Beach, California, United States o |  | 24d | [Apply](https://careers.pacificlife.com/us/en/job/PLBPLAUSR18297EXTERNALENUS) |
 
-_330 older roles in this section are in data/roles.json on the `data` branch._
+_331 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -2612,6 +2612,7 @@ _252 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| MNTN | 🔒 Chief Information Officer | C-level | United States |  | 52d | Closed |
 | Applied Materials | 🔒 Director - AI Materials Research | Director | Santa Clara, CA, USA | $218K–$300K | 31d | Closed |
 | Barclays | 🔒 Head of US Securities Settlements Technology | Head | Whippany, NJ, USA | $220K–$300K | 31d | Closed |
 | Bitdeer Technologies Group | 🔒 AI Infrastructure Facility Director/Lead | Director | Austin, TX, USA |  | 31d | Closed |
@@ -2911,7 +2912,6 @@ _252 older roles in this section are in data/roles.json on the `data` branch._
 | UnitedHealth Group ⭐ | 🔒 Sr Director, UX Product Design-AI and Product Office - Remote in Boston, Houston, Indianapolis or Southern California | Sr. Director | Boston, Massachusetts, United States +4 · Remote | $159K–$273K | 37d | Closed |
 | UnitedHealth Group ⭐ | 🔒 Director of Product, AI & Product Office - Remote in Boston, Houston, Indianapolis or Southern California | Director | Boston, Massachusetts, United States +4 · Remote | $159K–$273K | 37d | Closed |
 | UnitedHealth Group ⭐ | 🔒 VP of Product, Agentic Platform - AI & Product Office -Remote in Boston, Houston, Indianapolis, Minneapolis or Southern California | VP | Boston, Massachusetts, United States +4 · Remote | $200K–$344K | 37d | Closed |
-| UnitedHealth Group ⭐ | 🔒 VP or Product, Product Data Platform - AI & Product Office -Remote in Boston, Houston, Indianapolis, Minneapolis or Southern California | VP | Boston, Massachusetts, United States +5 · Remote | $200K–$344K | 37d | Closed |
 
 </details>
 

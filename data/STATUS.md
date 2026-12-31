@@ -1,12 +1,12 @@
 # Collector status
 
-- Last run: 2026-12-31T18:56:01+00:00 UTC, 1080s
-- Companies working: 503 of 700
-- New roles last run: 1; roles in feed: 888
-- Universe (all other known career sites): 11581 boards, 5999 checked in the last hour, 318 errors; 0 employer names learned; 0 new employer sites found via job boards
+- Last run: 2026-12-31T19:14:04+00:00 UTC, 1037s
+- Companies working: 479 of 700
+- New roles last run: 1; roles in feed: 889
+- Universe (all other known career sites): 11581 boards, 6083 checked in the last hour, 172 errors; 0 employer names learned; 0 new employer sites found via job boards
 - Job boards and aggregators: {"senior titles from boards/aggregators": 0}
-- Companies with open roles: 2521
-- Skipped (backing off broken sites): 5382; ran out of time: 0
+- Companies with open roles: 2520
+- Skipped (backing off broken sites): 5449; ran out of time: 0
 
 ## Failing companies
 
@@ -95,6 +95,7 @@
 | Associated Bank | 6 | HTTP 429 for https://associatedbank.wd1.myworkdayjobs.com/wday/cxs/associatedbank/external_careers/j |
 | BlackRock | 6 | HTTP 429 for https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs |
 | Blue Owl Capital | 6 | HTTP 429 for https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs |
+| Booking Holdings | 6 | HTTP 429 for https://priceline.wd1.myworkdayjobs.com/wday/cxs/priceline/BookingHoldings/jobs |
 | Broadcom | 6 | HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs |
 | CME Group | 6 | HTTP 429 for https://cmegroup.wd1.myworkdayjobs.com/wday/cxs/cmegroup/cme_careers/jobs |
 | Capital Group | 6 | HTTP 429 for https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capitalgroupcareers/jobs |
@@ -111,6 +112,5 @@
 | Fresenius Medical Care | 6 | HTTP 429 for https://freseniusmedicalcare.wd3.myworkdayjobs.com/wday/cxs/freseniusmedicalcare/fme/jo |
 | Genesys | 6 | HTTP 429 for https://genesys.wd1.myworkdayjobs.com/wday/cxs/genesys/Genesys/jobs |
 | Health Care Service Corporation | 6 | HTTP 429 for https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs |
-| Highmark Health | 6 | HTTP 429 for https://highmarkhealth.wd1.myworkdayjobs.com/wday/cxs/highmarkhealth/highmark/jobs |
 
 Fix an entry with tools/add_company.py, or add `disabled: true` to it in config/companies.yaml.

@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,352 open roles** at **2,521 companies** · **53 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 01:56 PM ET
+**7,350 open roles** at **2,520 companies** · **54 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 02:14 PM ET
 
-By level: Director 3975 · VP 1265 · Sr. Director 1006 · Head 501 · C-level 206 · EVP/SVP 172 · ED 153 · MD 73
+By level: Director 3972 · VP 1266 · Sr. Director 1006 · Head 501 · C-level 206 · EVP/SVP 172 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (53)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (54)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (583)](#security-risk-technology)
-- [🧠 Data & AI (1769)](#data-ai)
-- [🚦 Reliability & Operations (523)](#reliability-operations)
+- [🧠 Data & AI (1770)](#data-ai)
+- [🚦 Reliability & Operations (520)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (653)](#cloud-infrastructure)
 - [🏛️ Architecture (209)](#architecture)
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1984)](#engineering-software)
 - [📌 Other Senior Roles (504)](#other-senior-roles)
-- [🔒 Recently closed (967)](#recently-closed)
+- [🔒 Recently closed (968)](#recently-closed)
 - Daily digests: [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3975 · VP 1265 · Sr. Director 1006 · Head 501 · C-level 2
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi (jobs.citi.com) ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 0d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
 | JPMorgan Chase ⭐ | 🆕 Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Karman Space & Defense | 🆕 Director, Enterprise & Industrial Security | Director | Gulfport, MS, USA | $150K–$245K | 0d | [Apply](https://grnh.se/d8z66iap9us) |
@@ -836,6 +837,7 @@ _333 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Citi (jobs.citi.com) ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 0d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
 | JPMorgan Chase ⭐ | 🆕 Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 0d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Fiserv ⭐ | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 0d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
@@ -1085,9 +1087,8 @@ _333 older roles in this section are in data/roles.json on the `data` branch._
 | Revance Therapeutics | Director, Data Engineering | Director | Dallas, TX, USA · Remote |  | 14d | [Apply](https://grnh.se/drnp0m8l2us) |
 | Revance Therapeutics | Director, Data Engineering | Director | Atlanta, GA, USA · Remote |  | 14d | [Apply](https://grnh.se/drnp0m8l2us) |
 | Citi (jobs.citi.com) ⭐ | Lead Java Software Engineer, Workflow Management AI-Native Delivery _ Vice President | VP | Irving, TX, US |  | 14d | [Apply](https://jobs.citi.com/job/irving/lead-java-software-engineer-workflow-management-ai-native-delivery-vice-president/287/104741408272) |
-| Citi (jobs.citi.com) ⭐ | Head of Data Architecture, Quality & Controls | Head | Jersey City, NJ, US |  | 14d | [Apply](https://jobs.citi.com/job/jersey-city/head-of-data-architecture-quality-and-controls/287/104741435568) |
 
-_1519 older roles in this section are in data/roles.json on the `data` branch._
+_1520 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 
@@ -1346,7 +1347,7 @@ _1519 older roles in this section are in data/roles.json on the `data` branch._
 | Catalent | Director, Production Operations | Director | Greenville, NC |  | 29d | [Apply](https://catalent.wd1.myworkdayjobs.com/en-US/External/job/Greenville-NC/Director--Production-Operations_0098302) |
 | RE Build | Director of Production Operations | Director | Avon, OH, USA |  | 29d | [Apply](https://grnh.se/jai8mgqj5us) |
 
-_273 older roles in this section are in data/roles.json on the `data` branch._
+_270 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -2608,6 +2609,9 @@ _254 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Metropolis | 🔒 Director, Engineering Operations & Strategy | Director | Los Angeles, California, United States |  | 72d | Closed |
+| Metropolis | 🔒 Director, Engineering Operations & Strategy | Director | Seattle, Washington, United States |  | 72d | Closed |
+| Metropolis | 🔒 Director, Engineering Operations & Strategy | Director | New York, New York, United States |  | 72d | Closed |
 | American Express | 🔒 Director - Tech Operations | Director | Chennai, TN, India |  | 11d | Closed |
 | Hilton ⭐ | 🔒 Assistant Director of Engineering - Franchise | Director | Indianapolis, IN, United States |  | 58d | Closed |
 | Eihu | 🔒 Vice President, Operations – Production & Integration | VP | United States |  | 17d | Closed |
@@ -2905,9 +2909,6 @@ _254 older roles in this section are in data/roles.json on the `data` branch._
 | Mastercard (Phenom) ⭐ | 🔒 Director, Software Engineering | Director | O Fallon, Missouri, United States of Ameri |  | 37d | Closed |
 | PwC | 🔒 Product Manager- Director- Commercial Technology & Innovation | Director | NY-New York |  | 38d | Closed |
 | RGA | 🔒 Executive Director, AI Gateway Service | ED | Creve Coeur, Missouri, United States of Am |  | 38d | Closed |
-| University of Virginia | 🔒 Director, Data Integrity/Master Data Management (MDM) | Director | Charlottesville, Virginia, United States o |  | 38d | Closed [alt](https://jobs.virginia.edu/us/en/job/UOVUOVUSR0084698EXTERNALENUS) |
-| University of Virginia | 🔒 Director of Research Operations and Transformation, School of Data Science | Director | Charlottesville, Virginia, United States o |  | 37d | Closed [alt](https://jobs.virginia.edu/us/en/job/UOVUOVUSR0089468EXTERNALENUS) |
-| Citi (jobs.citi.com) ⭐ | 🔒 Principal Java Engineer Senior Vice President | EVP/SVP | Jersey City, NJ, US |  | 38d | Closed |
 
 </details>
 

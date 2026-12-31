@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,350 open roles** at **2,520 companies** · **54 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 02:14 PM ET
+**7,350 open roles** at **2,520 companies** · **50 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 02:45 PM ET
 
 By level: Director 3972 · VP 1266 · Sr. Director 1006 · Head 501 · C-level 206 · EVP/SVP 172 · ED 153 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3972 · VP 1266 · Sr. Director 1006 · Head 501 · C-level 2
 
 ## Contents
 
-- [🆕 New in the last 24 hours (54)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (50)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (583)](#security-risk-technology)
@@ -102,10 +102,6 @@ By level: Director 3972 · VP 1266 · Sr. Director 1006 · Head 501 · C-level 2
 | Concord Hospital | 🆕 CISO/Director of IT Security / Full Time / Day | C-level | Concord, NH, USA |  | 1d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/CISO-Director-of-IT-Security_R26550-1) |
 | Hornets Basketball LLC | 🆕 Vice President of IT | VP | Charlotte, NC, USA |  | 1d | [Apply](https://recruiting.ultipro.com/HOR1011HORNT/JobBoard/5b257d2d-0813-4167-b64c-95fb001e0d96/OpportunityDetail?opportunityId=bb6819c2-8fe5-4ac7-8704-963ca36a5aab&postingId=c2b2efa6-4d85-4c24-8084-32d7921e255c) |
 | Johnson Controls | 🆕 Lean Director, Business Systems (Parts) | Director | Milwaukee-Wisconsin-United States of Ameri |  | 1d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Lean-Director--Business-Systems--Parts-_WD30287261-1) |
-| Gwinnett County | 🆕 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/1000274) |
-| Ibphjb | 🆕 🔁 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/gwinnett/job/1000274) |
-| Sevita | 🆕 Program Management Program Director | Director | Bedford, IN, US |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) |
-| Tyson Foods | 🆕 Director Technical Services | Director | Cobb Vantress Corporate - Siloam Springs,  |  | 1d | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Cobb-Vantress-Corporate---Siloam-Springs-Arkansas/Director-Technical-Services_R0503442-2) |
 | Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 2d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
 | Mgmresorts | 🆕 Director of Security Ops - Luxor | Director | Property - Luxor |  | 2d | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) |
 | Labcorp | 🆕 Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 2d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
@@ -1356,8 +1352,8 @@ _270 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Dexcom | 🆕 Director Infrastructure Platform Services (req JR122566) | Director | Remote - United States |  | 1d | [Apply](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote---United-States/Director-Infrastructure-Platform-Services_JR122566) |
-| Gwinnett County | 🆕 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/1000274) |
-| Ibphjb | 🆕 🔁 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/gwinnett/job/1000274) |
+| Gwinnett County | Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/1000274) |
+| Ibphjb | 🔁 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/gwinnett/job/1000274) |
 | ADP | Senior Director, Platform Development | Sr. Director | Parsippany-Troy Hills, NJ, USA | $142K–$350K | 1d | [Apply](https://click.appcast.io/t/9P3IcwadymEhnp2GIrdjKTedxj-gPcVnEFDqPaEkLUQ=) |
 | BNY ⭐ | Vice President, Quantum Architecture and Platform Lead | VP | New York, NY, United States |  | 2d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84911) |
 | BNY ⭐ | Vice President, Infrastructure Solution Engineer | VP | New York, NY, United States |  | 2d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84918) |
@@ -1832,7 +1828,7 @@ _403 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | Conagra Brands | 🆕 Director Supply Planning Transformation | Director | 2 Locations |  | 0d | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US/job/Chicago-Illinois/Director-Supply-Planning-Transformation_Req-041763-2) |
 | Concord Hospital | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, NH, USA |  | 1d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
-| Sevita | 🆕 Program Management Program Director | Director | Bedford, IN, US |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) |
+| Sevita | Program Management Program Director | Director | Bedford, IN, US |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) |
 | Hcxs | Senior Director, Complex Digital Events | Sr. Director | United States | $200K–$250K | 1d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015569) |
 | Caris Life Sciences | Vice President - Digital Pathology | VP | Phoenix, AZ, USA |  | 2d | [Apply](https://wd12.myworkdaysite.com/recruiting/carislifesciences/CLS/job/Phoenix-AZ---85040/Vice-President---Digital-Pathology_JR105439) |
 | State Street ⭐ | Agile Coach, Vice President (Transformation Management Office) | VP | Boston, Massachusetts |  | 2d | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Agile-Coach--Vice-President--Transformation-Management-Office-_R-802663) |
@@ -2104,7 +2100,7 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 | American Electric Power | 🆕 🔁 Director, Technology (Threat Exposure & Assurance Management) | Director | Columbus, OH, USA | $189K–$245K | 1d | [Apply](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Director--Technology--Threat-Exposure---Assurance-Management-_R18638-1) |
 | Astrana Health | 🆕 Director - IT | Director | USA · Remote | $200K–$240K | 1d | [Apply](https://careers.astranahealth.com/postings/aca1e27a-108f-4b6c-b7ab-abf4634b2f7c?utm_medium=job_board&utm_source=indeed) |
 | Hornets Basketball LLC | 🆕 Vice President of IT | VP | Charlotte, NC, USA |  | 1d | [Apply](https://recruiting.ultipro.com/HOR1011HORNT/JobBoard/5b257d2d-0813-4167-b64c-95fb001e0d96/OpportunityDetail?opportunityId=bb6819c2-8fe5-4ac7-8704-963ca36a5aab&postingId=c2b2efa6-4d85-4c24-8084-32d7921e255c) |
-| Tyson Foods | 🆕 Director Technical Services | Director | Cobb Vantress Corporate - Siloam Springs,  |  | 1d | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Cobb-Vantress-Corporate---Siloam-Springs-Arkansas/Director-Technical-Services_R0503442-2) |
+| Tyson Foods | Director Technical Services | Director | Cobb Vantress Corporate - Siloam Springs,  |  | 1d | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Cobb-Vantress-Corporate---Siloam-Springs-Arkansas/Director-Technical-Services_R0503442-2) |
 | JPMorgan Chase ⭐ | Risk Management - Business Operational and Technology Resiliency Risk Manager - Vice President | VP | New York, NY, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816749) |
 | Select Milk Producers (SMP) | Director of IT ERP | Director | Dallas, TX |  | 1d | [Apply](https://selectmilk.wd12.myworkdayjobs.com/SelectMilkProducers/job/Dallas-TX/Director-of-IT-ERP_JR102328) |
 | John Roberts | Director of Business Systems & Technology | Director | Minneapolis, MN, USA |  | 1d | [Apply](https://www.johnroberts.com/director-of-business-systems-technology) |

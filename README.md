@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,336 open roles** at **2,521 companies** · **68 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 02:16 AM ET
+**7,336 open roles** at **2,521 companies** · **65 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 03:15 AM ET
 
 By level: Director 3970 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 206 · EVP/SVP 170 · ED 153 · MD 72
 
@@ -36,7 +36,7 @@ By level: Director 3970 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 2
 
 ## Contents
 
-- [🆕 New in the last 24 hours (68)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (65)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (582)](#security-risk-technology)
@@ -113,9 +113,6 @@ By level: Director 3970 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 2
 | Jobgether | 🆕 Vice President, Applied AI Growth – Healthcare Markets | VP | Texas · Remote | $275K–$300K | 1d | [Apply](https://jobs.lever.co/jobgether/adb25a89-ad35-43b1-ba7d-491aef880ea3) ⚡ |
 | Logitech | 🆕 Head of Gaming Headset, Hardware Engineering | Head | 2 Locations |  | 1d | [Apply](https://logitech.wd5.myworkdayjobs.com/en-US/Logitech/job/Suzhou-China/Head-of-iCafe-Headset--Hardware-Development_147352-2) |
 | Jobgether | 🆕 Vice President, Digital Operations | VP | Ohio · Remote | $225K–$300K | 1d | [Apply](https://jobs.lever.co/jobgether/e267d5c2-532d-400b-b144-3edf4ac8a2e2) ⚡ |
-| Jobgether | 🆕 Director, Product Management, AI Factory | Director | US · Remote | $164K–$205K | 1d | [Apply](https://jobs.lever.co/jobgether/649ceee3-8ec8-4ee2-864c-ba29a0e575fc) ⚡ |
-| Jobgether | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY · Remote | $206K–$271K | 1d | [Apply](https://jobs.lever.co/jobgether/a1ecd8e0-7524-4176-87f0-6e05c615a51e) ⚡ |
-| Genpact | 🆕 Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 1d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
 | Labcorp | 🆕 Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 2d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
 | Penske Logistics | 🆕 🔁 Vice President, Technology - Distribution & Warehouse | VP | Beachwood, Ohio |  | 2d | [Apply](https://builtin.com/job/vice-president-technology-distribution-warehouse/9651201) |
 | Penske Logistics | 🆕 Vice President, Technology - Transportation | VP | Beachwood, Ohio |  | 2d | [Apply](https://builtin.com/job/vice-president-technology-transportation/9651069) |
@@ -600,7 +597,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | AnswerNet | 🆕 Director of IT Infrastructure and Security | Director | El Paso, TX, USA · Remote | $260K–$312K | 1d | [Apply](https://answernet.rec.pro.ukg.net/ANS1005ANSW/JobBoard/9a4f95ca-3b66-42fb-ae31-72c089787962/OpportunityDetail?opportunityId=122325a0-8a30-40b0-88ef-0cfd6d1dfcee&postingId=b0fa0215-010b-47ab-bbe9-831225d5ad6c) |
 | WSB | 🆕 Director, Information Security | Director | Minneapolis, MN, USA |  | 1d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245799506&c=2217839&d=ExternalCareerSite&rb=INDEED&idUnique=5001245799506) |
 | Jobgether | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY · Remote | $272K–$358K | 1d | [Apply](https://jobs.lever.co/jobgether/8a788f4c-cf6f-4494-8637-f97f8bb178dc) ⚡ |
-| Jobgether | 🆕 Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY · Remote | $206K–$271K | 1d | [Apply](https://jobs.lever.co/jobgether/a1ecd8e0-7524-4176-87f0-6e05c615a51e) ⚡ |
+| Jobgether | Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY · Remote | $206K–$271K | 1d | [Apply](https://jobs.lever.co/jobgether/a1ecd8e0-7524-4176-87f0-6e05c615a51e) ⚡ |
 | Fanatics | Vice President, Security Engineering | VP | Chicago, IL, USA · Remote | $272K–$358K | 2d | [Apply](https://grnh.se/4byhy05o9us) |
 | Bluebird Fiber | 🔁 Director, IT Security | Director | Kansas City, MO, USA |  | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759959/Bluebird-Fiber/Director-IT-Security?source=Indeed_Feed) |
 | Assembled | Head of Security | Head | San Francisco, CA +1 | $250K–$325K | 2d | [Apply](https://jobs.ashbyhq.com/assembledhq/ecea1409-efbe-4dbf-b5ea-ca623ca5bd2d) ⚡ |
@@ -862,7 +859,7 @@ _332 older roles in this section are in data/roles.json on the `data` branch._
 | Relias US | 🆕 Director of Warehouse Operations, Data Center Logistics (req 744000169414949) | Director | Fayetteville, Georgia (GA), us |  | 1d | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000169414949-director-of-warehouse-operations-data-center-logistics) ⚡ |
 | City of New York | 🆕 Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017662036) | Director | East Elmhurst, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662036-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
 | Jobgether | 🆕 Vice President, Applied AI Growth – Healthcare Markets | VP | Texas · Remote | $275K–$300K | 1d | [Apply](https://jobs.lever.co/jobgether/adb25a89-ad35-43b1-ba7d-491aef880ea3) ⚡ |
-| Jobgether | 🆕 Director, Product Management, AI Factory | Director | US · Remote | $164K–$205K | 1d | [Apply](https://jobs.lever.co/jobgether/649ceee3-8ec8-4ee2-864c-ba29a0e575fc) ⚡ |
+| Jobgether | Director, Product Management, AI Factory | Director | US · Remote | $164K–$205K | 1d | [Apply](https://jobs.lever.co/jobgether/649ceee3-8ec8-4ee2-864c-ba29a0e575fc) ⚡ |
 | NVIDIA ⭐ | 🆕 Director, Field Technology - Enterprise AI Factory | Director | US, CA, Santa Clara |  | 2d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Field-Technology---Enterprise-AI-Factory_JR2032420) |
 | Acadia | Senior Director, AI Product Engineering | Sr. Director | USA · Remote | $200K–$275K | 2d | [Apply](https://www.acadiacareers.com/us/en/job/ACXACAUS121366EXTERNALENUS/Senior-Director-AI-Product-Engineering?utm_source=indeed&utm_medium=phenom-feeds) |
 | Citi (jobs.citi.com) ⭐ | Senior Agentic AI Engineer (VP) | VP | Irving, TX, US +1 |  | 2d | [Apply](https://jobs.citi.com/job/irving/senior-agentic-ai-engineer-vp/287/105212315776) [alt](https://jobs.citi.com/job/irving/senior-agentic-ai-engineer-vp/287/105212303696) |
@@ -2364,7 +2361,7 @@ _1726 older roles in this section are in data/roles.json on the `data` branch._
 | Crux AI | 🆕 Director, Networking | Director | Palo Alto |  | 1d | [Apply](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) ⚡ |
 | Johnson Controls | 🆕 Lean Director, Business Systems (Parts) | Director | Milwaukee-Wisconsin-United States of Ameri |  | 1d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Lean-Director--Business-Systems--Parts-_WD30287261-1) |
 | Talkiatry | 🆕 Director, People Systems and Processes | Director | Remote | $175K–$200K | 1d | [Apply](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) ⚡ |
-| Genpact | 🆕 Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 1d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
+| Genpact | Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 1d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
 | Labcorp | 🆕 Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 2d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
 | Red River | Director, Strategic Programs | Director | Chantilly, VA, USA | $180K–$220K | 2d | [Apply](https://redriver.rec.pro.ukg.net/RED1507RDRIV/JobBoard/66584047-1f18-48fb-b1b7-b5760ba35dfd/OpportunityDetail?opportunityId=2330c8eb-1d5c-4a7e-b11e-5d59bf5bb5e5&postingId=875d8d08-3cf3-4b96-867f-419bc2f28cae) |
 | BEUMER Group | Director, Systems & Solutions, Logistic Systems  (Material Handling) | Director | Somerset, New Jersey, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000169267388-director-systems-solutions-logistic-systems-material-handling-) ⚡ |

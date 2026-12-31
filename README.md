@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,337 open roles** at **2,521 companies** · **62 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 05:06 AM ET
+**7,338 open roles** at **2,521 companies** · **62 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 31, 2026 06:07 AM ET
 
-By level: Director 3971 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 206 · EVP/SVP 170 · ED 153 · MD 72
+By level: Director 3971 · VP 1263 · Sr. Director 1001 · Head 501 · C-level 206 · EVP/SVP 170 · ED 153 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -43,7 +43,7 @@ By level: Director 3971 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 2
 - [🧠 Data & AI (1764)](#data-ai)
 - [🚦 Reliability & Operations (523)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (653)](#cloud-infrastructure)
-- [🏛️ Architecture (208)](#architecture)
+- [🏛️ Architecture (209)](#architecture)
 - [🔄 Transformation & Delivery (916)](#transformation-delivery)
 - [🛠️ Engineering & Software (1976)](#engineering-software)
 - [📌 Other Senior Roles (502)](#other-senior-roles)
@@ -56,6 +56,7 @@ By level: Director 3971 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 2
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Maximus | 🆕 Vice President, Market Solution Architect – Defense, Homeland, and Justice | VP | McLean, VA, USA | $240K–$280K | 0d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45778&source=Indeed) |
 | SHINE SPECT USA LLC | 🆕 Senior Director of Technical Operations – Site Leader | Sr. Director | North Billerica, MA, USA | $230K–$265K | 0d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764110/Shine-Spect-LLC/Senior-Director-of-Technical-Operations-Site-Leader?source=Indeed_Feed) |
 | Conagra Brands | 🆕 Director Supply Planning Transformation | Director | 2 Locations |  | 0d | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US/job/Chicago-Illinois/Director-Supply-Planning-Transformation_Req-041763-2) |
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Remote, USA |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
@@ -109,7 +110,6 @@ By level: Director 3971 · VP 1262 · Sr. Director 1001 · Head 501 · C-level 2
 | Jobgether | 🆕 Principal Technical Director, Veterans Affairs | Director | US · Remote | $241K–$302K | 1d | [Apply](https://jobs.lever.co/jobgether/4a9375ad-eab8-4710-92df-18dea0ffc795) ⚡ |
 | Jobgether | 🆕 Vice President, Security GRC & Regulatory | VP | New York, NY · Remote | $272K–$358K | 1d | [Apply](https://jobs.lever.co/jobgether/8a788f4c-cf6f-4494-8637-f97f8bb178dc) ⚡ |
 | City of New York | 🆕 Deputy Director of Operational Improvement (Data Management Unit) (req 3743990017662036) | Director | East Elmhurst, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662036-deputy-director-of-operational-improvement-data-management-unit-) ⚡ |
-| ADP | 🆕 Senior Director, Platform Development | Sr. Director | Parsippany-Troy Hills, NJ, USA | $142K–$350K | 1d | [Apply](https://click.appcast.io/t/9P3IcwadymEhnp2GIrdjKTedxj-gPcVnEFDqPaEkLUQ=) |
 | Mgmresorts | 🆕 Director of Security Ops - Luxor | Director | Property - Luxor |  | 2d | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) |
 | Labcorp | 🆕 Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 2d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
 | Penske Logistics | 🆕 🔁 Vice President, Technology - Distribution & Warehouse | VP | Beachwood, Ohio |  | 2d | [Apply](https://builtin.com/job/vice-president-technology-distribution-warehouse/9651201) |
@@ -1366,7 +1366,7 @@ _273 older roles in this section are in data/roles.json on the `data` branch._
 | Dexcom | 🆕 Director Infrastructure Platform Services (req JR122566) | Director | Remote - United States |  | 1d | [Apply](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote---United-States/Director-Infrastructure-Platform-Services_JR122566) |
 | Gwinnett County | 🆕 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/1000274) |
 | Ibphjb | 🆕 🔁 Division Director of IT Infrastructure | Director | Lawrenceville, Gwinnett, United States |  | 1d | [Apply](https://ibphjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/gwinnett/job/1000274) |
-| ADP | 🆕 Senior Director, Platform Development | Sr. Director | Parsippany-Troy Hills, NJ, USA | $142K–$350K | 1d | [Apply](https://click.appcast.io/t/9P3IcwadymEhnp2GIrdjKTedxj-gPcVnEFDqPaEkLUQ=) |
+| ADP | Senior Director, Platform Development | Sr. Director | Parsippany-Troy Hills, NJ, USA | $142K–$350K | 1d | [Apply](https://click.appcast.io/t/9P3IcwadymEhnp2GIrdjKTedxj-gPcVnEFDqPaEkLUQ=) |
 | BNY ⭐ | Vice President, Quantum Architecture and Platform Lead | VP | New York, NY, United States |  | 2d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84911) |
 | BNY ⭐ | Vice President, Infrastructure Solution Engineer | VP | New York, NY, United States |  | 2d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84918) |
 | CrowdStrike ⭐ | Director, Cloud Alliances - JAPAC (Remote) | Director | 2 Locations |  | 2d | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Australia---Sydney/Director--Cloud-Alliances---JAPAC--Remote-_R30088-1) |
@@ -1622,6 +1622,7 @@ _403 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Maximus | 🆕 Vice President, Market Solution Architect – Defense, Homeland, and Justice | VP | McLean, VA, USA | $240K–$280K | 0d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45778&source=Indeed) |
 | Maximus | 🆕 Vice President, Market Solution Architect – Federal Health | VP | McLean, VA, USA | $240K–$280K | 0d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45783&source=Indeed) |
 | Ameriprise Financial | 🆕 Senior Director Principal Architect | Sr. Director | Minneapolis, Minnesota | $164K–$225K | 1d | [Apply](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Senior-Director-Principal-Architect_R26_5006-1) |
 | Tapestry | 🆕 Sr. Director, Delivery - Engineering & Architecture | Sr. Director | New York, New York, USA (Corporate Headqua |  | 1d | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Sr-Director--Delivery---Engineering---Architecture_JR24173-1) |

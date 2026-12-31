@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,333 open roles** at **2,520 companies** · **63 new in the last 24 hours** · 12,283 company career sites watched · updated hourly · last update Dec 30, 2026 10:23 PM ET
+**7,335 open roles** at **2,520 companies** · **65 new in the last 24 hours** · 12,282 company career sites watched · updated hourly · last update Dec 30, 2026 11:24 PM ET
 
-By level: Director 3968 · VP 1261 · Sr. Director 1001 · Head 501 · C-level 206 · EVP/SVP 170 · ED 153 · MD 72
+By level: Director 3970 · VP 1261 · Sr. Director 1001 · Head 501 · C-level 206 · EVP/SVP 170 · ED 153 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (63)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (65)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (212)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (582)](#security-risk-technology)
@@ -44,8 +44,8 @@ By level: Director 3968 · VP 1261 · Sr. Director 1001 · Head 501 · C-level 2
 - [🚦 Reliability & Operations (522)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (654)](#cloud-infrastructure)
 - [🏛️ Architecture (208)](#architecture)
-- [🔄 Transformation & Delivery (915)](#transformation-delivery)
-- [🛠️ Engineering & Software (1974)](#engineering-software)
+- [🔄 Transformation & Delivery (916)](#transformation-delivery)
+- [🛠️ Engineering & Software (1975)](#engineering-software)
 - [📌 Other Senior Roles (502)](#other-senior-roles)
 - [🔒 Recently closed (982)](#recently-closed)
 - Daily digests: [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md)
@@ -56,10 +56,12 @@ By level: Director 3968 · VP 1261 · Sr. Director 1001 · Head 501 · C-level 2
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Maximus | 🆕 Vice President, Market Solution Architect – Federal Health | VP | McLean, VA, USA | $240K–$280K | 0d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45783&source=Indeed) |
+| Conagra Brands | 🆕 Director Supply Planning Transformation | Director | 2 Locations |  | 0d | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US/job/Chicago-Illinois/Director-Supply-Planning-Transformation_Req-041763-2) |
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Remote, USA |  | 0d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
+| Maximus | 🆕 Vice President, Market Solution Architect – Federal Health | VP | McLean, VA, USA | $240K–$280K | 0d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45783&source=Indeed) |
 | North Capital, LLC | 🆕 Chief Information Security Officer | C-level | Remote, USA | $250K–$320K | 0d | [Apply](https://www.indeed.com/viewjob?jk=8292c17d500ea3f1) |
 | Ekaw | 🆕 Assistant Security Director | Director | Anchorage, AK, United States |  | 0d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178690) |
+| Morgan Stanley ⭐ | 🆕 Director, Software Engineer | Director | New York, New York, United States of Ameri |  | 1d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Director--Software-Engineer_JR014987) |
 | Ameriprise Financial | 🆕 Senior Director Principal Architect | Sr. Director | Minneapolis, Minnesota | $164K–$225K | 1d | [Apply](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Senior-Director-Principal-Architect_R26_5006-1) |
 | Zillow | 🆕 Director, Application Security | Director | Remote-USA |  | 1d | [Apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Director--Application-Security_P751400-1) |
 | Bosch | 🆕 Director, Autonomous Driving Technology & AI Development | Director | Sunnyvale, CA, us | $290K–$400K | 1d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169451979-director-autonomous-driving-technology-ai-development) ⚡ |
@@ -1838,6 +1840,7 @@ _404 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Conagra Brands | 🆕 Director Supply Planning Transformation | Director | 2 Locations |  | 0d | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US/job/Chicago-Illinois/Director-Supply-Planning-Transformation_Req-041763-2) |
 | Concord Hospital | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, NH, USA |  | 1d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
 | Sevita | 🆕 Program Management Program Director | Director | Bedford, IN, US |  | 1d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) |
 | Hcxs | 🆕 Senior Director, Complex Digital Events | Sr. Director | United States | $200K–$250K | 1d | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015569) |
@@ -2087,9 +2090,8 @@ _404 older roles in this section are in data/roles.json on the `data` branch._
 | Tokio Marine HCC | Director, Digital Transformation and Intelligent Automation | Director | Texas - Houston (Corporate Office) +8 |  | 21d | [Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/Director--Digital-Transformation-and-Intelligent-Automation_2026-608) |
 | Citi (jobs.citi.com) ⭐ | VP- Technology Enabled Portfolio Governance Lead -Investor Services | VP | Pune, MH, IN |  | 21d | [Apply](https://jobs.citi.com/job/pune/vp-technology-enabled-portfolio-governance-lead-investor-services/287/104417265216) |
 | Hanwha Energy USA | Fluidstack JV Development Director – Portfolio & Partner Coordination | Director | Houston, TX, USA | $245K–$270K | 21d | [Apply](https://grnh.se/ivs62k859us) |
-| Qualifacts | Business Transformation Program Director (cross-functional internal program management) | Director | Tampa +1 |  | 22d | [Apply](https://qualifacts.wd5.myworkdayjobs.com/Qualifacts_External_Careers/job/Tampa/Business-Transformation-Program-Director--cross-functional-internal-program-management-_R-102879) |
 
-_665 older roles in this section are in data/roles.json on the `data` branch._
+_666 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2097,6 +2099,7 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Morgan Stanley ⭐ | 🆕 Director, Software Engineer | Director | New York, New York, United States of Ameri |  | 1d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Director--Software-Engineer_JR014987) |
 | CACI International | 🆕 Engineering Director - Oracle HCM | Director | San Antonio, TX, USA | $137K–$302K | 1d | [Apply](https://searchcareers.caci.com/careers/job/1443155470364) |
 | Ibnjjb | 🆕 Director, IT&S | Director | Clyde, NC, United States |  | 1d | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/366193) |
 | Marriott International ⭐ | 🆕 Director of Hotel Technology | Director | San Antonio, TX, United States |  | 1d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26169207) |
@@ -2346,9 +2349,8 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 | American Electric Power | Managing Director - IT Revenue Systems | MD | Columbus, OH, USA | $221K–$288K | 13d | [Apply](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Managing-Director---IT-Revenue-Systems_R21970) |
 | CBRE | Software Engineering Sr. Director | Sr. Director | Richardson, TX, USA |  | 13d | [Apply](https://cbreglobal.avature.net/careers/JobDetail?jobId=305776&source=Indeed) |
 | Electronic Arts | Principal Technical Director - Trust & Safety | Director | Redwood City, CA, USA | $205K–$345K | 13d | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director-Trust-Safety/217032) |
-| Group14 Technologies | Director of Engineering | Director | Seattle, WA, USA | $160K–$210K | 13d | [Apply](https://grnh.se/d1cuis657us) |
 
-_1724 older roles in this section are in data/roles.json on the `data` branch._
+_1725 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 

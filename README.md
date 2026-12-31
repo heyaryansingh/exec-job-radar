@@ -28,26 +28,26 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,328 open roles** at **2,518 companies** · **61 new in the last 24 hours** · 12,283 company career sites watched · updated hourly · last update Dec 30, 2026 09:24 PM ET
+**7,330 open roles** at **2,518 companies** · **63 new in the last 24 hours** · 12,283 company career sites watched · updated hourly · last update Dec 30, 2026 10:04 PM ET
 
-By level: Director 3967 · VP 1259 · Sr. Director 1000 · Head 501 · C-level 205 · EVP/SVP 170 · ED 153 · MD 72
+By level: Director 3968 · VP 1259 · Sr. Director 1001 · Head 501 · C-level 205 · EVP/SVP 170 · ED 153 · MD 72
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (61)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (63)](#new-in-the-last-24-hours)
 - [🤠 Houston area (233)](#houston-area)
 - [👑 Executive Technology Leadership (211)](#executive-technology-leadership)
-- [🛡️ Security & Risk Technology (581)](#security-risk-technology)
+- [🛡️ Security & Risk Technology (582)](#security-risk-technology)
 - [🧠 Data & AI (1763)](#data-ai)
 - [🚦 Reliability & Operations (522)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (654)](#cloud-infrastructure)
-- [🏛️ Architecture (206)](#architecture)
+- [🏛️ Architecture (207)](#architecture)
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1974)](#engineering-software)
 - [📌 Other Senior Roles (502)](#other-senior-roles)
-- [🔒 Recently closed (984)](#recently-closed)
+- [🔒 Recently closed (982)](#recently-closed)
 - Daily digests: [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md) · [12-24](data/daily/2026-12-24.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -57,6 +57,8 @@ By level: Director 3967 · VP 1259 · Sr. Director 1000 · Head 501 · C-level 2
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Ekaw | 🆕 Assistant Security Director | Director | Anchorage, AK, United States |  | 0d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178690) |
+| Zillow | 🆕 Director, Application Security | Director | Remote-USA |  | 1d | [Apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Director--Application-Security_P751400-1) |
+| Ameriprise Financial | 🆕 Senior Director Principal Architect | Sr. Director | Minneapolis, Minnesota | $164K–$225K | 1d | [Apply](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Senior-Director-Principal-Architect_R26_5006-1) |
 | Bosch | 🆕 Director, Autonomous Driving Technology & AI Development | Director | Sunnyvale, CA, us | $290K–$400K | 1d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169451979-director-autonomous-driving-technology-ai-development) ⚡ |
 | CACI International | 🆕 Engineering Director - Oracle HCM | Director | San Antonio, TX, USA | $137K–$302K | 1d | [Apply](https://searchcareers.caci.com/careers/job/1443155470364) |
 | Installation Made Easy, Inc | 🆕 Director - Information Security | Director | Remote, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98301773-e68b-4e39-a97b-745c0460efd9&ccId=19000101_000001&jobId=580151&source=IN&lang=en_US) |
@@ -585,6 +587,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Ekaw | 🆕 Assistant Security Director | Director | Anchorage, AK, United States |  | 0d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178690) |
+| Zillow | 🆕 Director, Application Security | Director | Remote-USA |  | 1d | [Apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Director--Application-Security_P751400-1) |
 | Installation Made Easy, Inc | 🆕 Director - Information Security | Director | Remote, USA |  | 1d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98301773-e68b-4e39-a97b-745c0460efd9&ccId=19000101_000001&jobId=580151&source=IN&lang=en_US) |
 | Metropolitan Transportation Authority | 🆕 Cybersecurity Director, Cyber Architecture | Director | New York, NY, USA | $172K–$216K | 1d | [Apply](https://careers.mta.org/jobs/18612033-cybersecurity-director-cyber-architecture) |
 | Ekaw | 🆕 Assistant Mall Security Director | Director | Buford, GA, United States |  | 1d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178672) |
@@ -833,9 +836,8 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Cisco | Director, Product Management (Splunk Security - Market Readiness) | Director | San Jose, California, US · Remote |  | 24d | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Director--Product-Management--Splunk-Security---Market-Readiness-_2031599) |
 | PB consulting | Program Director - Cloud Infrastructure & Security Services | Director | Cokato, Minnesota |  | 24d | [Apply](https://www.talent.com/view?id=648508190023882427) |
 | Visa | Sr. Director, Acceptance Risk & Security Solutions Management, North America | Sr. Director | US - San Francisco, CA +3 | $201K–$414K | 24d | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Sr-Director--Acceptance-Risk---Security-Solutions-Management--North-America_REF090681W) |
-| State Street ⭐ | Security Guardian -VP | VP | Quincy, Massachusetts +3 | $120K–$218K | 24d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Security-Guardian--VP_R-796300) |
 
-_331 older roles in this section are in data/roles.json on the `data` branch._
+_332 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="data-ai"></a>
 
@@ -1620,6 +1622,7 @@ _404 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Ameriprise Financial | 🆕 Senior Director Principal Architect | Sr. Director | Minneapolis, Minnesota | $164K–$225K | 1d | [Apply](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Senior-Director-Principal-Architect_R26_5006-1) |
 | Tapestry | 🆕 Sr. Director, Delivery - Engineering & Architecture | Sr. Director | New York, New York, USA (Corporate Headqua |  | 1d | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Sr-Director--Delivery---Engineering---Architecture_JR24173-1) |
 | Bank of America ⭐ | Senior Vice President; Senior Architect | EVP/SVP | Hialeah |  | 2d | [Apply](https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Hialeah/Senior-Vice-President--Senior-Architect_26047365) |
 | University of Maryland Global Campus | 🔁 Director, Enterprise Architecture | Director | Adelphi, MD, USA | $200K–$220K | 2d | [Apply](https://umgc.wd1.myworkdayjobs.com/en-US/UMGC_Careers/job/North-America-Adelphi-MD/Director--Enterprise-Architecture_10026576) |

@@ -28,15 +28,15 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,284 open roles** at **2,491 companies** · **45 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 02:09 PM ET
+**7,282 open roles** at **2,489 companies** · **44 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 02:56 PM ET
 
-By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 203 · EVP/SVP 170 · ED 153 · MD 73
+By level: Director 3942 · VP 1248 · Sr. Director 991 · Head 501 · C-level 203 · EVP/SVP 170 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (45)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (44)](#new-in-the-last-24-hours)
 - [🤠 Houston area (232)](#houston-area)
 - [👑 Executive Technology Leadership (209)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (582)](#security-risk-technology)
@@ -45,9 +45,9 @@ By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 20
 - [☁️ Cloud & Infrastructure (647)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (916)](#transformation-delivery)
-- [🛠️ Engineering & Software (1950)](#engineering-software)
+- [🛠️ Engineering & Software (1948)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (942)](#recently-closed)
+- [🔒 Recently closed (941)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -81,7 +81,6 @@ By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 20
 | Ekaw | 🆕 Site Security Director | Director | Jackson, TN, United States |  | 1d | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178716) |
 | Nokia | 🆕 Head of AI & Cloud Business Operations | Head | United States |  | 1d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43298) |
 | Four Seasons | 🆕 Assistant Director of Engineering | Director | Las Vegas, Nevada, United States of Americ |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10402288EXTERNALENUS) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
 | Barentz North America, LLC | 🆕 Vice President, Technology | VP | Boca Raton, Florida |  | 2d | [Apply](https://us.trabajo.org/job-5381-707425cab49f77100850a7d30cb260bb) |
 | Capella University | 🆕 [Remote] Vice President, Business, Technology and Professional Studies | VP | Remote | $169K–$308K | 2d | [Apply](https://jobright.ai/jobs/info/6b183de02577beec1bc14dfa?visit=vice-president-%E2%80%93-business-development-%28commercial-%E2%80%93-technology%29-jobs-in-united-states) |
 | Confidential | 🆕 Director – Data Consulting & Engineering | Director | Houston, Texas | $180K–$260K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5769623968/e/) |
@@ -831,7 +830,7 @@ _332 older roles in this section are in data/roles.json on the `data` branch._
 | Magellan Health | 🆕 Director, Data and Integration Engineering - Remote Opportunity | Director | United States, United States Minor Outlyin |  | 1d | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071842EXTERNALENUS) |
 | Magellan Health | 🆕 Director, Data and Integration Engineering - Remote Opportunity | Director | UM, USA · Remote | $143K–$257K | 1d | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071842EXTERNALENUS/Director-Data-and-Integration-Engineering-Remote-Opportunity?utm_source=indeed&utm_medium=phenom-feeds) |
 | Nokia | 🆕 Head of AI & Cloud Business Operations | Head | United States |  | 1d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43298) |
-| Citi (jobs.citi.com) ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
+| Citi (jobs.citi.com) ⭐ | Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
 | JPMorgan Chase ⭐ | Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Grow Financial Federal Credit Union | VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Fiserv ⭐ | Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
@@ -2323,7 +2322,7 @@ _666 older roles in this section are in data/roles.json on the `data` branch._
 | Vecna Robotics | VP of Software Engineering | VP | Waltham, MA, USA | $285K–$350K | 13d | [Apply](https://vecnarobotics.com/company/careers/#open-positions?gnk=job&gni=8a78839ea2397fdc01a2571fa88b73e8&gns=Indeed+Free) |
 | Ejta | Senior Director, Information Technology | Sr. Director | United States · Remote |  | 13d | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11611) |
 
-_1700 older roles in this section are in data/roles.json on the `data` branch._
+_1698 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2592,6 +2591,8 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Ewkd Saasfaprod1 | 🔒 Director Financial Services - Engineering | Director | Tampa, FL, United States |  | 30d | Closed |
+| University of South Florida | 🔒 Director Financial Services - Engineering | Director | Tampa, FL, United States |  | 30d | Closed |
 | City of New York | 🔒 Deputy Director, Workforce Integration Unit | Director | New York City, NY, us |  | 37d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director - IBM Software Asset Management and Licensing Governance | Director | OH - Work from hom +15 · Remote |  | 22d | Closed |
 | CVS Health ⭐ | 🔒 Lead Director - Technical Product | Director | NY - New York |  | 37d | Closed |
@@ -2890,8 +2891,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Everforth ECS | 🔒 Navy/MC/4th Estate CTO | C-level | Fairfax, VA, USA | $230K–$350K | 37d | Closed |
 | FEDITC, LLC | 🔒 Director, IT | Director | San Antonio, TX, USA |  | 37d | Closed |
 | FICO | 🔒 Director/Senior Director - Platform Management (Composability) | Sr. Director | Remote, USA | $144K–$226K | 37d | Closed |
-| Fluid Management Operations Inc | 🔒 Director of Hardware Engineering | Director | Wheeling, IL, USA | $142K–$213K | 37d | Closed |
-| General Dynamics Information Technology | 🔒 Program Director - IT Security/Cybersecurity Programs | Director | San Antonio, TX, USA | $170K–$229K | 37d | Closed |
 
 </details>
 

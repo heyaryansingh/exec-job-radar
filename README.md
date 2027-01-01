@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,267 open roles** at **2,480 companies** · **35 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 08:20 AM ET
+**7,267 open roles** at **2,480 companies** · **35 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 09:19 AM ET
 
 By level: Director 3939 · VP 1243 · Sr. Director 989 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
 
@@ -47,7 +47,7 @@ By level: Director 3939 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1945)](#engineering-software)
 - [📌 Other Senior Roles (497)](#other-senior-roles)
-- [🔒 Recently closed (954)](#recently-closed)
+- [🔒 Recently closed (952)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -83,8 +83,8 @@ By level: Director 3939 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 | Citi (jobs.citi.com) ⭐ | 🆕 🔁 Applications Development Group Manager - Senior Vice President | EVP/SVP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/applications-development-group-manager-senior-vice-president/287/105284957616) |
 | Fiserv ⭐ | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
 | Jobgether | 🆕 Director, Data | Director | San Francisco Bay Area · Remote | $173K–$224K | 1d | [Apply](https://jobs.lever.co/jobgether/d0d38e59-e367-487f-bec6-380be01932f3) ⚡ |
-| Crhc | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
 | Crhc | 🆕 CISO/Director of IT Security / Full Time / Day | C-level | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/CISO-Director-of-IT-Security_R26550-1) |
+| Crhc | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
 | Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 2d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
 | NewLimit | 🆕 Director, CMC Program Lead (Technical Development) | Director | South San Francisco | $200K–$250K | 2d | [Apply](https://job-boards.greenhouse.io/newlimit/jobs/6310227004) ⚡ |
 | The CCIM Institute | 🆕 Vice President Technology Innovation | VP | Chicago, Illinois |  | 2d | [Apply](https://careers.associationforum.org/jobs/) |

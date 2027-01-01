@@ -28,17 +28,17 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,268 open roles** at **2,479 companies** · **40 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 03:52 AM ET
+**7,267 open roles** at **2,478 companies** · **39 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 04:30 AM ET
 
-By level: Director 3940 · VP 1243 · Sr. Director 989 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
+By level: Director 3940 · VP 1243 · Sr. Director 989 · Head 501 · C-level 198 · EVP/SVP 170 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (40)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (39)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
-- [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (581)](#security-risk-technology)
 - [🧠 Data & AI (1760)](#data-ai)
 - [🚦 Reliability & Operations (514)](#reliability-operations)
@@ -47,7 +47,7 @@ By level: Director 3940 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 - [🔄 Transformation & Delivery (914)](#transformation-delivery)
 - [🛠️ Engineering & Software (1948)](#engineering-software)
 - [📌 Other Senior Roles (497)](#other-senior-roles)
-- [🔒 Recently closed (951)](#recently-closed)
+- [🔒 Recently closed (952)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -95,7 +95,6 @@ By level: Director 3940 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 | Nexstar Media Group, Inc. | 🆕 Audience & Platforms Director | Director | CA-San Diego +1 |  | 3d | [Apply](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-San-Diego-4575-Viewridge-Ave-Nexstar---KUSI--KSWB/Audience---Platforms-Director_REQ-44028) |
 | Slihrms | 🆕 Director Project Controls, Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director-Project-Controls--Data-Centers_R-174805) |
 | Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 3d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
-| Mgmresorts | 🆕 Director of Security Ops - Luxor | Director | Property - Luxor |  | 3d | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) |
 
 <a name="houston-area"></a>
 
@@ -447,7 +446,6 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | General Dynamics Information Technology | Software Engineering SME - IR&D / CTO | C-level | Herndon, VA, USA | $215K–$291K | 28d | [Apply](https://www.gdit.com/careers/job/3b6b4d91a/software-engineering-sme-ird-cto/) |
 | Citi (jobs.citi.com) ⭐ | Head of Experience Architecture and Engineering — Chief Architect, Experience Platform Director | C-level | New York, NY, US |  | 28d | [Apply](https://jobs.citi.com/job/new-york/head-of-experience-architecture-and-engineering-chief-architect-experience-platform-director/287/104179663504) |
 | Citi ⭐ | Head of Experience Architecture and Engineering — Chief Architect, Experience Platform Director | C-level | New York New York United States |  | 28d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Head-of-Experience-Architecture-and-Engineering---Chief-Architect--Experience-Platform-Director_261006078) |
-| FA Euud Saasfaprod1 | Senior Security Officer/CDO | C-level | Clearfield, UT, United States |  | 28d | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/75999) |
 | Amtech | Chief Technology Officer | C-level | Tempe, AZ, USA |  | 28d | [Apply](https://amtechsystems.recruiterbox.com/jobs/fk0z4wg?fjb_hash=ezLpq610) |
 | The Rockefeller Foundation | Chief Technology Officer | C-level | New York, NY, USA | $400K–$445K | 28d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=24726181-f57f-46a1-824d-3c8a89c3328a&ccId=19000101_000001&jobId=955670&source=IN&lang=en_US) |
 | Trumpf | Referent (w/m/d) des Geschäftsführers/Chief Technology Officer (CTO) | C-level | Ditzingen |  | 29d | [Apply](https://trumpf.wd3.myworkdayjobs.com/en-US/TRUMPF_Graduates_and_Professionals/job/Ditzingen/Referent--w-m-d--des-Geschftsfhrers-Chief-Technology-Officer--CTO-_R00044991-1) |
@@ -563,7 +561,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | WSB | Director, Information Security | Director | Minneapolis, MN, USA |  | 2d | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245799506&c=2217839&d=ExternalCareerSite&rb=INDEED&idUnique=5001245799506) |
 | Jobgether | Vice President, Security GRC & Regulatory | VP | New York, NY · Remote | $272K–$358K | 2d | [Apply](https://jobs.lever.co/jobgether/8a788f4c-cf6f-4494-8637-f97f8bb178dc) ⚡ |
 | Jobgether | Sr. Director, Product Aligned Security (PALS) | Sr. Director | New York, NY · Remote | $206K–$271K | 2d | [Apply](https://jobs.lever.co/jobgether/a1ecd8e0-7524-4176-87f0-6e05c615a51e) ⚡ |
-| Mgmresorts | 🆕 Director of Security Ops - Luxor | Director | Property - Luxor |  | 3d | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) |
+| Mgmresorts | Director of Security Ops - Luxor | Director | Property - Luxor |  | 3d | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) |
 | Fanatics | Vice President, Security Engineering | VP | Chicago, IL, USA · Remote | $272K–$358K | 3d | [Apply](https://grnh.se/4byhy05o9us) |
 | Bluebird Fiber | 🔁 Director, IT Security | Director | Kansas City, MO, USA |  | 3d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759959/Bluebird-Fiber/Director-IT-Security?source=Indeed_Feed) |
 | Assembled | Head of Security | Head | San Francisco, CA +1 | $250K–$325K | 3d | [Apply](https://jobs.ashbyhq.com/assembledhq/ecea1409-efbe-4dbf-b5ea-ca623ca5bd2d) ⚡ |
@@ -2577,6 +2575,7 @@ _247 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Euud Saasfaprod1 | 🔒 Senior Security Officer/CDO | C-level | Clearfield, UT, United States |  | 28d | Closed |
 | Emcm | 🔒 Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 25d | Closed |
 | City and County of San Francisco | 🔒 CIS Program Director (1070) – SF Municipal Transportation Agency – (169423) | Director | San Francisco, CA, us |  | 16d | Closed |
 | DaVita | 🔒 Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 11d | Closed |
@@ -2876,7 +2875,6 @@ _247 older roles in this section are in data/roles.json on the `data` branch._
 | Hourglass Cosmetics | 🔒 Vice President, Creative Operations & Production | VP | West Hollywood, CA, USA | $200K–$220K | 37d | Closed |
 | Ideal Tridon | 🔒 VP, Business Systems & Data Transformation | VP | Auburn Hills, MI, USA |  | 37d | Closed |
 | Impact Advisors | 🔒 Revenue Cycle Managed Services - Senior Director of Information Technology | Sr. Director | Remote, USA |  | 37d | Closed |
-| Information Technology Senior Management Forum | 🔒 Director, Machine Learning | Director | McLean, VA, USA | $294K–$335K | 37d | Closed |
 
 </details>
 

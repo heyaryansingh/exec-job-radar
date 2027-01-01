@@ -1,10 +1,16 @@
 # 🤠 Senior technology roles in the Houston area
 
-226 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+232 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Ziply Fiber | 🆕 Director, Cyber Security | Director | Houston, Texas | $180K–$260K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5773657935/e/) |
 | ShawCor Corporate | 🆕 Director, Digital Transformation | Director | Houston, TX, USA |  | 1d | [Apply](https://career4.successfactors.com/career?company=Shawcor&career_ns=job_listing&career_job_req_id=36653&lang=en_US&jobPipeline=Indeed) |
+| Siemon | 🆕 Director of Innovation and Technology | Director | Houston, Texas | $150K–$220K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5768585265/e/) |
+| Revolution Medicines, Inc. | 🆕 Executive Director, Strategic Technology & AI Audit | ED | Houston, Texas | $252K–$315K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/management_and_managerial/5770245675/e/) |
+| Confidential | 🆕 Director – Data Consulting & Engineering | Director | Houston, Texas | $180K–$260K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5769623968/e/) |
+| DK Crown Holdings Inc. | 🆕 Senior Director, Technology & Digital Experience | Sr. Director | Houston, Texas | $223K–$279K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5769873669/e/) |
+| Jacuzzi Group | 🆕 🔁 VP of Information Technology: Scale IT, Drive | VP | Houston, Texas | $170K–$230K | 3d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5766909696/e/) |
 | Slalom | Senior Director AI Strategy, Americas | Sr. Director | Houston, Texas | $232K–$292K | 4d | [Apply](https://www.linkedin.com/jobs/view/senior-director-ai-strategy-americas-at-slalom-4505825110) |
 | Trinzic | Digital Transformation Director | Director | Houston, Texas, United States of America |  | 4d | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002563EXTERNALENUS) |
 | Honeywell Technologies | Senior Director Enterprise Data Strategy & Transformation | Sr. Director | Houston, Texas | $213K–$266K | 5d | [Apply](https://www.linkedin.com/jobs/view/senior-director-enterprise-data-strategy-transformation-at-honeywell-technologies-4482747052) |

@@ -28,16 +28,16 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,269 open roles** at **2,479 companies** · **40 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 03:31 AM ET
+**7,268 open roles** at **2,479 companies** · **40 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 03:52 AM ET
 
-By level: Director 3941 · VP 1243 · Sr. Director 989 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
+By level: Director 3940 · VP 1243 · Sr. Director 989 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
 - [🆕 New in the last 24 hours (40)](#new-in-the-last-24-hours)
-- [🤠 Houston area (227)](#houston-area)
+- [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (581)](#security-risk-technology)
 - [🧠 Data & AI (1760)](#data-ai)
@@ -46,8 +46,8 @@ By level: Director 3941 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (914)](#transformation-delivery)
 - [🛠️ Engineering & Software (1948)](#engineering-software)
-- [📌 Other Senior Roles (498)](#other-senior-roles)
-- [🔒 Recently closed (950)](#recently-closed)
+- [📌 Other Senior Roles (497)](#other-senior-roles)
+- [🔒 Recently closed (951)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -218,7 +218,6 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | EVERLINE COMPLIANCE LLC | Director, Power Operations | Director | Houston, TX, USA |  | 24d | [Apply](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/060B237F035199BD751F4D6E5EF7DB8B/jobs/1435?source=Indeed) |
 | HMG Healthcare | Director of Information Technology | Director | The Woodlands, Texas |  | 25d | [Apply](https://www.linkedin.com/jobs/view/director-of-information-technology-at-hmg-healthcare-4498625074) |
 | Third Coast Bank | Chief Information Security Officer | C-level | Humble, TX, USA |  | 25d | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5bdddc39-8e77-4136-b616-9be18ec82e52&ccId=9200436546530_2&jobId=621540&source=IN&lang=en_US) [alt](https://www.linkedin.com/jobs/view/chief-information-security-officer-at-third-coast-bank-4496480742) |
-| Emcm | Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 25d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356748) |
 | HJ Staffing | Interim Chief Information Security Officer (Healthcare) | C-level | Houston, TX, USA |  | 25d | [Apply](https://harris-jones-staffing-recruiting-llc.breezy.hr/p/2f345e3cf8ed-interim-chief-information-security-officer-healthcare?source=indeed) |
 | Emcm | Digital Planning Director | Director | Houston, TX, United States |  | 25d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356746) |
 | AmeriSave | EVP of Technology | EVP/SVP | Houston, Texas | $250K–$350K | 25d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5700115978/e/) |
@@ -2501,7 +2500,6 @@ _1698 older roles in this section are in data/roles.json on the `data` branch._
 | BNY ⭐ | Vice President, Full-Stack Engineer (req 75114) | VP | Pittsburgh, PA, United States |  | 25d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/75114) |
 | USAA ⭐ | Executive Director, Government Relations Strategic Integration | ED | San Antonio Home Office I |  | 25d | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Executive-Director--Government-Relations-Strategic-Integration_R0122685) |
 | Capital One ⭐ | Staff Full Stack Engineer (Director - IC) (req R1007102) | Director | New York, NY +2 | $294K–$335K | 25d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Staff-Full-Stack-Engineer--Director---IC-_R1007102-1) |
-| Emcm | Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 25d | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1011/job/2356748) |
 | Trillion Technology Solutions | Director of Cybersecurity | Director | Reston, VA, USA | $150K–$200K | 25d | [Apply](https://ttsiglobal.isolvedhire.com/jobs/1918075-326112.html) |
 | Bugcrowd | Director, Business Systems | Director | Remote - US | $154K–$200K | 25d | [Apply](https://boards.greenhouse.io/bugcrowd/jobs/8444074?gh_jid=8444074) ⚡ |
 | Capital One ⭐ | Staff full- Stack Engineer (Remote Eligible) - Director IC | Director | San Francisco,  CA +5 · Remote | $294K–$335K | 25d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1) |
@@ -2567,8 +2565,9 @@ _1698 older roles in this section are in data/roles.json on the `data` branch._
 | Modus Create | Director Product Leadership | Director | United States of America |  | 37d | [Apply](https://moduscreate.com/careers/8217203003?gh_jid=8217203003) ⚡ |
 | Sanofi ⭐ | Head of Quality Systems | Head | Geel |  | 37d | [Apply](https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Geel/Head-of-Quality-Systems_R2879562) |
 | Valmont Industries | Director, Enterprise Cybersecurity | Director | Omaha NE +1 |  | 37d | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Director--Enterprise-Cybersecurity_R28923) |
+| Flutterbe | Head of Systems, Risks & Controls | Head | 3 Locations |  | 38d | [Apply](https://flutterbe.wd3.myworkdayjobs.com/en-US/Group_External/job/Dublin-Ireland/Head-of-Systems--Risks---Controls_JR141018-2) |
 
-_248 older roles in this section are in data/roles.json on the `data` branch._
+_247 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="recently-closed"></a>
 
@@ -2578,6 +2577,7 @@ _248 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Emcm | 🔒 Area Director, Safety & Environmental Protection | Director | Houston, TX, United States |  | 25d | Closed |
 | City and County of San Francisco | 🔒 CIS Program Director (1070) – SF Municipal Transportation Agency – (169423) | Director | San Francisco, CA, us |  | 16d | Closed |
 | DaVita | 🔒 Sr Director, Enterprise Architecture (IT) | Sr. Director | 01548 - Texas Remote |  | 11d | Closed |
 | Gehc | 🔒 VP, Digital Platform Operations | VP | IL03-01-Chicago-500 W Monroe St +1 |  | 10d | Closed |
@@ -2877,7 +2877,6 @@ _248 older roles in this section are in data/roles.json on the `data` branch._
 | Ideal Tridon | 🔒 VP, Business Systems & Data Transformation | VP | Auburn Hills, MI, USA |  | 37d | Closed |
 | Impact Advisors | 🔒 Revenue Cycle Managed Services - Senior Director of Information Technology | Sr. Director | Remote, USA |  | 37d | Closed |
 | Information Technology Senior Management Forum | 🔒 Director, Machine Learning | Director | McLean, VA, USA | $294K–$335K | 37d | Closed |
-| Information Technology Senior Management Forum | 🔒 Senior Director, Financial Planning & Analysis – Digital Liquidity Networks | Sr. Director | New York, NY, USA | $129K–$239K | 37d | Closed |
 
 </details>
 

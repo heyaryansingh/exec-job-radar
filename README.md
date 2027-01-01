@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,283 open roles** at **2,490 companies** · **45 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 01:05 PM ET
+**7,284 open roles** at **2,491 companies** · **45 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 02:09 PM ET
 
-By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 202 · EVP/SVP 170 · ED 153 · MD 73
+By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 203 · EVP/SVP 170 · ED 153 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -38,7 +38,7 @@ By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 20
 
 - [🆕 New in the last 24 hours (45)](#new-in-the-last-24-hours)
 - [🤠 Houston area (232)](#houston-area)
-- [👑 Executive Technology Leadership (208)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (209)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (582)](#security-risk-technology)
 - [🧠 Data & AI (1763)](#data-ai)
 - [🚦 Reliability & Operations (516)](#reliability-operations)
@@ -47,7 +47,7 @@ By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 20
 - [🔄 Transformation & Delivery (916)](#transformation-delivery)
 - [🛠️ Engineering & Software (1950)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (945)](#recently-closed)
+- [🔒 Recently closed (942)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,6 +56,7 @@ By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Euud Saasfaprod1 | 🆕 🔁 Sr Security Officer/CDO | C-level | Clearfield, UT, United States |  | 0d | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76622) |
 | Atomic Robotics 88, Inc. | 🆕 Chief Technology Officer (CTO)Miami, FL | C-level | Miami, FL, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=f57ae92f6d3aff2e) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | North Bethesda, MD, USA | $159K–$216K | 0d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Ziply Fiber | 🆕 Director, Cyber Security | Director | Houston, Texas | $180K–$260K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5773657935/e/) |
@@ -81,7 +82,6 @@ By level: Director 3944 · VP 1248 · Sr. Director 991 · Head 501 · C-level 20
 | Nokia | 🆕 Head of AI & Cloud Business Operations | Head | United States |  | 1d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43298) |
 | Four Seasons | 🆕 Assistant Director of Engineering | Director | Las Vegas, Nevada, United States of Americ |  | 1d | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10402288EXTERNALENUS) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
-| JPMorgan Chase ⭐ | 🆕 Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Barentz North America, LLC | 🆕 Vice President, Technology | VP | Boca Raton, Florida |  | 2d | [Apply](https://us.trabajo.org/job-5381-707425cab49f77100850a7d30cb260bb) |
 | Capella University | 🆕 [Remote] Vice President, Business, Technology and Professional Studies | VP | Remote | $169K–$308K | 2d | [Apply](https://jobright.ai/jobs/info/6b183de02577beec1bc14dfa?visit=vice-president-%E2%80%93-business-development-%28commercial-%E2%80%93-technology%29-jobs-in-united-states) |
 | Confidential | 🆕 Director – Data Consulting & Engineering | Director | Houston, Texas | $180K–$260K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5769623968/e/) |
@@ -349,6 +349,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| FA Euud Saasfaprod1 | 🆕 🔁 Sr Security Officer/CDO | C-level | Clearfield, UT, United States |  | 0d | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76622) |
 | Atomic Robotics 88, Inc. | 🆕 Chief Technology Officer (CTO)Miami, FL | C-level | Miami, FL, USA |  | 0d | [Apply](https://www.indeed.com/viewjob?jk=f57ae92f6d3aff2e) |
 | North Capital, LLC | Chief Information Security Officer | C-level | Remote, USA | $250K–$320K | 1d | [Apply](https://www.indeed.com/viewjob?jk=8292c17d500ea3f1) |
 | Vida Group International | 🆕 Chief Transformation Officer (CTO) Artificial Intelligence | C-level | Menlo Park, California |  | 2d | [Apply](https://www.linkedin.com/jobs/view/chief-transformation-officer-cto-artificial-intelligence-at-vida-group-international-4506574255) |
@@ -831,7 +832,7 @@ _332 older roles in this section are in data/roles.json on the `data` branch._
 | Magellan Health | 🆕 Director, Data and Integration Engineering - Remote Opportunity | Director | UM, USA · Remote | $143K–$257K | 1d | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071842EXTERNALENUS/Director-Data-and-Integration-Engineering-Remote-Opportunity?utm_source=indeed&utm_medium=phenom-feeds) |
 | Nokia | 🆕 Head of AI & Cloud Business Operations | Head | United States |  | 1d | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43298) |
 | Citi (jobs.citi.com) ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) |
-| JPMorgan Chase ⭐ | 🆕 Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
+| JPMorgan Chase ⭐ | Lead Data Scientist-Vice President | VP | Plano, TX, United States |  | 1d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) |
 | Grow Financial Federal Credit Union | VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Fiserv ⭐ | Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
 | Jobgether | Director, Data | Director | San Francisco Bay Area · Remote | $173K–$224K | 1d | [Apply](https://jobs.lever.co/jobgether/d0d38e59-e367-487f-bec6-380be01932f3) ⚡ |

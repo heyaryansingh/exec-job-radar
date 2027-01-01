@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,268 open roles** at **2,478 companies** · **40 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 05:21 AM ET
+**7,269 open roles** at **2,479 companies** · **40 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 06:19 AM ET
 
-By level: Director 3940 · VP 1243 · Sr. Director 990 · Head 501 · C-level 198 · EVP/SVP 170 · ED 152 · MD 73
+By level: Director 3941 · VP 1243 · Sr. Director 990 · Head 501 · C-level 198 · EVP/SVP 170 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -41,7 +41,7 @@ By level: Director 3940 · VP 1243 · Sr. Director 990 · Head 501 · C-level 19
 - [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (581)](#security-risk-technology)
 - [🧠 Data & AI (1760)](#data-ai)
-- [🚦 Reliability & Operations (514)](#reliability-operations)
+- [🚦 Reliability & Operations (515)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (645)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
 - [🔄 Transformation & Delivery (914)](#transformation-delivery)
@@ -56,6 +56,7 @@ By level: Director 3940 · VP 1243 · Sr. Director 990 · Head 501 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Perdue | 🆕 Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 0d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 0d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
 | Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
@@ -88,7 +89,6 @@ By level: Director 3940 · VP 1243 · Sr. Director 990 · Head 501 · C-level 19
 | City of New York | 🆕 Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics (req 3743990017675346) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675346-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
 | City of New York | 🆕 Director of IT Operations | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675366-director-of-it-operations) ⚡ |
 | City of New York | 🆕 SENIOR DIRECTOR, CENTER FOR TECHNOLOGY IDEATION | Sr. Director | New York, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675446-senior-director-center-for-technology-ideation) ⚡ |
-| Maximus | 🆕 Vice President, Market Solution Architect – Defense, Homeland, and Justice | VP | McLean, VA, USA | $240K–$280K | 1d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45778&source=Indeed) |
 | Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 2d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
 | NewLimit | 🆕 Director, CMC Program Lead (Technical Development) | Director | South San Francisco | $200K–$250K | 2d | [Apply](https://job-boards.greenhouse.io/newlimit/jobs/6310227004) ⚡ |
 | The CCIM Institute | 🆕 Vice President Technology Innovation | VP | Chicago, Illinois |  | 2d | [Apply](https://careers.associationforum.org/jobs/) |
@@ -1067,6 +1067,7 @@ _1510 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Perdue | 🆕 Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 0d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
 | City of New York | 🆕 Director of IT Operations | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675366-director-of-it-operations) ⚡ |
 | SHINE SPECT USA LLC | Senior Director of Technical Operations – Site Leader | Sr. Director | North Billerica, MA, USA | $230K–$265K | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764110/Shine-Spect-LLC/Senior-Director-of-Technical-Operations-Site-Leader?source=Indeed_Feed) |
 | Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 2d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
@@ -1316,9 +1317,8 @@ _1510 older roles in this section are in data/roles.json on the `data` branch._
 | Edwards Lifesciences | Senior Director, Plant Operations Engineering | Sr. Director | USA - California – Irvine | $191K–$271K | 30d | [Apply](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Director--Plant-Operations-Engineering_Req-52374) |
 | Catalent | Director, Production Operations | Director | Greenville, NC |  | 30d | [Apply](https://catalent.wd1.myworkdayjobs.com/en-US/External/job/Greenville-NC/Director--Production-Operations_0098302) |
 | RE Build | Director of Production Operations | Director | Avon, OH, USA |  | 30d | [Apply](https://grnh.se/jai8mgqj5us) |
-| Regeneron | Director, Commercial Business Operations and Systems | Director | SLEEPY HOLLOW |  | 30d | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/SLEEPY-HOLLOW/Director--Commercial-Business-Operations-and-Systems_R53242) |
 
-_264 older roles in this section are in data/roles.json on the `data` branch._
+_265 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 
@@ -1585,7 +1585,7 @@ _395 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Maximus | 🆕 Vice President, Market Solution Architect – Defense, Homeland, and Justice | VP | McLean, VA, USA | $240K–$280K | 1d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45778&source=Indeed) |
+| Maximus | Vice President, Market Solution Architect – Defense, Homeland, and Justice | VP | McLean, VA, USA | $240K–$280K | 1d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45778&source=Indeed) |
 | Maximus | Vice President, Market Solution Architect – Federal Health | VP | McLean, VA, USA | $240K–$280K | 1d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45783&source=Indeed) |
 | Ameriprise Financial | Senior Director Principal Architect | Sr. Director | Minneapolis, Minnesota | $164K–$225K | 2d | [Apply](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Senior-Director-Principal-Architect_R26_5006-1) |
 | Tapestry | Sr. Director, Delivery - Engineering & Architecture | Sr. Director | New York, New York, USA (Corporate Headqua |  | 2d | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Sr-Director--Delivery---Engineering---Architecture_JR24173-1) |

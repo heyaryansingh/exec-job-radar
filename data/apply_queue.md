@@ -169,12 +169,13 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 163 | 40 | Ekaw | [Site Security Director](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178716) | Jackson, TN, United States |  | account |  |
 | 164 | 40 | Four Seasons | [Assistant Director of Engineering](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10402288EXTERNALENUS) | Las Vegas, Nevada, United States of Amer |  | account |  |
 | 165 | 40 | WSB | [Director, Information Security](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245799506&c=2217839&d=ExternalCareerSite&rb=INDEED&idUnique=5001245799506) | Minneapolis, MN, USA |  | via job board |  |
-| 166 | 39 | Rochester | [Global Eng Systems Optimization Director](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) | Collegetown Building 3 |  | account |  |
-| 167 | 38 | Crux AI | [Director, Networking](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) | Palo Alto |  | ⚡ quick form |  |
-| 168 | 38 | Helmerich & Payne, Inc. | [Director, Project Management Office](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Tulsa-OK-USA/Director--Project-Management-Office_REQ-3133) | Tulsa-OK-USA |  | account |  |
-| 169 | 37 | Mgmresorts | [Director of Security Ops - Luxor](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) | Property - Luxor |  | account |  |
-| 170 | 37 | Slihrms | [Director Project Controls, Data Centers](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director-Project-Controls--Data-Centers_R-174805) | US.NC.Raleigh.940 Main Campus Drive |  | account |  |
-| 171 | 37 | Nexstar Media Group, Inc. | [Audience & Platforms Director](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-San-Diego-4575-Viewridge-Ave-Nexstar---KUSI--KSWB/Audience---Platforms-Director_REQ-44028) | CA-San Diego; 4575 Viewridge Ave (Nexsta |  | account |  |
+| 166 | 40 | Perdue | [Director of Maintenance & Reliability](https://www.perduecareers.com/job/-/-/45893/105244719904) | Atlanta, GA, USA |  | via job board |  |
+| 167 | 39 | Rochester | [Global Eng Systems Optimization Director](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) | Collegetown Building 3 |  | account |  |
+| 168 | 38 | Crux AI | [Director, Networking](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) | Palo Alto |  | ⚡ quick form |  |
+| 169 | 38 | Helmerich & Payne, Inc. | [Director, Project Management Office](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Tulsa-OK-USA/Director--Project-Management-Office_REQ-3133) | Tulsa-OK-USA |  | account |  |
+| 170 | 37 | Mgmresorts | [Director of Security Ops - Luxor](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) | Property - Luxor |  | account |  |
+| 171 | 37 | Slihrms | [Director Project Controls, Data Centers](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director-Project-Controls--Data-Centers_R-174805) | US.NC.Raleigh.940 Main Campus Drive |  | account |  |
+| 172 | 37 | Nexstar Media Group, Inc. | [Audience & Platforms Director](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-San-Diego-4575-Viewridge-Ave-Nexstar---KUSI--KSWB/Audience---Platforms-Director_REQ-44028) | CA-San Diego; 4575 Viewridge Ave (Nexsta |  | account |  |
 
 ## Houston area (2)
 

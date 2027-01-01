@@ -1,11 +1,12 @@
 # 🤠 Senior technology roles in the Houston area
 
-232 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
+233 open roles, newest posting first. Updated hourly. Back to the [full list](../README.md).
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Houston, TX, USA | $240K–$390K | 0d | [Apply](https://rr.jobsyn.org/27391C2BE316455183FF1A70B400579E1554) |
 | Ziply Fiber | 🆕 Director, Cyber Security | Director | Houston, Texas | $180K–$260K | 0d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5773657935/e/) |
-| ShawCor Corporate | 🆕 Director, Digital Transformation | Director | Houston, TX, USA |  | 1d | [Apply](https://career4.successfactors.com/career?company=Shawcor&career_ns=job_listing&career_job_req_id=36653&lang=en_US&jobPipeline=Indeed) |
+| ShawCor Corporate | Director, Digital Transformation | Director | Houston, TX, USA |  | 1d | [Apply](https://career4.successfactors.com/career?company=Shawcor&career_ns=job_listing&career_job_req_id=36653&lang=en_US&jobPipeline=Indeed) |
 | Confidential | 🆕 Director – Data Consulting & Engineering | Director | Houston, Texas | $180K–$260K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5769623968/e/) |
 | DK Crown Holdings Inc. | 🆕 Senior Director, Technology & Digital Experience | Sr. Director | Houston, Texas | $223K–$279K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5769873669/e/) |
 | Revolution Medicines, Inc. | 🆕 Executive Director, Strategic Technology & AI Audit | ED | Houston, Texas | $252K–$315K | 2d | [Apply](https://www.learn4good.com/jobs/houston/texas/management_and_managerial/5770245675/e/) |

@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,265 open roles** at **2,479 companies** · **35 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 07:18 AM ET
+**7,267 open roles** at **2,480 companies** · **35 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 08:20 AM ET
 
-By level: Director 3938 · VP 1243 · Sr. Director 989 · Head 501 · C-level 198 · EVP/SVP 170 · ED 152 · MD 73
+By level: Director 3939 · VP 1243 · Sr. Director 989 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -38,16 +38,16 @@ By level: Director 3938 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 
 - [🆕 New in the last 24 hours (35)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
-- [👑 Executive Technology Leadership (204)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (581)](#security-risk-technology)
 - [🧠 Data & AI (1759)](#data-ai)
 - [🚦 Reliability & Operations (515)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (645)](#cloud-infrastructure)
 - [🏛️ Architecture (205)](#architecture)
-- [🔄 Transformation & Delivery (914)](#transformation-delivery)
+- [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1945)](#engineering-software)
 - [📌 Other Senior Roles (497)](#other-senior-roles)
-- [🔒 Recently closed (956)](#recently-closed)
+- [🔒 Recently closed (954)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -83,14 +83,14 @@ By level: Director 3938 · VP 1243 · Sr. Director 989 · Head 501 · C-level 19
 | Citi (jobs.citi.com) ⭐ | 🆕 🔁 Applications Development Group Manager - Senior Vice President | EVP/SVP | Tampa, FL, US |  | 1d | [Apply](https://jobs.citi.com/job/tampa/applications-development-group-manager-senior-vice-president/287/105284957616) |
 | Fiserv ⭐ | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
 | Jobgether | 🆕 Director, Data | Director | San Francisco Bay Area · Remote | $173K–$224K | 1d | [Apply](https://jobs.lever.co/jobgether/d0d38e59-e367-487f-bec6-380be01932f3) ⚡ |
-| Jobgether | 🆕 Senior Managing Director, Risk Advisory, Forensics Data & Analytics | MD | New York, NY · Remote | $6K–$5.00M | 1d | [Apply](https://jobs.lever.co/jobgether/0684ce96-f126-43a4-978f-11d3738477bc) ⚡ |
+| Crhc | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
+| Crhc | 🆕 CISO/Director of IT Security / Full Time / Day | C-level | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/CISO-Director-of-IT-Security_R26550-1) |
 | Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 2d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
 | NewLimit | 🆕 Director, CMC Program Lead (Technical Development) | Director | South San Francisco | $200K–$250K | 2d | [Apply](https://job-boards.greenhouse.io/newlimit/jobs/6310227004) ⚡ |
 | The CCIM Institute | 🆕 Vice President Technology Innovation | VP | Chicago, Illinois |  | 2d | [Apply](https://careers.associationforum.org/jobs/) |
 | Littelfuse | 🆕 VP Systems & Solutions | VP | Virtual - Boston +2 |  | 3d | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Virtual---Boston/VP-Systems---Solutions_JR-113212) |
 | Nexstar Media Group, Inc. | 🆕 Audience & Platforms Director | Director | CA-San Diego +1 |  | 3d | [Apply](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-San-Diego-4575-Viewridge-Ave-Nexstar---KUSI--KSWB/Audience---Platforms-Director_REQ-44028) |
 | Slihrms | 🆕 Director Project Controls, Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director-Project-Controls--Data-Centers_R-174805) |
-| Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 3d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
 
 <a name="houston-area"></a>
 
@@ -334,6 +334,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | North Capital, LLC | Chief Information Security Officer | C-level | Remote, USA | $250K–$320K | 1d | [Apply](https://www.indeed.com/viewjob?jk=8292c17d500ea3f1) |
+| Crhc | 🆕 CISO/Director of IT Security / Full Time / Day | C-level | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/CISO-Director-of-IT-Security_R26550-1) |
 | Servpro Industries | Chief Information Security Officer | C-level | Gallatin, TN, USA |  | 2d | [Apply](https://apply.clearcompany.com/servpro?jobId=4d4c3e5e-c197-2509-dd92-f611bbf9912d&source=JB-1014) |
 | Concord Hospital | CISO/Director of IT Security / Full Time / Day | C-level | Concord, NH, USA |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/CISO-Director-of-IT-Security_R26550-1) |
 | Motor Row | Chief Technology Officer | C-level | Dallas, TX, USA | $150K–$250K | 2d | [Apply](https://www.indeed.com/viewjob?jk=e16d01027fb7e599) |
@@ -813,7 +814,7 @@ _331 older roles in this section are in data/roles.json on the `data` branch._
 | Grow Financial Federal Credit Union | 🆕 VP, Data & Analytics | VP | Tampa, FL, USA · Remote |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Fiserv ⭐ | 🆕 Director, Data Analytics - Direct Express Operations | Director | Berkeley Heights, New Jersey +1 |  | 1d | [Apply](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Director--Data-Analytics---Direct-Express-Operations_R-10409025-1) [alt](https://careers.fiserv.com/us/en/job/FFFYJUSR10409025EXTERNALENUS) |
 | Jobgether | 🆕 Director, Data | Director | San Francisco Bay Area · Remote | $173K–$224K | 1d | [Apply](https://jobs.lever.co/jobgether/d0d38e59-e367-487f-bec6-380be01932f3) ⚡ |
-| Jobgether | 🆕 Senior Managing Director, Risk Advisory, Forensics Data & Analytics | MD | New York, NY · Remote | $6K–$5.00M | 1d | [Apply](https://jobs.lever.co/jobgether/0684ce96-f126-43a4-978f-11d3738477bc) ⚡ |
+| Jobgether | Senior Managing Director, Risk Advisory, Forensics Data & Analytics | MD | New York, NY · Remote | $6K–$5.00M | 1d | [Apply](https://jobs.lever.co/jobgether/0684ce96-f126-43a4-978f-11d3738477bc) ⚡ |
 | City of New York | Deputy Director, Data Strategy for the Division of Strategic Operations & Analytics (req 3743990017675346) | Director | New York City, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675346-deputy-director-data-strategy-for-the-division-of-strategic-operations-analytics) ⚡ |
 | Grow Financial Federal Credit Union | VP, Data & Analytics | VP | Remote, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/grow/CANDIDATEPORTAL/jobs/112) |
 | Prologis ⭐ | VP, Data Center Entitlements East | VP | Columbia, Maryland +2 | $205K–$270K | 2d | [Apply](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Columbia-Maryland/VP--Data-Center-Entitlements-East_R6976) |
@@ -1794,6 +1795,7 @@ _395 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | ShawCor Corporate | 🆕 Director, Digital Transformation | Director | Houston, TX, USA |  | 1d | [Apply](https://career4.successfactors.com/career?company=Shawcor&career_ns=job_listing&career_job_req_id=36653&lang=en_US&jobPipeline=Indeed) |
 | Conagra Brands | Director Supply Planning Transformation | Director | 2 Locations |  | 1d | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US/job/Chicago-Illinois/Director-Supply-Planning-Transformation_Req-041763-2) |
+| Crhc | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, New Hampshire |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
 | NewLimit | 🆕 Director, CMC Program Lead (Technical Development) | Director | South San Francisco | $200K–$250K | 2d | [Apply](https://job-boards.greenhouse.io/newlimit/jobs/6310227004) ⚡ |
 | Concord Hospital | Director of Digital Automation / Full Time / Day | Director | Concord, NH, USA |  | 2d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
 | Sevita | Program Management Program Director | Director | Bedford, IN, US |  | 2d | [Apply](https://jobs.sevitahealth.com/us/en/job/TMNEUS816158EXTERNALENUS) |
@@ -2041,9 +2043,8 @@ _395 older roles in this section are in data/roles.json on the `data` branch._
 | Hcyc | Sr. Director, RA/QA Strategy & Business Integration | Sr. Director | Boston, MA, United States | $231K–$288K | 22d | [Apply](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/103762) |
 | Humana ⭐ | Director - Journey Transformation and Service Design | Director | Remote Nationwide | $150K–$206K | 22d | [Apply](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Director---Journey-Transformation-and-Service-Design_R-434914-1) |
 | Tokio Marine HCC | Director, Digital Transformation and Intelligent Automation | Director | Texas - Houston (Corporate Office) +8 |  | 22d | [Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/Director--Digital-Transformation-and-Intelligent-Automation_2026-608) |
-| Citi (jobs.citi.com) ⭐ | VP- Technology Enabled Portfolio Governance Lead -Investor Services | VP | Pune, MH, IN |  | 22d | [Apply](https://jobs.citi.com/job/pune/vp-technology-enabled-portfolio-governance-lead-investor-services/287/104417265216) |
 
-_664 older roles in this section are in data/roles.json on the `data` branch._
+_665 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2316,7 +2317,7 @@ _1695 older roles in this section are in data/roles.json on the `data` branch._
 | Talkiatry | Director, People Systems and Processes | Director | Remote | $175K–$200K | 2d | [Apply](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) ⚡ |
 | Genpact | Sr. Director, EPM 2 | Sr. Director | 1401-G-India: Floor 1 to 12, Hafeezpet Pho |  | 2d | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358) |
 | Littelfuse | 🆕 VP Systems & Solutions | VP | Virtual - Boston +2 |  | 3d | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Virtual---Boston/VP-Systems---Solutions_JR-113212) |
-| Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 3d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
+| Rochester | Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 3d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
 | Labcorp | Vice President, Hospital Health Systems- Northeast Division | VP | 2 Locations |  | 3d | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Vice-President--Hospital-Health-Systems--Northeast-Division_2645093) |
 | Red River | Director, Strategic Programs | Director | Chantilly, VA, USA | $180K–$220K | 3d | [Apply](https://redriver.rec.pro.ukg.net/RED1507RDRIV/JobBoard/66584047-1f18-48fb-b1b7-b5760ba35dfd/OpportunityDetail?opportunityId=2330c8eb-1d5c-4a7e-b11e-5d59bf5bb5e5&postingId=875d8d08-3cf3-4b96-867f-419bc2f28cae) |
 | BEUMER Group | Director, Systems & Solutions, Logistic Systems  (Material Handling) | Director | Somerset, New Jersey, us |  | 3d | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000169267388-director-systems-solutions-logistic-systems-material-handling-) ⚡ |

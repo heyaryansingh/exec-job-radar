@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,268 open roles** at **2,478 companies** · **39 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 01:28 AM ET
+**7,268 open roles** at **2,478 companies** · **38 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 02:27 AM ET
 
 By level: Director 3941 · VP 1242 · Sr. Director 989 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
 
@@ -36,7 +36,7 @@ By level: Director 3941 · VP 1242 · Sr. Director 989 · Head 501 · C-level 19
 
 ## Contents
 
-- [🆕 New in the last 24 hours (39)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (38)](#new-in-the-last-24-hours)
 - [🤠 Houston area (227)](#houston-area)
 - [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (581)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3941 · VP 1242 · Sr. Director 989 · Head 501 · C-level 19
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
 - [🛠️ Engineering & Software (1948)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (951)](#recently-closed)
+- [🔒 Recently closed (950)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -56,9 +56,9 @@ By level: Director 3941 · VP 1242 · Sr. Director 989 · Head 501 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
-| Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 0d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
+| Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
+| Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 0d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Christie Lites | 🆕 Vice President of Technology | VP | USA · Remote |  | 1d | [Apply](https://apply.workable.com/j/9B821A0CF7) |
 | Karman Space & Defense | 🆕 Director, Enterprise & Industrial Security | Director | West Valley City, UT, USA | $150K–$245K | 1d | [Apply](https://grnh.se/d8z66iap9us) |
@@ -90,7 +90,6 @@ By level: Director 3941 · VP 1242 · Sr. Director 989 · Head 501 · C-level 19
 | Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 2d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
 | NewLimit | 🆕 Director, CMC Program Lead (Technical Development) | Director | South San Francisco | $200K–$250K | 2d | [Apply](https://job-boards.greenhouse.io/newlimit/jobs/6310227004) ⚡ |
 | The CCIM Institute | 🆕 Vice President Technology Innovation | VP | Chicago, Illinois |  | 2d | [Apply](https://careers.associationforum.org/jobs/) |
-| Elevance Health ⭐ | 🆕 CX Technology Solution Director (Solutions Engineer Executive Advisor) | Director | FL-TAMPA, 5411 SKYCENTER DR, STE 700 & 800 |  | 2d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-TAMPA-5411-SKYCENTER-DR-STE-700--800/CX-Technology-Solution-Director--Solutions-Engineer-Executive-Advisor-_JR213928) |
 | Nexstar Media Group, Inc. | 🆕 Audience & Platforms Director | Director | CA-San Diego +1 |  | 3d | [Apply](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-San-Diego-4575-Viewridge-Ave-Nexstar---KUSI--KSWB/Audience---Platforms-Director_REQ-44028) |
 | Slihrms | 🆕 Director Project Controls, Data Centers | Director | US.NC.Raleigh.940 Main Campus Drive |  | 3d | [Apply](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director-Project-Controls--Data-Centers_R-174805) |
 | Rochester | 🆕 Global Eng Systems Optimization Director | Director | Collegetown Building 3 |  | 3d | [Apply](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/Collegetown-Building-3/Global-Eng-Systems-Optimization-Director_R277346) |
@@ -2057,8 +2056,8 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
+| Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 0d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | Christie Lites | 🆕 Vice President of Technology | VP | USA · Remote |  | 1d | [Apply](https://apply.workable.com/j/9B821A0CF7) |
 | TAKKION | 🆕 Director of Engineering | Director | USA · Remote | $220K–$260K | 1d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716057/Takkion-Ops-Management-LLC/Director-of-Engineering?source=Indeed_Feed) |
 | West Shore Home | 🆕 Director of Business Systems Engineering | Director | York, PA, USA |  | 1d | [Apply](https://jobs.dayforcehcm.com/en-US/westshorehome/CANDIDATEPORTAL/jobs/28402) |
@@ -2070,7 +2069,7 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 | Jobgether | 🆕 Senior Director, Forward Deployed Engineering | Sr. Director | US · Remote | $357K–$535K | 1d | [Apply](https://jobs.lever.co/jobgether/a01fede9-a378-4296-865c-7ee8de539f58) ⚡ |
 | City of New York | 🆕 SENIOR DIRECTOR, CENTER FOR TECHNOLOGY IDEATION | Sr. Director | New York, NY, us |  | 1d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675446-senior-director-center-for-technology-ideation) ⚡ |
 | The CCIM Institute | 🆕 Vice President Technology Innovation | VP | Chicago, Illinois |  | 2d | [Apply](https://careers.associationforum.org/jobs/) |
-| Elevance Health ⭐ | 🆕 CX Technology Solution Director (Solutions Engineer Executive Advisor) | Director | FL-TAMPA, 5411 SKYCENTER DR, STE 700 & 800 |  | 2d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-TAMPA-5411-SKYCENTER-DR-STE-700--800/CX-Technology-Solution-Director--Solutions-Engineer-Executive-Advisor-_JR213928) |
+| Elevance Health ⭐ | CX Technology Solution Director (Solutions Engineer Executive Advisor) | Director | FL-TAMPA, 5411 SKYCENTER DR, STE 700 & 800 |  | 2d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-TAMPA-5411-SKYCENTER-DR-STE-700--800/CX-Technology-Solution-Director--Solutions-Engineer-Executive-Advisor-_JR213928) |
 | Siemens | Technical Solution Director | Director | Wilsonville, OR, USA | $180K–$325K | 2d | [Apply](https://jobs.siemens.com/externaljobs/JobDetail/533981?source=Indeed) |
 | Morgan Stanley ⭐ | Director, Software Engineer | Director | New York, New York, United States of Ameri |  | 2d | [Apply](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Director--Software-Engineer_JR014987) |
 | CACI International | Engineering Director - Oracle HCM | Director | San Antonio, TX, USA | $137K–$302K | 2d | [Apply](https://searchcareers.caci.com/careers/job/1443155470364) |

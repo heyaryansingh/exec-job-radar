@@ -28,9 +28,9 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,270 open roles** at **2,478 companies** · **39 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Dec 31, 2026 11:35 PM ET
+**7,269 open roles** at **2,478 companies** · **39 new in the last 24 hours** · 12,284 company career sites watched · updated hourly · last update Jan 01, 2027 12:29 AM ET
 
-By level: Director 3941 · VP 1243 · Sr. Director 990 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
+By level: Director 3940 · VP 1243 · Sr. Director 990 · Head 501 · C-level 199 · EVP/SVP 170 · ED 152 · MD 73
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
@@ -45,10 +45,10 @@ By level: Director 3941 · VP 1243 · Sr. Director 990 · Head 501 · C-level 19
 - [☁️ Cloud & Infrastructure (646)](#cloud-infrastructure)
 - [🏛️ Architecture (206)](#architecture)
 - [🔄 Transformation & Delivery (915)](#transformation-delivery)
-- [🛠️ Engineering & Software (1947)](#engineering-software)
+- [🛠️ Engineering & Software (1946)](#engineering-software)
 - [📌 Other Senior Roles (496)](#other-senior-roles)
-- [🔒 Recently closed (948)](#recently-closed)
-- Daily digests: [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md) · [12-25](data/daily/2026-12-25.md)
+- [🔒 Recently closed (949)](#recently-closed)
+- Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
 
 <a name="new-in-the-last-24-hours"></a>
 
@@ -2309,7 +2309,7 @@ _665 older roles in this section are in data/roles.json on the `data` branch._
 | Bridgestone Americas | BSAM Engineering Area 2 Director | Director | Bridgestone Tower |  | 14d | [Apply](https://bridgestone.wd5.myworkdayjobs.com/External/job/Bridgestone-Tower/BSAM-Engineering-Area-2-Director_2026_12714-1) |
 | Generac Power Systems | Director IT- Shared Services Technology | Director | Waukesha, WI - USA |  | 14d | [Apply](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Director-IT--Shared-Services-Technology_JR19261) |
 
-_1697 older roles in this section are in data/roles.json on the `data` branch._
+_1696 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
@@ -2578,6 +2578,7 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| American Express | 🔒 Director, Software Engineering - Financial Crimes Technology | Director | Charlotte, NC, United States |  | 15d | Closed |
 | 98point6 Technologies | 🔒 Vice President of Product | VP | Seattle, WA, USA | $172K–$205K | 31d | Closed |
 | AEG Vision | 🔒 Sr. Director, IT Cybersecurity & Compliance | Sr. Director | Dallas, TX, USA |  | 31d | Closed |
 | Agilent Technologies | 🔒 Director of Hardware Engineering | Director | Annapolis, MD, USA · Remote | $181K–$283K | 31d | Closed |
@@ -2877,7 +2878,6 @@ _246 older roles in this section are in data/roles.json on the `data` branch._
 | Information Technology Senior Management Forum | 🔒 Staff Front-End Engineer - AI/ML (Director, IC) | Director | McLean, VA, USA | $294K–$335K | 37d | Closed |
 | Information Technology Senior Management Forum | 🔒 Director, AI Engineering & Automation | Director | New York, NY, USA | $134K–$248K | 37d | Closed |
 | Inhabit | 🔒 VP of Software Engineering | VP | Alpharetta, GA, USA |  | 37d | Closed |
-| Inhabit | 🔒 VP of Software Engineering | VP | Plano, TX, USA |  | 37d | Closed |
 
 </details>
 

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,209 open roles** at **2,454 companies** · **29 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 03:15 AM ET
+**7,209 open roles** at **2,454 companies** · **28 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 04:10 AM ET
 
 By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
@@ -36,7 +36,7 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (29)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 - [🔄 Transformation & Delivery (909)](#transformation-delivery)
 - [🛠️ Engineering & Software (1927)](#engineering-software)
 - [📌 Other Senior Roles (488)](#other-senior-roles)
-- [🔒 Recently closed (930)](#recently-closed)
+- [🔒 Recently closed (929)](#recently-closed)
 - Daily digests: [01-02](data/daily/2027-01-02.md) · [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -72,7 +72,6 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
 | GEICO | 🆕 Senior Director of Product Management for Foundations & Platforms | Sr. Director | Remote (United States) |  | 2d | [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Remote-United-States/Senior-Director-of-Product-Management-for-Foundations---Platforms_R0067230) |
-| Helmerich & Payne, Inc. | 🆕 Director, Project Management Office | Director | Tulsa-OK-USA |  | 2d | [Apply](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Tulsa-OK-USA/Director--Project-Management-Office_REQ-3133) |
 | State Street ⭐ | 🆕 Azure Technical Lead, Vice President | VP | Quincy, Massachusetts | $120K–$202K | 3d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Azure-Technical-Lead--Vice-President_R-802673) |
 | Becton Dickinson | 🆕 Senior Director, Platform Quality Management - Vascular | Sr. Director | USA AZ - Tempe Headquarters |  | 3d | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-AZ---Tempe-Headquarters/Senior-Director--Platform-Quality-Management---Vascular_R-563712) |
 | Barentz North America, LLC | 🆕 Vice President, Technology | VP | Boca Raton, Florida |  | 3d | [Apply](https://us.trabajo.org/job-5381-707425cab49f77100850a7d30cb260bb) |
@@ -2308,7 +2307,7 @@ _1677 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Helmerich & Payne, Inc. | 🆕 Director, Project Management Office | Director | Tulsa-OK-USA |  | 2d | [Apply](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Tulsa-OK-USA/Director--Project-Management-Office_REQ-3133) |
+| Helmerich & Payne, Inc. | Director, Project Management Office | Director | Tulsa-OK-USA |  | 2d | [Apply](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Tulsa-OK-USA/Director--Project-Management-Office_REQ-3133) |
 | Crux AI | Director, Networking | Director | Palo Alto |  | 3d | [Apply](https://jobs.ashbyhq.com/crux/85525ce9-0f92-4992-8461-b5e896e98b53) ⚡ |
 | Johnson Controls | Lean Director, Business Systems (Parts) | Director | Milwaukee-Wisconsin-United States of Ameri |  | 3d | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Lean-Director--Business-Systems--Parts-_WD30287261-1) |
 | Talkiatry | Director, People Systems and Processes | Director | Remote | $175K–$200K | 3d | [Apply](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) ⚡ |

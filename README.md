@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,207 open roles** at **2,453 companies** · **32 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 10:23 PM ET
+**7,207 open roles** at **2,453 companies** · **30 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 11:27 PM ET
 
 By level: Director 3905 · VP 1232 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
@@ -36,7 +36,7 @@ By level: Director 3905 · VP 1232 · Sr. Director 981 · Head 498 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (32)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (30)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
@@ -70,7 +70,6 @@ By level: Director 3905 · VP 1232 · Sr. Director 981 · Head 498 · C-level 20
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
 | Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
-| JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
@@ -87,7 +86,6 @@ By level: Director 3905 · VP 1232 · Sr. Director 981 · Head 498 · C-level 20
 | Vida Group International | 🆕 Chief Transformation Officer (CTO) Artificial Intelligence | C-level | Menlo Park, California |  | 3d | [Apply](https://www.linkedin.com/jobs/view/chief-transformation-officer-cto-artificial-intelligence-at-vida-group-international-4506574255) |
 | Crhc | 🆕 CISO/Director of IT Security / Full Time / Day | C-level | Concord, New Hampshire |  | 3d | [Apply](https://crhc.wd1.myworkdayjobs.com/en-US/Concord_Careers/job/Concord-New-Hampshire/CISO-Director-of-IT-Security_R26550-1) |
 | Crhc | 🆕 Director of Digital Automation / Full Time / Day | Director | Concord, New Hampshire |  | 3d | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Concord-New-Hampshire/Director-of-Digital-Automation_R26558) |
-| Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 3d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
 
 <a name="houston-area"></a>
 
@@ -804,7 +802,7 @@ _323 older roles in this section are in data/roles.json on the `data` branch._
 |---|---|---|---|---|---:|---|
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | North Bethesda, MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
-| JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
+| JBS INTERNATIONAL, INC | Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
 | Magellan Health | Director, Data and Integration Engineering - Remote Opportunity | Director | United States, United States Minor Outlyin |  | 2d | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071842EXTERNALENUS) |
 | Magellan Health | Director, Data and Integration Engineering - Remote Opportunity | Director | UM, USA · Remote | $143K–$257K | 2d | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071842EXTERNALENUS/Director-Data-and-Integration-Engineering-Remote-Opportunity?utm_source=indeed&utm_medium=phenom-feeds) |
@@ -1065,7 +1063,7 @@ _1503 older roles in this section are in data/roles.json on the `data` branch._
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | City of New York | Director of IT Operations | Director | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675366-director-of-it-operations) ⚡ |
 | SHINE SPECT USA LLC | Senior Director of Technical Operations – Site Leader | Sr. Director | North Billerica, MA, USA | $230K–$265K | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764110/Shine-Spect-LLC/Senior-Director-of-Technical-Operations-Site-Leader?source=Indeed_Feed) |
-| Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 3d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
+| Bloomberg ⭐ | Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 3d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
 | Marriott International ⭐ | Director of Engineering & Business Support | Director | Nashville, TN, United States |  | 3d | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26168647) |
 | Carnival Corporation | Senior Director, Fleet Technical Operations | Sr. Director | Miami, FL, United States |  | 3d | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14688) |
 | Jobgether | Vice President, Digital Operations | VP | Ohio · Remote | $225K–$300K | 3d | [Apply](https://jobs.lever.co/jobgether/e267d5c2-532d-400b-b144-3edf4ac8a2e2) ⚡ |

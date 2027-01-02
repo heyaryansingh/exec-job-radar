@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,209 open roles** at **2,454 companies** · **28 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 05:11 AM ET
+**7,209 open roles** at **2,454 companies** · **27 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 06:11 AM ET
 
 By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
@@ -36,7 +36,7 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (27)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
@@ -71,7 +71,6 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 | Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
-| GEICO | 🆕 Senior Director of Product Management for Foundations & Platforms | Sr. Director | Remote (United States) |  | 2d | [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Remote-United-States/Senior-Director-of-Product-Management-for-Foundations---Platforms_R0067230) |
 | State Street ⭐ | 🆕 Azure Technical Lead, Vice President | VP | Quincy, Massachusetts | $120K–$202K | 3d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Azure-Technical-Lead--Vice-President_R-802673) |
 | Becton Dickinson | 🆕 Senior Director, Platform Quality Management - Vascular | Sr. Director | USA AZ - Tempe Headquarters |  | 3d | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-AZ---Tempe-Headquarters/Senior-Director--Platform-Quality-Management---Vascular_R-563712) |
 | Barentz North America, LLC | 🆕 Vice President, Technology | VP | Boca Raton, Florida |  | 3d | [Apply](https://us.trabajo.org/job-5381-707425cab49f77100850a7d30cb260bb) |
@@ -1317,7 +1316,7 @@ _260 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | KLA ⭐ | 🆕 IT Director, Cloud Infrastructure (req 2644287) | Director | Milpitas, CA |  | 1d | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/IT-Director--Cloud-Infrastructure_2644287) |
-| GEICO | 🆕 Senior Director of Product Management for Foundations & Platforms | Sr. Director | Remote (United States) |  | 2d | [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Remote-United-States/Senior-Director-of-Product-Management-for-Foundations---Platforms_R0067230) |
+| GEICO | Senior Director of Product Management for Foundations & Platforms | Sr. Director | Remote (United States) |  | 2d | [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Remote-United-States/Senior-Director-of-Product-Management-for-Foundations---Platforms_R0067230) |
 | Becton Dickinson | 🆕 Senior Director, Platform Quality Management - Vascular | Sr. Director | USA AZ - Tempe Headquarters |  | 3d | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-AZ---Tempe-Headquarters/Senior-Director--Platform-Quality-Management---Vascular_R-563712) |
 | Jobot | 🆕 Director of IT and Infrastructure - FinTech | Director | Syracuse, New York | $180K–$225K | 3d | [Apply](https://www.learn4good.com/jobs/syracuse/new-york/info_technology/5771590100/e/) |
 | Dexcom | Director Infrastructure Platform Services (req JR122566) | Director | Remote - United States |  | 3d | [Apply](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote---United-States/Director-Infrastructure-Platform-Services_JR122566) |

@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,208 open roles** at **2,453 companies** · **31 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 01:23 AM ET
+**7,208 open roles** at **2,453 companies** · **28 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 01:47 AM ET
 
 By level: Director 3905 · VP 1233 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
@@ -36,7 +36,7 @@ By level: Director 3905 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (31)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
@@ -67,9 +67,6 @@ By level: Director 3905 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 | Ziply Fiber | 🆕 Director, Cyber Security | Director | Houston, Texas | $180K–$260K | 1d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5773657935/e/) |
 | KLA ⭐ | 🆕 IT Director, Cloud Infrastructure (req 2644287) | Director | Milpitas, CA |  | 1d | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/IT-Director--Cloud-Infrastructure_2644287) |
 | Perdue | 🆕 Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 1d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
-| JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
-| Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
-| Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
@@ -802,7 +799,7 @@ _323 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | North Bethesda, MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
-| JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
+| JBS INTERNATIONAL, INC | Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | JBS INTERNATIONAL, INC | Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
 | Magellan Health | Director, Data and Integration Engineering - Remote Opportunity | Director | United States, United States Minor Outlyin |  | 2d | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071842EXTERNALENUS) |
@@ -2052,8 +2049,8 @@ _659 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Anduril Industries | 🆕 Head of Technical Publications | Head | Costa Mesa, California, United States | $191K–$254K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5339060007?gh_jid=5339060007) ⚡ |
-| Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
-| Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
+| Elevance Health ⭐ | Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
+| Elevance Health ⭐ | Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | Christie Lites | Vice President of Technology | VP | USA · Remote |  | 2d | [Apply](https://apply.workable.com/j/9B821A0CF7) |
 | TAKKION | Director of Engineering | Director | USA · Remote | $220K–$260K | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716057/Takkion-Ops-Management-LLC/Director-of-Engineering?source=Indeed_Feed) |

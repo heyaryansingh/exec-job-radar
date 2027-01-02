@@ -28,19 +28,19 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,208 open roles** at **2,453 companies** · **28 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 01:47 AM ET
+**7,209 open roles** at **2,454 companies** · **29 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 02:28 AM ET
 
-By level: Director 3905 · VP 1233 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
+By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (29)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
-- [🧠 Data & AI (1753)](#data-ai)
+- [🧠 Data & AI (1754)](#data-ai)
 - [🚦 Reliability & Operations (510)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (635)](#cloud-infrastructure)
 - [🏛️ Architecture (207)](#architecture)
@@ -56,6 +56,7 @@ By level: Director 3905 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Big Data Little Guy | 🆕 Director of AI Data Partnerships | Director | San Francisco, CA, USA | $160K–$200K | 0d | [Apply](https://www.indeed.com/viewjob?jk=232fef2164f2efad) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Kansas City, MO, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/08D87C2B9F6E4F1180741CDB00E6D2851554) |
 | ICV Partners | 🆕 Chief Technology Officer | C-level | Miami, FL, USA | $220K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=e4808417bdf4c268) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Houston, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/27391C2BE316455183FF1A70B400579E1554) |
@@ -798,6 +799,7 @@ _323 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Big Data Little Guy | 🆕 Director of AI Data Partnerships | Director | San Francisco, CA, USA | $160K–$200K | 0d | [Apply](https://www.indeed.com/viewjob?jk=232fef2164f2efad) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | North Bethesda, MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | JBS INTERNATIONAL, INC | Behavioral Health Research & Data Systems Director | Director | Washington, DC, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | JBS INTERNATIONAL, INC | Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
@@ -1047,9 +1049,8 @@ _323 older roles in this section are in data/roles.json on the `data` branch._
 | Citi ⭐ | Head of Data Architecture, Quality & Controls | Head | Jersey City New Jersey United States |  | 15d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jersey-City-New-Jersey-United-States/Head-of-Data-Architecture--Quality---Controls_261014837) |
 | Baylor Scott & White Health | Director Enterprise Data | Director | Dallas, TX, USA |  | 15d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26022989&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26022989%2FDirector-Enterprise-Data%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dd18600cb-fa47-11f1-9e25-4d0517851429%26rx_job%3D26022989%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000409Z%26rx_vp%3Dcpc) |
 | MMC | Oliver Wyman - Sr. Consultant; Associate Manager; Manager; Director - Data & Analytics (DNA) Team | Director | Raleigh - 1 Glenwood +1 |  | 16d | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Raleigh---1-Glenwood/Oliver-Wyman---Team-Lead--Associate-Team-Lead--Director---Oliver-Wyman---Data---Analytics--DNA--Team_R_366730-1) |
-| Acxiomllc | Sr. Director Analytics - Digital Measurement & Financial Services | Sr. Director | Remote/Homebased |  | 16d | [Apply](https://acxiomllc.wd5.myworkdayjobs.com/en-US/AcxiomUSA/job/RemoteHomebased/Sr-Director-Analytics---Digital-Measurement---Financial-Services_JR014815) |
 
-_1503 older roles in this section are in data/roles.json on the `data` branch._
+_1504 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="reliability-operations"></a>
 

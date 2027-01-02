@@ -28,20 +28,20 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,202 open roles** at **2,451 companies** · **28 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 07:04 PM ET
+**7,204 open roles** at **2,453 companies** · **30 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 07:30 PM ET
 
-By level: Director 3902 · VP 1231 · Sr. Director 981 · Head 498 · C-level 199 · EVP/SVP 167 · ED 152 · MD 71
+By level: Director 3903 · VP 1231 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (28)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (30)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
-- [👑 Executive Technology Leadership (205)](#executive-technology-leadership)
+- [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
 - [🧠 Data & AI (1753)](#data-ai)
-- [🚦 Reliability & Operations (509)](#reliability-operations)
+- [🚦 Reliability & Operations (510)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (635)](#cloud-infrastructure)
 - [🏛️ Architecture (206)](#architecture)
 - [🔄 Transformation & Delivery (908)](#transformation-delivery)
@@ -56,6 +56,7 @@ By level: Director 3902 · VP 1231 · Sr. Director 981 · Head 498 · C-level 19
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ICV Partners | 🆕 Chief Technology Officer | C-level | Miami, FL, USA | $220K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=e4808417bdf4c268) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Houston, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/27391C2BE316455183FF1A70B400579E1554) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Dallas, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/52ABB9FDCD314632BF8A9BCBBE72A4521554) |
 | Anduril Industries | 🆕 Head of Technical Publications | Head | Costa Mesa, California, United States | $191K–$254K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5339060007?gh_jid=5339060007) ⚡ |
@@ -69,6 +70,7 @@ By level: Director 3902 · VP 1231 · Sr. Director 981 · Head 498 · C-level 19
 | Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
 | Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
+| GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
 | GEICO | 🆕 Senior Director of Product Management for Foundations & Platforms | Sr. Director | Remote (United States) |  | 2d | [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Remote-United-States/Senior-Director-of-Product-Management-for-Foundations---Platforms_R0067230) |
 | Helmerich & Payne, Inc. | 🆕 Director, Project Management Office | Director | Tulsa-OK-USA |  | 2d | [Apply](https://hpinc.wd5.myworkdayjobs.com/HPINC/job/Tulsa-OK-USA/Director--Project-Management-Office_REQ-3133) |
@@ -326,6 +328,7 @@ Every open role in the Houston area, newest posting first (also listed in its ca
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| ICV Partners | 🆕 Chief Technology Officer | C-level | Miami, FL, USA | $220K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=e4808417bdf4c268) |
 | FA Euud Saasfaprod1 | 🆕 🔁 Sr Security Officer/CDO | C-level | Clearfield, UT, United States |  | 1d | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76622) |
 | Atomic Robotics 88, Inc. | 🆕 Chief Technology Officer (CTO)Miami, FL | C-level | Miami, FL, USA |  | 1d | [Apply](https://www.indeed.com/viewjob?jk=f57ae92f6d3aff2e) |
 | North Capital, LLC | Chief Information Security Officer | C-level | Remote, USA | $250K–$320K | 2d | [Apply](https://www.indeed.com/viewjob?jk=8292c17d500ea3f1) |
@@ -1057,6 +1060,7 @@ _1503 older roles in this section are in data/roles.json on the `data` branch._
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
 | Perdue | 🆕 Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 1d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
+| GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | City of New York | Director of IT Operations | Director | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675366-director-of-it-operations) ⚡ |
 | SHINE SPECT USA LLC | Senior Director of Technical Operations – Site Leader | Sr. Director | North Billerica, MA, USA | $230K–$265K | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764110/Shine-Spect-LLC/Senior-Director-of-Technical-Operations-Site-Leader?source=Indeed_Feed) |
 | Bloomberg ⭐ | 🆕 Director, End User Technology & Support | Director | Arlington, VA - 1801 S Bell (INDG) |  | 3d | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Director--End-User-Technology---Support_146555) |
@@ -1305,9 +1309,8 @@ _1503 older roles in this section are in data/roles.json on the `data` branch._
 | Confidential | Senior Vice President of IT Operations | EVP/SVP | Portland, Oregon |  | 31d | [Apply](https://www.talent.com/view?id=648621045123520187) |
 | McKesson | Sr. Director, Infrastructure Operations | Sr. Director | CAN, ON, Mississauga | $151K–$202K | 31d | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Sr-Director--Infrastructure-Operations_JR0148134) |
 | Edwards Lifesciences | Senior Director, Plant Operations Engineering | Sr. Director | USA - California – Irvine | $191K–$271K | 31d | [Apply](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Director--Plant-Operations-Engineering_Req-52374) |
-| Catalent | Director, Production Operations | Director | Greenville, NC |  | 31d | [Apply](https://catalent.wd1.myworkdayjobs.com/en-US/External/job/Greenville-NC/Director--Production-Operations_0098302) |
 
-_259 older roles in this section are in data/roles.json on the `data` branch._
+_260 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="cloud-infrastructure"></a>
 

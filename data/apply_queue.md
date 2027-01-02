@@ -4,15 +4,15 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 
 | # | Score | Company | Role | Location | Pay | How | Questions |
 |---:|---:|---|---|---|---|---|---:|
-| 1 | 87 | CrowdStrike | [Sr. Director, Product Management – Falcon Observe, Agentic Observability (Hybrid)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Director--Product-Management---Falcon-Observe--Agentic-Observability--Hybrid-_R31312) | USA - Sunnyvale, CA; USA - New York, NY; | $370,000 | account |  |
-| 2 | 84 | Motor Row | [Chief Technology Officer](https://www.indeed.com/viewjob?jk=e16d01027fb7e599) | Dallas, TX, USA | $250,000 | via job board |  |
-| 3 | 81 | Fanatics | [Vice President, Security Engineering](https://grnh.se/4byhy05o9us) | Chicago, IL, USA | $357,500 | via job board |  |
-| 4 | 80 | Jobgether | [Vice President of Engineering](https://jobs.lever.co/jobgether/3b46312a-c98c-4c2e-b674-0c81b5a546a3) | US | $330,000 | ⚡ quick form |  |
-| 5 | 78 | Prologis | [VP, Data Center Entitlements East](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Columbia-Maryland/VP--Data-Center-Entitlements-East_R6976) | Columbia, Maryland; Chicago, Illinois; D | $270,000 | account |  |
-| 6 | 77 | North Capital, LLC | [Chief Information Security Officer](https://www.indeed.com/viewjob?jk=8292c17d500ea3f1) | Remote, USA | $320,000 | via job board |  |
-| 7 | 75 | Citi (jobs.citi.com) | [Applications Development Group Manager - Senior Vice President](https://jobs.citi.com/job/tampa/applications-development-group-manager-senior-vice-president/287/105284957616) | Tampa, FL, US |  | employer site |  |
-| 8 | 75 | Citi (jobs.citi.com) | [Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Vice President](https://jobs.citi.com/job/mississauga/audit-manager-ai-technology-cyber-data-and-genai-engineering-vice-president/287/105297122688) | Mississauga, ON, CA |  | employer site |  |
-| 9 | 75 | Revolution Medicines, Inc. | [Executive Director, Strategic Technology & AI Audit](https://www.learn4good.com/jobs/houston/texas/management_and_managerial/5770245675/e/) | Houston, Texas | $315,000 | via job board |  |
+| 1 | 84 | Motor Row | [Chief Technology Officer](https://www.indeed.com/viewjob?jk=e16d01027fb7e599) | Dallas, TX, USA | $250,000 | via job board |  |
+| 2 | 81 | Fanatics | [Vice President, Security Engineering](https://grnh.se/4byhy05o9us) | Chicago, IL, USA | $357,500 | via job board |  |
+| 3 | 80 | Jobgether | [Vice President of Engineering](https://jobs.lever.co/jobgether/3b46312a-c98c-4c2e-b674-0c81b5a546a3) | US | $330,000 | ⚡ quick form |  |
+| 4 | 78 | Prologis | [VP, Data Center Entitlements East](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Columbia-Maryland/VP--Data-Center-Entitlements-East_R6976) | Columbia, Maryland; Chicago, Illinois; D | $270,000 | account |  |
+| 5 | 77 | North Capital, LLC | [Chief Information Security Officer](https://www.indeed.com/viewjob?jk=8292c17d500ea3f1) | Remote, USA | $320,000 | via job board |  |
+| 6 | 75 | Citi (jobs.citi.com) | [Applications Development Group Manager - Senior Vice President](https://jobs.citi.com/job/tampa/applications-development-group-manager-senior-vice-president/287/105284957616) | Tampa, FL, US |  | employer site |  |
+| 7 | 75 | Citi (jobs.citi.com) | [Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Vice President](https://jobs.citi.com/job/mississauga/audit-manager-ai-technology-cyber-data-and-genai-engineering-vice-president/287/105297122688) | Mississauga, ON, CA |  | employer site |  |
+| 8 | 75 | Revolution Medicines, Inc. | [Executive Director, Strategic Technology & AI Audit](https://www.learn4good.com/jobs/houston/texas/management_and_managerial/5770245675/e/) | Houston, Texas | $315,000 | via job board |  |
+| 9 | 75 | ICV Partners | [Chief Technology Officer](https://www.indeed.com/viewjob?jk=e4808417bdf4c268) | Miami, FL, USA | $280,000 | via job board |  |
 | 10 | 74 | Citi (jobs.citi.com) | [Senior Java/AI Developer - Vice President](https://jobs.citi.com/job/tampa/senior-java-ai-developer-vice-president/287/105290820992) | Tampa, FL, US |  | employer site |  |
 | 11 | 74 | Citi | [Senior Java/AI Developer - Vice President](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) | Tampa Florida United States |  | account |  |
 | 12 | 74 | Jacuzzi Group | [VP of Information Technology: Scale IT, Drive](https://www.learn4good.com/jobs/houston/texas/info_technology/5766909696/e/) | Houston, Texas | $230,000 | via job board |  |
@@ -144,7 +144,8 @@ Best roles posted in the last few days, strongest first. ⚡ = one-page form, no
 | 138 | 37 | Mgmresorts | [Director of Security Ops - Luxor](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---Luxor/Director-of-Security-Ops---Luxor_282523-1) | Property - Luxor |  | account |  |
 | 139 | 37 | Slihrms | [Director Project Controls, Data Centers](https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USNCRaleigh940-Main-Campus-Drive/Director-Project-Controls--Data-Centers_R-174805) | US.NC.Raleigh.940 Main Campus Drive |  | account |  |
 | 140 | 37 | Nexstar Media Group, Inc. | [Audience & Platforms Director](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-San-Diego-4575-Viewridge-Ave-Nexstar---KUSI--KSWB/Audience---Platforms-Director_REQ-44028) | CA-San Diego; 4575 Viewridge Ave (Nexsta |  | account |  |
-| 141 | 34 | Lyten | [Director - Security](https://lyten.wd503.myworkdayjobs.com/en-US/Lyten_External_Career_Site/job/San-Jose-CA/Director---Security_JR100951) | San Jose, CA |  | account |  |
+| 141 | 37 | GFS | [Director of Production](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) | Fort Lauderdale, Florida |  | account |  |
+| 142 | 34 | Lyten | [Director - Security](https://lyten.wd503.myworkdayjobs.com/en-US/Lyten_External_Career_Site/job/San-Jose-CA/Director---Security_JR100951) | San Jose, CA |  | account |  |
 
 ## Houston area (8)
 

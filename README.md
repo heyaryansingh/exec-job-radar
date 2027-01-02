@@ -28,7 +28,7 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,209 open roles** at **2,454 companies** · **27 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 06:11 AM ET
+**7,209 open roles** at **2,454 companies** · **26 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 02, 2027 07:12 AM ET
 
 By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
@@ -36,7 +36,7 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 
 ## Contents
 
-- [🆕 New in the last 24 hours (27)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (26)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
@@ -47,7 +47,7 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 - [🔄 Transformation & Delivery (909)](#transformation-delivery)
 - [🛠️ Engineering & Software (1927)](#engineering-software)
 - [📌 Other Senior Roles (488)](#other-senior-roles)
-- [🔒 Recently closed (929)](#recently-closed)
+- [🔒 Recently closed (928)](#recently-closed)
 - Daily digests: [01-02](data/daily/2027-01-02.md) · [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md)
 
 <a name="new-in-the-last-24-hours"></a>
@@ -67,7 +67,6 @@ By level: Director 3906 · VP 1233 · Sr. Director 981 · Head 498 · C-level 20
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | North Bethesda, MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
 | Ziply Fiber | 🆕 Director, Cyber Security | Director | Houston, Texas | $180K–$260K | 1d | [Apply](https://www.learn4good.com/jobs/houston/texas/info_technology/5773657935/e/) |
 | KLA ⭐ | 🆕 IT Director, Cloud Infrastructure (req 2644287) | Director | Milpitas, CA |  | 1d | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/IT-Director--Cloud-Infrastructure_2644287) |
-| Perdue | 🆕 Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 1d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
 | Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
@@ -1056,7 +1055,7 @@ _1504 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
-| Perdue | 🆕 Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 1d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
+| Perdue | Director of Maintenance & Reliability | Director | Atlanta, GA, USA |  | 1d | [Apply](https://www.perduecareers.com/job/-/-/45893/105244719904) |
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | City of New York | Director of IT Operations | Director | New York City, NY, us |  | 2d | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675366-director-of-it-operations) ⚡ |
 | SHINE SPECT USA LLC | Senior Director of Technical Operations – Site Leader | Sr. Director | North Billerica, MA, USA | $230K–$265K | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764110/Shine-Spect-LLC/Senior-Director-of-Technical-Operations-Site-Leader?source=Indeed_Feed) |

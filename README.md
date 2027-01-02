@@ -28,24 +28,24 @@ Roles posting pay below $200K are filtered out.
 it up) · How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) · Own feed: [SETUP.md](SETUP.md) · [Houston-area roles](data/houston.md) · Collector health: [data/STATUS.md](data/STATUS.md) ·
 Retarget the search: [config/search.yaml](config/search.yaml)
 
-**7,204 open roles** at **2,453 companies** · **30 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 08:34 PM ET
+**7,207 open roles** at **2,453 companies** · **32 new in the last 24 hours** · 12,285 company career sites watched · updated hourly · last update Jan 01, 2027 09:36 PM ET
 
-By level: Director 3903 · VP 1231 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
+By level: Director 3905 · VP 1232 · Sr. Director 981 · Head 498 · C-level 200 · EVP/SVP 167 · ED 152 · MD 71
 
 🆕 posted in the last few days and new to this list · 🔁 reposted after closing · 🔒 closed · ⭐ top-tier employer · ⚡ one-page form, no account · Age = days since posted (or first seen). [Apply queue](data/apply_queue.md): best new roles, ready for fast applying.
 
 ## Contents
 
-- [🆕 New in the last 24 hours (30)](#new-in-the-last-24-hours)
+- [🆕 New in the last 24 hours (32)](#new-in-the-last-24-hours)
 - [🤠 Houston area (226)](#houston-area)
 - [👑 Executive Technology Leadership (206)](#executive-technology-leadership)
 - [🛡️ Security & Risk Technology (573)](#security-risk-technology)
 - [🧠 Data & AI (1753)](#data-ai)
 - [🚦 Reliability & Operations (510)](#reliability-operations)
 - [☁️ Cloud & Infrastructure (635)](#cloud-infrastructure)
-- [🏛️ Architecture (206)](#architecture)
-- [🔄 Transformation & Delivery (908)](#transformation-delivery)
-- [🛠️ Engineering & Software (1925)](#engineering-software)
+- [🏛️ Architecture (207)](#architecture)
+- [🔄 Transformation & Delivery (909)](#transformation-delivery)
+- [🛠️ Engineering & Software (1926)](#engineering-software)
 - [📌 Other Senior Roles (488)](#other-senior-roles)
 - [🔒 Recently closed (932)](#recently-closed)
 - Daily digests: [01-01](data/daily/2027-01-01.md) · [12-31](data/daily/2026-12-31.md) · [12-30](data/daily/2026-12-30.md) · [12-29](data/daily/2026-12-29.md) · [12-28](data/daily/2026-12-28.md) · [12-27](data/daily/2026-12-27.md) · [12-26](data/daily/2026-12-26.md)
@@ -56,6 +56,7 @@ By level: Director 3903 · VP 1231 · Sr. Director 981 · Head 498 · C-level 20
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Kansas City, MO, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/08D87C2B9F6E4F1180741CDB00E6D2851554) |
 | ICV Partners | 🆕 Chief Technology Officer | C-level | Miami, FL, USA | $220K–$280K | 1d | [Apply](https://www.indeed.com/viewjob?jk=e4808417bdf4c268) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Houston, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/27391C2BE316455183FF1A70B400579E1554) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Dallas, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/52ABB9FDCD314632BF8A9BCBBE72A4521554) |
@@ -70,6 +71,7 @@ By level: Director 3903 · VP 1231 · Sr. Director 981 · Head 498 · C-level 20
 | Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
 | Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
 | JBS INTERNATIONAL, INC | 🆕 Behavioral Health Research & Data Systems Director | Director | MD, USA | $159K–$216K | 1d | [Apply](https://apply.clearcompany.com/jbsinternational?jobId=98c1da77-a820-05f2-0768-b22cfed01370&source=JB-1014) |
+| Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | GFS | 🆕 Director of Production | Director | Fort Lauderdale, Florida |  | 2d | [Apply](https://gfs.wd5.myworkdayjobs.com/en-US/halperns/job/Fort-Lauderdale-Florida/Director-of-Production_R-61360-1) |
 | Citi ⭐ | 🆕 Senior Java/AI Developer - Vice President | VP | Tampa Florida United States |  | 2d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Senior-Java-AI-Developer---Vice-President_261018196) |
 | GEICO | 🆕 Senior Director of Product Management for Foundations & Platforms | Sr. Director | Remote (United States) |  | 2d | [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Remote-United-States/Senior-Director-of-Product-Management-for-Foundations---Platforms_R0067230) |
@@ -1577,6 +1579,7 @@ _385 older roles in this section are in data/roles.json on the `data` branch._
 
 | Company | Role | Level | Location | Pay | Age | Apply |
 |---|---|---|---|---|---:|---|
+| Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Kansas City, MO, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/08D87C2B9F6E4F1180741CDB00E6D2851554) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Houston, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/27391C2BE316455183FF1A70B400579E1554) |
 | Burns & McDonnell | 🆕 🔁 Director, Enterprise Architecture - Corporate IT | Director | Dallas, TX, USA | $240K–$390K | 1d | [Apply](https://rr.jobsyn.org/52ABB9FDCD314632BF8A9BCBBE72A4521554) |
 | Maximus | Vice President, Market Solution Architect – Defense, Homeland, and Justice | VP | McLean, VA, USA | $240K–$280K | 2d | [Apply](https://maximus.avature.net/careers/Job-Description?folderId=45778&source=Indeed) |
@@ -1895,6 +1898,7 @@ _385 older roles in this section are in data/roles.json on the `data` branch._
 | Company 1 - The Manufacturers Life Insurance | Director, GHNW Strategy & Transformation | Director | 2 Locations |  | 15d | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Singapore/Director--GHNW-Strategy---Transformation_JR26120222) |
 | Meta | Director, Technical Program Management — Meta Subscriptions & Paid Messaging | Director | Menlo Park, CA, USA | $245K–$309K | 15d | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006o3lUAA&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F4300742433556946%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D7a764908-fa37-11f1-974a-45578c10adda%26rx_job%3Da1KiE0000006o3lUAA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T040410Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic) |
 | Information Technology Senior Management Forum | VP, Global Commercial Technology Transformation | VP | Franklin Lakes, NJ, USA | $224K–$358K | 15d | [Apply](https://jobs.itsmfleaders.org/job/bjubpb/vp-global-commercial-technology-transformation/franklin-lakes/nj) |
+| Becton Dickinson | VP, Global Commercial Technology Transformation | VP | USA NJ - Franklin Lakes · Remote |  | 16d | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NJ---Franklin-Lakes/VP--Global-Commercial-Technology-Transformation_R-561952) |
 | Company 1 - The Manufacturers Life Insurance | Senior Director Audit Transformation Office, Audit and Advisory Services | Sr. Director | Toronto, Ontario +2 | $129K–$223K | 16d | [Apply](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Senior-Director-Audit-Transformation-Office--Audit-and-Advisory-Services_JR26120356) |
 | Kiongroup | Director Consulting and Digital Services | Director | Grand Rapids, MI, United States +3 | $153K–$224K | 16d | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/Director-Consulting-and-Digital-Services_JR-0098733-2) |
 | Gartner ⭐ | Director, Program Management Strategy & Insights | Director | Stamford, CT |  | 16d | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Director--Program-Management-Strategy---Insights--Global-Conferences_116522) |
@@ -2039,9 +2043,8 @@ _385 older roles in this section are in data/roles.json on the `data` branch._
 | Zebra Technologies | Senior Director, Program Management | Sr. Director | Holtsville, New York |  | 23d | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Senior-Director--Technical-Program-Management_JR102351) |
 | Lila Sciences | Vice President, Head of Program Management | VP | Cambridge, MA USA | $335K–$385K | 23d | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4535359009) ⚡ |
 | Hcyc | Sr. Director, RA/QA Strategy & Business Integration | Sr. Director | Boston, MA, United States | $231K–$288K | 23d | [Apply](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/103762) |
-| Humana ⭐ | Director - Journey Transformation and Service Design | Director | Remote Nationwide | $150K–$206K | 23d | [Apply](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Director---Journey-Transformation-and-Service-Design_R-434914-1) |
 
-_658 older roles in this section are in data/roles.json on the `data` branch._
+_659 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="engineering-software"></a>
 
@@ -2052,6 +2055,7 @@ _658 older roles in this section are in data/roles.json on the `data` branch._
 | Anduril Industries | 🆕 Head of Technical Publications | Head | Costa Mesa, California, United States | $191K–$254K | 1d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5339060007?gh_jid=5339060007) ⚡ |
 | Elevance Health ⭐ | 🆕 Director I Engineering | Director | 3 Locations |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Director-I-Engineering_JR207800-1) |
 | Elevance Health ⭐ | 🆕 Director I Cybersecurity - Threat Intelligence & Engineering (req JR216254) | Director | IN-INDIANAPOLIS, 220 VIRGINIA AVE +2 |  | 1d | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Director-I-Cybersecurity---Threat-Intelligence---Engineering_JR216254) |
+| Caci | 🆕 Engineering Director - Oracle HCM | Director | 2 Locations |  | 2d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Engineering-Director_336615) |
 | Christie Lites | Vice President of Technology | VP | USA · Remote |  | 2d | [Apply](https://apply.workable.com/j/9B821A0CF7) |
 | TAKKION | Director of Engineering | Director | USA · Remote | $220K–$260K | 2d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716057/Takkion-Ops-Management-LLC/Director-of-Engineering?source=Indeed_Feed) |
 | West Shore Home | Director of Business Systems Engineering | Director | York, PA, USA |  | 2d | [Apply](https://jobs.dayforcehcm.com/en-US/westshorehome/CANDIDATEPORTAL/jobs/28402) |
@@ -2298,9 +2302,8 @@ _658 older roles in this section are in data/roles.json on the `data` branch._
 | Obsidian Entertainment | IT Director | Director | Irvine, CA, USA | $200K–$260K | 14d | [Apply](https://www.obsidian.net/careers/open-positions/unspecified/X6taER0xDK-it-director) |
 | Synapse ITS | Vice President of Hardware Engineering | VP | Plano, TX, USA |  | 14d | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745815/SynapseITS/Vice-President-of-Hardware-Engineering?source=Indeed_Feed) |
 | Fluke Health Solutions | Senior Director, Information Technology | Sr. Director | Glenwood, IL, USA · Remote | $136K–$253K | 14d | [Apply](https://fortive.eightfold.ai/careers/job/893399301306?domain=fortive.com) |
-| Vecna Robotics | VP of Software Engineering | VP | Waltham, MA, USA | $285K–$350K | 14d | [Apply](https://vecnarobotics.com/company/careers/#open-positions?gnk=job&gni=8a78839ea2397fdc01a2571fa88b73e8&gns=Indeed+Free) |
 
-_1675 older roles in this section are in data/roles.json on the `data` branch._
+_1676 older roles in this section are in data/roles.json on the `data` branch._
 
 <a name="other-senior-roles"></a>
 
